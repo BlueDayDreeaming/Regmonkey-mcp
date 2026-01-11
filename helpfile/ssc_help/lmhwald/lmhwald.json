@@ -1,0 +1,4 @@
+{
+  "command": "lmhwald",
+  "abtract": "lmhwald computes OLS Heteroscedasticity Wald Test"
+}

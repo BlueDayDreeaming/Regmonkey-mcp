@@ -1,0 +1,4 @@
+{
+  "command": "contents_program_mata",
+  "abtract": "The `contents_program_mata` command provides a listing of help files related to programming in Stata, specifically focusing on Mata, Stata's matrix programming language. It helps users navigate and access detailed documentation for Mata programming features and functions."
+}

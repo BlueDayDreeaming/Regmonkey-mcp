@@ -1,0 +1,4 @@
+{
+  "command": "teoverlap",
+  "abtract": "The `teoverlap` command is a postestimation tool that visualizes the estimated densities of treatment probabilities, helping to assess whether the overlap assumption—essential for valid use of `teffects` and `stteffects` estimators—is violated."
+}

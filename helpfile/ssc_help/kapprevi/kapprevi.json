@@ -1,0 +1,4 @@
+{
+  "command": "kapprevi",
+  "abtract": "kapprevi provides a graphical representation of the kappa statistic as a function of the true prevalence of the characteristic in the population, given specified values of sensitivity and specificity for two raters."
+}

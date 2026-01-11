@@ -1,0 +1,4 @@
+{
+  "command": "graph_copy",
+  "abtract": "The `graph copy` command creates a duplicate of a graph stored in memory, assigning it a new name for further use or modification."
+}

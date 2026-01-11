@@ -1,0 +1,4 @@
+{
+  "command": "collect_style_clear",
+  "abtract": "The `collect_style_clear` command removes all defined collection styles in the active collection, including the default style, and sets the collection to use an empty style."
+}

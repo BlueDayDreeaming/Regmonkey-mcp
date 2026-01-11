@@ -1,0 +1,4 @@
+{
+  "command": "examplehelpfile",
+  "abtract": "Calculates the whatever statistic for specified variables in the dataset when the data are not stratified."
+}

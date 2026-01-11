@@ -1,0 +1,4 @@
+{
+  "command": "set_rng",
+  "abtract": "The `set rng` command in Stata allows users to specify which random-number generator (RNG) will be used by Stata's random-number functions and commands, enabling control over the type of randomization employed in analyses."
+}

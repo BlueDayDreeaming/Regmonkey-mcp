@@ -1,0 +1,4 @@
+{
+  "command": "npss",
+  "abtract": "This program estimates nonparametric conditionally heteroskedastic state space models based on Botosaru and Sasaki (2018). Consider a state space model y(it) = u(it) + v(it), where y(it) is observed (e.g., earnings), u(it) is unobserved (e.g., permanent component of earnings), and v(it) is unobserved (e.g., transitory component of earnings), with the process u(it) = u(it-1) + w(it). Taking y(i1) and y(i2) as input, the command nonparametrically estimates and draws the density functions of u(i1) and v(i1). Taking y(i1), y(i2) and y(i3) as input, the command also nonparametrically estimates and draws the conditional skedastic function of u(i2) given u(i1), e.g., as a measure of heterogeneous risks in permanent component of earnings."
+}

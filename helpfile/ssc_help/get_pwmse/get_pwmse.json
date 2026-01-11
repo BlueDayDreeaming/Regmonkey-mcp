@@ -1,0 +1,4 @@
+{
+  "command": "get_pwmse",
+  "abtract": "get_pwmse implements the estimation method documented in Cui, Xiaomeng, Bulat Gafarov, Dalia Ghanem, and Todd Kuffner. \"On model selection criteria for climate change impact studies.\" Journal of Econometrics 239, no. 1 (2024): 105511."
+}

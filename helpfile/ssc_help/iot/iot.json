@@ -1,0 +1,4 @@
+{
+  "command": "iot",
+  "abtract": "iot estimates Leontief Input-Output Table, and can estimate the following results: (A) Technical Coefficients Matrix, Check I-O Table Matrix, (I-A) Leontief Technical Coefficients Matrix, Adjusted (I-A) Leontief Technical Coefficients Matrix, Input - Output Table Multiplier, Labor Demand, and Leontief Input - Output Table Results"
+}

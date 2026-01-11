@@ -1,0 +1,4 @@
+{
+  "command": "spnorm",
+  "abtract": "spnorm graphs the probability density function of normal distributions upon specification of one or more sets of means and standard deviations. The command is taking advantage of the Stata 16/python interaction. The following packages need to be installed: matplotlib, numpy, scipy, statistics available at https://pypi.org/."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "xml_tab",
+  "abtract": "xml_tab saves Stata output directly into XML file that could be opened with Microsoft Excel or OpenOffice Calc. The program is relatively flexible and produces print-ready tables in Excel or Calc. xml_tab allows users to apply different formats to the elements of the output table and essentially do everything MS Excel or OO Calc can do in terms of formatting from within Stata."
+}

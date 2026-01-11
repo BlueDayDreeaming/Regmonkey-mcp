@@ -1,0 +1,4 @@
+{
+  "command": "kernreg1",
+  "abtract": "kernreg1 is an updated and improved version of kernreg, published in STB-30 as package snp9. kernreg1 calculates the Nadaraya-Watson nonparametric regression. Differences between kernreg and kernreg1: (1) if the bwidth(#) is not specified, an optimal bandwith is assumed (as in kdensity), (2) supresses the {if abs('z')"
+}

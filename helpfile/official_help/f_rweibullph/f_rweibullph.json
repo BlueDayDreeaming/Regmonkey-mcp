@@ -1,0 +1,4 @@
+{
+  "command": "f_rweibullph",
+  "abtract": "The `f_rweibullph` command is a function used to calculate the probability density function (PDF) of the Weibull distribution with a proportional hazards (PH) parameterization. It is typically employed in survival analysis to model time-to-event data, allowing for flexible modeling of hazard rates."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "countvalues",
+  "abtract": "countvalues lists counts of specified integer values across one or more numeric variables. Missing values may be specified. countvalues ignores any string variables specified, whether directly or indirectly."
+}

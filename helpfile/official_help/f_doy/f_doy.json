@@ -1,0 +1,4 @@
+{
+  "command": "f_doy",
+  "abtract": "The `f_doy` function in Stata is used to calculate the day of the year (DOY) from a given date, returning an integer value representing the day within the year, ranging from 1 to 366. This function is particularly useful for date manipulation and analysis tasks that require converting dates into their corresponding day-of-year format."
+}

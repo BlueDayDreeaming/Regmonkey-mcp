@@ -1,0 +1,4 @@
+{
+  "command": "set_defaults",
+  "abtract": "The `set_defaults` command resets system settings to their original default values as shipped with Stata, excluding specific categories such as java, lapack, putdocx, python, rng, and sort."
+}

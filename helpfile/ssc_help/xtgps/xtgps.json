@@ -1,0 +1,4 @@
+{
+  "command": "xtgps",
+  "abtract": "xtgps estimates the GPS regression model proposed by Hoechle, Schmid, and Zimmermann (2024) in their working paper \"Does Unobservable Heterogeneity Matter for Portfolio-Based Asset Pricing Tests?\". The GPS-regression model is a regression-based methodology for analyzing asset returns. The technique can easily handle multiple dimensions and continuous firm, fund, or investor characteristics. The method allows for investigating the cross-section versus time-series predictability of stock returns, and it provides a framework for formal tests of competing specifications. The GPS-model nests conventional portfolio sorts (where assets are sorted into portfolios based on one or more characteristics) as a special case. Estimation results therefore have a straightforward economic interpretation."
+}

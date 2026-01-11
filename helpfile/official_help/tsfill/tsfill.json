@@ -1,0 +1,4 @@
+{
+  "command": "tsfill",
+  "abtract": "The `tsfill` command in Stata is used to fill gaps in time-series or panel data by creating new observations with missing values, ensuring complete data sequences. However, it is not necessary for calculating lags, leads, or differences, as Stata's time-series operators automatically handle gaps in the data."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "irt_nrm_postestimation",
+  "abtract": "The `irt_nrm_postestimation` command provides postestimation tools for models estimated using the `irt nrm` command, offering specialized commands for analyzing item response theory (IRT) models. It includes options for predicting item probabilities, estimating latent variables, and calculating parameter-level scores, with support for conditional and marginal computations and integration methods. Additionally, standard postestimation commands are available, though `lrtest` is not suitable for survey estimation results."
+}

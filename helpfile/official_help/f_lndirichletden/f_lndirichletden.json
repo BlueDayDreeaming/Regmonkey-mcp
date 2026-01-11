@@ -1,0 +1,4 @@
+{
+  "command": "f_lndirichletden",
+  "abtract": "The `f_lndirichletden` command calculates the natural logarithm of the Dirichlet density function, which is useful for statistical modeling and analysis involving multivariate data with compositional constraints. This function is particularly relevant in applications such as Bayesian statistics, where Dirichlet distributions are commonly used to model prior probabilities or proportions."
+}

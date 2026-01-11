@@ -1,0 +1,4 @@
+{
+  "command": "univstat",
+  "abtract": "for each of the c statistics specified by stat( ), univstat calculates and displays (for the r variables in varlist) an r X c matrix containing each statistic for each variable. The matrix produced may be saved for future use. This is version 1.2.0 of the software, which was previously entitled unistat."
+}

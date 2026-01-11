@@ -1,0 +1,4 @@
+{
+  "command": "nmissing",
+  "abtract": "nmissing lists the number of missing values in each variable specified (or optionally in each observation). npresent lists the number of present (non-missing) values in each variable specified (or optionally in each observation). This version is an update of that published in Stata Journal, 3(4)."
+}

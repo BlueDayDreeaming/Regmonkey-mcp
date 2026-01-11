@@ -1,0 +1,4 @@
+{
+  "command": "fitmacro",
+  "abtract": "fitmacro calculates N, prob, AIC, BIC, and \"critical N\" for loglinear models estimated using glm with the poisson family. For other estimation commands, fitstat by Jeremy Freese and J. Scott Long will be a better solution. Use after estimating a model with glm. No further specifications are required. This version is compatible with Stata version 7."
+}

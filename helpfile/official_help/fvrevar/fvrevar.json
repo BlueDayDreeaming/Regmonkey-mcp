@@ -1,0 +1,4 @@
+{
+  "command": "fvrevar",
+  "abtract": "The `fvrevar` command generates a variable list that replaces factor variables, interactions, or time-series-operated variables with equivalent temporary variables, enabling their use in commands that do not natively support such variables. This list can also enhance program execution speed, though it may increase memory usage."
+}

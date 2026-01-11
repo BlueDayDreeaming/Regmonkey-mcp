@@ -1,0 +1,4 @@
+{
+  "command": "vcf",
+  "abtract": "This program does 2 challenging things: (1) Splits the INFO column (delimited by ;) into separate columns. It also pulls out variable descriptions and assigns them as variable labels.{p_end} (2) Recodes genotypic data, showing the genotypes of each individual.{p_end}"
+}

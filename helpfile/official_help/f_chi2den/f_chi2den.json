@@ -1,0 +1,4 @@
+{
+  "command": "f_chi2den",
+  "abtract": "The `f_chi2den` function calculates the density of the chi-squared distribution at specified points, given the degrees of freedom. It is useful for statistical analysis involving chi-squared distributions, such as hypothesis testing or modeling."
+}

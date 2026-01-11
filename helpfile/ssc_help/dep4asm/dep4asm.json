@@ -1,0 +1,4 @@
+{
+  "command": "dep4asm",
+  "abtract": "dep4asm creates a new variable that can be used as the dependent variable in an alternative-specific model. The variabe containing the alternatives is identified by varname. Each observation will be duplicated as many times as there are alternatives, that may be chosen. The created new variable (labeled choice by default) indicates which alternative has actually been chosen. indep4asm creates a variable that can be used as an independent (alternative- specific) variable in alternative specific models. The alternatives(varname) option must be specified, indicating the variable that contains the alternatives. You also have to specify the generate(newvar) option which creates newvar containing the combined information of the variables specified in varlist."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "j_stintcox_variablese",
+  "abtract": "The `j_stintcox_variablese` command estimates standard errors for regression coefficients in models with interval-censored data, using the profile log likelihood approach to account for the infinite-dimensional baseline hazard. This method provides a valid variance-covariance matrix (VCE) estimator, addressing limitations of classical methods. For small datasets or those with low proportions of interval-censored observations, different estimation methods may yield varying results, necessitating careful investigation and potential adjustments to achieve more precise estimates."
+}

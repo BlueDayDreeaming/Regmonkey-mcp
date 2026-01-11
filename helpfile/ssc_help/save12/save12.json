@@ -1,0 +1,4 @@
+{
+  "command": "save12",
+  "abtract": "save12 provides a consistent command to save datasets in Stata 12 format, which facilitates collaboration between computers using different versions of Stata. Stata 12 and later versions of Stata can produce datasets in Stata 12 format, but not using the same command. save12 assures that the same code shared across multiple computers will save datasets in Stata 12 format, regardless of the host computer's version of Stata."
+}

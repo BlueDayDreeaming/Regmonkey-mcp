@@ -1,0 +1,4 @@
+{
+  "command": "f_invt",
+  "abtract": "The `f_invt` function in Stata calculates the inverse of the F distribution, returning the critical value for a given probability level and degrees of freedom. It is useful for statistical inference, such as determining critical values for hypothesis testing or constructing confidence intervals."
+}

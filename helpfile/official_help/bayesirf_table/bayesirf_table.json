@@ -1,0 +1,4 @@
+{
+  "command": "bayesirf_table",
+  "abtract": "The `bayesirf table` command generates a table displaying Bayesian statistics for each time period following an impulse, with columns representing combinations of impulse and response variables for the specified impulse-response function (IRF) results."
+}

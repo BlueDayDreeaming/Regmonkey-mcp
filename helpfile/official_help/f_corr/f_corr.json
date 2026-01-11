@@ -1,0 +1,4 @@
+{
+  "command": "f_corr",
+  "abtract": "The `f_corr` function in Stata is used to calculate the correlation coefficient between two variables, providing a measure of the linear relationship between them. It is particularly useful for assessing the strength and direction of association in statistical analyses."
+}

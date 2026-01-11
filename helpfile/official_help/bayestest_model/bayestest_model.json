@@ -1,0 +1,4 @@
+{
+  "command": "bayestest_model",
+  "abtract": "`bayestest_model` computes posterior probabilities for Bayesian models fitted with `bayesmh` or the `bayes` prefix, enabling hypothesis testing about model parameters by reporting marginal likelihoods, prior probabilities, and posterior probabilities for each tested model."
+}

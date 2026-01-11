@@ -1,0 +1,4 @@
+{
+  "command": "skilmack",
+  "abtract": "skilmack reports the Skillings-Mack statistic which is an extension of the Friedman test when there is missing data. It can also be useful when there are many ties or equal ranks (in which case the Friedman test is conservative). And it is equivalent to the Durban-Skillings-Mack test for balanced incomplete block designs."
+}

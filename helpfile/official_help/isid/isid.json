@@ -1,0 +1,4 @@
+{
+  "command": "isid",
+  "abtract": "The `isid` command verifies if the specified variables uniquely identify each observation in the dataset, ensuring no duplicate combinations exist."
+}

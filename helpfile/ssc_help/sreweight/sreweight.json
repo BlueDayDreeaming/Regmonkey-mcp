@@ -1,0 +1,4 @@
+{
+  "command": "sreweight",
+  "abtract": "sreweight makes use of external information to reweight surveys of microdata. The command is based on the procedure proposed in Creedy (2004) and Deville and Särndal (1992). The routine was previously circulated as reweight."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "mfilegr",
+  "abtract": "This program constructs one two-way plot of y-var against x-var for each value of a grouping (id) variable. Each graph is saved to a file whose name is the respective value of the id variable."
+}

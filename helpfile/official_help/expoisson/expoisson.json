@@ -1,0 +1,4 @@
+{
+  "command": "expoisson",
+  "abtract": "expoisson fits an exact Poisson regression model, offering improved inference accuracy in small samples compared to standard maximum-likelihood methods. It is particularly useful for stratified data, where it conditions on the number of events in each stratum, serving as an alternative to fixed-effects Poisson regression."
+}

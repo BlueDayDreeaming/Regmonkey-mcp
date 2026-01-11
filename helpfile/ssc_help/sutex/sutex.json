@@ -1,0 +1,4 @@
+{
+  "command": "sutex",
+  "abtract": "This routine generates LaTeX code for summary statistics that will produce a formatted table. Many options are available for the handling of precision, variable labels, significance levels, etc. The sutex routine now requires Stata 7; Stata 6 users may use sutex6."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "bmagraph_coefdensity",
+  "abtract": "bmagraph_coefdensity generates posterior density plots for regression coefficients, enabling exploratory analysis. It visualizes the probability of a predictor being excluded from a model and the conditional density of its coefficient when included."
+}

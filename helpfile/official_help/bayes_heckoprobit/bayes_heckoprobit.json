@@ -1,0 +1,4 @@
+{
+  "command": "bayes_heckoprobit",
+  "abtract": "The `bayes: heckoprobit` command fits a Bayesian sample-selection ordered probit regression model to a partially observed ordinal outcome, accounting for selection bias in the data. It combines Bayesian estimation with the Heckman selection model to analyze ordinal outcomes where observations are not fully observed due to a selection process."
+}

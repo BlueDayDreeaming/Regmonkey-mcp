@@ -1,0 +1,4 @@
+{
+  "command": "ztg",
+  "abtract": "ztg fits a maximum-likelihood zero-truncated geometric regression model of depvar on indepvars, where depvar is a positive count variable."
+}

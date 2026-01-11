@@ -1,0 +1,4 @@
+{
+  "command": "normalizepath",
+  "abtract": "normalizepath parses a filename and returns (in r()) the file name, extension, location (directory) and fullpath."
+}

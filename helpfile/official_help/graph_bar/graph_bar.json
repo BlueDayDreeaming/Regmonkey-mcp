@@ -1,0 +1,4 @@
+{
+  "command": "graph_bar",
+  "abtract": "The `graph_bar` command in Stata creates vertical bar charts, where the y-axis represents numerical data and the x-axis represents categorical data. It supports various statistics for the numerical variable and allows grouping by a categorical variable. Horizontal bar charts can be generated using the `graph hbar` command, which maintains the same conceptual layout but swaps the orientation of the axes."
+}

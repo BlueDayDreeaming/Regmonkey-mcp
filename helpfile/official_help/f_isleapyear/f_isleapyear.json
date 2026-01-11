@@ -1,0 +1,4 @@
+{
+  "command": "f_isleapyear",
+  "abtract": "The `f_isleapyear` function determines whether a given year is a leap year, returning a binary value (1 for leap year, 0 for non-leap year). It checks if the year is divisible by 4, except for end-of-century years, which must also be divisible by 400 to qualify as leap years."
+}

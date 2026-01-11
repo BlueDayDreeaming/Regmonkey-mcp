@@ -1,0 +1,4 @@
+{
+  "command": "fmm_glossary",
+  "abtract": "The `fmm_glossary` command provides definitions for commonly used terms related to finite mixture models in Stata, serving as a reference for understanding key concepts and terminology."
+}

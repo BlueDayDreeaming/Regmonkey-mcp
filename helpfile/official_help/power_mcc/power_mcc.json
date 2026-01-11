@@ -1,0 +1,4 @@
+{
+  "command": "power_mcc",
+  "abtract": "`power_mcc` calculates sample size, power, or the minimum detectable odds ratio for testing the association between a risk factor and a disease in 1:M matched case-control studies."
+}

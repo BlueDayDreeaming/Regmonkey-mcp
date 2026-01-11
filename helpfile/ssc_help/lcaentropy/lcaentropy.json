@@ -1,0 +1,4 @@
+{
+  "command": "lcaentropy",
+  "abtract": "Calculates entropy after a model with one or more categorical latent variables is estimated using {help gsem}. The measure of entropy implemented was first described by Ramaswamy, DeSarbo, Reibstein, and Robinson (1993)."
+}

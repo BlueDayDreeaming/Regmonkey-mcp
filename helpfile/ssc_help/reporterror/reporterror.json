@@ -1,0 +1,4 @@
+{
+  "command": "reporterror",
+  "abtract": "This program executes estimation of the probability masses of an unobserved discrete random variable using two measurements with possibly nonclassical and nonseparable measurement errors based on Hu and Sasaki (Econometric Theory, 2017). The command takes two measurements, x (e.g., self-reported years of education) and y (e.g., sibling-reported years of education), of an unobserved discrete latent variable u (e.g., true years of education), and estimates the probability masses f(u) of u. Also reported are the conditional probabilities of correct reports x and y given u."
+}

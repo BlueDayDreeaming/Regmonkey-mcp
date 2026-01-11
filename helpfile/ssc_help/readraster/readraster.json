@@ -1,0 +1,4 @@
+{
+  "command": "readraster",
+  "abtract": "This routine reads and processes raster data in NetCDF and GeoTIFF files."
+}

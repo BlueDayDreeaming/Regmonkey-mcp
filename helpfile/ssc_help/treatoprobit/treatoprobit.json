@@ -1,0 +1,4 @@
+{
+  "command": "treatoprobit",
+  "abtract": "treatoprobit estimates a treatment effects model for a binary endogenous treatment on an ordered outcome. The model assumes joint normality of errors for treatment and outcome. Postestimation options include predicting joint probability of treatment and each outcome, non-participation in treatment and outcome, treatment effects for each outcome, and treatment effects on the treated for each outcome."
+}

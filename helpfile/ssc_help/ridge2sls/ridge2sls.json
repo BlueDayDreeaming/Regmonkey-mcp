@@ -1,0 +1,4 @@
+{
+  "command": "ridge2sls",
+  "abtract": "ridge2sls computes Two-Stage Least Squares (2SLS) Ridge & Weighted Regression. ridge2sls estimates Model Selection Diagnostic Criteria and Marginal Effects and Elasticities."
+}

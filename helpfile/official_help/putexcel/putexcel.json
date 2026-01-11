@@ -1,0 +1,4 @@
+{
+  "command": "putexcel",
+  "abtract": "The `putexcel` command in Stata allows users to export and format various types of Stata output, including expressions, matrices, tables, images, and estimation results, into Excel files (.xls or .xlsx). It supports cell formatting and can automate the export process, requiring users to first set the destination file using `putexcel set` before executing other commands like `putexcel save` or `putexcel clear`."
+}

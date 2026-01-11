@@ -1,0 +1,4 @@
+{
+  "command": "tsvarlist",
+  "abtract": "The `tsvarlist` command in Stata allows users to specify time-series variables with operators that transform the data, such as lagging, leading, differencing, and seasonal differencing, enabling advanced time-series analysis within commands that support this feature."
+}

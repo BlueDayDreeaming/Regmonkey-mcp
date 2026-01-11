@@ -1,0 +1,4 @@
+{
+  "command": "java_plugin",
+  "abtract": "Java plugins in Stata allow programmers to integrate Java programs, enabling interaction with Stata's datasets, matrices, macros, and scalars. Experienced Java developers can leverage Java's features and libraries to create plugins, while beginners should first learn Java before attempting plugin development. For those interested in other languages like C or C++, alternative options are available."
+}

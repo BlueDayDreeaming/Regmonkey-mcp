@@ -1,0 +1,4 @@
+{
+  "command": "kaplansky",
+  "abtract": "kaplansky graphs some examples of distributions with various values of kurtosis discussed by Kaplansky in 1945. The intent is cautionary: values of kurtosis higher and lower than the Gaussian or normal value are consistent with various peak and tail properties."
+}

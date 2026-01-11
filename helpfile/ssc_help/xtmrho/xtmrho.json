@@ -1,0 +1,4 @@
+{
+  "command": "xtmrho",
+  "abtract": "xtmrho is a convenient way to compute intra-class correlations after xtmixed, xtmelogit and xtmepoisson. It uses the most recently fitted model to compute intra-class correlations for all levels automatically. Its results can be used for estimates table or estout (if installed)."
+}

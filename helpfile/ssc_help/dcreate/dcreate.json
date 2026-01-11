@@ -1,0 +1,4 @@
+{
+  "command": "dcreate",
+  "abtract": "dcreate creates efficient designs for discrete choice experiments using the modified Fedorov algorithm (Cook and Nachtsheim, 1980; Zwerina et al., 1996; Carlsson and Martinsson, 2003). The algorithm maximises the D-efficiency of the design based on the covariance matrix of the conditional logit model."
+}

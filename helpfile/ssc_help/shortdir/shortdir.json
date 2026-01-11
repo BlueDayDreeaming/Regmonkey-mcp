@@ -1,0 +1,4 @@
+{
+  "command": "shortdir",
+  "abtract": "shortdir is designed for programmers who want to know what the short directory name (a.k.a. \"8.3\" name) that DOS names a directory when it contains spaces in the name or has more than 8 characters in the name. This command only works in Windows because it shells out to a DOS prompt in order to get the short directory name that Windows came up with. The formula \"Take the first 6 non-space characters and add '~1'\" to the directory name does not reliably work in all situations."
+}

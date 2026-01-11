@@ -1,0 +1,4 @@
+{
+  "command": "feldti",
+  "abtract": "The reliabilities of two tests (rel1 & rel2) are compared between two samples of n1 and n2 subjects. The tests are k1 and k2 items long respectively. The independence of the samples is assumed."
+}

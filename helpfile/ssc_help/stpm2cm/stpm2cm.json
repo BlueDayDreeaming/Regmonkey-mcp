@@ -1,0 +1,4 @@
+{
+  "command": "stpm2cm",
+  "abtract": "stpm2cm calculates crude mortality after fitting an stpm2 model. It is a postestimation command and requires that an stpm2 model has been fitted."
+}

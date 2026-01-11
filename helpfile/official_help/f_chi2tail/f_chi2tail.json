@@ -1,0 +1,4 @@
+{
+  "command": "f_chi2tail",
+  "abtract": "The `f_chi2tail` function calculates the right-tailed probability of a chi-squared distribution for a given value and degrees of freedom, returning the probability that a chi-squared random variable with the specified degrees of freedom is greater than or equal to the given value."
+}

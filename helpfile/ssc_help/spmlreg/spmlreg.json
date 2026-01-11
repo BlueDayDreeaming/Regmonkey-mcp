@@ -1,0 +1,4 @@
+{
+  "command": "spmlreg",
+  "abtract": "spmlreg estimates the spatial lag, the spatial error, the spatial durbin, and the general spatial (or spatial mixed) models by maximum likelihood. Optionally, at the end of the estimation process, predicted values of the dependent variable from the spatial lag, the spatial durbin, and the spatial mixed models are generated based on the expression for the conditional expectation of the reduced form since the spatially lagged dependent variable is endogenous."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "irt_3pl_postestimation",
+  "abtract": "The `irt_3pl_postestimation` command provides tools for analyzing and predicting outcomes after fitting a three-parameter logistic (3PL) item response theory (IRT) model. It includes commands for obtaining predictions of item probabilities, estimated latent variables, and parameter-level scores, with options for specifying item variables, conditional or marginal computations, and integration methods. Additionally, it supports standard postestimation features like obtaining residuals and conducting tests, though `lrtest` is not suitable for survey estimation results."
+}

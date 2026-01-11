@@ -1,0 +1,4 @@
+{
+  "command": "bma_glossary",
+  "abtract": "This command provides access to a glossary of terms commonly used in Bayesian analysis, offering definitions for key concepts and terminology relevant to the field."
+}

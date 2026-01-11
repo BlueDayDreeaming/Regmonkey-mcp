@@ -1,0 +1,4 @@
+{
+  "command": "ztpflex",
+  "abtract": "ztpflex fits a zero-truncated Poisson model with a more flexible mixing distribution than ztpnm. Since it nests the ztpnm, it can simply be tested by appropriate parametric restrictions. The integral is approximated using adaptive Gauss-Hermite quadrature."
+}

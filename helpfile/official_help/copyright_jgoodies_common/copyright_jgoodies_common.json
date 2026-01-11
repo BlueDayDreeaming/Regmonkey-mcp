@@ -1,0 +1,4 @@
+{
+  "command": "copyright_jgoodies_common",
+  "abtract": "The `copyright_jgoodies_common` command in Stata acknowledges the use of portions of JGoodies Common under the BSD License, which grants permission for redistribution and use with specific conditions, including retaining copyright notices, disclaiming warranties, and prohibiting endorsement without prior written permission."
+}

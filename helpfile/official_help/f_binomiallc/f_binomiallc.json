@@ -1,0 +1,4 @@
+{
+  "command": "f_binomiallc",
+  "abtract": "The `f_binomiallc` function calculates the log-likelihood of a binomial distribution, typically used in statistical modeling to assess the fit of binary or count data to a binomial distribution. It is essential for likelihood-based inference and model estimation in Stata."
+}

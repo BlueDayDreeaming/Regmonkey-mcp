@@ -1,0 +1,4 @@
+{
+  "command": "f_td",
+  "abtract": "The `f_td` command is a function designed to calculate the time difference between two dates or times, typically returning the result in a specified unit such as days, hours, or minutes. It is useful for performing date and time arithmetic in Stata."
+}

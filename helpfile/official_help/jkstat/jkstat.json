@@ -1,0 +1,4 @@
+{
+  "command": "jkstat",
+  "abtract": "The `jkstat` command is a programming tool in Stata that computes and displays estimation results using jackknife statistics. It calculates a variance-covariance matrix from replicate values stored in a specified variable list, optionally using an external dataset while preserving the current memory. Additional options allow for customizing the display of estimation results."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "psiduse",
+  "abtract": "This package is superseded by PSIDTools. It is no longer maintained. The most recent version of the files of this package are also distributed with \"PSID-Tools\" to allow replications of older project. We recommend to download \"PSID-Tools\" instead of \"psiduse\". The new package provides all facilities of psiduse and offers much more."
+}

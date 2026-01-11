@@ -1,0 +1,4 @@
+{
+  "command": "newvarlist",
+  "abtract": "A newvarlist in Stata defines a list of new variables, allowing users to specify variable names, storage types (numeric or string), and ranges using dashes. Numeric types include byte, int, long, float, and double, while string types are denoted as str#, with optional length specification. Parentheses can group variables, and when no type is specified, the default is typically float or double, requiring explicit declaration for string variables."
+}

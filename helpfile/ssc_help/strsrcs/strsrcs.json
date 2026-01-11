@@ -1,0 +1,4 @@
+{
+  "command": "strsrcs",
+  "abtract": "strsrcs fits relative survival models using an extension of the methods proposed for 'standard' survival analysis available using the stpm command. Models can be fitted on either the (log) cumulative hazard or the (log) cumulative odds scales. See Nelson, C.P., Lambert, P.C. et al. (2007) Stat. Med. 26:5486-98."
+}

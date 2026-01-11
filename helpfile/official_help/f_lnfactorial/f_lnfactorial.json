@@ -1,0 +1,4 @@
+{
+  "command": "f_lnfactorial",
+  "abtract": "The `f_lnfactorial` function computes the natural logarithm of the factorial of a given number, which is useful for handling large numbers in statistical and mathematical computations efficiently."
+}

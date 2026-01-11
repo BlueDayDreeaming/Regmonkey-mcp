@@ -1,0 +1,4 @@
+{
+  "command": "pretty_suite",
+  "abtract": "pretty_suite contains a suite of programmes which are designed to aid with routine reporting for clinical trials. The suite comprised the programme pretty_baseline which makes routinely encountered tables of baseline characteristics for both grouped and ungrouped data. It allows for positioning of the categories of output vertically within the table and many other customisable features. The second package pretty_logistic accomplishes the similar aim of automating the output for logistic regression analyses (including hierarchical analyses)."
+}

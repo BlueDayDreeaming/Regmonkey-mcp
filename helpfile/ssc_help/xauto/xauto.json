@@ -1,0 +1,4 @@
+{
+  "command": "xauto",
+  "abtract": "xauto inputs an extended version of the auto dataset shipped with official Stata, with extra variables and a primary key, and all variables compressed, and describes the new dataset."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "include",
+  "abtract": "The `include` command in Stata executes commands from a specified file as if they were typed directly, enabling advanced programming to share common definitions across multiple do-files. It can also be used in Mata to create libraries of routines with shared concepts."
+}

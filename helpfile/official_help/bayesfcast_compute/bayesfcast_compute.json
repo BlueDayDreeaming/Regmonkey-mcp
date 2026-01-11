@@ -1,0 +1,4 @@
+{
+  "command": "bayesfcast_compute",
+  "abtract": "`bayesfcast compute` generates Bayesian dynamic forecasts for dependent variables in a model fitted using `bayes: var`, creating new variables for prediction results such as posterior means, medians, standard deviations, and credible intervals, and optionally extending the dataset's time frame to accommodate the forecast horizon."
+}

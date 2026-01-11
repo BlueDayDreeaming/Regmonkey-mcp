@@ -1,0 +1,4 @@
+{
+  "command": "d3network",
+  "abtract": "This command generates multiple directed network graphs that can be explored interactively in the browser building on the JavaScript library D3.js."
+}

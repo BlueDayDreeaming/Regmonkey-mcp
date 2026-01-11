@@ -1,0 +1,4 @@
+{
+  "command": "f_quarter",
+  "abtract": "The `f_quarter` function in Stata is designed to extract or manipulate quarter information from a date variable, typically returning the quarter number or related details based on the input date. It is useful for data analysis tasks that require quarter-specific computations or categorizations."
+}

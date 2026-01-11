@@ -1,0 +1,4 @@
+{
+  "command": "hapipf",
+  "abtract": "This routine is an enhanced version of the command published in SJ 1:1 as st0003. The hapipf command now supports a rare() option."
+}

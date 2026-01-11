@@ -1,0 +1,4 @@
+{
+  "command": "f_uchar",
+  "abtract": "The `f_uchar` command is a function in Stata designed to handle or manipulate unsigned character data, typically used for encoding or decoding strings or performing operations on binary data represented as characters. It is part of a suite of functions for working with character-based data types in Stata."
+}

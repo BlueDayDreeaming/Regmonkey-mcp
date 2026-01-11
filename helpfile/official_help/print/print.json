@@ -1,0 +1,4 @@
+{
+  "command": "print",
+  "abtract": "The `print` command in Stata is used to display the contents of log files and SMCL (Stata Markup and Control Language) files, allowing users to view or print these files directly."
+}

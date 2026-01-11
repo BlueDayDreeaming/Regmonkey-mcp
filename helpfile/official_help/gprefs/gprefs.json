@@ -1,0 +1,4 @@
+{
+  "command": "gprefs",
+  "abtract": "The `gprefs` command in Stata allows users to customize preferences for the old graphics system, including setting rendition schemes for graph appearance. Users can choose from predefined schemes or tailor their own, adjusting parameters such as background color, pen colors and thicknesses, and symbol sizes. Additional settings like graph size and pen thickness display preferences provide further control over how graphs are rendered on screen."
+}

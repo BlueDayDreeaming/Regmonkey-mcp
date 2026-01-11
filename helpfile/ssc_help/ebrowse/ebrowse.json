@@ -1,0 +1,4 @@
+{
+  "command": "ebrowse",
+  "abtract": "ebrowse is almost identical to browse except that it orders the variables according to varlist."
+}

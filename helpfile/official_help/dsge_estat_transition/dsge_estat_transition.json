@@ -1,0 +1,4 @@
+{
+  "command": "dsge_estat_transition",
+  "abtract": "The `estat transition` command in Stata displays the estimated state transition matrix derived from the state-space representation of a dynamic stochastic general equilibrium (DSGE) model. This matrix provides insights into the dynamics of the model's state variables over time."
+}

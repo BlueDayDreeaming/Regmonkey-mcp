@@ -1,0 +1,4 @@
+{
+  "command": "xtistest",
+  "abtract": "xtistest implements the Portmanteau IS-test for panel serial correlation introduced in Inoue & Solon (ET, 2006). The test is suited only for fixed effects regressions and can handle any sort of unbalancedness (e.g. gaps are allowed)."
+}

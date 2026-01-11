@@ -1,0 +1,4 @@
+{
+  "command": "forecast_clear",
+  "abtract": "The `forecast_clear` command removes the currently loaded forecast model from memory, clearing any existing model data and settings."
+}

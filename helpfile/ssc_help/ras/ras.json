@@ -1,0 +1,4 @@
+{
+  "command": "ras",
+  "abtract": "Ras module helps you use RAS Method (Biproportional Scaling Method) to update the input-output matrices."
+}

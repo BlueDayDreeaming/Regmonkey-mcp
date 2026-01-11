@@ -1,0 +1,4 @@
+{
+  "command": "f_invnbinomialtail",
+  "abtract": "The `f_invnbinomialtail` function computes the inverse of the negative binomial tail probability, returning the value of the random variable for a given cumulative probability, number of failures, and probability of success. It is used to determine the number of successes before a specified number of failures in a sequence of independent Bernoulli trials."
+}

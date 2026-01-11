@@ -1,0 +1,4 @@
+{
+  "command": "j_mixedlr",
+  "abtract": "The abstract discusses why likelihood-ratio (LR) tests for mixed-effects models can be conservative, focusing on the comparison of mixed models to standard regression models. It explains that when testing random-effects parameters, especially variance components, the null hypothesis often lies on the boundary of the parameter space, leading to a non-standard distribution of the LR test statistic. This results in conservative significance levels, particularly when testing a single random-effects parameter. Adjustments are necessary to account for this behavior."
+}

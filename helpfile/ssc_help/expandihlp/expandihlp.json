@@ -1,0 +1,4 @@
+{
+  "command": "expandihlp",
+  "abtract": "expandihlp emulates the behaviour of the help viewer with regards to the help file preprocessor directive \"INCLUDE help arg\". The directives in a help file are searched for and replaced with actual content of the \"arg.ihlp\" file. The content can be written into a new help file or the original help file gets renamed, so that a new help file with the now expanded content exist, which has the same as the original help file. This tool is meant for programmers who want to use the same text about something like authorship, contact possibilities, etc. use in different help files without having to copy & paste the same text to all files. The \"arg.ihlp\" file would also usually needed to be included together with the actual help file. Instead it is enough place the INCLUDE-directive in the help file and process the help file with expandihlp."
+}

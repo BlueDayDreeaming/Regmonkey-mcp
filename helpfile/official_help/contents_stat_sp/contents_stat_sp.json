@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_sp",
+  "abtract": "The `contents_stat_sp` command provides a listing of help files related to spatial statistics in Stata, offering an overview of available statistical tools and resources for spatial data analysis."
+}

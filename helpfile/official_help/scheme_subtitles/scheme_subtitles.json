@@ -1,0 +1,4 @@
+{
+  "command": "scheme_subtitles",
+  "abtract": "The `scheme_subtitles` command in Stata manages the appearance of graph subtitles across various graph types. It allows customization of subtitle attributes such as text size, color, alignment, margins, positioning, and overall style, with some settings shared with legend titles in many schemes. Composite entries, like textboxstyle, determine how specific subtitle elements are styled, influencing the overall look of titles based on the scheme's configuration."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "china_map",
+  "abtract": "This package contains Stata datafiles with Chinese province geocode coordinates for use with Maurizio Pisati's spmap package. A do-file illustrates its usage."
+}

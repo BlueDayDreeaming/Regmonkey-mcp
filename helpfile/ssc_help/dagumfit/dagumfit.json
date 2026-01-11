@@ -1,0 +1,4 @@
+{
+  "command": "dagumfit",
+  "abtract": "dagumfit fits by ML the 3 parameter Dagum distribution to sample observations on a random variable. dagumpred calculates statistics summarizing a Dagum distribution which has been fitted using dagumfit. Unit record data are assumed (rather than grouped data)."
+}

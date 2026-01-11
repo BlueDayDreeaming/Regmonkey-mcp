@@ -1,0 +1,4 @@
+{
+  "command": "lrplot",
+  "abtract": "Plots the coefficients from a logistic regression with confidence intervals, on a log scale. Simplest use: do lrplot immediately after a logistic regression."
+}

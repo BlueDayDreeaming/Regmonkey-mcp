@@ -1,0 +1,4 @@
+{
+  "command": "rotatemat",
+  "abtract": "The `rotatemat` command in Stata applies a linear transformation to a specified matrix to minimize a criterion function over orthogonal or oblique transformations, offering various measures of matrix \"simplicity.\" It serves as the computation engine for matrix rotations, applicable to any Stata matrix, and is particularly useful for postestimation tasks following factor analysis or principal component analysis."
+}

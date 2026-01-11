@@ -1,0 +1,4 @@
+{
+  "command": "scheme_shared_plots",
+  "abtract": "The `scheme_shared_plots` command defines default settings for various graphical elements in Stata, such as colors, line thicknesses, patterns, fill intensities, marker symbols, and sizes, which apply to all plots unless overridden by more specific settings in the scheme. These shared entries ensure consistent visual styling across different plot types and families when no explicit customization is provided."
+}

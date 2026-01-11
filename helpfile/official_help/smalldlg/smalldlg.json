@@ -1,0 +1,4 @@
+{
+  "command": "smalldlg",
+  "abtract": "The `smalldlg` command is an outdated feature that was removed in Stata 10, no longer available for use in current versions of the software."
+}

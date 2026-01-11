@@ -1,0 +1,4 @@
+{
+  "command": "j_bayes_initrandom",
+  "abtract": "The `j_bayes_initrandom` command may encounter issues when using diffuse priors and the `initrandom` option, as it may fail to find a feasible random initial state, especially with large coefficient values that can lead to zero likelihoods. To address this, users are advised to use default initial values, specify more informative priors, or provide custom initial values."
+}

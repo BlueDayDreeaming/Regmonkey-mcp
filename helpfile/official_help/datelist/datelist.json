@@ -1,0 +1,4 @@
+{
+  "command": "datelist",
+  "abtract": "A datelist in Stata is a structured list of dates or times, commonly used with graph options when working with date-formatted variables. It can specify individual dates, a range with an increment, or a combination, and Stata interprets it based on the variable's date format, translating calendar dates into numeric values representing days since January 1, 1960."
+}

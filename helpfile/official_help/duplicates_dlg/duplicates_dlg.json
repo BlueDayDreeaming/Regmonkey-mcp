@@ -1,0 +1,4 @@
+{
+  "command": "duplicates_dlg",
+  "abtract": "The `duplicates_dlg` command provides a graphical user interface for managing duplicate observations in a dataset. It allows users to report, tag, or drop duplicate records based on specified variables, offering a straightforward way to handle data redundancy."
+}

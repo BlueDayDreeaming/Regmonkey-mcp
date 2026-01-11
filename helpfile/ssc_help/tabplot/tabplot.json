@@ -1,0 +1,4 @@
+{
+  "command": "tabplot",
+  "abtract": "tabplot plots a table of frequencies, fractions, or percents in graphical form. It is mainly intended for use with two categorical variables but also has uses for plotting multiple histograms. The widths of bars may be tuned to allow touching or underlap. tabplot is for Stata 8. tabplot6 is the previous version of tabplot written for Stata 6, with similar but not identical functionality and syntax. tabplot6 requires the egen function _glgroup.ado, included in this package."
+}

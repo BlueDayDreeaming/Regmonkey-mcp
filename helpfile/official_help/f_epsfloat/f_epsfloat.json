@@ -1,0 +1,4 @@
+{
+  "command": "f_epsfloat",
+  "abtract": "The `f_epsfloat` function in Stata is used to determine the smallest positive floating-point number that can be added to 1 without losing precision. This value is crucial for understanding the limits of floating-point arithmetic in numerical computations."
+}

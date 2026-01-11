@@ -1,0 +1,4 @@
+{
+  "command": "getting_started",
+  "abtract": "The \"getting_started\" command provides a quick introduction to Stata, offering platform-specific guides for Windows (GSW), Mac (GSM), and Unix (GSU). It covers essential topics such as the user interface, data management, basic commands, graphing, and automation, along with troubleshooting and advanced usage tips."
+}

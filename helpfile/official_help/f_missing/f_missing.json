@@ -1,0 +1,4 @@
+{
+  "command": "f_missing",
+  "abtract": "The `f_missing` function in Stata is used to identify missing values in a variable or expression. It returns 1 if the value is missing and 0 otherwise, facilitating data cleaning and analysis by allowing users to easily detect and handle missing data points."
+}

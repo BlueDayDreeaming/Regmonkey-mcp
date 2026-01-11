@@ -1,0 +1,4 @@
+{
+  "command": "etime",
+  "abtract": "etime is designed for programmers who want to keep track of how long a program takes to run. Using Stata's creturn variables: c(current_date) and c(current_time), etime clocks the difference in time between calls."
+}

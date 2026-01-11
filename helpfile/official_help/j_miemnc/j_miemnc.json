@@ -1,0 +1,4 @@
+{
+  "command": "j_miemnc",
+  "abtract": "The `j_miemnc` command addresses scenarios where the expectation maximization (EM) algorithm in `mi impute mvn` fails to converge, which may indicate suboptimal starting values for the Markov chain Monte Carlo (MCMC) process or an ill-suited imputation model. It recommends increasing the number of EM iterations to improve convergence and, if that fails, assessing the MCMC convergence properties to determine if further model adjustments are necessary."
+}

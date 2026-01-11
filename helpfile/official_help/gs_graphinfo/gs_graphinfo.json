@@ -1,0 +1,4 @@
+{
+  "command": "gs_graphinfo",
+  "abtract": "The `gs_graphinfo` command retrieves information about a graph, such as the command used to generate it."
+}

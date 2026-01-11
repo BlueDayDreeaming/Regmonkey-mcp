@@ -1,0 +1,4 @@
+{
+  "command": "ppssampford",
+  "abtract": "ppssampford implements Sampford's method of selecting samples with inclusion probability proportionate to size, without replacement (PPSWOR). See Sampford (1967) for details."
+}

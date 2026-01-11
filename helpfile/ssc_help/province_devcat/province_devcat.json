@@ -1,0 +1,4 @@
+{
+  "command": "province_devcat",
+  "abtract": "province_devcat is a specialized Stata program designed to analyze the development level of Chinese A-share listed companies based on provincial GDP per capita data."
+}

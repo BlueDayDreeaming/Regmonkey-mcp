@@ -1,0 +1,4 @@
+{
+  "command": "lmnad2",
+  "abtract": "lmnad2 computes 2SLS-IV Non Normality Anderson-Darling Test"
+}

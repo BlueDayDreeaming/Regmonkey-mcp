@@ -1,0 +1,4 @@
+{
+  "command": "xtdolshm",
+  "abtract": "xtdolshm fits a model of depvar on indepvars using Kao and Chiang (2000) Dynamic Ordinary Least Squares for Cointegrated Panel Data with homogeneous long-run covariance structure across cross-sectional units. You must install the SSC package ltimbimata to make xtdolshm work."
+}

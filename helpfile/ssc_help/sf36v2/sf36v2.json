@@ -1,0 +1,4 @@
+{
+  "command": "sf36v2",
+  "abtract": "sf36v2 is a program for processing SF-36 version 2 data using Stata. The SF36 questionnaire is a general health questionnaire distributed by Qualitymetric. It is comprised of 36 questions in 8 domains. Two summary measures can be calculated using US or JP reference populations."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "lowess",
+  "abtract": "The `lowess` command performs locally weighted regression of `yvar` on `xvar`, generating a smoothed graph and optionally saving the smoothed variable. It is computationally intensive, especially with large datasets, as it requires multiple regressions for each observation."
+}

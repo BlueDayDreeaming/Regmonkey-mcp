@@ -1,0 +1,4 @@
+{
+  "command": "ca",
+  "abtract": "The `ca` command performs a simple correspondence analysis (CA) on categorical variables, optionally generating a biplot to visualize relationships between them. It is designed for analyzing cross-tabulations or other nonnegative data with increasing margins, while `camat` is specifically tailored for use with matrices containing such data."
+}

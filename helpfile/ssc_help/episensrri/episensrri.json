@@ -1,0 +1,4 @@
+{
+  "command": "episensrri",
+  "abtract": "episensrri provides basic sensitivity analysis of the apparent or observed relative risks according to specified plausible values of the prevalence of the unmeasured confounding among exposed and unexposed, and the relative risks between confounder and disease."
+}

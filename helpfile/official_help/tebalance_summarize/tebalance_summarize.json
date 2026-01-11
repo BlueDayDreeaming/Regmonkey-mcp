@@ -1,0 +1,4 @@
+{
+  "command": "tebalance_summarize",
+  "abtract": "`tebalance summarize` provides diagnostic statistics to assess covariate balance across treatment groups following estimation using inverse-probability-weighted, teffects matching, or other similar estimators."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_age_frac",
+  "abtract": "The `f_age_frac` command is a function designed to calculate fractional age values, typically used in demographic or longitudinal studies where precise age measurements are required. It processes age data, often converting it into a fractional format for more accurate analysis and modeling."
+}

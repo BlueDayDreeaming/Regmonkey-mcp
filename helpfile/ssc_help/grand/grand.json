@@ -1,0 +1,4 @@
+{
+  "command": "grand",
+  "abtract": "For use after fit to present a set of indicator/dummy variables in a \"grand mean\" and difference from the \"grand mean\" form. The specified list of variables (indicator_variable_list) must be orthogonal and completely span the space. The model estimated by fit must include the complete list of indicator variables that fully span space. Use the hascons or nocons on fit to allow the full set of indicators to be included in the model. This is version 1.01 of this software."
+}

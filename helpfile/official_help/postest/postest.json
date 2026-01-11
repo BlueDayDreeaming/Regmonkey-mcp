@@ -1,0 +1,4 @@
+{
+  "command": "postest",
+  "abtract": "The `postest` command opens the Postestimation Selector window, which displays a list of available postestimation features for the current estimation results. Users can launch dialog boxes for specific features by selecting them and clicking \"Launch,\" with the list automatically updating when new estimations are performed or restored."
+}

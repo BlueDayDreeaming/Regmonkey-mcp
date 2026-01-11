@@ -1,0 +1,4 @@
+{
+  "command": "bma_postestimation",
+  "abtract": "The `bma_postestimation` commands provide a suite of tools for analyzing Bayesian model averaging (BMA) results, including graphical summaries, model probability plots, variable inclusion maps, and posterior density plots for regression coefficients. These commands also offer summaries of model and predictor characteristics, such as posterior inclusion probabilities (PIPs) and jointness measures, as well as log predictive-score BMA predictions. Additionally, standard Bayesian postestimation commands can be used after `bmacoefsample` for further analysis of model parameters and predictions."
+}

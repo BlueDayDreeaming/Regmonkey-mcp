@@ -1,0 +1,4 @@
+{
+  "command": "lmztest",
+  "abtract": "This program calculates the test statistic for Zipf´s law proposed by Urzúa (Econ.Lett., 2000). It is locally optimal if the possible alternative distributions are contained in the Pareto type (II) family."
+}

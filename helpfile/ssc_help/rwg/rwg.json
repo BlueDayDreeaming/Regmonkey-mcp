@@ -1,0 +1,4 @@
+{
+  "command": "rwg",
+  "abtract": "rwg computes within group interrater reliability for single and multiple items."
+}

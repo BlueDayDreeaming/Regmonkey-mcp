@@ -1,0 +1,4 @@
+{
+  "command": "brglm",
+  "abtract": "brglm estimates bias-reduced probit, logit and cloglog models by iterative weighted least squares using the approach of Kosmidis and Firth (2009)."
+}

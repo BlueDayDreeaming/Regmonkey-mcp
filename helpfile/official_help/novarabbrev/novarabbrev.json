@@ -1,0 +1,4 @@
+{
+  "command": "novarabbrev",
+  "abtract": "The `novarabbrev` command temporarily disables variable abbreviation if it is currently enabled, while `varabbrev` temporarily enables it if it is disabled. These commands allow users to control whether Stata uses abbreviated variable names in output."
+}

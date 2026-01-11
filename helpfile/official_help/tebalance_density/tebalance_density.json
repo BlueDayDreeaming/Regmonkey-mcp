@@ -1,0 +1,4 @@
+{
+  "command": "tebalance_density",
+  "abtract": "`tebalance density` generates kernel density plots to assess covariate balance following estimation using inverse-probability-weighted or teffects matching methods, aiding in evaluating the effectiveness of these techniques in achieving balance."
+}

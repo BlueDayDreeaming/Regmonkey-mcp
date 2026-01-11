@@ -1,0 +1,4 @@
+{
+  "command": "scheme_refmarker_plots",
+  "abtract": "The `scheme_refmarker_plots` command defines the visual attributes of reference markers in Stata graphs, including their symbol, size, fill color, outline color, thickness, and style, allowing users to customize the appearance of reference markers explicitly or for graphs that utilize them."
+}

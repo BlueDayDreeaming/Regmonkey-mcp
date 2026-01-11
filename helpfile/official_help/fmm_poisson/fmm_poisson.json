@@ -1,0 +1,4 @@
+{
+  "command": "fmm_poisson",
+  "abtract": "The `fmm_poisson` command in Stata fits finite mixtures of Poisson regression models, allowing for the analysis of data that may come from multiple underlying Poisson distributions. This is useful for modeling count data with unobserved heterogeneity or overdispersion."
+}

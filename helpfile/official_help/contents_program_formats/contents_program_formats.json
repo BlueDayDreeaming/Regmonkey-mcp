@@ -1,0 +1,4 @@
+{
+  "command": "contents_program_formats",
+  "abtract": "The `contents_program_formats` command provides a listing of help files related to programming in Stata, specifically focusing on program formats and structures. It is part of the broader help file listings under the programming section, offering users an overview of available resources for developing and managing Stata programs."
+}

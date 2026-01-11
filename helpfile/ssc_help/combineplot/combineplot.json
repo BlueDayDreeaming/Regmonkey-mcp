@@ -1,0 +1,4 @@
+{
+  "command": "combineplot",
+  "abtract": "combineplot produces an array of plots for each variable in yvarlist combined, when specified, with each variable in xvarlist. A command pattern must be specified for a univariate or bivariate graph command (official or user-written)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "treemap",
+  "abtract": "This is a Stata package for plotting hierarchical data as a treemap. This program implements the {it:squarify} tiling algorithm (Bruls et. al. 2000). This algorithm is highly robust and aims to optimize the aspect ratio of rectangles relative to the overall graph dimensions."
+}

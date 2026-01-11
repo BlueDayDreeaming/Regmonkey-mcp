@@ -1,0 +1,4 @@
+{
+  "command": "tnbreg",
+  "abtract": "The `tnbreg` command estimates the parameters of a truncated negative binomial model using maximum likelihood, where the dependent variable is a positive count variable that is truncated above a specified point. This model is particularly useful for analyzing data with overdispersion and a lower bound on the count values."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "set",
+  "abtract": "This help file serves as a reference for Stata's set commands, which are used to modify system parameters. For instructions on resetting these parameters to their factory defaults, additional resources are available."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "cureregr",
+  "abtract": "cureregr fits a parametric cure model in either the non-mixture or mixture class. cureregr requires that the data be stset prior to use. The program works with simple entry and exit in one record per observation. It also works when there are multiple records per subject. This version of cureregr.ado works when the intervals [_t0, _t] are contiguous. Time-varying-covariates also can be estimated. cureregr revised in Stata version 13.0 allows for factor variable use. cureregr also allows use with the stepwise prefix property. The prior version is kept as a separate package, cureregr8, as it was written with Stata version 8.2."
+}

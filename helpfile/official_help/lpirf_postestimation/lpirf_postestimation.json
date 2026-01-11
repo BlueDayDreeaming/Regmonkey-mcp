@@ -1,0 +1,4 @@
+{
+  "command": "lpirf_postestimation",
+  "abtract": "The `lpirf_postestimation` command provides tools for analyzing local projection impulse response functions (IRFs) and forecast error variance decompositions (FEVDs) after running the `lpirf` command. It includes specialized postestimation commands for testing coefficient equality and estimating IRFs, as well as standard postestimation features for documentation, examples, and methodological details."
+}

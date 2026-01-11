@@ -1,0 +1,4 @@
+{
+  "command": "tex2col",
+  "abtract": "-tex2col- splits the contents of one Stata cell into different columns, and is particularly useful for extracting data from a PDF file and manage it in an easy way. Use this command to convert the selected data into a table, splitting the text into different columns."
+}

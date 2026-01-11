@@ -1,0 +1,4 @@
+{
+  "command": "egen",
+  "abtract": "The `egen` command in Stata creates a new variable by applying a specified function to existing data, optionally defining the storage type. It supports predefined functions and allows users to write custom functions for advanced data manipulation tasks."
+}

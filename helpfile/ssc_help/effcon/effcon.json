@@ -1,0 +1,4 @@
+{
+  "command": "effcon",
+  "abtract": "effcon estimates lower and upper confidence limits for the effect size estimated with a) one sample from a normal distribution or b) two independent samples from normal distributions with the same variance."
+}

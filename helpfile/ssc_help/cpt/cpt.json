@@ -1,0 +1,4 @@
+{
+  "command": "cpt",
+  "abtract": "The command cpt is a wrapper for roctab. It generates three matrices: A AUC estimation report; The sensitivity, the specificity, the accuracy, the lr+, and the lr- from roctab at each cut-point value, as well as the PPV, the NPV, and the AUC in each cut-point value."
+}

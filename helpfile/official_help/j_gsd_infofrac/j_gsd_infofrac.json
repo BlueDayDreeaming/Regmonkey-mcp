@@ -1,0 +1,4 @@
+{
+  "command": "j_gsd_infofrac",
+  "abtract": "The `j_gsd_infofrac` command in Stata calculates the spacing of looks in a group sequential design, ensuring that fractional sample sizes are used to achieve the requested information fraction, which can differ from the default behavior of rounding sample sizes to whole numbers. This option helps maintain precision in the design by allowing for more accurate attainment of specified information fractions."
+}

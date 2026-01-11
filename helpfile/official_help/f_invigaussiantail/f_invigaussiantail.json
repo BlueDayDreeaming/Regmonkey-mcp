@@ -1,0 +1,4 @@
+{
+  "command": "f_invigaussiantail",
+  "abtract": "The `f_invigaussiantail` function computes the inverse of the Gaussian tail cumulative distribution function, which is useful for calculating quantiles related to the upper tail of a standard normal distribution. It is commonly used in statistical analysis for determining critical values or thresholds based on tail probabilities."
+}

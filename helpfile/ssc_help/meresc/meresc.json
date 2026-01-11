@@ -1,0 +1,4 @@
+{
+  "command": "meresc",
+  "abtract": "meresc rescales the results of mixed nonlinear probability models such as xtmelogit, xtlogit, or xtprobit to the same scale as the intercept-only model. This allows to compare regression coefficients or variance components across hierarchically nested models."
+}

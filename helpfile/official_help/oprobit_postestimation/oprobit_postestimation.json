@@ -1,0 +1,4 @@
+{
+  "command": "oprobit_postestimation",
+  "abtract": "The `oprobit_postestimation` command provides tools for analyzing ordered probit models in Stata, including commands for calculating marginal means, predictive margins, and marginal effects. It also offers postestimation features such as predicting probabilities, linear predictions, and standard errors, with options to customize these predictions based on specific model components."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "collect_combine",
+  "abtract": "The `collect_combine` command merges multiple separate collections into a single new collection, facilitating the consolidation of data or resources into a unified structure."
+}

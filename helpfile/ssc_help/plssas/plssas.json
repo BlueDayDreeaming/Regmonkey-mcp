@@ -1,0 +1,4 @@
+{
+  "command": "plssas",
+  "abtract": "saspls creates a *.sas program to run a PLS analysis, then runs this file in the background and the output datasets created by SAS are converted to *.CSV files."
+}

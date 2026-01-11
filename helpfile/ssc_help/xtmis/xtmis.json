@@ -1,0 +1,4 @@
+{
+  "command": "xtmis",
+  "abtract": "xtmis reports number of missing and nonmissing observations, percentages of missing and nonmissing for each variable in all groups of interest (such as country)"
+}

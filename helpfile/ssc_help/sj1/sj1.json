@@ -1,0 +1,4 @@
+{
+  "command": "sj1",
+  "abtract": "sj1 provides enhanced navigation for the Stata Journal, simplifying access to SJ content. sj1 is an enhanced version of official commands with these benefits: • Automatically formats output with journal metadata and statistics • Supports batch display of all issues in a volume • Provides clickable PDF links for one-click paper access • Displays DOI identifiers for academic citation"
+}

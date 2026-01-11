@@ -1,0 +1,4 @@
+{
+  "command": "scheme_ci_plots",
+  "abtract": "The `scheme_ci_plots` command provides control over the visual attributes of confidence intervals (CIs) in Stata graphs. It defines styles for two CI plots (`ci` and `ci2`), including colors, thicknesses, patterns, and styles for lines, areas, and markers, allowing users to customize the appearance of CIs based on the plot type used (e.g., filled areas or lines)."
+}

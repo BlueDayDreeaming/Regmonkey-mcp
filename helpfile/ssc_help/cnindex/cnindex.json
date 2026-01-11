@@ -1,0 +1,4 @@
+{
+  "command": "cnindex",
+  "abtract": "cnindex downloads historical Market Quotations for a list of stock index data in ShangHai or ShenZhen from Net Ease (a web site providing financial information in China, www.163.com)"
+}

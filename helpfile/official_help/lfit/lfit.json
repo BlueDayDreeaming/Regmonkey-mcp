@@ -1,0 +1,4 @@
+{
+  "command": "lfit",
+  "abtract": "The `lfit` command is outdated as of Stata 9 and has been replaced by the `estat gof` command for goodness-of-fit tests. For graphing purposes, the `graph twoway lfit` command should be used instead."
+}

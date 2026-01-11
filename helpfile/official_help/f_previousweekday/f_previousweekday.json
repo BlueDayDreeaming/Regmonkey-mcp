@@ -1,0 +1,4 @@
+{
+  "command": "f_previousweekday",
+  "abtract": "The `f_previousweekday` function calculates the date of the previous weekday (Monday to Friday) relative to a given date, excluding weekends and optionally accounting for holidays. It is useful for determining the most recent business day before a specified date."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "strparse",
+  "abtract": "strparse parses a string variable into one or more string variables based on a parsing character, typically a blank space. It is useful for separating words in a string variable, although parsing can be done using any substring, not just spaces. This is version 2.1.0 of the software."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "checkfor2",
+  "abtract": "checkfor2 is a routine to check for existence of a list of variables within a (usually big) data set. checkfor2 searchs through the data whether the variable exists."
+}

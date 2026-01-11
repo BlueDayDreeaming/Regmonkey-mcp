@@ -1,0 +1,4 @@
+{
+  "command": "center",
+  "abtract": "center centers variables to have zero sample mean (and, optionally, unit sample variance). center is byable and may also be used for quasi-demeaning."
+}

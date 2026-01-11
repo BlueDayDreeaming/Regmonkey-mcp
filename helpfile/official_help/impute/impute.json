@@ -1,0 +1,4 @@
+{
+  "command": "impute",
+  "abtract": "The `impute` command in Stata fills in missing values in a specified variable by performing regressions based on a list of independent variables. It organizes cases by missing data patterns to efficiently conduct regressions, with a limit of 31 independent variables, and allows for sample restrictions using `exp` and `range`."
+}

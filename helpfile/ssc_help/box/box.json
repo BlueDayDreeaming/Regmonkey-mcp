@@ -1,0 +1,4 @@
+{
+  "command": "box",
+  "abtract": "box locates a user's Box directory and sets Stata's working directory to that location. The command is useful for running do-files saved in Box across different computers (e.g., office or home) or shared between colleagues without the need to manually amend the working directory in the do-file."
+}

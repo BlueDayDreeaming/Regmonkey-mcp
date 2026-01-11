@@ -1,0 +1,4 @@
+{
+  "command": "chelp",
+  "abtract": "The `chelp` command in Stata provides help information for a specified command or topic, displaying it in the Results window for Stata on Mac, Unix (GUI), and Windows, while on Unix (both GUI and console), `man` can be used as a synonym for `chelp`."
+}

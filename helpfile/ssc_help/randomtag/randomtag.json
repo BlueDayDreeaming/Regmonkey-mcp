@@ -1,0 +1,4 @@
+{
+  "command": "randomtag",
+  "abtract": "Like Stata's -sample- command, -randomtag- draws observations without replacement. -randomtag- does not discard observations but creates instead an indicator variable that tags observations that are part of the pseudorandom sample. -randomtag- is written in Mata and is much faster than -sample-."
+}

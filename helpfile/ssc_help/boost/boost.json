@@ -1,0 +1,4 @@
+{
+  "command": "boost",
+  "abtract": "boost implements the MART boosting algorithm described in Hastie et al. (2001). boost accommodates Gaussian (normal), logistic, Poisson and multinomial regression. The algorithm is implemented as a C++ plugin and requires Stata 16 or higher to run. By default the model is fit using the first 80% of the data (training data). This percentage can be changed through the option trainfraction(). To ensure that the training data are random 80% sort the data in random order before running boost."
+}

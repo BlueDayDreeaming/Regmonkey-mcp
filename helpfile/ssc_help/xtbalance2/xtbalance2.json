@@ -1,0 +1,4 @@
+{
+  "command": "xtbalance2",
+  "abtract": "xtbalance2 creates an indicator variable to identify a balanced subsample from an unbalanced dataset. The program tries to maximise the numbers of observations with respect to either the time dimension of the number of cross-sections/groups."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "contents_graphics_meta",
+  "abtract": "The `contents_graphics_meta` command provides a listing of help files related to graphics in Stata, offering a structured overview of available documentation for creating and customizing visualizations."
+}

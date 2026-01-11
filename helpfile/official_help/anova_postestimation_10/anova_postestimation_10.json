@@ -1,0 +1,4 @@
+{
+  "command": "anova_postestimation_10",
+  "abtract": "This command provides a suite of postestimation tools for analyzing ANOVA models, including tests for heteroskedasticity, specification error, and diagnostic plots such as added-variable and residual-versus-fitted plots. Additionally, it offers standard postestimation features like predictions, residuals, influence statistics, and Wald tests for hypothesis testing."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "icd9p",
+  "abtract": "The `icd9p` suite of commands in Stata facilitates working with ICD-9-CM procedure codes from versions 16th to 32nd, providing tools for querying, validating, standardizing, and generating variables based on these codes. It includes commands for checking code validity, cleaning formats, creating indicator variables, and searching or looking up code descriptions interactively."
+}

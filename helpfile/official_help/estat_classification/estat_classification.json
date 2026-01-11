@@ -1,0 +1,4 @@
+{
+  "command": "estat_classification",
+  "abtract": "`estat classification` generates summary statistics, including a classification table, based on the current estimation results, which must be from a logistic regression, probit, or similar model."
+}

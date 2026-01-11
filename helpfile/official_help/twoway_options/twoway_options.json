@@ -1,0 +1,4 @@
+{
+  "command": "twoway_options",
+  "abtract": "The `twoway_options` command provides a set of options applicable to all plot types in Stata, such as scatter and line plots, enabling users to customize the appearance and behavior of two-way graphs. These options allow for extensive control over graph elements, including markers, lines, labels, and overall layout, ensuring flexibility in data visualization."
+}

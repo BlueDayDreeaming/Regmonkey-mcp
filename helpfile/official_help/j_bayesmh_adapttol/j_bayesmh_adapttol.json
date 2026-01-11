@@ -1,0 +1,4 @@
+{
+  "command": "j_bayesmh_adapttol",
+  "abtract": "The `j_bayesmh_adapttol` note indicates that the adaptation tolerance was not met for at least one parameter block during Metropolis-Hastings sampling, which does not apply to Gibbs-sampled blocks. This typically occurs when the target acceptance rate, set by the `adaptation(tarate())` option, is not achieved within the specified tolerance (`adaptation(tolerance())`). While this does not necessarily indicate a problem, especially if MCMC convergence is confirmed, it may warrant further investigation by adjusting the burn-in period or increasing adaptive iterations using the `adaptation(maxiter())` option."
+}

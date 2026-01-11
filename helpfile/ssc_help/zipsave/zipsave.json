@@ -1,0 +1,4 @@
+{
+  "command": "zipsave",
+  "abtract": "this module allows you to save and use datasets compressed by zip on WindowsXP/Unix/Linux/Macintosh in order to save disk space and network load. Shares syntax with Stata's -save-, -saveold- and -use- commands."
+}

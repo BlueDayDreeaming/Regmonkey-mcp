@@ -1,0 +1,4 @@
+{
+  "command": "bdiffv",
+  "abtract": "Yujun, Lian (arlionn) released a package called bdiff on November 24, 2020, which can perform between-group difference analysis. However, existing research can no longer simply be satisfied with displaying the differences between two sets of regression specific explanatory variables in digital form. Therefore, we urgently need a visual solution. Based on the above background, I rewrote a visual solution based on the bdiff package and named it bdiffv. In addition to helping us perform intergroup difference tests after regression, this package can also display the differences graphically."
+}

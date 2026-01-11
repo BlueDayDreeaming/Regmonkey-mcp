@@ -1,0 +1,4 @@
+{
+  "command": "cnormp",
+  "abtract": "cnormp calculates the mean and standard deviation of the underlying uncensored normal distribution that when left censored at c will have the specified mean and sd. The default value for c when unspecified is zero."
+}

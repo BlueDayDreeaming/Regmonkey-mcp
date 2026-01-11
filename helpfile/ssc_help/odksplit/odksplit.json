@@ -1,0 +1,4 @@
+{
+  "command": "odksplit",
+  "abtract": "If ODK or SurveyCTO is used for data collection, the multiple response variables are downloaded as string variables. odksplit can be used to split those variables to create dummy variables as well as label the dummy variables. odksplit uses the XLSform to identify the 'select_multiple' variables, and take the value labels from the choices sheet."
+}

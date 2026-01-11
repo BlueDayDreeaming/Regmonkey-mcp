@@ -1,0 +1,4 @@
+{
+  "command": "f_cholesky",
+  "abtract": "The `f_cholesky` function computes the Cholesky decomposition of a symmetric positive-definite matrix, producing a lower triangular matrix whose product with its transpose equals the original matrix. This is useful for solving linear systems, computing matrix square roots, and performing various matrix operations efficiently."
+}

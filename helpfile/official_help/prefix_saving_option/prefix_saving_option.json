@@ -1,0 +1,4 @@
+{
+  "command": "prefix_saving_option",
+  "abtract": "The saving() option allows users to save data to disk, commonly used in prefix commands that repeatedly execute other commands and gather specified results."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "j_bayes_nchainsinit",
+  "abtract": "The `j_bayes_nchainsinit` command in Stata facilitates the generation of multiple simulation chains for Bayesian models, using different initial values for each chain. By default, the first chain starts with maximum likelihood estimates (if available), while subsequent chains use random initial values drawn from the prior distributions. Users are encouraged to specify their own initial values for better convergence detection, as default random values may not ensure overdispersion across chains."
+}

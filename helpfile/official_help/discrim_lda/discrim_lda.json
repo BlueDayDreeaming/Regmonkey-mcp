@@ -1,0 +1,4 @@
+{
+  "command": "discrim_lda",
+  "abtract": "The `discrim lda` command in Stata performs linear discriminant analysis, a statistical method used for classification and dimensionality reduction. It is part of a suite of discrimination commands, and users can refer to additional resources for canonical linear discriminant analysis results."
+}

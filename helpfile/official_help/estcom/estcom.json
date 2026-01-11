@@ -1,0 +1,4 @@
+{
+  "command": "estcom",
+  "abtract": "The `estcom` command provides a list of Stata's estimation commands, a list of standard postestimation commands, and details on properties shared by all estimation commands."
+}

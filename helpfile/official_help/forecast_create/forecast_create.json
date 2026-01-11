@@ -1,0 +1,4 @@
+{
+  "command": "forecast_create",
+  "abtract": "The `forecast_create` command in Stata is used to generate a new forecast model, enabling users to define and manage forecasting models for time series analysis."
+}

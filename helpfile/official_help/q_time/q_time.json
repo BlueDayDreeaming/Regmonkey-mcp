@@ -1,0 +1,4 @@
+{
+  "command": "q_time",
+  "abtract": "The `q_time` command provides access to datasets used in the Stata Time-Series Reference Manual, Release 18. These datasets are designed to illustrate various features of Stata's time-series analysis capabilities and are not intended for actual research or analysis. Examples include datasets like `wpi1.dta`, `archxmpl.dta`, `dow1.dta`, and others, each demonstrating specific functionalities or concepts."
+}

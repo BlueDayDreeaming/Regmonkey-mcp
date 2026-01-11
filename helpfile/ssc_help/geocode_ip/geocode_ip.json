@@ -1,0 +1,4 @@
+{
+  "command": "geocode_ip",
+  "abtract": "geocode_ip allows users to geocode IP addresses."
+}

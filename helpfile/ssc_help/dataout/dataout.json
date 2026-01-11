@@ -1,0 +1,4 @@
+{
+  "command": "dataout",
+  "abtract": "dataout provides a fast and easy way to export dataset or tab-delimited files into various output formats compatible with Latex, Word, and Excel"
+}

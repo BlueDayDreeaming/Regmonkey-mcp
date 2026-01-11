@@ -1,0 +1,4 @@
+{
+  "command": "cluster_notes",
+  "abtract": "The `cluster_notes` command set in Stata is designed to manage notes associated with previously conducted cluster analyses. It enables users to attach, list, and remove notes that are stored with the data, ensuring they are preserved when the data are saved and retrieved."
+}

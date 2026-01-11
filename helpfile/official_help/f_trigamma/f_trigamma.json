@@ -1,0 +1,4 @@
+{
+  "command": "f_trigamma",
+  "abtract": "The `f_trigamma` function in Stata computes the trigamma function, which is the second derivative of the natural logarithm of the gamma function. It is commonly used in statistical modeling and mathematical computations involving gamma distributions and related functions."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "spxtregress_postestimation",
+  "abtract": "The `spxtregress_postestimation` command provides postestimation tools for analyzing spatial panel data models estimated using `spxtregress`. It includes specialized commands for calculating direct, indirect, and total impacts, as well as standard postestimation features like marginal means and predictive margins. The `predict` command allows users to generate predictions such as the reduced-form mean, direct mean, indirect mean, or linear prediction, with options tailored to spatial econometric models."
+}

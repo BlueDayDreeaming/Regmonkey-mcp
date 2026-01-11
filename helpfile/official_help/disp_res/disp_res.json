@@ -1,0 +1,4 @@
+{
+  "command": "disp_res",
+  "abtract": "The `disp_res` command displays the contents of the `_result()` structure, excluding any missing values, while `disp_s` shows the contents of S_# macros (S_1 through S_30), omitting those set to null."
+}

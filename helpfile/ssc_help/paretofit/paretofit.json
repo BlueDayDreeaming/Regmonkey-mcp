@@ -1,0 +1,4 @@
+{
+  "command": "paretofit",
+  "abtract": "paretofit fits by ML a Pareto (Type I) distribution to sample observations on a random variable. Unit record data are assumed (rather than grouped data)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "arimasel",
+  "abtract": "arimasel computes selection criteria for ARMA(p,q) models using arima(p,0,q) for p and q up to specified limits. To fit a model such as arima(p,1,q), specify D.varname."
+}

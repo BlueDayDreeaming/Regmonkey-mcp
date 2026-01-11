@@ -1,0 +1,4 @@
+{
+  "command": "bayes_mixed",
+  "abtract": "The `bayes: mixed` command in Stata fits a Bayesian multilevel linear regression model to a continuous outcome variable, allowing for the estimation of hierarchical or nested data structures with uncertainty quantification through Bayesian methods."
+}

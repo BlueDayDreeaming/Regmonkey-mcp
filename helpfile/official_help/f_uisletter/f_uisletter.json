@@ -1,0 +1,4 @@
+{
+  "command": "f_uisletter",
+  "abtract": "The `f_uisletter` function in Stata checks whether a given character is a letter of the alphabet. It returns 1 if the character is a letter (either uppercase or lowercase) and 0 otherwise. This function is useful for string manipulation and validation tasks."
+}

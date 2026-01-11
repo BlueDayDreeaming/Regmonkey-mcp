@@ -1,0 +1,4 @@
+{
+  "command": "quotes",
+  "abtract": "This abstract explains the use of single and double quotes in Stata, detailing how left and right single quotes are employed in macros and how double quotes are used to enclose strings in both Stata commands and macros."
+}

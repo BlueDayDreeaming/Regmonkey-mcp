@@ -1,0 +1,4 @@
+{
+  "command": "profileu",
+  "abtract": "The `profileu` command in Stata facilitates the execution of startup scripts. When Stata is launched, it searches for and executes commands from `sysprofile.do` (if present) and then `profile.do`, following a specific directory order: the installation directory, the current directory, the user's path, and the ado-path. These scripts allow users and system administrators to automate tasks or customize Stata's environment upon startup."
+}

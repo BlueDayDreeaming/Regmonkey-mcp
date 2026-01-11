@@ -1,0 +1,4 @@
+{
+  "command": "bayesstats_summary",
+  "abtract": "The `bayesstats summary` command in Stata calculates and displays posterior summary statistics for model parameters and their functions based on current Bayesian estimation results. These statistics include posterior means, standard deviations, MCMC standard errors, medians, and credible intervals (either equal-tailed or highest posterior density)."
+}

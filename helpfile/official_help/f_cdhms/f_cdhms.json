@@ -1,0 +1,4 @@
+{
+  "command": "f_cdhms",
+  "abtract": "The `f_cdhms` function in Stata is designed to convert a time value expressed in days, hours, minutes, and seconds into a total number of seconds. It is particularly useful for calculations involving time durations or when working with time-based data in a standardized format."
+}

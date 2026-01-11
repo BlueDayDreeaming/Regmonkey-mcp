@@ -1,0 +1,4 @@
+{
+  "command": "f_lngeometricp",
+  "abtract": "The `f_lngeometricp` command calculates the natural logarithm of the geometric probability density function for a given set of parameters. It is useful for statistical modeling and analysis involving geometric distributions, particularly when working with log-likelihood functions or performing maximum likelihood estimation."
+}

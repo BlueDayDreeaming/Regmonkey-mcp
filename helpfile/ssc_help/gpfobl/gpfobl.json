@@ -1,0 +1,4 @@
+{
+  "command": "gpfobl",
+  "abtract": "This is the translation into Stata programming language of the programs that appear in the paper Gradient Projection Algorithms for Arbitrary Rotation Criteria in Factor Analysis by Coen A. Bernaards & Robert I. Jennrich (http://www.stat.ucla.edu/research). Several oblique rotation methods are provided."
+}

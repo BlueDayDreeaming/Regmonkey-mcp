@@ -1,0 +1,4 @@
+{
+  "command": "difmh",
+  "abtract": "The `difmh` command calculates the Mantel-Haenszel (MH) chi-squared statistic and common odds ratio for dichotomous items, assessing whether an item shows uniform differential item functioning (DIF) between two groups. It determines if an item unfairly favors one group over the other across all levels of the latent trait."
+}

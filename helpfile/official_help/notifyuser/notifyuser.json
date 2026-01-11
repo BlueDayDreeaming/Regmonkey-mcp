@@ -1,0 +1,4 @@
+{
+  "command": "notifyuser",
+  "abtract": "The `notifyuser` command in Stata controls whether the Notification Manager alerts the user by bouncing the Stata icon in the Dock when a command finishes executing while Stata is in the background. By default, notifications are enabled, but they can be disabled to prevent such alerts."
+}

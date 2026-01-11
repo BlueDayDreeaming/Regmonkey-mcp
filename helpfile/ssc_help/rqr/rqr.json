@@ -1,0 +1,4 @@
+{
+  "command": "rqr",
+  "abtract": "The rqr package includes the rqr and rqrplot commands. The rqr command implements the residualized quantile regression model, which estimates unconditional quantile treatment effects. It is a flexible and fast approach that can easily handle all types of observed control variables, including high-dimensional fixed effects. The rqrplot command effortless plots quantile regression coefficients and their confidence intervals."
+}

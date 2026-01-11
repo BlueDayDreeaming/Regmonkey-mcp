@@ -1,0 +1,4 @@
+{
+  "command": "collect_style_column",
+  "abtract": "The `collect_style_column` command configures column header styles in Stata, including the display of factor variables, handling of duplicates, header arrangement (top-to-bottom or bottom-to-top), and column width and spacing."
+}

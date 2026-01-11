@@ -1,0 +1,4 @@
+{
+  "command": "exit_program",
+  "abtract": "The `exit_program` command in Stata terminates the current process, returning control to the operating system or calling process. It can be used to exit a program or do-file, optionally setting a return code, and requires the `clear` option if the dataset has unsaved changes."
+}

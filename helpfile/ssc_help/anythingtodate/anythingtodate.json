@@ -1,0 +1,4 @@
+{
+  "command": "anythingtodate",
+  "abtract": "The command anythingtodate converts date variables entered as strings or long number to Stata date variables. Change dates recognized as numbers in Stata to date format."
+}

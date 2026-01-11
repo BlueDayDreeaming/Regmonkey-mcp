@@ -1,0 +1,4 @@
+{
+  "command": "arfima",
+  "abtract": "The `arfima` command estimates parameters for autoregressive fractionally integrated moving-average (ARFIMA) models, which are used to model long-memory processes with autocorrelations that decay more slowly than short-memory processes. ARFIMA generalizes both ARMA and ARIMA models by allowing fractional degrees of integration, providing a flexible framework for analyzing time series data with persistent autocorrelation."
+}

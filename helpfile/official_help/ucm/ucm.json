@@ -1,0 +1,4 @@
+{
+  "command": "ucm",
+  "abtract": "The `ucm` command in Stata estimates unobserved-components models (UCMs) using maximum likelihood, decomposing a time series into trend, seasonal, cyclical, and idiosyncratic components, with optional inclusion of exogenous variables. The trend can be deterministic or stochastic, while the seasonal component is stochastic with zero-mean seasonal effects, and the cyclical component is modeled using a stochastic-cycle approach."
+}

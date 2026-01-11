@@ -1,0 +1,4 @@
+{
+  "command": "justificationstyle",
+  "abtract": "The `justificationstyle` option determines the horizontal alignment of text within a textbox, offering choices such as left, right, and center. It is specified within the `justification()` option of another command, like `title()`, and can be used to align text horizontally even in vertically oriented textboxes. Additionally, a list of multiple justification styles can be specified for more complex alignment needs."
+}

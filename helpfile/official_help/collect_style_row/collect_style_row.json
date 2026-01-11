@@ -1,0 +1,4 @@
+{
+  "command": "collect_style_row",
+  "abtract": "The `collect_style_row` command specifies the styling properties for row headers in Stata output, including how row headers are constructed, the display of factor variables, the reporting of duplicates, and the handling of label wrapping or truncation."
+}

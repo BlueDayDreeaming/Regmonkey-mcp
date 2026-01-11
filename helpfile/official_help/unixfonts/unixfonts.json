@@ -1,0 +1,4 @@
+{
+  "command": "unixfonts",
+  "abtract": "The `unixfonts` command in Stata allows users to customize the fonts and color schemes for various windows, including Results, Command Line, History, Variables, Do-file Editor, Data Editor, Viewer, and Graph. Users can select different fonts and sizes for each window, with fixed-width fonts required for certain windows like Results, Do-file Editor, Data Editor, and Viewer. Additionally, users can adjust color schemes for the Results and Viewer windows, either by choosing from predefined options or creating custom schemes."
+}

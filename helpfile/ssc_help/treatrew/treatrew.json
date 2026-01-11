@@ -1,0 +1,4 @@
+{
+  "command": "treatrew",
+  "abtract": "treatrew estimates Average Treatment Effects by reweighting on propensity score as proposed by Rosenbaum and Rubin (1983) in their seminal article. Depending on the model specified, treatrew provides consistent estimation of Average Treatment Effects under the hypothesis of \"selection on observables\". Conditional on a pre-specified set of observable exogenous variables x - thought of as those driving the non-random assignment to treatment - treatrew estimates the Average Treatment Effect (ATE), the Average Treatment Effect on Treated (ATET) and the Average Treatment Effect on Non-Treated (ATENT), as well as the estimates of these parameters conditional on the observable factors x (i.e., ATE(x), ATET(x) and ATENT(x)). Parameters standard errors are provided either analytically (following Wooldridge, 2010, p. 920-930) and via bootstrapping. treatrew assumes that the propensity score specification is correct."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "estat_greport",
+  "abtract": "The `estat_greport` command displays the estimated parameters for group item response theory (IRT) models, providing detailed information about the group-level characteristics and item parameters."
+}

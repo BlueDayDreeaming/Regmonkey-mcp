@@ -1,0 +1,4 @@
+{
+  "command": "set_taskbargroups",
+  "abtract": "The `set_taskbargroups` command in Stata controls whether multiple instances of Stata are grouped separately or together on the Windows taskbar. When enabled (default), each Stata session appears as a distinct group on the taskbar; when disabled, all Stata windows are grouped under a single icon, regardless of multiple sessions. This feature is applicable only on Windows systems."
+}

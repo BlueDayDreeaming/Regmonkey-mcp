@@ -1,0 +1,4 @@
+{
+  "command": "std_beta",
+  "abtract": "stdBeta calculates centered and standardized coefficients, standard errors, and fit statistics, optionally storing the results as estimates stores."
+}

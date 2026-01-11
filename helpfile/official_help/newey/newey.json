@@ -1,0 +1,4 @@
+{
+  "command": "newey",
+  "abtract": "The `newey` command in Stata calculates Newey-West standard errors for coefficients estimated using OLS regression, accounting for heteroskedasticity and potential autocorrelation up to a specified lag."
+}

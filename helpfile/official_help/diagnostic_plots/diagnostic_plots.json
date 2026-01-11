@@ -1,0 +1,4 @@
+{
+  "command": "diagnostic_plots",
+  "abtract": "The `diagnostic_plots` command provides a suite of graphical tools for assessing data distribution and model assumptions, including symmetry plots, quantile-quantile (Q-Q) plots for various distributions (uniform, normal, chi-squared), and probability-probability (P-P) plots. These plots are useful for evaluating the fit of data to theoretical distributions and for diagnosing issues in regression and logistic regression models."
+}

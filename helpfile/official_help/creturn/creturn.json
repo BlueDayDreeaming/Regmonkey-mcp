@@ -1,0 +1,4 @@
+{
+  "command": "creturn",
+  "abtract": "The `creturn` command in Stata provides access to system parameters, settings, and constants (e.g., the value of pi) stored in the c-class, allowing users to reference these values in their code, though they cannot be directly assigned or modified."
+}

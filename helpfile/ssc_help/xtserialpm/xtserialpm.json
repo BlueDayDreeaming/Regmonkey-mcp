@@ -1,0 +1,4 @@
+{
+  "command": "xtserialpm",
+  "abtract": "xtserialpm performs the portmanteau test developed in Jochmans (2019). The procedure tests for serial correlation in the errors of a linear panel model after estimation of the regression coefficients by the within-group estimator. Unbalanced data are allowed."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "group2hdfe",
+  "abtract": "This command calculates the number of restrictions needed to ensure identifiability of the fixed effects in a linear regression model with two high dimensional fixed effects (2hdfe). The command is a Mata implementation of the a2group developed by Amine Ouazad."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "csjl",
+  "abtract": "csjl is an extension of the cs command (for cohort studies where all subjects are followed for the same length of time) that produces risk estimates and count tables for exposure variables with more than two levels. The analysis can additionally be reported by substratum defined by a by() variable. Risk estimates can be risk ratio (rr), risk difference (rd) or attributable risk (at). All selected estimates shown on the same line. Testing of homogenity in the individual 2x2 tables can also be performed using the chi or exact options."
+}

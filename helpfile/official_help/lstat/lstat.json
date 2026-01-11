@@ -1,0 +1,4 @@
+{
+  "command": "lstat",
+  "abtract": "The `lstat` command is outdated as of Stata 9 and has been replaced by the `estat classification` command, which provides similar functionality for evaluating classification models."
+}

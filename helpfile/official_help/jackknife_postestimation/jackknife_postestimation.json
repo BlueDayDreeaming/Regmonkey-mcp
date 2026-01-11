@@ -1,0 +1,4 @@
+{
+  "command": "jackknife_postestimation",
+  "abtract": "The `jackknife_postestimation` command provides tools for analyzing results after performing jackknife estimation in Stata. It supports postestimation commands such as `margins` for calculating marginal effects and `test` for hypothesis testing, allowing users to derive point estimates, standard errors, and inference for nonlinear combinations of coefficients. The availability and syntax of these commands depend on the specific estimation command used with `jackknife`."
+}

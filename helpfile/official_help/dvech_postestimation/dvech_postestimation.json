@@ -1,0 +1,4 @@
+{
+  "command": "dvech_postestimation",
+  "abtract": "After running the `dvech` command, standard postestimation commands are available for generating predictions and residuals, allowing users to analyze and interpret the results of their dynamic vector error correction model."
+}

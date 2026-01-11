@@ -1,0 +1,4 @@
+{
+  "command": "f_tanh",
+  "abtract": "The `f_tanh` command in Stata computes the hyperbolic tangent of a specified value or variable. It is a mathematical function that returns the hyperbolic tangent of the input, which is useful in various statistical and mathematical computations."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "chesspos",
+  "abtract": "chesspos prints chess positions in FEN notation as a graph"
+}

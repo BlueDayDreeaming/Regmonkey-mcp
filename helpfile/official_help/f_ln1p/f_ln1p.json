@@ -1,0 +1,4 @@
+{
+  "command": "f_ln1p",
+  "abtract": "The `f_ln1p` function computes the natural logarithm of 1 plus the input value, providing a numerically stable way to calculate `ln(1 + x)` for small values of `x`. This is particularly useful in statistical and mathematical computations where precision is critical."
+}

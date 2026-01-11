@@ -1,0 +1,4 @@
+{
+  "command": "ksur",
+  "abtract": "ksur computes Kapetanios & Shin KS (Ec.Let., 2008) GLS-detrending based unit root tests against the alternative of a globally stationary exponential smooth transition autoregressive (ESTAR) process. The command accommodates varname with nonzero mean and nonzero trend. Allowance is also made for the lag length to be either fixed (FIXED) or determined endogenously using information criteria such as Akaike and Schwarz, denoted AIC and SIC, respectively. A data-dependent procedure often known as the general-to-specific (GTS) algorithm is also permitted, using significance levels of 5 and 10%, denoted GTS05 and GTS10, respectively; see e.g. Hall (1994). Approximate p-values are also calculated. Both the finite-sample critical values and the p-value are estimated based on an extensive set of Monte Carlo simulations, summarised by means of response surface regressions; for more details see Otero and Smith (SJ, 2017)."
+}

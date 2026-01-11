@@ -1,0 +1,4 @@
+{
+  "command": "tfv",
+  "abtract": "tfv creates transformations of variables and executes a specified command with the transformed variables. If no command is specified tfv creates transformations of variables and adds them to the current dataset."
+}

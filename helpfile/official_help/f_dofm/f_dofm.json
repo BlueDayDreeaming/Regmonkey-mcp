@@ -1,0 +1,4 @@
+{
+  "command": "f_dofm",
+  "abtract": "The `f_dofm` command is a function designed to calculate the degrees of freedom for a given model or dataset, typically used in statistical analyses to determine the appropriate critical values for hypothesis testing. It is particularly useful in regression models where the degrees of freedom are essential for assessing model fit and significance."
+}

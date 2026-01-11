@@ -1,0 +1,4 @@
+{
+  "command": "bhatt",
+  "abtract": "This routine calculates and returns the Bhattacharyya Coefficient and Bhattacharyya Distance statistics of overlap between two population distributions."
+}

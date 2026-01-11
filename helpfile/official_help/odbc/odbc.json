@@ -1,0 +1,4 @@
+{
+  "command": "odbc",
+  "abtract": "The `odbc` command in Stata facilitates interaction with Open Database Connectivity (ODBC) sources, enabling users to load, write, and query data from various database systems. It supports listing ODBC data sources, retrieving table and column information, reading data into Stata, writing data to ODBC tables, executing SQL commands directly, and running SQL scripts from a file. Users can customize connections by specifying drivers, driver managers, and data encoding types."
+}

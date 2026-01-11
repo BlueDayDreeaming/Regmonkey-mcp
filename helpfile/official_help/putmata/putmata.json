@@ -1,0 +1,4 @@
+{
+  "command": "putmata",
+  "abtract": "The `putmata` command in Stata exports data from Stata variables into Mata vectors and matrices, facilitating the use of Mata for solving problems that are more efficiently handled in its environment. This command, along with its counterpart `getmata`, which imports data back into Stata, is particularly useful for leveraging Mata's capabilities and for educational purposes."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "collect_layout",
+  "abtract": "`collect layout` constructs a table from a Stata collection by allowing users to specify which collected values appear in the table, their arrangement, and which dimensions (e.g., statistics or covariates) are included in rows, columns, or multiple tables. It provides flexibility in selecting specific levels of dimensions, such as choosing only means from a collection that includes means, standard deviations, and frequencies, and can generate complex layouts beyond a single table."
+}

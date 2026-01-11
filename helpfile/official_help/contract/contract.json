@@ -1,0 +1,4 @@
+{
+  "command": "contract",
+  "abtract": "The `contract` command in Stata replaces the current dataset with a new dataset that summarizes all unique combinations of specified variables, adding a new variable to count the frequency of each combination."
+}

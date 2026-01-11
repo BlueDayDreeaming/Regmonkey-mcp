@@ -1,0 +1,4 @@
+{
+  "command": "scheme_graph_box",
+  "abtract": "The `scheme_graph_box` command in Stata provides settings to control the appearance of graphs created using `graph box` and `graph hbox`. It allows customization of plot regions, including overall and inner styles, margins, and gaps between boxes, with specific entries for adjusting the spacing between boxes and their arrangement in over() groups. Additional settings for shared bar graph characteristics can also be modified using related commands."
+}

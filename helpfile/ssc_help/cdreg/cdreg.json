@@ -1,0 +1,4 @@
+{
+  "command": "cdreg",
+  "abtract": "cdreg consistently estimates linear regression models including a variable that is only observed with error using parameter estimates of the conditional density of the true value given the observed value."
+}

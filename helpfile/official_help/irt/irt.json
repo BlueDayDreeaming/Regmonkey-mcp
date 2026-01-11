@@ -1,0 +1,4 @@
+{
+  "command": "irt",
+  "abtract": "The `irt` command suite in Stata provides tools for applying item response theory (IRT) to design, analyze, and evaluate tests or instruments that measure latent traits. It supports fitting various IRT models for binary and categorical responses, including one-, two-, and three-parameter logistic models, graded response models, and more, with options for multiple groups and constraints. Postestimation features include graphical tools for visualizing item and test characteristics, information functions, and reports for model parameters, as well as methods for detecting differential item functioning (DIF)."
+}

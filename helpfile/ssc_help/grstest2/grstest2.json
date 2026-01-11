@@ -1,0 +1,4 @@
+{
+  "command": "grstest2",
+  "abtract": "The module calculates the Gibbons, Ross, Shanken (1989) F-test for the joint null hypothesis that N estimated intercepts from N time-series regressions are equal to zero. The test is frequently employed to assess asset pricing model performance."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "st2openbugs",
+  "abtract": "The ST2OPENBUGS package contains two commands: the main command, st2openbugs, implements a simple interface between Stata and OpenBUGS on Linux; the other command, st2openbugsana, is a tool for obtaining numerical summaries and graphics from the CODA output produced by OpenBUGS."
+}

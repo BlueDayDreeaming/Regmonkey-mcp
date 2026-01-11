@@ -1,0 +1,4 @@
+{
+  "command": "elixhauser",
+  "abtract": "elixhauser summarizes a complete set of comorbidity measures from an input database containing Enhanced ICD-9-CM or ICD-10 diagnostic codes, optionally outputting indicators of each elixhauser comorbidity category along with the total number. The ICD version of the diagnostic codes in the input database must be specified (a required option)."
+}

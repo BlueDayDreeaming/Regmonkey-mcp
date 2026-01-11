@@ -1,0 +1,4 @@
+{
+  "command": "axis_label_options",
+  "abtract": "The `axis_label_options` are used to customize the placement and appearance of ticks and labels on an axis in Stata, allowing for precise control over the visual representation of data."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "j_mfxunsuit",
+  "abtract": "The `j_mfxunsuit` command addresses situations where the `predict()` option in Stata's `mfx` command is unsuitable for calculating marginal effects. This occurs when the specified prediction expression depends on quantities beyond the model's coefficients and independent variables, leading to inaccurate derivative evaluations. The command includes diagnostics to identify such issues and offers an option to force calculations, though this is generally discouraged."
+}

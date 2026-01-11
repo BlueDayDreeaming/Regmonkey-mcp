@@ -1,0 +1,4 @@
+{
+  "command": "f_invgammap",
+  "abtract": "The `f_invgammap` function calculates the inverse of the cumulative distribution function (CDF) for the gamma distribution, returning the value of the random variable corresponding to a specified probability. It is useful for generating quantiles or critical values from a gamma distribution given a probability level."
+}

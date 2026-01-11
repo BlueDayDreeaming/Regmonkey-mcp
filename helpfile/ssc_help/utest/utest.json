@@ -1,0 +1,4 @@
+{
+  "command": "utest",
+  "abtract": "utest provides the exact test of the presence of a U shaped (or inverse U shaped) relationship on an interval."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "legendstyle",
+  "abtract": "The `legendstyle` option allows users to define the overall style of legends in Stata graphs, which can be customized using the `legend(style())` option within graph commands. This provides flexibility in controlling the appearance and layout of legend elements in visual outputs."
+}

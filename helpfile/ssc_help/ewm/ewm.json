@@ -1,0 +1,4 @@
+{
+  "command": "ewm",
+  "abtract": "ewm is a Stata program that implements the entropy weight method (EWM)"
+}

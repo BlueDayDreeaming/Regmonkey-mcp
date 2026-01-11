@@ -1,0 +1,4 @@
+{
+  "command": "betareg",
+  "abtract": "The `betareg` command estimates parameters for a beta regression model, which is designed for dependent variables constrained between 0 and 1, such as rates, proportions, or fractional data."
+}

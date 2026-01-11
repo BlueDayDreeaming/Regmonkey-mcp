@@ -1,0 +1,4 @@
+{
+  "command": "bayesstats_ppvalues",
+  "abtract": "The `bayesstats ppvalues` command in Stata performs posterior predictive checking to assess the goodness of fit for Bayesian models. It calculates posterior predictive p-values (PPPs) for replicated outcomes, which measure the agreement between simulated and observed data, with values near 0 or 1 suggesting poor model fit. Additionally, it provides other summary statistics for evaluating model adequacy."
+}

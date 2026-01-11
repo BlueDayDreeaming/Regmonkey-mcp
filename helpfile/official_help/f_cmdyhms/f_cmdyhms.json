@@ -1,0 +1,4 @@
+{
+  "command": "f_cmdyhms",
+  "abtract": "The `f_cmdyhms` function is designed to convert a date and time string into a format that includes the year, month, day, hour, minute, and second components, facilitating easier manipulation and analysis of temporal data in Stata."
+}

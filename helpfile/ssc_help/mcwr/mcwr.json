@@ -1,0 +1,4 @@
+{
+  "command": "mcwr",
+  "abtract": "mcwr implements Markov chain with rewards calculations. It accompanies the MPIDR Working Paper Schneider, Myrskyla, van Raalte (2021): Flexible Transition Timing in Discrete-Time Multistate Life Tables Using Markov Chains with Rewards. It accommodates up to nine states and irregular age (time) intervals."
+}

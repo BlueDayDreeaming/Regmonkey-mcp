@@ -1,0 +1,4 @@
+{
+  "command": "maxsum",
+  "abtract": "maxsum is a convenience tool for computing the maximum value of a rolling (cumulative) sum of an expression. It is intended to offer Stata users a comparable solution to R's sum() function or MS Excel's sum() function."
+}

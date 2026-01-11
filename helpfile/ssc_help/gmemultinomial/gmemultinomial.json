@@ -1,0 +1,4 @@
+{
+  "command": "gmemultinomial",
+  "abtract": "gmemultinomial fits multinomial models using generalized maximum entropy. Given finite samples, gmemultinomial is more efficient than its maximum entropy and maximum likelihood counterparts because it incorporates the noise terms in its results. It also performs better than its maximum likelihood counterparts when working with small sample sizes. gmemultinomial models the probability of a positive outcome given a set of regressors."
+}

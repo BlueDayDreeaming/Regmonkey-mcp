@@ -1,0 +1,4 @@
+{
+  "command": "pss_gui",
+  "abtract": "The pss_gui command provides a graphical user interface for the power command in Stata, offering a visual and interactive way to perform power and sample size calculations. For more information on the power command, refer to [PSS-2] power."
+}

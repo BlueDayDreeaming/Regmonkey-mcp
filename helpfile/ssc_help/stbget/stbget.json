@@ -1,0 +1,4 @@
+{
+  "command": "stbget",
+  "abtract": "stbget works with packages from the Stata Technical Bulletin kept on-line at http://www.stata.com. It is a wrapper for net which cuts down on the typing required. A net-aware variant of Stata 6.0 or Stata 7.0 is required."
+}

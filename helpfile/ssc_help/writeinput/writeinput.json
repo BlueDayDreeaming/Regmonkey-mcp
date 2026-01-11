@@ -1,0 +1,4 @@
+{
+  "command": "writeinput",
+  "abtract": "writeinput writes data (or a subset of data) in memory to a new do-file (.do) as an input command. This is useful for creating self-contained data examples that can be distributed with code in a do-file."
+}

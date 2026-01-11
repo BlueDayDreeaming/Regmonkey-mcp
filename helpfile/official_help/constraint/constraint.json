@@ -1,0 +1,4 @@
+{
+  "command": "constraint",
+  "abtract": "The `constraint` command in Stata is used to define, list, and manage linear constraints for models that support constrained estimation. It allows users to create constraints, view the currently defined constraints, and remove existing ones, while also providing programmer-level commands for retrieving constraint details and identifying unused constraint numbers."
+}

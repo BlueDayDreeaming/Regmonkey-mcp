@@ -1,0 +1,4 @@
+{
+  "command": "bcoeff",
+  "abtract": "bcoeff saves in a new variable regression coefficients (more generally, the b coefficient from a regression-like model) for each of several groups of observations. (bcoeff supersedes deltaco by Zhiqiang Wang.) Note added 2004: this package was written for Stata 6 and is now superseded for most purposes by use of foreach or statsby in Stata 7 or 8."
+}

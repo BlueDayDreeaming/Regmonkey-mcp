@@ -1,0 +1,4 @@
+{
+  "command": "svytabs",
+  "abtract": "svytabs generates a variety of tables using calls to Stata's svytab command. Its advantages over svytab are in convenience and formatting. A single svytabs command can generate a table that would require many svytab commands and tedious assembly of results. By default, tables of percentages are created in a comma delimited format that can be saved to a text file for importing to other documents. Statistically significant differences can be flagged with asterisks. Standard errors, confidence intervals, design effects, and population counts can also be produced. Detailed output can be logged while tables are saved in separate files."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "set_varabbrev",
+  "abtract": "The `set_varabbrev` command in Stata enables users to control whether variable abbreviations are permitted. By default, variable abbreviations are allowed, but this setting can be adjusted to either enable or disable them."
+}

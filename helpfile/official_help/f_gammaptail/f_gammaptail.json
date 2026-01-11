@@ -1,0 +1,4 @@
+{
+  "command": "f_gammaptail",
+  "abtract": "The `f_gammaptail` function calculates the upper tail probability of the gamma distribution, providing the probability that a gamma-distributed random variable exceeds a specified value. This is useful for statistical analysis involving gamma distributions, such as reliability studies or modeling waiting times."
+}

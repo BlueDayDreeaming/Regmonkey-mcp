@@ -1,0 +1,4 @@
+{
+  "command": "filefilter",
+  "abtract": "The `filefilter` command in Stata reads an input file, searches for occurrences of `oldpattern`, and replaces them with `newpattern`. All data, including matches and non-matches, are written to a new file, enabling efficient processing of large files. It is particularly useful for handling unprintable ASCII characters or converting end-of-line formats between different operating systems, though it does not directly support Unicode."
+}

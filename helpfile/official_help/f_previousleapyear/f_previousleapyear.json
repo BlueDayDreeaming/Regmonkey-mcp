@@ -1,0 +1,4 @@
+{
+  "command": "f_previousleapyear",
+  "abtract": "The `f_previousleapyear` function calculates the year of the most recent leap year prior to a specified date or year. It is useful for determining the closest leap year in historical or chronological analyses."
+}

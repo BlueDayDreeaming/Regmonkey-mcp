@@ -1,0 +1,4 @@
+{
+  "command": "ellipticity",
+  "abtract": "ellipticity performs a multivariate elliptical symmetry test using a semiparametrically efficient optimal (under gaussianity) rank-based procedure as proposed by Cassart (2007)."
+}

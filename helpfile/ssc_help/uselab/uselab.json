@@ -1,0 +1,4 @@
+{
+  "command": "uselab",
+  "abtract": "uselab lists value label names and all variables they are attached to. It provides similar information to uselabel, but without creating a dataset. If namelist is not specified, all value labels in the current dataset are listed together with all variables that use them."
+}

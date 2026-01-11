@@ -1,0 +1,4 @@
+{
+  "command": "pctile",
+  "abtract": "The `pctile` command in Stata creates a new variable containing the percentiles of an expression, typically another variable, and can categorize the expression by its quantiles. It allows for custom categorization using specified cutpoints from another variable and can compute up to 4,096 percentiles, storing results in r()."
+}

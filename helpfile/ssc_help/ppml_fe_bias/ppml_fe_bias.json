@@ -1,0 +1,4 @@
+{
+  "command": "ppml_fe_bias",
+  "abtract": "ppml_fe_bias implements analytical bias corrections described in Weidner & Zylkin (2020) for PPML \"gravity\" regressions with two-way and three-way fixed effects, as are commonly used with international trade data and other types of spatial flows. As shown by Weidner & Zylkin (2020), when the time dimension is fixed, the point estimates produced by the three-way PPML gravity model have an asymptotic incidental parameter bias of order 1/N, where N is the number of countries, and the cluster-robust variance estimator itself has a downward bias that is also of order 1/N. For the two-way PPML gravity model, only the standard errors are biased."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "adoupdate",
+  "abtract": "The `ado update` command in Stata checks for available updates to community-contributed packages, focusing on those in the PLUS directory by default. To perform the updates, the `update` option must be explicitly specified."
+}

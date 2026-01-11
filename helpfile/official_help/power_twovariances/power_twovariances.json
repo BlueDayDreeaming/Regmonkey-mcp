@@ -1,0 +1,4 @@
+{
+  "command": "power_twovariances",
+  "abtract": "The `power_twovariances` command in Stata calculates sample size, power, or the experimental-group variance for a two-sample variance test. It allows users to specify parameters such as power, control-group variance, experimental-group variance, and sample size to compute the required value for hypothesis testing."
+}

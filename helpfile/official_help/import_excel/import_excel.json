@@ -1,0 +1,4 @@
+{
+  "command": "import_excel",
+  "abtract": "The `import_excel` command in Stata allows users to load Excel files (both .xls and .xlsx formats) into Stata, with support across Windows, Mac, and Linux platforms. It can also list available sheets and ranges within an Excel file and export Stata data to Excel. Importing large .xlsx files may impact performance due to a 40 MB size limit."
+}

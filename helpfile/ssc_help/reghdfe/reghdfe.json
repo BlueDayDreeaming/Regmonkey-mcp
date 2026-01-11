@@ -1,0 +1,4 @@
+{
+  "command": "reghdfe",
+  "abtract": "reghdfe fits a linear or instrumental-variable regression absorbing an arbitrary number of categorical factors and factorial interactions Optionally, it saves the estimated fixed effects."
+}

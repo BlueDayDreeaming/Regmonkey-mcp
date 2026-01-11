@@ -1,0 +1,4 @@
+{
+  "command": "vallabsave",
+  "abtract": "The vallabsave package contains 2 modules, vallabsave and vallabload. vallabsave saves a list of value labels (defaulting to all value labels in the current dataset) to a label-only Stata dataset in a disk file, containing no observations and no variables. vallabload appends a label-only Stata dataset in a disk file to the Stata dataset currently in memory, after checking that the Stata dataset in the disk file is a label-only Stata dataset. Label-only Stata datasets are a sensible way of storing value labels in a disk file, if the labels may have text values that cannot be enclosed in compound quotes. Such labels cannot be stored using label save, or generated using label define, but they may be generated using encode, or usng the SSC packages sencode and vallabdef."
+}

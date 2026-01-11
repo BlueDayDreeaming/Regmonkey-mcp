@@ -1,0 +1,4 @@
+{
+  "command": "isko",
+  "abtract": "The isko package contains programs to recode ISCO-88 (International Classification of Occupations) codes into other occupational scales. These programs are Stata versions of the SPSS recode files by Harry B.G. Ganzeboom and Donald J. Treiman, available at http://www.fss.uu.nl/soc/hg/ismf."
+}

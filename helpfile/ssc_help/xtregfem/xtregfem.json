@@ -1,0 +1,4 @@
+{
+  "command": "xtregfem",
+  "abtract": "xtregfem estimates Fixed-Effects Panel Data: Ridge and Weighted Regression and calculate Panel Heteroscedasticity, Model Selection Diagnostic Criteria, and Marginal Effects and Elasticities."
+}

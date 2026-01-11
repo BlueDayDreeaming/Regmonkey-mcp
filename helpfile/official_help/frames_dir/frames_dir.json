@@ -1,0 +1,4 @@
+{
+  "command": "frames_dir",
+  "abtract": "The `frames dir` command in Stata lists all frames currently in memory, displaying their dimensions, data labels (if any), and an indicator showing whether the data in each frame have been modified since the last save."
+}

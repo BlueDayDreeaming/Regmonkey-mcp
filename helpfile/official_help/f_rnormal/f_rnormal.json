@@ -1,0 +1,4 @@
+{
+  "command": "f_rnormal",
+  "abtract": "The `f_rnormal` command references foundational works on generating random variables, including Knuth's seminal text on seminumerical algorithms, Marsaglia et al.'s method for generating normal random variables, and Walker's efficient approach for discrete random variables with general distributions. These references highlight the theoretical and algorithmic underpinnings of random number generation in statistical computing."
+}

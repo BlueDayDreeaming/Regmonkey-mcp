@@ -1,0 +1,4 @@
+{
+  "command": "codensity",
+  "abtract": "codensity is a convenience command for creating and plotting kernel estimates of univariate probability density for one or (especially) more variables or for one or (especially) more groups of a specified variable. It is variously a wrapper for twoway__kdensity_gen and graph twoway. In addition to its more obvious use for probability density estimates, for either different variables or different groups of a single variable, codensity is designed to accommodate tasks such as exploring the effects of different kernel choices or of different bandwidths with the same data. codensity is also unusual in supporting estimates of probability density on various transformed scales, back-transformed to be shown against the original scale."
+}

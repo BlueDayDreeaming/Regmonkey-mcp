@@ -1,0 +1,4 @@
+{
+  "command": "tolerance",
+  "abtract": "tolerance, and the immediate command tolerancei, calculate one or two-sided tolerance intervals assuming normality."
+}

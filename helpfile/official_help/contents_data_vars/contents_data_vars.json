@@ -1,0 +1,4 @@
+{
+  "command": "contents_data_vars",
+  "abtract": "The `contents_data_vars` command provides a detailed listing of all variables in the current dataset, including their names, types, labels, and storage formats, facilitating data management and manipulation tasks."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "xtss",
+  "abtract": "xtss estimates the parameters of a linear latent variable model, where the observed outcome remains unchanged from the previous period, if the difference relative to the current value of the latent variable is within stochastic (S,s) thresholds. The upper-S and lower-s thresholds are normally distributed and truncated at zero and can depend on time-varying covariates. This estimator is based on Fougere et al (2010) and Dhyne et al (2011) who study price rigidity."
+}

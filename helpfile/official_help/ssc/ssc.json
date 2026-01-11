@@ -1,0 +1,4 @@
+{
+  "command": "ssc",
+  "abtract": "The `ssc` command facilitates interaction with the Statistical Software Components (SSC) Archive, a leading source for community-contributed Stata software. It allows users to install, search for, and uninstall packages, as well as update existing ones, providing a convenient interface to access and manage resources from the SSC and other sources."
+}

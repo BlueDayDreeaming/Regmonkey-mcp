@@ -1,0 +1,4 @@
+{
+  "command": "extremes",
+  "abtract": "extremes lists extreme values of a numeric variable. If any other variables are also specified, these are also listed for the same observations. By default, the extremes are the 5 lowest and the 5 highest values. Optionally values may be identified as extremes according to their distance from the nearer quartile."
+}

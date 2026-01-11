@@ -1,0 +1,4 @@
+{
+  "command": "stsurvdiff",
+  "abtract": "stsurvdiff computes the difference in the Kaplan-Meier survival curves, and a pointwise confidence interval, at the two levels of a binary \"treatment\" variable."
+}

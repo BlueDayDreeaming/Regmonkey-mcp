@@ -1,0 +1,4 @@
+{
+  "command": "regress_postestimation_plots",
+  "abtract": "The `regress_postestimation_plots` commands provide various diagnostic plots for evaluating regression models, including residual-versus-fitted plots, added-variable plots, component-plus-residual plots, and leverage-versus-squared-residual plots. These tools help assess model fit and identify potential issues such as non-linearity, heteroskedasticity, or influential observations, but they are not suitable for use with survey (svy) estimation results."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "searchfor",
+  "abtract": "This program finds text in string variables and either lists the selected variables on screen or edits the variables in the Data Editor. The search text is capitalization free."
+}

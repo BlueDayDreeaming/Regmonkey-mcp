@@ -1,0 +1,4 @@
+{
+  "command": "validscale",
+  "abtract": "validscale assesses validity and reliability of a multidimensional scale. Elements to provide structural validity, convergent and divergent validity, reproducibility, known-groups validity, internal consistency, scalability and sensitivity are computed. validscale can be used with a dialog box by typing db validscale."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "expand_n",
+  "abtract": "expand_n replaces each observation in the dataset with n copies of the observation, where n is equal to the required expression. If the expression is not a positive non-zero integer an error occurs."
+}

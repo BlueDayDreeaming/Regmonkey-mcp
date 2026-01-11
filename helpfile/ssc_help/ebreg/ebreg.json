@@ -1,0 +1,4 @@
+{
+  "command": "ebreg",
+  "abtract": "This Stata package implements robust empirical Bayes confidence intervals from Armstrong, Kolesár, and Plagborg-Møller (2021) by shrinking preliminary estimates toward a regression line."
+}

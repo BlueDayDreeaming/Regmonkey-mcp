@@ -1,0 +1,4 @@
+{
+  "command": "pexp",
+  "abtract": "pexp produces a probability plot for varname compared with a one-parameter exponential distribution, with distribution function 1 - exp(-varname / mean). The values of varname should be zero or positive."
+}

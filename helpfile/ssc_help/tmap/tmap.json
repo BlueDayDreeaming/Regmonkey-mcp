@@ -1,0 +1,4 @@
+{
+  "command": "tmap",
+  "abtract": "This is a revised version of the package published in The Stata Journal 4(4):361-378 (2004) for carrying out simple thematic mapping. This new release should be considered as a beta version: comments and problem reports to the author are welcome. After the final revision, the resulting version will be submitted for publication to The Stata Journal."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_halfyearly",
+  "abtract": "The `f_halfyearly` command is a function designed to process or analyze data on a half-yearly basis, typically converting or summarizing data into six-month intervals. It is useful for time-series analysis or when working with datasets that require aggregation or manipulation at a semi-annual frequency."
+}

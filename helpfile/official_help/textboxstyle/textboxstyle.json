@@ -1,0 +1,4 @@
+{
+  "command": "textboxstyle",
+  "abtract": "The `textboxstyle` command in Stata defines the overall appearance of a textbox, which can contain one or more lines of text. It is specified using the `style()` option within another option, such as `title()`, to customize the look of textboxes in graphs. Multiple styles can be combined into a `textboxstylelist` for more complex formatting."
+}

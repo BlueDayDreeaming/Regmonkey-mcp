@@ -1,0 +1,4 @@
+{
+  "command": "cnpoi",
+  "abtract": "POI(Point of Interest) is the general name of one or some kind of things we are interested in,such as schools, hospitals, restaurants, high-speed railway stations, etc. Each POI usually contains name, address, category, coordinates and other informations. These data and information are often of great significance in our research. Gaode Map API is widely used in China. cnpoi is used to get information about keywords which you are interested in in the city from Gaode Map API. The content of keywords or the types are specified by users. Before using this command, a Gaodekey secret key from Gaode Map API is needed."
+}

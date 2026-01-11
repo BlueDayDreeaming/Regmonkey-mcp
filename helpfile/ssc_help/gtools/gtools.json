@@ -1,0 +1,4 @@
+{
+  "command": "gtools",
+  "abtract": "gtools is a Stata package that provides a fast implementation of common group commands like collapse, egen, isid, levelsof, contract, distinct, and so on using C plugins for a massive speed improvement."
+}

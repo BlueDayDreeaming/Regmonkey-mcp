@@ -1,0 +1,4 @@
+{
+  "command": "f_invnibeta",
+  "abtract": "The `f_invnibeta` function computes the inverse of the normalized incomplete beta function, which is useful for statistical calculations involving beta distributions. It takes parameters related to the beta distribution and returns the corresponding quantile value."
+}

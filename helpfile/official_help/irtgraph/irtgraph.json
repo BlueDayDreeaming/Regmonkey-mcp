@@ -1,0 +1,4 @@
+{
+  "command": "irtgraph",
+  "abtract": "The `irtgraph` command in Stata is used to generate various graphical outputs following item response theory (IRT) analyses. It provides options for plotting item characteristic curves, test characteristic curves, item information functions, and test information functions, facilitating the visualization of IRT model results."
+}

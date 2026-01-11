@@ -1,0 +1,4 @@
+{
+  "command": "npregress_kernel",
+  "abtract": "npregress_kernel performs nonparametric kernel regression, using local-linear or local-constant methods to model the mean of an outcome variable without assuming a specific functional form, making it suitable for continuous, count, or binary outcomes."
+}

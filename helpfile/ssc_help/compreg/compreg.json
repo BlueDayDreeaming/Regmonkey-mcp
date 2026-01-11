@@ -1,0 +1,4 @@
+{
+  "command": "compreg",
+  "abtract": "compreg estimates a compositional regression with isometric log-ratio (ILR) transformation of the components. Compositional regression with isometric log-ratio (ILR) transformation is a statistical method used when dealing with compositional data, independent variables represent parts of a whole and sum up to a constant, e.g. 1, 100%, or any number (1440 for the minutes in a day). Such data are common in multiple fields, for example economics, environment, ecology, in which data are often proportions or percentages. The challenge with compositional data is their constrained nature, which can lead to spurious correlations and statistical issues if standard regression techniques are applied directly."
+}

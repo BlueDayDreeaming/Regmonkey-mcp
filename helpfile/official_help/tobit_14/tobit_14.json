@@ -1,0 +1,4 @@
+{
+  "command": "tobit_14",
+  "abtract": "Fits a Tobit regression model where the dependent variable is censored at fixed values, allowing for analysis of data with upper or lower limits."
+}

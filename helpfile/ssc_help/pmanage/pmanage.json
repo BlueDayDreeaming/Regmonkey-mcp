@@ -1,0 +1,4 @@
+{
+  "command": "pmanage",
+  "abtract": "This package contains routines for project management: init, puse, psave and pexit."
+}

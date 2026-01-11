@@ -1,0 +1,4 @@
+{
+  "command": "collect_style_showomit",
+  "abtract": "The `collect_style_showomit` command in Stata determines whether coefficients and related statistics for omitted covariates are displayed in estimation results. It allows users to specify whether omitted covariates should be included or excluded from collected tables when summarizing model results."
+}

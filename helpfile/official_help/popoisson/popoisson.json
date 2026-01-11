@@ -1,0 +1,4 @@
+{
+  "command": "popoisson",
+  "abtract": "The `popoisson` command fits a lasso Poisson regression model, reporting incidence-rate ratios, standard errors, test statistics, and confidence intervals for specified covariates of interest. It uses the partialing-out method to estimate effects for these variables and to select control variables for inclusion in the model."
+}

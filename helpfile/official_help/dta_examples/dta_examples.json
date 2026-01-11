@@ -1,0 +1,4 @@
+{
+  "command": "dta_examples",
+  "abtract": "The `dta_examples` command provides access to a collection of example datasets included with Stata, which are also referenced in the Stata documentation. These datasets cover a variety of topics and can be used for learning and testing purposes, with each dataset listed alongside commands to load and describe them. Some datasets are proprietary and are included with permission from their copyright holders."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "cpoisson_postestimation",
+  "abtract": "The `cpoisson_postestimation` command provides postestimation tools for models estimated using `cpoisson`, including commands for calculating marginal means, predictive margins, and various types of predictions such as incidence rates, conditional means, probabilities, and linear predictions. The `predict` command is particularly useful for generating new variables containing these predictions, with options to specify different statistics like event counts, probabilities, and standard errors."
+}

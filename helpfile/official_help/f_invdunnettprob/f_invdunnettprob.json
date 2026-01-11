@@ -1,0 +1,4 @@
+{
+  "command": "f_invdunnettprob",
+  "abtract": "The `f_invdunnettprob` function calculates the inverse of Dunnett's probability distribution, which is used for multiple comparisons in statistical inference, particularly in the context of comparing several treatments to a control group. It is based on the methodology described by Miller (1981) in \"Simultaneous Statistical Inference.\""
+}

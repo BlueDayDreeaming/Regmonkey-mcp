@@ -1,0 +1,4 @@
+{
+  "command": "anglestyle",
+  "abtract": "The `anglestyle` command in Stata specifies the angle at which text is displayed, allowing for customization of text orientation in graphical outputs."
+}

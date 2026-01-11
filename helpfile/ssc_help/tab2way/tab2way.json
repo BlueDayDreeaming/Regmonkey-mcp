@@ -1,0 +1,4 @@
+{
+  "command": "tab2way",
+  "abtract": "tab2way cross-tabulates 2 variables and displays any combination of cell frequencies, cell percents, row percents and column percents. \"Missing\" categories may be specified. tab2way} optionally provides row and column totals by temporarily augmenting observations in the existing data set and making a new category (labelled \"TOTAL\") for each variable to accommodate these totals."
+}

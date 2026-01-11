@@ -1,0 +1,4 @@
+{
+  "command": "sptobitmstarh",
+  "abtract": "sptobitmstarh estimates Tobit (m-STAR) Spatial Multiparametric Spatio Temporal AutoRegressive Regression for Spatial Lag Multiplicative Heteroscedasticity Cross Sections Models"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "selectvars",
+  "abtract": "selectvars produces a list of all possible n-tuples from a list of variable names. That is, it produces the empty list; all possible distinct singletons; all possible distinct pairs; and so forth. The minimum and maximum number of names acceptable may be controlled optionally. Note (January 2011): this package is declared to be superseded by the author's own -tuples-, also from SSC."
+}

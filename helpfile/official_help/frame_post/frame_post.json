@@ -1,0 +1,4 @@
+{
+  "command": "frame_post",
+  "abtract": "The `frame_post` commands are utilities designed to help Stata programmers conduct Monte Carlo experiments by managing data within a frame in memory. These commands allow for creating a new frame to store results and posting observations into it, ensuring that the current frame's data remains unaffected until the results are saved to disk."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "bayes_ziologit",
+  "abtract": "The `bayes: ziologit` command fits a Bayesian zero-inflated ordered logit regression model to an ordinal outcome variable, particularly suited for datasets with a high proportion of zero values. It combines the features of zero-inflation and ordered logit regression to account for both the excess zeros and the ordinal nature of the dependent variable."
+}

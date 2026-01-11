@@ -1,0 +1,4 @@
+{
+  "command": "if",
+  "abtract": "The `if` command in Stata allows users to specify conditions that determine which observations are included in a command, enabling targeted data manipulation or analysis based on defined criteria."
+}

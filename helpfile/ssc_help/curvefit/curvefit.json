@@ -1,0 +1,4 @@
+{
+  "command": "curvefit",
+  "abtract": "The Curve Estimation procedure produces curve estimation regression statistics and related plots between two variables for 35 different curve estimation regression models (Linear, Logarithmic, Inverse, Quadratic, Cubic, Power, Compound, S-curve, Logistic, Growth, Exponential, Vapor Pressure, Reciprocal Logarithm, Modified Power, Shifted Power, Geometric, Modified Geometric, Root, Hoerl, Modified Hoerl, Reciprocal, Reciprocal Quadratic, Bleasdale, Harris, Exponential Association, Three-Parameter Exponential Association, Saturation-Growth Rate, Gompertz Relation, Richards, MMF, Weibull, Sinusoidal, Gaussian, Heat Capacity, Rational)."
+}

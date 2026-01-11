@@ -1,0 +1,4 @@
+{
+  "command": "signrank",
+  "abtract": "The `signrank` command in Stata performs the Wilcoxon matched-pairs signed-rank test to assess whether two related distributions are equal, testing the null hypothesis that both distributions are identical. This non-parametric test is suitable for paired data and assumes that the differences between pairs are symmetrically distributed around zero."
+}

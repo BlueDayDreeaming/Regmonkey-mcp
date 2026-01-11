@@ -1,0 +1,4 @@
+{
+  "command": "rtfutil",
+  "abtract": "The rtfutil package is a suite of file handling utilities for producing Rich Text Format (RTF) files in Stata, possibly containing plots and tables. These RTF files can then be opened by Microsoft Word, and possibly by alternative free word processors. The plots can be included by inserting, as linked objects, graphics files that might be produced by the graph export command in Stata. The tables can be included by using the listtex command, downloadable from SSC, with the handle() option."
+}

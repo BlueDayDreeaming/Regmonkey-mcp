@@ -1,0 +1,4 @@
+{
+  "command": "j_glmic",
+  "abtract": "The command `j_glmic` explains how Akaike Information Criterion (AIC) and Bayesian Information Criterion (BIC) are calculated after running `glm` or `binreg` in Stata. It highlights the differences in formulas used by `ml` and `estat ic`/`estimates table`, based on the original works by Akaike (1973, 1974) and Schwarz (1978), leading to variations in reported AIC and BIC values."
+}

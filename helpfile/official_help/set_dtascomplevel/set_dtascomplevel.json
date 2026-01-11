@@ -1,0 +1,4 @@
+{
+  "command": "set_dtascomplevel",
+  "abtract": "The `set dtascomplevel` command in Stata sets the compression level for saving frames, ranging from 0 (no compression) to 9 (highest compression). Level 1 is the default, offering a balance between file size and performance, while higher levels reduce file size but increase saving time, making them suitable for scenarios where storage is a priority."
+}

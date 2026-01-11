@@ -1,0 +1,4 @@
+{
+  "command": "datetime_business_calendars",
+  "abtract": "Stata allows users to define custom business calendars, enabling flexible handling of dates and time periods that align with specific business or organizational needs."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "nrow2",
+  "abtract": "nrow2 is a Stata program that about renaming variables as their nth row values."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "spmatrix_copy",
+  "abtract": "The `spmatrix copy` command in Stata allows users to duplicate existing weighting matrices stored in memory, assigning them new names while keeping them in memory for further use."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "cluster_programming",
+  "abtract": "The `cluster_programming` commands in Stata enable programmers to extend and manage cluster analysis functionalities by defining, querying, setting, and deleting attributes of cluster analyses. These tools allow users to integrate custom subroutines, leverage Stata's cluster management facilities, and manipulate cluster analysis details such as type, method, similarity measures, and associated variables. Additionally, they support the computation and parsing of similarity or dissimilarity measures for observations, enhancing flexibility in cluster analysis workflows."
+}

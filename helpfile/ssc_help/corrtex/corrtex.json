@@ -1,0 +1,4 @@
+{
+  "command": "corrtex",
+  "abtract": "corrtex produces a correlation table in LaTeX format. This command is inspired by mktab and outreg/outreg2 commands, and its code heavily borrows from mkcorr and sutex commands. This command offers a number of advantages such as allowing the use of labels, controlling the number of decimal places used, and other LaTeX specific formatting options."
+}

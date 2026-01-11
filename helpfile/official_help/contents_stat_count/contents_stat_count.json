@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_count",
+  "abtract": "The `contents_stat_count` command provides a listing of help files related to statistical commands in Stata, specifically focusing on counting and frequency analysis functions. It helps users navigate and access detailed documentation for various statistical tools and procedures."
+}

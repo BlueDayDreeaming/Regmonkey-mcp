@@ -1,0 +1,4 @@
+{
+  "command": "graph_print",
+  "abtract": "The `graph print` command in Stata is used to print the graph currently displayed in a Graph window. For Stata users on Unix systems, additional setup is required before using this command for the first time."
+}

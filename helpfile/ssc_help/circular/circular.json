@@ -1,0 +1,4 @@
+{
+  "command": "circular",
+  "abtract": "This is a set of Stata programs for circular statistics requiring Stata 8. It supersedes the set of programs previously issued as the circstat package, except for users of earlier versions. The help for circular is a master help file with links to all individual help files. It includes the fourier package, previously a standalone item."
+}

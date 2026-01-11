@@ -1,0 +1,4 @@
+{
+  "command": "gsem_predict",
+  "abtract": "The `predict` command in Stata is used for postestimation tasks, and when applied after `gsem`, it generates new variables containing various predictions such as estimated observed response values, linear predictions, latent class probabilities, or values for endogenous or exogenous continuous latent variables."
+}

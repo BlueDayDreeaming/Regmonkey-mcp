@@ -1,0 +1,4 @@
+{
+  "command": "bayes_zip",
+  "abtract": "The `bayes: zip` command fits a Bayesian zero-inflated Poisson regression model to analyze nonnegative count data with a high proportion of zeros, combining Bayesian inference with zero-inflation modeling to account for excess zeros in the outcome."
+}

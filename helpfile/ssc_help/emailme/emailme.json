@@ -1,0 +1,4 @@
+{
+  "command": "emailme",
+  "abtract": "This user-written command allows Stata users to send custom emails and/or text messages within a do file using Window's Powershell.exe and a Gmail account. Typically helpful for sending messages after a long job."
+}

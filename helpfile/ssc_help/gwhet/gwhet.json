@@ -1,0 +1,4 @@
+{
+  "command": "gwhet",
+  "abtract": "gwhet Performs Lagrange Multiplier test for Groupwise heteroskedasticity on the variable var when groups are defined by the index variable idx. idx may contain string, numeric, or both string and nu- meric variables. Missing values in idx (either . or \"\") are treated like any other group number. Notice that instead of the MLE for the group variances I use the sample equivalent (i.e. divided by \"n-1\" and not by \"n\"). This is version 1.1.0 of the software."
+}

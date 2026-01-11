@@ -1,0 +1,4 @@
+{
+  "command": "f_laplaceden",
+  "abtract": "The `f_laplaceden` command is a function that calculates the probability density function (PDF) of the Laplace distribution. It is used to evaluate the likelihood of a given value under the Laplace distribution, which is characterized by its sharp peak at the mean and exponential decay on either side."
+}

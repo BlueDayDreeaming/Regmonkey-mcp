@@ -1,0 +1,4 @@
+{
+  "command": "aorder",
+  "abtract": "The `aorder` command, which was used for alphabetically ordering variables, has been replaced by the `order` command with the `alphabetic` option. Similarly, the `move` command has been replaced by `order` combined with options like `before()`, `after()`, `first`, or `last`."
+}

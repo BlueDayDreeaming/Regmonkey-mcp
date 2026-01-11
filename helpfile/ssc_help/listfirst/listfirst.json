@@ -1,0 +1,4 @@
+{
+  "command": "listfirst",
+  "abtract": "listfirst lists the first # observations, either generally or (more usefully) those satisfying an if condition. Optionally it will also list the last # observations, either generally or (more usefully) those satisfying an if condition. # defaults to 10. Optionally it may be changed, and need not be equal for first and last subsets. If varlist is not specified, it defaults to all variables in the dataset. Otherwise one or more variables may be specified."
+}

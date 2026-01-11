@@ -1,0 +1,4 @@
+{
+  "command": "loevh",
+  "abtract": "LoevH computes the Loevinger H coefficients and the Guttman errors (observed and expected) for each pair of items, between one given item and all the others of a scale or among all the possible pairs of items of a scale."
+}

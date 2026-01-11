@@ -1,0 +1,4 @@
+{
+  "command": "submatrix",
+  "abtract": "The submatrix command supports users in the advanced extraction of submatrices from Stata matrices. The submatrix command subsets Stata matrices from multiple non-consecutive rows or columns, using number and/or name subscripting. submatrix introduces permutation vectors in the Stata environment exploiting numlist; this feature is already available in Mata and allows easier and faster matrix subscripting. Furthermore, submatrix allows replication, rearrangement, and deletion of elements from Stata matrices."
+}

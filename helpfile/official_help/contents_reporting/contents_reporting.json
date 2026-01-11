@@ -1,0 +1,4 @@
+{
+  "command": "contents_reporting",
+  "abtract": "The `contents_reporting` command provides a structured listing of help files available in Stata, organized in a top-down hierarchy to facilitate easy navigation and access to documentation."
+}

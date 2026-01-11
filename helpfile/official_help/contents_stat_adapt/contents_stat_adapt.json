@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_adapt",
+  "abtract": "The `contents_stat_adapt` command provides a listing of help files related to statistics in Stata, offering a structured overview of statistical commands and resources available within the software."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "muxplot",
+  "abtract": "muxplot produces a scatter or twoway plot for one yvar versus two or more xvars, all of which xvars are measured on comparable scales. For example, depth or height may be shown on the vertical axis and two or more responses on the horizontal axis. (Originally called mulxplot: revised to be more consistent with muxyplot and to add extra option.) This is version 1.2.0 of the software."
+}

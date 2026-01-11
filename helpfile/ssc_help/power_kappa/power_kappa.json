@@ -1,0 +1,4 @@
+{
+  "command": "power_kappa",
+  "abtract": "power kappa computes power and sample size for the kappa test of agreement between two raters when there are two or more categories from which to choose from. power kappa computes power and sample size using the method described by Flack et al. (1988)."
+}

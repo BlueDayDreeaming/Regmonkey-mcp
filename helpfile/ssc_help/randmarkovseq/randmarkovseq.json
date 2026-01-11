@@ -1,0 +1,4 @@
+{
+  "command": "randmarkovseq",
+  "abtract": "randmarkovseq generates a random sequence of values from an underlying discrete time Markov chain (DTMC). A DTMC is a sequence of random variables characterized by the Markov property which asserts that the distribution of the next state depends only on the current state and not any prior state. If the user specifies the option transition, a twoway table is produced to show the transitions from the current state to the next."
+}

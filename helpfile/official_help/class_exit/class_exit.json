@@ -1,0 +1,4 @@
+{
+  "command": "class_exit",
+  "abtract": "The `class exit` command is used to exit a class-member program in Stata and can optionally return a specified result. It is exclusively available within class-member programs."
+}

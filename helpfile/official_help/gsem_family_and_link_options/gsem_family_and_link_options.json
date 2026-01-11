@@ -1,0 +1,4 @@
+{
+  "command": "gsem_family_and_link_options",
+  "abtract": "The `gsem_family_and_link_options` feature in Stata enables users to specify various combinations of distributions (F) and link functions (g()) for modeling, extending beyond standard linear regression. By selecting different families and links, users can fit a wide range of models, including logit, probit, multinomial logit, and Poisson regression, among others."
+}

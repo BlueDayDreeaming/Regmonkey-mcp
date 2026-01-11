@@ -1,0 +1,4 @@
+{
+  "command": "f_sweep",
+  "abtract": "The `f_sweep` command is a function designed to perform a sweep operation on a matrix, which is commonly used in statistical computations, such as in regression analysis or matrix inversion. It updates the matrix by sweeping out a specified variable, effectively modifying the matrix structure to facilitate further calculations."
+}

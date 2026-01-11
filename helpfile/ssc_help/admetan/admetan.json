@@ -1,0 +1,4 @@
+{
+  "command": "admetan",
+  "abtract": "As of November 2020, this package is no longer maintained, and is made available solely to enable existing analyses using these commands to be re-run. For aggregate-data meta-analysis and forest plots, please use the latest version of the ‘metan’ package (which includes an “immediate” command ‘metani’ to replace ‘admetani’). For two-stage IPD meta-analysis, please use the latest version of the ‘ipdmetan’ package."
+}

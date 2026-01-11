@@ -1,0 +1,4 @@
+{
+  "command": "j_bma_defaultpriors",
+  "abtract": "The `j_bma_defaultpriors` command in Stata provides default prior settings for Bayesian model averaging (BMA) regression, including a beta-binomial prior for model selection and a fixed prior for the Zellner's g parameter. These defaults are designed to be uninformative and are based on recommendations from the literature, but users are encouraged to carefully evaluate and potentially adjust these priors to suit their specific models and research questions."
+}

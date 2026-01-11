@@ -1,0 +1,4 @@
+{
+  "command": "j_fp_testdf",
+  "abtract": "The `j_fp_testdf` command calculates degrees of freedom for comparing fractional polynomial models, specifically for tests that compare a given model to the one with the lowest deviance. These degrees of freedom are approximate and account for both coefficients and powers estimated in fractional polynomial models, providing a conservative basis for statistical testing."
+}

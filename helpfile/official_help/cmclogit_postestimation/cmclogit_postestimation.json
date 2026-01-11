@@ -1,0 +1,4 @@
+{
+  "command": "cmclogit_postestimation",
+  "abtract": "The `cmclogit_postestimation` command provides postestimation tools for the `cmclogit` command, enabling users to generate adjusted predictions, predictive margins, and marginal effects. The `predict` command is a key feature, allowing the creation of new variables that contain various predictions such as probabilities, linear predictions, and standard errors, with options to customize the type of prediction and handle missing values based on the estimation method used."
+}

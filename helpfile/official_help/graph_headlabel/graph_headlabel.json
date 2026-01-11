@@ -1,0 +1,4 @@
+{
+  "command": "graph_headlabel",
+  "abtract": "The `graph_headlabel` option in Stata is used to customize the appearance of marker symbols or spikes in paired-coordinate plots, allowing users to specify labels for the markers or caps of spikes. This option enhances the visual clarity and interpretability of the plot by associating specific labels with the plotted elements."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "scheme_entries",
+  "abtract": "The `scheme_entries` command provides a detailed breakdown of entries in Stata's scheme files, which control the appearance of various graphical elements such as titles, legends, axes, and plot types. Each entry specifies an attribute and element, along with a style that defines its look, and includes descriptions of how these entries affect graph appearance. While most schemes use these entries as described, some may modify composite entries, altering how other elements are styled."
+}

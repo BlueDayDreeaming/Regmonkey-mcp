@@ -1,0 +1,4 @@
+{
+  "command": "ivgravity",
+  "abtract": "ivgravity computes Jochmans and Verardi (2019) generalisation to the IV case of Jochmans' (2017) method-of-moment estimators in a computationally-efficient manner."
+}

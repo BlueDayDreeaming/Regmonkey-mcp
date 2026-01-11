@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_bma",
+  "abtract": "The `contents_stat_bma` command provides a listing of help files related to Bayesian model averaging (BMA) in Stata, offering access to documentation for statistical methods and tools used in this area."
+}

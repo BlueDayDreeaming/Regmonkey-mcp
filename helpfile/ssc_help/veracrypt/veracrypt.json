@@ -1,0 +1,4 @@
+{
+  "command": "veracrypt",
+  "abtract": "veracrypt mounts or dismounts a VeraCrypt volume."
+}

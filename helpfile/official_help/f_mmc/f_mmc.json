@@ -1,0 +1,4 @@
+{
+  "command": "f_mmc",
+  "abtract": "The `f_mmc` command is a function designed to calculate the minimum mean square error (MMSE) for a given dataset, typically used in statistical modeling and estimation tasks. It provides a way to optimize predictions by minimizing the expected squared difference between the predicted and actual values, making it useful for improving the accuracy of regression models."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "kinkyreg",
+  "abtract": "kinkyreg implements the kinky least squares (KLS) estimator proposed by Kiviet (J. Econometrics, 2020). The estimates are graphically compared to the instrumental variables (IV) / two-stage least squares (2SLS) estimator; see ivregress."
+}

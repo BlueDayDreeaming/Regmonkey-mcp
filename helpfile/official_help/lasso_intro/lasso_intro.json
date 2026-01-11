@@ -1,0 +1,4 @@
+{
+  "command": "lasso_intro",
+  "abtract": "Lasso is a statistical method used for prediction, model selection, and inference, implemented in Stata through commands like `lasso`, `elasticnet`, and `sqrtlasso`. These commands support various outcome types and provide tools for inference, including double selection, partialing out, and cross-fit partialing out, enabling robust estimation of treatment effects and handling endogenous covariates."
+}

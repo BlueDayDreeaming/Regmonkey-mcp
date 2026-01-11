@@ -1,0 +1,4 @@
+{
+  "command": "cmmixlogit",
+  "abtract": "cmmixlogit fits a mixed logit choice model that incorporates random coefficients to account for correlation across alternatives, addressing the independence of irrelevant alternatives (IIA) limitation of traditional multinomial logit models. This approach allows for more flexible modeling of choice behavior by considering alternative-specific variables that vary across cases and alternatives."
+}

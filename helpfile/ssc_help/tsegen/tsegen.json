@@ -1,0 +1,4 @@
+{
+  "command": "tsegen",
+  "abtract": "With -tsegen-, you can invoke any -egen- function that requires a varlist using a time-series varlist (tsvarlist) instead. -tsegen- converts the tsvarlist to a varlist by substituting equivalent temporary variables as necessary and then invokes the specified egen function."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "xglm",
+  "abtract": "xglm is an extended version of glm, designed mostly for use with the parmby option of the parmest package, downloadable from SSC."
+}

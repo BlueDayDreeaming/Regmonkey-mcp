@@ -1,0 +1,4 @@
+{
+  "command": "lasso",
+  "abtract": "The `lasso` command in Stata performs variable selection and fits linear, logistic, probit, Poisson, and Cox proportional hazards models, enabling prediction and model selection. It does not display estimated coefficients but saves them for use with postestimation commands, which can generate predictions, report coefficients, and display fit measures."
+}

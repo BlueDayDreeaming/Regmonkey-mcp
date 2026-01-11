@@ -1,0 +1,4 @@
+{
+  "command": "ellip",
+  "abtract": "This is a major update of ellip (STB-46: gr32) for Stata version 8. The package ellip contains test scripts for ellip, a program for graphing confidence ellipses. The purpose of the test scripts is to make sure that ellip runs under whatever is the current version of Stata. The organization of the test scripts follows that of Gould (2001) in SJ 1:1. To download the test script package, type ssc install ellip followed by net get ellip Unzip ellip_bench.zip according to your operating system, change to the \"bench\" directory, and run the test script via \"do testall\". The current version of the test script is 1.0.0, and it ran successfully on the current version of Stata as of 16 July 2004."
+}

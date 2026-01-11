@@ -1,0 +1,4 @@
+{
+  "command": "pariv",
+  "abtract": "pariv fits a partitioned 2SLS regression that is more robust to near collinearity than existing Stata 2SLS commands."
+}

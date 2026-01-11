@@ -1,0 +1,4 @@
+{
+  "command": "xtmod",
+  "abtract": "xtmod helps running multiple moderated regressions. It generates the necessary interaction variables, calculates the coefficients, optionally displays tests, and displays the interaction. It is mainly a convenience script that instrumentalizes individually available commands such as xtgls. Warning: The program has not been tested with categorical variables."
+}

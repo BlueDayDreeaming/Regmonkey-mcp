@@ -1,0 +1,4 @@
+{
+  "command": "tabstatmat",
+  "abtract": "tabstatmat picks up any matrices saved after tabstat as r(Stat1), etc., and possibly as r(StatTot), together with their rownames saved as r(name1), etc., and puts them in a single named matrix."
+}

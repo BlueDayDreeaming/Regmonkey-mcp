@@ -1,0 +1,4 @@
+{
+  "command": "g_glossary",
+  "abtract": "The `g_glossary` command provides definitions for commonly used terms in Stata, serving as a reference for understanding key terminology."
+}

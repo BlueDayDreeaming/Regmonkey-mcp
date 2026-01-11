@@ -1,0 +1,4 @@
+{
+  "command": "tables_builder",
+  "abtract": "The Tables Builder in Stata allows users to organize and customize tables of collected results, enabling them to select specific results, arrange rows and columns, adjust headers, modify table appearance, and export tables to various formats including Word, Excel, PDF, HTML, LaTeX, Markdown, and plain text."
+}

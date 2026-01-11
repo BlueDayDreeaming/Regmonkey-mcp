@@ -1,0 +1,4 @@
+{
+  "command": "dtalink",
+  "abtract": "dtalink mplements probabilistic record linkage in Stata for two cases: deduplicating records in one data file, and linking records in two data files"
+}

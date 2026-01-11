@@ -1,0 +1,4 @@
+{
+  "command": "estsave",
+  "abtract": "estsave provides a way to save estimation results with the current dataset so that they can be retrieved in future Stata sessions, allowing post-estimation commands such as -test- and -predict-. (similar to what -estimates- does for within Stata sessions.)"
+}

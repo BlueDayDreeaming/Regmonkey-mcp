@@ -1,0 +1,4 @@
+{
+  "command": "bayesmixedlogit",
+  "abtract": "bayesmixedlogit can be used to \"fit\" mixed logit models using Bayesian methods: more precisely, bayesmixedlogit produces draws from the posterior parameter distribution, and then presents summary and other statistics describing the results of the drawing. Detailed analysis of draws from the posterior is left to the discretion of the user. The implementation follows Train (2009, chapter 12)."
+}

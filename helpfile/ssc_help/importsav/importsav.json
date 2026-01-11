@@ -1,0 +1,4 @@
+{
+  "command": "importsav",
+  "abtract": "importsav converts SPSS file to Stata with the help of R packages haven, foreign and bit64. Thus, in order to use importsav, you need to install R on your system first. But after that, there is no need of running R at all. The essential idea underlying importsav is not to interrupt your workflow within Stata. With this command, you don’t need to escape Stata for data conversion. importsav will automatically write and execute R code for you. The key difference between importsav and other user-written packages such as importspss or usespss is that the support of non-English labels in both variables and values. Although Stata has officially supported this feature since version 16, importsav would still be an alternative for users with older versions of Stata."
+}

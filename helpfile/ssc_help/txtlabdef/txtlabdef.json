@@ -1,0 +1,4 @@
+{
+  "command": "txtlabdef",
+  "abtract": "txtlabdef defines value labels from a plain text (ASCII) file. Existing value labels will be modified. The first line of a value label in the text file must be a valid value label name. Each line following must start with one integer number followed by text. The next line that does not start with an integer number marks the beginning of a new value label. Optionally a do-file is created."
+}

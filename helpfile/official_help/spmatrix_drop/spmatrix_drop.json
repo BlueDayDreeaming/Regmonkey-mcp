@@ -1,0 +1,4 @@
+{
+  "command": "spmatrix_drop",
+  "abtract": "The `spmatrix` command suite manages spatial weighting matrices in memory. `spmatrix dir` lists stored matrices, `spmatrix drop` removes a specific matrix, and `spmatrix clear` deletes all matrices."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "reg2docx",
+  "abtract": "reg2docx is used after est store. Users can estimate different regression models. After that they can save the regression results with est store command. Then, users can call reg2docx to design a formatted table output for all the saved models to a docx file."
+}

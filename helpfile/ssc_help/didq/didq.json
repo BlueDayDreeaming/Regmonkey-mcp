@@ -1,0 +1,4 @@
+{
+  "command": "didq",
+  "abtract": "didq computes Difference-in-differences estimations under alternative Parallel-q assumptions."
+}

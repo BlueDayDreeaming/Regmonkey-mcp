@@ -1,0 +1,4 @@
+{
+  "command": "lrasvar",
+  "abtract": "lrasvar labels or renames varlist as the contents of the specified variable in turn"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "j_bmaregress_sampcorr",
+  "abtract": "Sampling correlation in Bayesian model averaging (BMA) measures the agreement between analytical posterior model probabilities (PMPs) and their MCMC estimates, helping assess MCMC convergence. Low or negative sampling correlation suggests potential nonconvergence, indicating the need to review model specification or increase MCMC sampling size. Missing correlation occurs when only one model is visited, which may indicate insufficient exploration of the model space unless the regression model has no covariates."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_ustrtoname",
+  "abtract": "The `f_ustrtoname` function in Stata is designed to convert a string into a valid Stata variable name by removing or replacing invalid characters, ensuring the resulting string adheres to Stata's naming conventions. This function is particularly useful for dynamically generating variable names or processing strings that may contain characters incompatible with Stata's syntax."
+}

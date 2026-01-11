@@ -1,0 +1,4 @@
+{
+  "command": "cprdhesutil",
+  "abtract": "The cprdhesutil package is designed for use with the cprdutil package, which creates Stata datasets from text data files produced by the Clinical Practice Research Datalink (CPRD). cprdhesutil is a suite of utility programs for inputting linkage text data files produced by CPRD to contain data on the same patients form the Hospital Episodes System (HES), and creating equivalent Stata datasets in the memory. Each program in the suite imports into Stata a dataset type produced by a CPRD HES linkage retrieval, with 1 observation for each of a set of things of a kind on which HES collects data, such as patients, hospitalization events, or episodes within hospitalisations. cprdhesutil uses the SSC packages keyby and lablist, which need to be installed for cprdhesutil to work."
+}

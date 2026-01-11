@@ -1,0 +1,4 @@
+{
+  "command": "plotrpys",
+  "abtract": "plotrpys uses CSV export from CRExplorer (http://www.crexplorer.net/) and plots a spectrogram. After import of the CSV file in Stata, the command needs three variables in this order: (1) cited references year, (2) cited references counts, and (3) deviation from the median. The command demands the specification whether the user requires colored or monochrome spectrograms."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "robnova",
+  "abtract": "robnova produces Fisher's F, Welch's F, and Brown-Forsythe's F. It is intended as an alternative to the anova command when homogeneity of variance is violated."
+}

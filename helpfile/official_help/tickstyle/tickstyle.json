@@ -1,0 +1,4 @@
+{
+  "command": "tickstyle",
+  "abtract": "The `tickstyle` command in Stata is used to customize the appearance of ticks on axes, allowing users to control the overall look and style of these marks."
+}

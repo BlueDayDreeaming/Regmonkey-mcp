@@ -1,0 +1,4 @@
+{
+  "command": "gensplines",
+  "abtract": "gensplines calculates various types of spline basis functions. This includes splines based on truncated powers, restricted cubic splines, B-splines, M-splines, I-splines and, natural splines. In addition, gensplines will calculate derivatives and integrals of the spline functions. There are various options to control to number and location of the knots.Keywords: survival, survival function, hazard function"
+}

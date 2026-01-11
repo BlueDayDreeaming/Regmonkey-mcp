@@ -1,0 +1,4 @@
+{
+  "command": "putpdf_pagebreak",
+  "abtract": "The `putpdf_pagebreak` command adds a page break, ensuring that subsequent content begins on a new page. The `putpdf_sectionbreak` command creates a new section that starts on the next page, allowing customization of page size, orientation, margins, and other properties, which is particularly useful for combining portrait and landscape layouts within a single document."
+}

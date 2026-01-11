@@ -1,0 +1,4 @@
+{
+  "command": "forecast_identity",
+  "abtract": "The `forecast identity` command in Stata allows users to add a nonstochastic equation, known as an identity, to a forecast model. This identity expresses an endogenous variable as a function of other variables in the model, typically representing accounting identities or adding-up conditions, after first creating a new model using `forecast create`."
+}

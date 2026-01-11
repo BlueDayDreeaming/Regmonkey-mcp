@@ -1,0 +1,4 @@
+{
+  "command": "pd",
+  "abtract": "The `pd` command, related to pipeline drivers in Stata for Unix, is outdated as of Version 7. It does not support graphics in the console mode of Stata for Unix, so users requiring graphical capabilities should use the GUI version of Stata for Unix."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "fitstat_ers",
+  "abtract": "fitstat_ers computes outfit and infit statistics for the conditional maximum likelihood (cml) Rasch model, using formulas outlined in Linacre and Wright (1994). These fit statistics differ from those computed by the –raschtest-, which are normalized to be approximately normal random variates. These statistics are not normalized."
+}

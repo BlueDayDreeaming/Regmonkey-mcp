@@ -1,0 +1,4 @@
+{
+  "command": "rnd",
+  "abtract": "The random number generators in this package are updated versions of those published in STB-28 and STB-44. They allow for noncentrally distributed random numbers, distributed F, t, or Chi-squared. The other RNGs include some which are not included in the STB-44 release, such as rndglog (generalized logistic), rndnblx (negative binomial with mu), rndpod and rndpodx (Poisson with dispersion parameter)."
+}

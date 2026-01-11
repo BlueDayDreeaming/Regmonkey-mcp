@@ -1,0 +1,4 @@
+{
+  "command": "ztree2stata",
+  "abtract": "ztree2stata imports a z-Tree (Fischbacher, Zurich toolbox for ready-made economic experiments, 2007) data file and converts it into Stata format. Specifically ztree2stata opens an ASCII text file saved by z-Tree, keeps the data of the specified table, renames variables using the variable names in z-Tree, and converts the data into numerical type if possible. ztree2stata is a useful tool for those working with z-Tree data in Stata, as it saves time and effort by streamlining the data conversion process."
+}

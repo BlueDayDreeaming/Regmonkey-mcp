@@ -1,0 +1,4 @@
+{
+  "command": "fuzzydid",
+  "abtract": "fuzzydid computes estimators of local average and quantile treatement effects in fuzzy DID designs, following de Chaisemartin and D'Haultfoeuille (Rev. Ec. Studies, 2018). It also computes their standard errors and confidence intervals."
+}

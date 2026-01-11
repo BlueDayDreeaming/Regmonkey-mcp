@@ -1,0 +1,4 @@
+{
+  "command": "dobatch",
+  "abtract": "dobatch runs filename as a background batch process, allowing multiple do-files to execute in parallel. It requires Stata MP and Linux or MacOSX terminal. Before execution, dobatch checks system resources to ensure sufficient CPU availability and to limit the number of active Stata processes."
+}

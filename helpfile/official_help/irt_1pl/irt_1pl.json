@@ -1,0 +1,4 @@
+{
+  "command": "irt_1pl",
+  "abtract": "The `irt 1pl` command fits one-parameter logistic (1PL) models to binary items, where items differ in difficulty but have a common discrimination parameter. This model is useful for analyzing data where item difficulty is the primary focus, assuming equal discrimination across items."
+}

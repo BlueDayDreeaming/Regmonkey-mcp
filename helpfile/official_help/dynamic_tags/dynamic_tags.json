@@ -1,0 +1,4 @@
+{
+  "command": "dynamic_tags",
+  "abtract": "Dynamic tags in Stata are special instructions used within dynamic documents to execute actions like running code, embedding results, exporting graphs, or linking to files, enabling interactive and automated document generation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "geoflow",
+  "abtract": "geoflow is a Stata package for generating spatial arcs."
+}

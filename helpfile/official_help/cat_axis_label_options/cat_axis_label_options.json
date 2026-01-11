@@ -1,0 +1,4 @@
+{
+  "command": "cat_axis_label_options",
+  "abtract": "The `cat_axis_label_options` control the appearance of labels on a categorical x-axis in Stata graphs, allowing customization through options like `angle()`, `alternate`, `labcolor()`, and `labsize()`. These options are specified within the `label()` suboption of the `over()` command."
+}

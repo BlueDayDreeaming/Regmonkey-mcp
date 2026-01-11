@@ -1,0 +1,4 @@
+{
+  "command": "hummels",
+  "abtract": "Hummels calculates intensive and extensive trade margins as described in Hummels & Klenow (Am. Ec. Rev., 2005). The module treats imports from all other trading partners (excluding 'j') as total imports from reference economy 'k' and requires complete sector-level trade dataset for country 'm'."
+}

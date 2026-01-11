@@ -1,0 +1,4 @@
+{
+  "command": "bayesstats_ic",
+  "abtract": "The `bayesstats ic` command in Stata calculates and reports model-selection statistics such as the deviance information criterion (DIC), log marginal likelihood, and Bayes factors (BFs) based on current Bayesian estimation results. It offers options to display BFs in either the original or log metric and provides two methods for approximating marginal likelihood."
+}

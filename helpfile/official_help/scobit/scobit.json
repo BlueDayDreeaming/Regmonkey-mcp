@@ -1,0 +1,4 @@
+{
+  "command": "scobit",
+  "abtract": "The `scobit` command fits a maximum-likelihood skewed logit model, which is an extension of the standard logit model that allows for asymmetry in the probability distribution, providing more flexibility in modeling binary outcomes."
+}

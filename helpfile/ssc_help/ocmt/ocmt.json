@@ -1,0 +1,4 @@
+{
+  "command": "ocmt",
+  "abtract": "ocmt implements \"A One Covariate at a Time, Multiple Testing Approach to Variable Selection in High-Dimensional Linear Regression Models\" based on Chudik, Kapetanios and Pesaran (Econometrica, 2018)."
+}

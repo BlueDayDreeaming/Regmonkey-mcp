@@ -1,0 +1,4 @@
+{
+  "command": "eintreg",
+  "abtract": "The `eintreg` command fits an interval regression model that handles endogenous covariates, nonrandom treatment assignment, and endogenous sample selection, accommodating continuous, binary, and ordinal endogenous variables. It supports both exogenous and endogenous treatment assignment and can use probit or tobit models for sample selection. The `xteintreg` variant extends this model to include random effects, accounting for within-panel or group correlation."
+}

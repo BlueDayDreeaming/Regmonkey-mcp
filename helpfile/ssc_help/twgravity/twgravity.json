@@ -1,0 +1,4 @@
+{
+  "command": "twgravity",
+  "abtract": "twgravity computes the method-of-moment estimators from Jochmans (2017) for estimating exponential-regression models with two-way fixed effects from a cross-section of data on dyadic interactions."
+}

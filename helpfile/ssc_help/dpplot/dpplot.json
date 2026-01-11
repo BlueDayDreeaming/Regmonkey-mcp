@@ -1,0 +1,4 @@
+{
+  "command": "dpplot",
+  "abtract": "dpplot plots density probability plots given a reference distribution, by default normal (Gaussian). Much more detail is given in the help, or in Jones, M.C. and F. Daly. 1995. Density probability plots. Communications in Statistics, Simulation and Computation 24: 911-927. This version is a much expanded and revised version for Stata 8. The original version for Stata 7 is also included as dpplot7, but is otherwise unchanged."
+}

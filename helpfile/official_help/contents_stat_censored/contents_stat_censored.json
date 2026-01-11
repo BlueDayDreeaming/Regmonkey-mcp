@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_censored",
+  "abtract": "The `contents_stat_censored` command provides a listing of help files related to statistical methods for handling censored data in Stata, offering guidance on various techniques and commands used for analyzing datasets with incomplete observations."
+}

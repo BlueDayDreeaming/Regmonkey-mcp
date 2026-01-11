@@ -1,0 +1,4 @@
+{
+  "command": "linkplot",
+  "abtract": "linkplot plots data such that data with the same value of a link variable are connected. Applications include paired data (link values with same identifier), panel data (link values in each panel), etc. Stata 8 is required."
+}

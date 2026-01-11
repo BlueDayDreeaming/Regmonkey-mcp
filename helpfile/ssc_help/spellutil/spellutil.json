@@ -1,0 +1,4 @@
+{
+  "command": "spellutil",
+  "abtract": "These are utilities for the manipulation of timespan data. spellmerge combines adjacent spells. spellsplit split overlapping spells into disjoint adjacent ones. spell2panel creates a panel dataset from timespan data."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "xthybrid",
+  "abtract": "xthybrid estimates generalized linear mixed models that split the effects of cluster-varying covariates on the outcome variable into within-cluster and between-cluster effects. xthybrid can fit hybrid models (Allison 2009) as well as correlated random effect models (Mundlak 1978). The xthybrid routine is an expansion of the mundlak command. Unlike the latter, it enables the estimation of generalized linear mixed models using any feasible permutation of distributions (Gaussian, Bernoulli, Gamma, Negative binomial, Ordinal, Poisson) and link functions (Identity, Log, Logit, Probit, Cloglog). These permutations can be used to approximate fixed effect estimates for specifications in which a fixed effect estimator is not available or has not been implemented in Stata (e.g. probit models, ordered probit models, ordered logit models, or negative binomial models)."
+}

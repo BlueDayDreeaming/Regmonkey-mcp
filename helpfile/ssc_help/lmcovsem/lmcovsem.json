@@ -1,0 +1,4 @@
+{
+  "command": "lmcovsem",
+  "abtract": "lmcovsem Computes Overall System Breusch-Pagan Lagrange Multiplier Diagonal Covariance Matrix Test, after Structural Equation Modeling (SEM) Regressions"
+}

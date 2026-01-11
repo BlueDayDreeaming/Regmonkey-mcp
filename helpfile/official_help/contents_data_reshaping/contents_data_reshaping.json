@@ -1,0 +1,4 @@
+{
+  "command": "contents_data_reshaping",
+  "abtract": "The `contents_data_reshaping` command provides an overview of Stata's data manipulation and management capabilities, specifically focusing on help file listings related to reshaping data. This section serves as a guide to understanding and utilizing various commands and techniques for restructuring datasets in Stata."
+}

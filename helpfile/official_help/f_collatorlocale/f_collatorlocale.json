@@ -1,0 +1,4 @@
+{
+  "command": "f_collatorlocale",
+  "abtract": "The `f_collatorlocale` function in Stata is used to set or retrieve the locale used by the collator functions, which are responsible for comparing and sorting strings according to specific language and cultural rules. This function allows users to specify or check the current locale settings to ensure accurate string comparisons and sorting operations."
+}

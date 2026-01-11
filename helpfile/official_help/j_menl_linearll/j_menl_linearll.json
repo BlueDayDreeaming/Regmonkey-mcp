@@ -1,0 +1,4 @@
+{
+  "command": "j_menl_linearll",
+  "abtract": "The `j_menl_linearll` command in Stata calculates the linearization log likelihood, which is the log likelihood of a linear mixed-effects (LME) model that approximates a nonlinear mixed-effects (NLME) model. This approximation is achieved using a first-order Taylor-series expansion of the nonlinear mean function, as described by Lindstrom and Bates (1990) and extended by Pinheiro and Bates (1995). The method involves deriving fixed and random effects matrices based on the derivatives of the nonlinear mean function, enabling efficient estimation of NLME models."
+}

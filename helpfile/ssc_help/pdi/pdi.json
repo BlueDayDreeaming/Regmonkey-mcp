@@ -1,0 +1,4 @@
+{
+  "command": "pdi",
+  "abtract": "This program calculates the polytomous discrimination index (PDI) which was proposed by Calster et al. (2012). PDI extends the binary discrimination measure, the c-statistic or area under the ROC curve (AUC), to nominal settings."
+}

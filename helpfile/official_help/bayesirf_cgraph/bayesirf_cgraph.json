@@ -1,0 +1,4 @@
+{
+  "command": "bayesirf_cgraph",
+  "abtract": "The `bayesirf cgraph` command in Stata creates a combined graph of Bayesian impulse-response function (IRF) results, allowing users to visualize specified combinations of IRF results, impulse variables, response variables, and statistics. It merges multiple graphs into a single image, unless separate graphs are explicitly requested."
+}

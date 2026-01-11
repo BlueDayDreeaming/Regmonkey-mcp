@@ -1,0 +1,4 @@
+{
+  "command": "a2reg",
+  "abtract": "a2reg estimates linear regressions with two way fixed effects, as in Abowd and Kramarz (1999). Fixed effects should not be nested, but connected as described in Abowd, Creecy, Kramarz (2002). The deletion of missing values should be performed ex ante. Standard errors can be computed by boostrapping."
+}

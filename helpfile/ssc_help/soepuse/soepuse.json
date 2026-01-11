@@ -1,0 +1,4 @@
+{
+  "command": "soepuse",
+  "abtract": "This package performs data retrievals from the German Socio-Economic Panel (G-SOEP). The package is a companion of the psiduse-package which provides a similar functionality for the Panel Study of Income Dynamics."
+}

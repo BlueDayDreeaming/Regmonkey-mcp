@@ -1,0 +1,4 @@
+{
+  "command": "cohend",
+  "abtract": "he package calculates Cohen's d, Hedges' g, and the effect size (ES) correlation r corrected for uneven cell sizes."
+}

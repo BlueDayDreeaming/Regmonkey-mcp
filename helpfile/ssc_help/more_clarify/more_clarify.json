@@ -1,0 +1,4 @@
+{
+  "command": "more_clarify",
+  "abtract": "moreClarify is a new Stata implementation of a simulation-based approach for transforming the raw output of statistical models (e.g., regression coefficients) into substantive quantities of interest."
+}

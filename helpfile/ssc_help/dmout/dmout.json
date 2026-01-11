@@ -1,0 +1,4 @@
+{
+  "command": "dmout",
+  "abtract": "dmout produces difference-in-means tables. Means of each variable in varlist are compared across the values of the by() variable. dmout is useful when comparing several variables across two groups, such as treatment and control groups in an RCT, or attriters and non-attriters in longitudinal data."
+}

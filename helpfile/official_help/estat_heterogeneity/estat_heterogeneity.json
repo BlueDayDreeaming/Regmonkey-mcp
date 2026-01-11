@@ -1,0 +1,4 @@
+{
+  "command": "estat_heterogeneity",
+  "abtract": "The `estat heterogeneity` command computes heterogeneity statistics for multilevel and multivariate models, providing insights into the variability of effects across different levels or variables."
+}

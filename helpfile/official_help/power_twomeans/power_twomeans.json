@@ -1,0 +1,4 @@
+{
+  "command": "power_twomeans",
+  "abtract": "The `power_twomeans` command in Stata is used to calculate sample size, power, or the experimental-group mean for a two-sample means test. It allows users to compute sample size based on specified power and group means, determine power given sample size and group means, or find the experimental-group mean given sample size, power, and the control-group mean. For cluster randomized designs, the `power twomeans, cluster` option is available, and for confidence interval precision analysis, the `ciwidth twomeans` command can be used."
+}

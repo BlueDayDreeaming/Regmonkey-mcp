@@ -1,0 +1,4 @@
+{
+  "command": "wordconvert",
+  "abtract": "wordconvert call PowerShell and MS Word to transfer file among several types. The types of both old file and new file can be identified by their extension names. Extensions for the old file can be .rtf, .doc, .dot, .docx. Extensions for the new file can be .rtf, .doc, .dot, .docx, .pdf and .xps."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "estquant",
+  "abtract": "estquant implements the Quantile approach by Combes et al. (Econometrica, 2012)"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "autofmt",
+  "abtract": "autofmt provides a fast and easy way to format decimals to a significant number of digits. It will handle leading or trailing zeros. It will go into exponential format when the number is too small or too large."
+}

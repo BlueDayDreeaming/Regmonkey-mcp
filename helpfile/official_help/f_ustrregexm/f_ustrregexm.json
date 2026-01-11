@@ -1,0 +1,4 @@
+{
+  "command": "f_ustrregexm",
+  "abtract": "The `f_ustrregexm` function in Stata is used to perform case-insensitive regular expression matching on Unicode strings. It returns 1 if the specified pattern matches the string and 0 otherwise, making it useful for text processing tasks that require flexible pattern matching without regard to letter casing."
+}

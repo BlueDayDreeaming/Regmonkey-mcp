@@ -1,0 +1,4 @@
+{
+  "command": "tidy",
+  "abtract": "this package contains utilities to ease tasks of reshaping data."
+}

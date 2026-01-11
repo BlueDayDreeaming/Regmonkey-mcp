@@ -1,0 +1,4 @@
+{
+  "command": "trnbin0",
+  "abtract": "A 0-truncated negative binomial model is appropriate when modeling count data which have no possibility of having 0 values. This is to be distinguished from data sets without 0 values, but which may have 0's. For example, length of hospital stay data (LOS) begins with patients having a LOS of 1. 0 values are not allowed. This is a situation where a truncated model may be appropriate."
+}

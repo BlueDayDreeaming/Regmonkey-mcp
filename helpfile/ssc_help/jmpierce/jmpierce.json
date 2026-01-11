@@ -1,0 +1,4 @@
+{
+  "command": "jmpierce",
+  "abtract": "jmpierce computes the decomposition of differences between two outcome distributions introduced by Juhn, Murphy and Pierce (1993). Examples are the decomposition of changes in the income distribution over time, the decomposition of male-female wage differentials, or the decomposition of wage inequality differences between countries. This routine was previously circulated as jmp."
+}

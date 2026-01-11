@@ -1,0 +1,4 @@
+{
+  "command": "putdocx_pagebreak",
+  "abtract": "The `putdocx_pagebreak` command adds a page break to a document, ensuring that subsequent content starts on a new page. It is particularly useful for organizing content into distinct sections with varying layouts, such as switching between portrait and landscape orientations or applying different headers and footers."
+}

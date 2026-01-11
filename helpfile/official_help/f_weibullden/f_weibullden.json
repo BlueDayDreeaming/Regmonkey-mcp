@@ -1,0 +1,4 @@
+{
+  "command": "f_weibullden",
+  "abtract": "The `f_weibullden` function calculates the probability density function (PDF) for the Weibull distribution, which is commonly used in reliability engineering and survival analysis to model failure times or event occurrences. It provides a flexible way to estimate the likelihood of events occurring at specific time points based on the Weibull distribution parameters."
+}

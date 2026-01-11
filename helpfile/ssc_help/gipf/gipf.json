@@ -1,0 +1,4 @@
+{
+  "command": "gipf",
+  "abtract": "gipf allows the user to graphically display a log-linear model. The graphic consists of nodes, edges represent interactions between nodes a nd the edges are non directional. Gipf takes any log-linear model specified using the syntax in ipf. It is particularly useful when trying to understand the conditional independences in models with a large number of variables."
+}

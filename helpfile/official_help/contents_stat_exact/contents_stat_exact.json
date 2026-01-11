@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_exact",
+  "abtract": "The `contents_stat_exact` command provides a listing of help files related to statistical commands in Stata, offering a structured overview of available statistical resources and documentation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "genscore",
+  "abtract": "genscore allows creating a new variable containing the score computed as the sum of the responses to the variables defined in varlist."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "scheme_st",
+  "abtract": "The `scheme_st` command sets the default graph scheme in Stata, which defines the overall appearance of graphs. It is part of the st family of schemes, introduced as Stata's default in version 18."
+}

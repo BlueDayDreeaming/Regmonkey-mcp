@@ -1,0 +1,4 @@
+{
+  "command": "quietly",
+  "abtract": "The `quietly` command suppresses terminal output during the execution of a specified command, useful for both interactive use and programming. `noisily` re-enables terminal output in programs, while `set output` specifies output behavior, though rarely used."
+}

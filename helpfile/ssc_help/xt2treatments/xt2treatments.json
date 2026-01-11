@@ -1,0 +1,4 @@
+{
+  "command": "xt2treatments",
+  "abtract": "xt2treatments estimates average treatment effects on the treated (ATT) when there are two treatments. The first treatment is the treatment of interest, and the second treatment is the control."
+}

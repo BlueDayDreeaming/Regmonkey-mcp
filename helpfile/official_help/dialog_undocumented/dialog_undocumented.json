@@ -1,0 +1,4 @@
+{
+  "command": "dialog_undocumented",
+  "abtract": "Dialog-box programs in Stata, also known as dialog resource files, enable users to define the layout and behavior of dialog boxes, including control interactions and actions triggered by user inputs, such as running Stata commands upon submission. This section outlines undocumented features of these programs."
+}

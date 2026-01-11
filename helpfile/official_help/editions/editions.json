@@ -1,0 +1,4 @@
+{
+  "command": "editions",
+  "abtract": "The `editions` command provides information about the different versions and platforms of Stata, including details on how to determine which version is owned or installed, size limits, speed comparisons, and feature differences between Stata/MP, Stata/SE, and Stata/BE. It also highlights that Stata is platform-independent, allowing seamless file sharing across systems, while noting that performance can vary based on hardware capabilities."
+}

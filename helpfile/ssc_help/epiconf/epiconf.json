@@ -1,0 +1,4 @@
+{
+  "command": "epiconf",
+  "abtract": "epiconf calculates the change in effect estimates such as odds ratio, rate ratio, or hazard ratio after adjusting for a potential confounder using either \"forward selection\" or \"backward deletion\" strategies. epiconf also calculates and graphs adjusted effect measures and their confidence intervals. The order of variables being selected is based on the \"importance\" (magnitude) of \"change in estimate\". The module is made available under terms of the GPL v3 (https://www.gnu.org/licenses/gpl-3.0.txt). Windows users should not attempt to download these files with a web browser. This is version 1.1 of the software."
+}

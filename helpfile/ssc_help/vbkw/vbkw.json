@@ -1,0 +1,4 @@
+{
+  "command": "vbkw",
+  "abtract": "vbkw implements vector-based kernel weighting to adjust for pre-treatment observable differences between treatment groups in a multiple-treatment setting, as described in Garrido, Lum, Pizer, Statistics in Medicine, 2021."
+}

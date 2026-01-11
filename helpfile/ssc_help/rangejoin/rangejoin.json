@@ -1,0 +1,4 @@
+{
+  "command": "rangejoin",
+  "abtract": "rangejoin forms pairwise combinations between observations in memory and observations in a using dataset when the value of a key variable in the using dataset is within the range specified by observations in the data in memory."
+}

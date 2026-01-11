@@ -1,0 +1,4 @@
+{
+  "command": "violinplot",
+  "abtract": "violinplot draws so-called violin plots that illustrate the distributions of the specified variables. A violin plot is an overlay of a (reflected) density estimate and a box plot."
+}

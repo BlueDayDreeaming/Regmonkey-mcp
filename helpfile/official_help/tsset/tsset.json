@@ -1,0 +1,4 @@
+{
+  "command": "tsset",
+  "abtract": "The `tsset` command in Stata is used to manage time-series settings, enabling the use of time-series operators and commands for analyzing datasets. It can declare data as a time series by specifying a time variable or as panel data by including both a panel variable and a time variable, allowing for analysis with `ts` and `xt` commands, respectively. Additionally, `tsset` can display current settings and sort data accordingly, or reset the dataset to no longer be treated as a time series."
+}

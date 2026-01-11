@@ -1,0 +1,4 @@
+{
+  "command": "sem_and_gsem_option_covstructure",
+  "abtract": "The `covstructure` option in Stata's `sem` and `gsem` commands offers a convenient method to constrain covariances in your model. It can be used alone or in conjunction with standard path notation, such as specifying constraints directly in the `cov()` option. Additional documentation is available for modifications when using the `group()` or `lclass()` options."
+}

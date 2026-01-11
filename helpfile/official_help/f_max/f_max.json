@@ -1,0 +1,4 @@
+{
+  "command": "f_max",
+  "abtract": "The `f_max` function in Stata is designed to compute the maximum value from a set of numeric inputs. It is useful for determining the largest value among multiple variables or expressions, making it a versatile tool for data analysis tasks."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "popsim",
+  "abtract": "popsim is a modified, two-generation version of the birthsim command that simulates birth intervals, ages, and number of children born for two generations. Besides the sexratio command decsribed below, The optional commands are identical to those of the birthsim command, and they are applied to both the first and second generation."
+}

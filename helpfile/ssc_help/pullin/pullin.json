@@ -1,0 +1,4 @@
+{
+  "command": "pullin",
+  "abtract": "pullin runs a many-to-one merge with the keep(1 3) and nogen options specified. It's nice for researchers doing a lot of merges, including linking historical records over several linking steps."
+}

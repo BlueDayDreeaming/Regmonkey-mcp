@@ -1,0 +1,4 @@
+{
+  "command": "irf_cgraph",
+  "abtract": "The `irf cgraph` command in Stata creates a graph or a combined graph of impulse response function (IRF) results, allowing users to visualize specified combinations of IRF results, impulse variables, response variables, and statistics. It can generate a single combined graph or separate graphs, depending on the user's request, and operates on the active IRF file set using the `irf set` command."
+}

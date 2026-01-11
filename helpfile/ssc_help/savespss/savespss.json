@@ -1,0 +1,4 @@
+{
+  "command": "savespss",
+  "abtract": "-savespss- allows users of Stata 10-13 to save datasets in SPSS system binary datafile format and supports a wide range of data decoration elements: variable and value labels, data characteristics, extended missing values, and long strings added in Stata 13 up to the SPSS limits. It also performs date adjustments and reformatting during data transfer. No additional software (converters or SPSS system itself) are required."
+}

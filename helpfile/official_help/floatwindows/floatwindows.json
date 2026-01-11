@@ -1,0 +1,4 @@
+{
+  "command": "floatwindows",
+  "abtract": "The `floatwindows` command in Stata determines whether dialog boxes and dockable windows will float above the main Stata window. Setting it to `on` ensures that these windows always remain visible above the main window, while `off` allows them to be placed behind it. The default setting is `off`."
+}

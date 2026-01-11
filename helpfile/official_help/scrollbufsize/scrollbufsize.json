@@ -1,0 +1,4 @@
+{
+  "command": "scrollbufsize",
+  "abtract": "The `scrollbufsize` command in Stata sets the size of the scrollback buffer for the Results window, allowing users to specify how much output can be scrolled back, with a default value of 200,000 bytes and a range of 10,000 to 2,000,000 bytes. Changes to the buffer size are applied only upon restarting Stata and do not affect the current session."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "cpoisson",
+  "abtract": "The `cpoisson` command fits a Poisson regression model for count data that includes censored observations, accommodating left-censoring (lower limits), right-censoring (upper limits), or interval-censoring (both lower and upper limits)."
+}

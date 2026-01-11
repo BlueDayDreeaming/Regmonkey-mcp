@@ -1,0 +1,4 @@
+{
+  "command": "reri",
+  "abtract": "The `reri` command in Stata evaluates two-way interactions in additive models of relative risk by reporting three key statistics: the relative excess risk due to interaction (RERI), attributable proportion (AP), and synergy index (SI). These statistics help assess how two risk factors combine to influence the outcome, with interaction effects expressed as excess relative risks (ERRs). The command is compatible with various models, including binomial, Poisson, logistic, Cox, and survival models."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "autosum",
+  "abtract": "autosum automatically summarises data using various statistical tests and presents a comparison table"
+}

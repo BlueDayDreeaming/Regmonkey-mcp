@@ -1,0 +1,4 @@
+{
+  "command": "dsregress",
+  "abtract": "The `dsregress` command fits a lasso linear regression model, using the double-selection method to estimate effects for specified covariates of interest while selecting potential control variables. It reports coefficients, standard errors, test statistics, and confidence intervals for the selected variables."
+}

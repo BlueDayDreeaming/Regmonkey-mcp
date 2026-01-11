@@ -1,0 +1,4 @@
+{
+  "command": "dlogit2",
+  "abtract": "The commands dlogit2, dprobit2, and dmlogit2 compute marginal effects for, respectively, logistic regression, probit regression, and multinomial logistic regression."
+}

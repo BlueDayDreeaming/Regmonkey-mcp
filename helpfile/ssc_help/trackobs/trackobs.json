@@ -1,0 +1,4 @@
+{
+  "command": "trackobs",
+  "abtract": "trackobs keeps a record of the number of observations in the current dataset."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "q_base",
+  "abtract": "The `q_base` command provides access to datasets included in the Stata Base Reference Manual, Release 18. These datasets are designed to illustrate various Stata features and commands, with some datasets modified to highlight specific functionalities. They are intended for demonstration purposes only and should not be used for actual data analysis."
+}

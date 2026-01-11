@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_postestimation",
+  "abtract": "The `contents_stat_postestimation` command provides a structured listing of help files related to postestimation statistics in Stata, organizing them for easy navigation and reference."
+}

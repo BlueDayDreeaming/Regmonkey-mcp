@@ -1,0 +1,4 @@
+{
+  "command": "logit",
+  "abtract": "The `logit` command in Stata fits a logit model for binary outcomes using maximum likelihood estimation, modeling the probability of a positive outcome based on a set of predictors. It distinguishes positive outcomes by non-zero and non-missing values of the dependent variable and negative outcomes by zero values, offering a flexible approach to binary response analysis."
+}

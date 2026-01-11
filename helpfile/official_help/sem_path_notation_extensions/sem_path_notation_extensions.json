@@ -1,0 +1,4 @@
+{
+  "command": "sem_path_notation_extensions",
+  "abtract": "This abstract discusses the unique path notation extensions in Stata's `sem` command, focusing on features specific to comparing different groups using the `group()` option. It builds upon the foundational path notation and covariance structure options described in the `sem` and `gsem` documentation."
+}

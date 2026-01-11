@@ -1,0 +1,4 @@
+{
+  "command": "set_fvbase",
+  "abtract": "The `set fvbase` command controls whether Stata automatically determines the default base level for factor variables when no base level is explicitly specified. When set to `off`, factor variables are treated as having no base level, even if base levels are present, affecting how certain commands behave."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "twoway_contour",
+  "abtract": "The `twoway_contour` command in Stata creates a two-dimensional plot that displays z-values as filled contour lines in a y-x plane, providing a visual representation of the relationship between three variables."
+}

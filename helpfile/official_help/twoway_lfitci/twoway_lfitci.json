@@ -1,0 +1,4 @@
+{
+  "command": "twoway_lfitci",
+  "abtract": "The `twoway lfitci` command in Stata performs a linear regression of `yvar` on `xvar`, calculates the predicted values for `yvar`, and plots these predictions as a line, accompanied by a confidence interval."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "bineq",
+  "abtract": "bineq is a module to analyze multidimensional inequality in the joint distribution of two different dimensions of wellbeing. The module can be used to estimate bidimensional and unidimensional AKS (or MLD) inequality indices, and carry out associated hypothesis tests."
+}

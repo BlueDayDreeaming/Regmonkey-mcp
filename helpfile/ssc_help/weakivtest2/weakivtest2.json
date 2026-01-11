@@ -1,0 +1,4 @@
+{
+  "command": "weakivtest2",
+  "abtract": "weakivtest2 implements the robust bias-based test for weak instruments for two-stage least squares (2SLS) with multiple endogenous regressors proposed by Lewis and Mertens (2024, accepted by the Review of Economic Studies). weakivtest2 allows for absolute and relative bias criteria, local-to-zero and local-to-rank-reduction-of-one asymptotics, and testing for either the full vector or individual elements of the 2SLS estimator. The command serves as a post-estimation command for ivreg2, xtivreg2, and ivreghdfe."
+}

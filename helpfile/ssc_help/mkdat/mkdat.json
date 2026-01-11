@@ -1,0 +1,4 @@
+{
+  "command": "mkdat",
+  "abtract": "mkdat and holrein are tools for SOEP-retrivals. They merge variables from varlist to the ppfad file. mkdat is to generate a new file and holrein to merge new variables to a file generated with mkdat. Balanced (default) and various unbalanced designs may be specified."
+}

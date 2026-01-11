@@ -1,0 +1,4 @@
+{
+  "command": "etr",
+  "abtract": "This package calculates the cost of capital and forward-looking average and marginal effective tax rate on a hypothetical investment for specified parameters or based on information contained in a database, as described in Hebous and Mengistu (2024)."
+}

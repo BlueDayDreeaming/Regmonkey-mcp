@@ -1,0 +1,4 @@
+{
+  "command": "svcom",
+  "abtract": "svcom saves commands (and output) in a parallel log, that can be keep clean of unwanted intermediate calculations or supporting information not relevant for conveying the main result. svcom works as a prefix command to normal Stata commands. svcom works together with the command svtxt."
+}

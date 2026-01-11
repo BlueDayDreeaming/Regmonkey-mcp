@@ -1,0 +1,4 @@
+{
+  "command": "irf_drop",
+  "abtract": "The `irf_drop` command removes impulse response function (IRF) results from the currently active IRF file, allowing users to selectively clear specific IRF results as needed."
+}

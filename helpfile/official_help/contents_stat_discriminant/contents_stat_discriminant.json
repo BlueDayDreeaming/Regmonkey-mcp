@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_discriminant",
+  "abtract": "The `contents_stat_discriminant` command provides a listing of help files related to discriminant analysis in Stata, offering a structured overview of available statistical resources for this topic."
+}

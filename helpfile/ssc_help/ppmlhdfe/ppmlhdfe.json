@@ -1,0 +1,4 @@
+{
+  "command": "ppmlhdfe",
+  "abtract": "ppmlhdfe implements Poisson pseudo-maximum likelihood regressions (PPML) with multi-way fixed effects, as described by Correia, Guimarães, Zylkin (arXiv:1903.01690). The estimator employed is robust to statistical separation and convergence issues, due to the procedures developed in Correia, Guimarães, Zylkin (arXiv:1903.01633)."
+}

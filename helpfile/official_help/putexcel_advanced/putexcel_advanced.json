@@ -1,0 +1,4 @@
+{
+  "command": "putexcel_advanced",
+  "abtract": "The `putexcel_advanced` command in Stata allows users to write various data types, including expressions, matrices, tables, images, and returned results, to Excel files (.xls or .xlsx). It also enables formatting of existing worksheet contents, making it suitable for advanced users and programmers who need to integrate Excel functionality into their Stata commands or scripts."
+}

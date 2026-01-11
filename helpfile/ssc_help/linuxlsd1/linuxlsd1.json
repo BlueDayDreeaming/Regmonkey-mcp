@@ -1,0 +1,4 @@
+{
+  "command": "linuxlsd1",
+  "abtract": "linuxlsd1 inputs a file list specification recognised by Linux, Unix or Mac OS X, and generates in the memory a new Stata dataset, with 1 observation per file in the list, and data on information about the file, including the file name and possibly other file-specific information. This new Stata dataset can then be used for mass-processing of the specified files. llinuxlsd1 inputs a file list specification recognised by Linux or Mac OS X, and generates a local macro containing a list, with 1 list item per file in the list, containing information about the file, including the file name and possibly other items. linuxlsd1 and llinuxlsd1 work by using the Linux ls command, with the options -d1 to specify that directories in the file list will be listed as files (and not expanded), and that the output will contain 1 line per file. They are designed to work only under a Linux, Unix or Mac OS X operating environment."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "icc",
+  "abtract": "The `icc` command estimates intraclass correlations (ICCs) for various models, including one-way random-effects, two-way random-effects, and two-way mixed-effects models, for both individual and average measurements. It can calculate ICCs that assess either the consistency of agreement or the absolute agreement of measurements."
+}

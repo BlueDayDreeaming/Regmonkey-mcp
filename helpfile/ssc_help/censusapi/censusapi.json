@@ -1,0 +1,4 @@
+{
+  "command": "censusapi",
+  "abtract": "censusapi is a simple tool to access the US Census data. It facilitates the whole \"API\" part, and provides some functionality to make variable selection easier."
+}

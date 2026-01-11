@@ -1,0 +1,4 @@
+{
+  "command": "javacall",
+  "abtract": "The `javacall` command in Stata allows users to invoke a static Java method from a specified plugin. It requires the method to have a specific signature and the class to be fully qualified, including its package name. Additionally, `javacall` can parse a variable list and utilize the `Data` class from the Java-Stata API Specification for interpreting these values."
+}

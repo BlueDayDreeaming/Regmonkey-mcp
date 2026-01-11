@@ -1,0 +1,4 @@
+{
+  "command": "cmchoiceset",
+  "abtract": "The `cmchoiceset` command tabulates choice sets in choice data, particularly useful for analyzing unbalanced datasets where alternatives vary across cases."
+}

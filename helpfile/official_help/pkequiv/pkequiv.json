@@ -1,0 +1,4 @@
+{
+  "command": "pkequiv",
+  "abtract": "The `pkequiv` command in Stata is used for bioequivalence testing between two treatments, calculating various confidence intervals (CIs) including those symmetric about the mean difference, symmetric about zero, and based on Fieller's theorem. It also supports interval hypothesis tests for bioequivalence, making it a versatile tool for assessing treatment equivalence."
+}

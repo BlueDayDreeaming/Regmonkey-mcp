@@ -1,0 +1,4 @@
+{
+  "command": "writepsfrag",
+  "abtract": "writepsfrag automates the use of LaTeX's PSfrag system, allowing users to easily render all text in a Stata Encapsulated PostScript (EPS) file in LaTeX fonts."
+}

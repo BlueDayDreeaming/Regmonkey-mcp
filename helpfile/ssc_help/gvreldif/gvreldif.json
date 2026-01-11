@@ -1,0 +1,4 @@
+{
+  "command": "gvreldif",
+  "abtract": "egen ... = vreldif() creates a variable that contains the relative differences (see help mreldif) of the variables in varlist1 within the values identified by varlist2. It is useful to compare results in two appended data sets when some minor numeric discrepancies are expected."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_digamma",
+  "abtract": "The `f_digamma` function computes the digamma function, which is the derivative of the logarithm of the gamma function, for a given input value. It is commonly used in statistical and mathematical computations, particularly in contexts involving probability distributions and optimization problems."
+}

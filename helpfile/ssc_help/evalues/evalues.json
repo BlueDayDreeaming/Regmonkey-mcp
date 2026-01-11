@@ -1,0 +1,4 @@
+{
+  "command": "evalues",
+  "abtract": "Command evalues calculate E-value for an observed risk ratio, odds ratio, and hazard ratio."
+}

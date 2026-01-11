@@ -1,0 +1,4 @@
+{
+  "command": "linewidthstyle",
+  "abtract": "The `linewidthstyle` command in Stata specifies the thickness of a line in a graph, allowing users to customize the appearance of lines by adjusting their width. It is specified using options like `lwidth()` or `linewidth()`, and can accept a list of widths for multiple lines, with shorthand options available for easier specification."
+}

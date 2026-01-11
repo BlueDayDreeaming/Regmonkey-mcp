@@ -1,0 +1,4 @@
+{
+  "command": "estrat",
+  "abtract": "Estrat uses leave-one-out (LOO) and repeated split sample (RSS) estimators to obtain estimates of treatment effects for subgroups in randomized experiments. For further details see Abadie, Chingos, and West (NBER WP, 2013)."
+}

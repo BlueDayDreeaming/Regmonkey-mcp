@@ -1,0 +1,4 @@
+{
+  "command": "ineqdecgini",
+  "abtract": "ineqdecgini estimates the Gini coefficient (a.k.a. Gini index) of inequality plus, optionally, a decomposition by population subgroup into components representing inequality within groups, inequality between groups, and a residual term, where each component is non-negative."
+}

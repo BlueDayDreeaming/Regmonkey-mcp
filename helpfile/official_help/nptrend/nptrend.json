@@ -1,0 +1,4 @@
+{
+  "command": "nptrend",
+  "abtract": "The `nptrend` command in Stata performs four nonparametric tests for trend, including the Cochran-Armitage test, Jonckheere-Terpstra test, linear-by-linear trend test, and a rank-based test by Cuzick, to assess trends in ordinal or categorical data."
+}

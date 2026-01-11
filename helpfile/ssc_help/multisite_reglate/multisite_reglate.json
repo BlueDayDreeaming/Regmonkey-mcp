@@ -1,0 +1,4 @@
+{
+  "command": "multisite_reglate",
+  "abtract": "This command estimates the sign of coefficients from univariate regressions of site-level LATEs on site-level characteristics in multi-site randomized trials, see Section 5.1 of de Chaisemartin & Deeb (2024). The command can also be applied to stratified RCTs, to compute the coefficients from a regression of strata-level LATEs on strata-level characteristics."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_atanh",
+  "abtract": "The `f_atanh` function computes the inverse hyperbolic tangent (also known as the area hyperbolic tangent) of a given value. It is useful for mathematical transformations and is often applied in statistical modeling and data analysis to normalize or stabilize data distributions."
+}

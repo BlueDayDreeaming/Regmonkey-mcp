@@ -1,0 +1,4 @@
+{
+  "command": "ivfprobit_postestimation",
+  "abtract": "The `ivfprobit_postestimation` command provides postestimation tools for models estimated using `ivfprobit`, including commands to report correlation and covariance matrices of errors. It supports standard postestimation features such as dynamic forecasts, marginal means, and average structural functions, though some commands are not compatible with `svy`-based estimation. The `predict` command allows generating predictions like conditional means, linear predictions, and standard errors, both in and out of sample."
+}

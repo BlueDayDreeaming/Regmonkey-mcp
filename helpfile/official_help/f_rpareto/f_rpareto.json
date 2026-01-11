@@ -1,0 +1,4 @@
+{
+  "command": "f_rpareto",
+  "abtract": "The `f_rpareto` command generates random variates from a Pareto distribution, which is commonly used in modeling phenomena with heavy-tailed distributions, such as income distribution or network traffic. It provides flexibility in specifying parameters to simulate data that follows the Pareto distribution."
+}

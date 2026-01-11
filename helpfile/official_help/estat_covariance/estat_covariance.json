@@ -1,0 +1,4 @@
+{
+  "command": "estat_covariance",
+  "abtract": "The `estat covariance` command in Stata provides information about the covariance matrix of the estimated parameters after an estimation command. It is typically used to examine the relationships between parameter estimates and assess the precision of the model's coefficients."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "tpoisson",
+  "abtract": "tpoisson fits a truncated Poisson maximum-likelihood regression of depvar on indepvars, where depvar is a non-negative count variable. The trunc option is required. If no observations are truncated, a trunc variable with all 1's must be specified. Interpret parameter estimates as one would poisson."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_rgamma",
+  "abtract": "The `f_rgamma` command references methods for generating random variates from a gamma distribution, drawing on algorithms proposed by Ahrens and Dieter (1974), Best (1983), and Schmeiser and Lal (1980). These methods are particularly useful for sampling from gamma distributions with various shape parameters, including those less than unity, and employ techniques such as squeeze methods to enhance efficiency."
+}

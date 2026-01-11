@@ -1,0 +1,4 @@
+{
+  "command": "getcensus",
+  "abtract": "getcensus is a Stata package for loading American Community Survey (ACS) data from the U.S. Census Bureau API into Stata. It also allows users to search the API data dictionaries for ACS variables and tables of interest. For more information, visit the online documentation: https://centeronbudget.github.io/getcensus/"
+}

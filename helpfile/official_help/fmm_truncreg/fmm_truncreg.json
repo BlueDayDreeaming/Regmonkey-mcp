@@ -1,0 +1,4 @@
+{
+  "command": "fmm_truncreg",
+  "abtract": "The `fmm_truncreg` command in Stata fits finite mixtures of truncated linear regression models, allowing for the analysis of data where the dependent variable is subject to truncation and may come from multiple latent subpopulations. This approach is useful for modeling complex data structures where traditional truncated regression models may not adequately capture the underlying heterogeneity."
+}

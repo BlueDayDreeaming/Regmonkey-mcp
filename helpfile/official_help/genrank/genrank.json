@@ -1,0 +1,4 @@
+{
+  "command": "genrank",
+  "abtract": "The commands `genrank`, `genstd`, and `genvmean` are outdated and should no longer be used. For updated alternatives, refer to the documentation for the recommended replacements."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "fmm_ologit",
+  "abtract": "The `fmm: ologit` command in Stata fits finite mixtures of ordered logistic regression models, allowing for the modeling of heterogeneous populations by combining multiple ordered logistic regression components. This approach is useful for analyzing ordinal outcomes where the data may come from different subpopulations with distinct response patterns."
+}

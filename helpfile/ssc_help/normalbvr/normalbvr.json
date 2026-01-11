@@ -1,0 +1,4 @@
+{
+  "command": "normalbvr",
+  "abtract": "normalbvr inputs expressions specifying an X-variable and a Y-variable and parameters for a bivariate normal distribution, and generates a new variable, containing bivariate ridits of the X-variable and the Y-variable with respect to the specified bivariate Normal distribution. Normal bivariate ridits are used in power calcuations for Kendall's tau-a. If the X-variable and the Y-variable have the specified bivariate Normal distribution, then the mean bivariate ridit is equal to the population Kendall's tau-a, and the sampling variance of the sample Kendal's tau-a is equal to 4 times the variance of the bivariate ridits divided by the sample number."
+}

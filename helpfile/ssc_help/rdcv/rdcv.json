@@ -1,0 +1,4 @@
+{
+  "command": "rdcv",
+  "abtract": "This command implements estimation of sharp regression discontinuity designs using a flexible cross-validation (CV) procedure for optimal bandwidth selection."
+}

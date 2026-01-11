@@ -1,0 +1,4 @@
+{
+  "command": "fairlie",
+  "abtract": "fairlie computes the nonlinear decomposition of binary outcome differentials proposed by Fairlie (1999, 2003)."
+}

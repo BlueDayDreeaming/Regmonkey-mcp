@@ -1,0 +1,4 @@
+{
+  "command": "f_cloglog",
+  "abtract": "The `f_cloglog` command in Stata is a function used to calculate the complementary log-log (cloglog) transformation of a given value. It is commonly used in survival analysis and logistic regression models to model the relationship between predictor variables and the probability of an event occurring."
+}

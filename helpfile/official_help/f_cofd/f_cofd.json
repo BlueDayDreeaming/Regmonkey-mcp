@@ -1,0 +1,4 @@
+{
+  "command": "f_cofd",
+  "abtract": "The `f_cofd` command is a function designed to calculate the coefficient of determination (R-squared) for a specified regression model. It provides a measure of how well observed outcomes are replicated by the model, indicating the proportion of variance in the dependent variable explained by the independent variables."
+}

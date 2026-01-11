@@ -1,0 +1,4 @@
+{
+  "command": "rcof",
+  "abtract": "The `rcof` command runs a specified Stata command (`stata_cmd`) and subsequently checks that the return code matches the expected value, ensuring the command executed successfully as intended."
+}

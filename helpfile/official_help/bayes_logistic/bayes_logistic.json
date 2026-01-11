@@ -1,0 +1,4 @@
+{
+  "command": "bayes_logistic",
+  "abtract": "The `bayes: logistic` command in Stata fits a Bayesian logistic regression model to a binary outcome variable, leveraging Bayesian inference methods to estimate model parameters. It provides a flexible approach to modeling binary response data by incorporating prior distributions and generating posterior estimates."
+}

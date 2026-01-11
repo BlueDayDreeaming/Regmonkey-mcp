@@ -1,0 +1,4 @@
+{
+  "command": "makehlp",
+  "abtract": "makehlp creates help files automatically from a Stata ado file. This should save developers some time as the helpfiles are not exactly WYSIWYG."
+}

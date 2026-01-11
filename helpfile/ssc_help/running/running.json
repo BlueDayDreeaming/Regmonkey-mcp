@@ -1,0 +1,4 @@
+{
+  "command": "running",
+  "abtract": "running smooths yvar on xvar. By default the smoothed version is a running line: a running mean is also available. A graph is given of yvar together with its smooth plotted against xvar, unless suppressed. If xvar is not provided, yvar is smoothed against the current order of observations."
+}

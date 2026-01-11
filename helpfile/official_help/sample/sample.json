@@ -1,0 +1,4 @@
+{
+  "command": "sample",
+  "abtract": "The `sample` command in Stata is used to draw random samples from the data in memory, either as a percentage of the total observations or as a specified count, with the option to exclude observations based on certain criteria. Sampling is performed without replacement, and the command allows for reproducibility by setting a random-number seed."
+}

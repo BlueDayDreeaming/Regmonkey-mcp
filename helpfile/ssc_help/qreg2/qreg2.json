@@ -1,0 +1,4 @@
+{
+  "command": "qreg2",
+  "abtract": "qreg2 is a wrapper for qreg which estimates quantile regression and reports standard errors and t-statistics that are asymptotically valid under heteroskedasticity or under heteroskedasticity and intra-cluster correlation."
+}

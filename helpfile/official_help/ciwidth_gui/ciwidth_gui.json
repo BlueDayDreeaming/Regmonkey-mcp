@@ -1,0 +1,4 @@
+{
+  "command": "ciwidth_gui",
+  "abtract": "The ciwidth_gui command provides a graphical user interface (GUI) for the ciwidth command, enabling users to interactively specify parameters and generate confidence interval widths for sample size calculations. For more information on the ciwidth command itself, refer to [PSS-3] ciwidth."
+}

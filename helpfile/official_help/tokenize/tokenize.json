@@ -1,0 +1,4 @@
+{
+  "command": "tokenize",
+  "abtract": "The `tokenize` command splits a string into tokens based on parsing characters (defaulting to spaces if not specified) and stores the resulting tokens in positional local macros (`1`, `2`, etc.)."
+}

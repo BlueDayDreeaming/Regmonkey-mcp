@@ -1,0 +1,4 @@
+{
+  "command": "f_seconds",
+  "abtract": "The `f_seconds` function in Stata is used to convert a time value, typically in a specific format, into the number of seconds. It is particularly useful for handling time-related data by providing a standardized way to represent time intervals or durations in seconds."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "cumsp",
+  "abtract": "The `cumsp` command plots the cumulative sample spectral-distribution function for a dense time series, evaluating it at the natural frequencies to analyze the distribution of spectral density across different frequency components."
+}

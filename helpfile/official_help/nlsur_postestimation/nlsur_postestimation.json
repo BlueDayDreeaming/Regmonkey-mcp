@@ -1,0 +1,4 @@
+{
+  "command": "nlsur_postestimation",
+  "abtract": "The `nlsur_postestimation` command provides tools for analyzing results after fitting a nonlinear seemingly unrelated regression (NLSUR) model in Stata. It includes commands for calculating marginal means, predictive margins, and residuals, with options to specify equations and statistics of interest. The `predict` command is used to generate fitted values or residuals for specific equations, while `margins` estimates margins of response for fitted values."
+}

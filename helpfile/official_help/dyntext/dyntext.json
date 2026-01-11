@@ -1,0 +1,4 @@
+{
+  "command": "dyntext",
+  "abtract": "The `dyntext` command in Stata converts a dynamic text file, which combines plain text and Stata commands, into a formatted text output file by processing embedded Stata dynamic tags. This tool is useful for generating reports or documents that integrate statistical results dynamically. For converting dynamic text to HTML or Word (.docx) formats, alternative commands are available."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "xtrevu",
+  "abtract": "Reverse the order of values of time series and panel data variables by substituting the original values or by creating new variables with a prefixed identifier. If a \"colon\" command is provided, an estimation procedure is executed on the inverted variables. The results of this estimation, including predictions, residuals, and others, are stored as either existing variables or new ones. Additionally, a comprehensive post-estimation command can be executed.Reverse the order of values of time series and panel data variables by substituting the original values or by creating new variables with a prefixed identifier. If a \"colon\" command is provided, an estimation procedure is executed on the inverted variables. The results of this estimation, including predictions, residuals, and others, are stored as either existing variables or new ones. Additionally, a comprehensive post-estimation command can be executed."
+}

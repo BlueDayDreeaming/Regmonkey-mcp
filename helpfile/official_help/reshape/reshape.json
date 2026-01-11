@@ -1,0 +1,4 @@
+{
+  "command": "reshape",
+  "abtract": "The `reshape` command in Stata is used to convert data between wide and long formats, facilitating the restructuring of datasets for analysis or reporting purposes."
+}

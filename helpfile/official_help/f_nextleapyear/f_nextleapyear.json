@@ -1,0 +1,4 @@
+{
+  "command": "f_nextleapyear",
+  "abtract": "The `f_nextleapyear` function calculates the next leap year after a given year, returning the year number of the subsequent leap year. It is useful for date and time calculations requiring leap year information."
+}

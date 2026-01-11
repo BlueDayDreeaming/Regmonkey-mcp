@@ -1,0 +1,4 @@
+{
+  "command": "f_lastweekdayofmonth",
+  "abtract": "The `f_lastweekdayofmonth` function calculates the date of the last weekday (Monday through Friday) of a specified month and year. It is useful for determining key dates in financial or calendar-based analyses where the last weekday of a month is significant."
+}

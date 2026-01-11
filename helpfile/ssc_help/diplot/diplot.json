@@ -1,0 +1,4 @@
+{
+  "command": "diplot",
+  "abtract": "diplot produces double interval plots using various specified shapes whose vertical and horizontal extents are specified by variables. With one syntax, diplot produces symbols extending vertically from yvar - evar to yvar + evar and horizontally from xvar - uvar to xvar + uvar. evar and uvar must contain non-negative values. With another syntax, diplot produces symbols extending vertically from yvar1 to yvar2 and horizontally from xvar1 to xvar2. Possible shapes are rectangle, plus, capped plus, diamond and bidimensional arrow."
+}

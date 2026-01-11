@@ -1,0 +1,4 @@
+{
+  "command": "f_uniform",
+  "abtract": "The `f_uniform` command is outdated as of Stata 10.1 and has been replaced by newer functions. Similarly, the Mata functions `uniform()` and `uniformseed()` are also obsolete and have been superseded by alternative functions."
+}

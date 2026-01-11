@@ -1,0 +1,4 @@
+{
+  "command": "alphawgt",
+  "abtract": "alphawgt computes the Cronbach's alpha statistic. It is the same than the official alpha (version 4.5.2, 09apr2002) except that fweights and aweights may be applied."
+}

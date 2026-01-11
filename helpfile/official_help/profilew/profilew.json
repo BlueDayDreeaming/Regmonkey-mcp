@@ -1,0 +1,4 @@
+{
+  "command": "profilew",
+  "abtract": "Stata searches for and executes commands in `sysprofile.do` and `profile.do` upon startup, prioritizing `sysprofile.do` if found. These files are searched in specific directories, including the installation directory, current directory, path, home directory, and ado-path, with recommendations to place `profile.do` in the home directory and `sysprofile.do` in the installation directory."
+}

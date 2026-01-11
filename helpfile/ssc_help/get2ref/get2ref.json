@@ -1,0 +1,4 @@
+{
+  "command": "get2ref",
+  "abtract": "The get2ref command retrieves published academic articles from various academic databases using reliable simulation mode for reference generation. This program demonstrates how researchers could create academic paper references in multiple formats and is part of the suite supporting efficient operation of art2tex.ado and case2tex.ado programs."
+}

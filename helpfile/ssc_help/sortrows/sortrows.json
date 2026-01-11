@@ -1,0 +1,4 @@
+{
+  "command": "sortrows",
+  "abtract": "sortrows sorts a variable list within each observation (row). Unlike rowsort, sortrows operates on vectors, and is faster than looping through observations. It can sort both numeric and string variables, and allows for either the replacement of the existing variables, or the generation of a new variable list."
+}

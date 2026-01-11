@@ -1,0 +1,4 @@
+{
+  "command": "regoprob2",
+  "abtract": "regoprob2 is a user-written program and an extension of regoprob (SSC, Stefan Boes) that estimates random effects generalized ordered probit models for ordinal dependent variables. We added the option of auto fitting the process of identifying the relevant variables that meet the parallel line assumption. regoprob2 is backward compatible with regoprob but offers one additional powerful option, namely the autofit option. With the option autofit or autofit2(alpha) the user has the possibility to automatically test for the variables, that are constraint over the categories."
+}

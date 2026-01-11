@@ -1,0 +1,4 @@
+{
+  "command": "f_birthday",
+  "abtract": "The `f_birthday` command is a function designed to calculate probabilities related to the birthday problem, which involves determining the likelihood that in a group of people, at least two share the same birthday. It can be used to explore various scenarios and parameters associated with this classic probability problem."
+}

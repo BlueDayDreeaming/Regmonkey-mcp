@@ -1,0 +1,4 @@
+{
+  "command": "try",
+  "abtract": "try calls a Stata command repeatedly until it succeeds. A common use for try is to avoid the problem of export excel timing out on a network."
+}

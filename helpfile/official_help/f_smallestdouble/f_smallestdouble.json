@@ -1,0 +1,4 @@
+{
+  "command": "f_smallestdouble",
+  "abtract": "The `f_smallestdouble()` function in Stata returns the smallest positive double-precision floating-point number that can be represented, which is useful for numerical computations requiring precision limits."
+}

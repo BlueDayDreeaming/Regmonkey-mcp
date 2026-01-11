@@ -1,0 +1,4 @@
+{
+  "command": "vececm",
+  "abtract": "vececm estimates a vector error correction model (ECM) after one or more cointegrating vectors have been identified using Johansen's maximum-likelihood cointegration rank test (see help johans). vececm uses the estimates of the cointegrating vectors as calculated by johans (the beta' matrix) to compute the value of each vector. Each vector then appears in the system estimates constrained by the value of its corresponding weight (given by the alpha matrix) in each equation. vececm doesn't allow a varlist as it simply uses the one specified at johans. This package contains wntstmvq, omninorm, and johans, all of which are required by vececm."
+}

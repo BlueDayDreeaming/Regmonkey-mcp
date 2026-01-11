@@ -1,0 +1,4 @@
+{
+  "command": "dummies2",
+  "abtract": "dummies2 includes two programs. todummies creates indicator variables from one categorical variable. fromdummies creates one categorical variable from binary indicator variables."
+}

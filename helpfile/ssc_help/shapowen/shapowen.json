@@ -1,0 +1,4 @@
+{
+  "command": "shapowen",
+  "abtract": "shapowen is a generic Shapley-Owen value calculator. It is designed as a generic prefix command to allow for a broad spectrum of implementations of Shapley value decompositions."
+}

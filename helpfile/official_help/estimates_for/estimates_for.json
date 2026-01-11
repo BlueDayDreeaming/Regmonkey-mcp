@@ -1,0 +1,4 @@
+{
+  "command": "estimates_for",
+  "abtract": "The `estimates for` command in Stata allows users to apply a specified postestimation command to each stored estimation result, facilitating efficient analysis across multiple models."
+}

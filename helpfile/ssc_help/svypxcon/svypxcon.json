@@ -1,0 +1,4 @@
+{
+  "command": "svypxcon",
+  "abtract": "svypxcon calculates and prints predicted values and 95% confidence intervals for linear or logistic model estimates for a continuous X variable corrected for the survey sampling scheme (weights), adjusted for covariates. Default prints predicted values and confidence intervals; model estimates and graph can be shown. Optionally a quadratic or a quadratic and cubic term can be added to the model. An interaction between X and a nominal variable can be estimated and graphed. Dummy variables are created for the nominal variable with the lowest category defaulting to the reference group."
+}

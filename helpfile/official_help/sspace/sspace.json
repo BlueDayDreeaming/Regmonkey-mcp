@@ -1,0 +1,4 @@
+{
+  "command": "sspace",
+  "abtract": "The `sspace` command estimates parameters of linear state-space models using maximum likelihood, leveraging the flexibility of these models to represent various linear time-series structures. It employs two forms of the Kalman filter to recursively compute conditional means and variances for both unobserved states and observed variables, facilitating likelihood-based estimation. Users can choose between covariance-form and error-form syntaxes, which are equivalent but offer different specification approaches."
+}

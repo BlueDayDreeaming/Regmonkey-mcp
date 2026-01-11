@@ -1,0 +1,4 @@
+{
+  "command": "palette_all",
+  "abtract": "This command will display all Stata's named colours in one graph so that you can make a comprehensive choice of how to colour your graphs. There is only one option and that is to change the background colour. The idea is that when choosing the colours for your graph you would need to see how they look on the colour of your plotregion."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "weai",
+  "abtract": "The Women's Empowerment in Agriculture Index (WEAI) is a standardized, survey-based tool that has been widely used to track gender equality and measure empowerment, agency, and women's inclusion in the agricultural sector (Alkire et al. 2013). Since the WEAI's release in 2012, an abbreviated version of the WEAI (referred to as A-WEAI) and project-level version of the WEAI (referred to as pro-WEAI) have been developed (Malapit et al. 2017; Malapit et al. 2019). Depending on the options specified by the user, weai is capable of computing all versions of the WEAI. weai allows for flexibility in the specification of the binary adequacy indicators, empowerment cutoff, and indicator weights. weai provides a decomposition by indicator and, when specified, by sub-groups. Note that because the WEAI requires data from women and men, users are required to specify a variable (and values) identifying the sex of respondents."
+}

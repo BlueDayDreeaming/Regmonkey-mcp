@@ -1,0 +1,4 @@
+{
+  "command": "wgttest",
+  "abtract": "wgttest performs a test proposed by DuMouchel and Duncan (1983) to evaluate whether the weighted and unweighted estimates of a regression model are significantly different."
+}

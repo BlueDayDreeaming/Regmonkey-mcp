@@ -1,0 +1,4 @@
+{
+  "command": "estat_se",
+  "abtract": "The `estat se` command in Stata provides standard error estimates for the coefficients of the most recently estimated model. It is typically used after estimation commands to display or store standard errors, which are essential for hypothesis testing and confidence interval construction."
+}

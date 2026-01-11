@@ -1,0 +1,4 @@
+{
+  "command": "qfactor",
+  "abtract": "qfactor performs factor analysis on Q-sorts. The command produces principal factor, iterated principal factor, principal-component factor, and maximum-likelihood factor analyses. qfactor displays the eigenvalues of the correlation matrix, the factor loadings, and the uniqueness of the variables."
+}

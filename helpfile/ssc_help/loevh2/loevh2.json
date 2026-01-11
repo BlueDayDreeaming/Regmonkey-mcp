@@ -1,0 +1,4 @@
+{
+  "command": "loevh2",
+  "abtract": "loevh2 calculates Loevinger's H for two dichotomous variables. loevh2_boot provides bootstrapped confidence intervals."
+}

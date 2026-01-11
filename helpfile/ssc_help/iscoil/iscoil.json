@@ -1,0 +1,4 @@
+{
+  "command": "iscoil",
+  "abtract": "The iscoil recode the Israeli CBS occupation standard classification codes into ISCO-08 (International Classification of Occupations) codes (three digits). The crosswalk was built using ESS 2016 data."
+}

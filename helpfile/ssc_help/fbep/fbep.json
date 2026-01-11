@@ -1,0 +1,4 @@
+{
+  "command": "fbep",
+  "abtract": "fbep estimates Financial Break-Even Point Analysis (BEP) with both Single and Multiple Products, at Units and Value, Target Profit, Target Profit before Tax, Safety Margin, Marginal Cost Ratio, Contribution Margin, Contribution Margin Ratio."
+}

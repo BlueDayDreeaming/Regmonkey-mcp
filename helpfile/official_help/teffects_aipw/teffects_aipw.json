@@ -1,0 +1,4 @@
+{
+  "command": "teffects_aipw",
+  "abtract": "The `teffects aipw` command estimates average treatment effects and potential-outcome means using augmented inverse-probability weighting (AIPW), a method that combines regression adjustment and inverse-probability weighting. It offers the double-robust property, ensuring consistent estimates if either the outcome model or the treatment assignment model is correctly specified, and supports various outcome types and multivalued treatments."
+}

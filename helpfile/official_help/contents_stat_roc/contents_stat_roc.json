@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_roc",
+  "abtract": "The `contents_stat_roc` command provides a listing of help files related to ROC (Receiver Operating Characteristic) analysis in Stata, offering a comprehensive overview of available resources for ROC curve estimation and evaluation."
+}

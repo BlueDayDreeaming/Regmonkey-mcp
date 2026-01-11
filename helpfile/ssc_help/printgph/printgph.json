@@ -1,0 +1,4 @@
+{
+  "command": "printgph",
+  "abtract": "printgph displays and prints all Stata graphics files specified by a file pattern. If no filespec is specified, it uses *.gph"
+}

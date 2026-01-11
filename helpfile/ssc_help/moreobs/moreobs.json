@@ -1,0 +1,4 @@
+{
+  "command": "moreobs",
+  "abtract": "moreobs adds more observations at the end of the data set, born with missing values in all variables. The optional argument specifies the number of extra observations to be added. The default is 1."
+}

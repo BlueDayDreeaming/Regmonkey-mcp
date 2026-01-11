@@ -1,0 +1,4 @@
+{
+  "command": "fracpoly_postestimation",
+  "abtract": "The `fracpoly_postestimation` commands provide tools for analyzing and visualizing the results of a fractional polynomial model fit in Stata. These commands allow users to plot the data and model fit, create variables for predictions, residuals, and standard errors, and access standard postestimation diagnostics available after regression commands."
+}

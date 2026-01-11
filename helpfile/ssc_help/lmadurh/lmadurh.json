@@ -1,0 +1,4 @@
+{
+  "command": "lmadurh",
+  "abtract": "lmadurh computes Durbin h, Harvey LM, Wald LM Autocorrelation Tests after OLS - ALS Regression"
+}

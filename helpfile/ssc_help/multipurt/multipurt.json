@@ -1,0 +1,4 @@
+{
+  "command": "multipurt",
+  "abtract": "The xtcd command runs the Maddala and Wu (1999) as well as the Pesaran (2007) panel unit root tests for multiple variables and lags. This is not a new command for these panel unit root tests but a convenient tool using the existing xtfisher and pescadf commands written by Scott Merryman and Piotr Lewandowski respectively."
+}

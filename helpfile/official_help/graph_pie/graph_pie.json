@@ -1,0 +1,4 @@
+{
+  "command": "graph_pie",
+  "abtract": "The `graph pie` command in Stata generates pie charts with three modes of operation: specifying multiple variables to create slices based on their sums, using one variable with the `over()` option to create slices for each category of a grouping variable, or using `over()` alone to create slices based on the count of observations in each group."
+}

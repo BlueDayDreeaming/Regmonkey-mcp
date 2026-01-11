@@ -1,0 +1,4 @@
+{
+  "command": "boxcox_postestimation",
+  "abtract": "Boxcox_postestimation provides postestimation tools for analyzing results from the Box-Cox transformation model, offering commands for testing and inference on linear and nonlinear combinations of coefficients, as well as Wald tests for hypotheses concerning lambda and theta. It also includes predict options for generating predicted values and residuals using either the smearing or back-transform method."
+}

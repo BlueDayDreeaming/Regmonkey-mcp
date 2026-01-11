@@ -1,0 +1,4 @@
+{
+  "command": "fpref",
+  "abtract": "fpref adds the prefix or the suffix , or both, to existing filenames with the specified file extension in the current directory"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "batcher",
+  "abtract": "Batcher is a straightforward way to parallelize tasks in Stata, requiring no setup time and only simple coding adjustments."
+}

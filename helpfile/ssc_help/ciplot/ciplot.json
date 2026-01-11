@@ -1,0 +1,4 @@
+{
+  "command": "ciplot",
+  "abtract": "ciplot produces a display of means and confidence intervals. ci is used for the calculations. Both vertical and horizontal displays are possible. This program is for users of Stata 8."
+}

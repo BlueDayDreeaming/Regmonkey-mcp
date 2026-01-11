@@ -1,0 +1,4 @@
+{
+  "command": "adtest",
+  "abtract": "adtest performs a two-sample Anderson-Darling (AD) permutation test to assess whether two samples come from the same distribution. The AD statistic weights discrepancies between empirical cumulative distribution functions (ECDFs) by the inverse of their variance, making it more sensitive to differences in the distribution tails compared to other EDF-based tests. The permutation test provides an exact p-value by comparing the observed statistic to its distribution under random reassignment of group labels."
+}

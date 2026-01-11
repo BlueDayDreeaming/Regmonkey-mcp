@@ -1,0 +1,4 @@
+{
+  "command": "charlist",
+  "abtract": "charlist displays a sorted list of the distinct characters present in values of a string variable. charlist may, for example, reveal the presence of problematic characters in a string variable which \"should be\" numeric. It leaves behind a terse character list in r(chars); a space-separated character list in r(sepchars); and a space-separated numlist of ASCII codes in r(ascii). Any may be used in a subsequent command. Sometimes copying and pasting all or part of the displayed output to the command window may be the most practical way to use the output, say as argument to destring, ignore()."
+}

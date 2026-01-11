@@ -1,0 +1,4 @@
+{
+  "command": "bayes_fracreg",
+  "abtract": "The `bayes: fracreg` command in Stata fits a Bayesian fractional response regression model to outcomes that are constrained between 0 and 1, inclusive, using a Bayesian framework. It extends the functionality of the `fracreg` command by incorporating Bayesian estimation methods for more flexible modeling of fractional data."
+}

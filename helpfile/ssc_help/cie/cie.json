@@ -1,0 +1,4 @@
+{
+  "command": "cie",
+  "abtract": "cie provides access to the China Industrial Economics journal, supporting browsing and downloading of articles and supplemental materials. This command directly interfaces with the official website, providing access to all journal content and supplementary materials from 2017 to present."
+}

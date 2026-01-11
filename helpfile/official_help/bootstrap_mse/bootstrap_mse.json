@@ -1,0 +1,4 @@
+{
+  "command": "bootstrap_mse",
+  "abtract": "The \"Bstrap *\" notation in estimation results indicates that standard errors were computed using the bootstrap resampling method, with the * sign specifically denoting the use of the mean squared error (MSE) formula for variance estimation, typically specified via the vce(bootstrap, mse) or mse option."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "zb_qrm",
+  "abtract": "zb_qrm generates 'nnew' new binary variables according to the code of the 'rootexist' variables. Usually multiple choices are registred in variables representing first choice, second choice etc. The name of these variables are assumed to be numbered from 1 to the maximum number of choices."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "ps_options",
+  "abtract": "The `ps_options` are used with the `graph export` command to customize PostScript file creation, and in Stata for Unix, they are also utilized with the `graph print` command for printing graphs."
+}

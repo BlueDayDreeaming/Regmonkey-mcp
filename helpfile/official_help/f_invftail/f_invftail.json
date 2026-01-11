@@ -1,0 +1,4 @@
+{
+  "command": "f_invftail",
+  "abtract": "The `f_invftail` function computes the inverse of the F distribution's cumulative distribution function (CDF), returning the value of the F random variable corresponding to a specified upper-tail probability. It is used to determine critical values for hypothesis testing or confidence intervals involving F distributions."
+}

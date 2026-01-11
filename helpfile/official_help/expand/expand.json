@@ -1,0 +1,4 @@
+{
+  "command": "expand",
+  "abtract": "The `expand` command duplicates each observation in a dataset by a specified factor, where the factor is determined by rounding a given expression to the nearest integer. If the expression is less than 1 or missing, the observation is retained without duplication."
+}

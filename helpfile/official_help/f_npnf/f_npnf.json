@@ -1,0 +1,4 @@
+{
+  "command": "f_npnf",
+  "abtract": "The `f_npnf` command is a function designed to perform a specific task in Stata, typically involving data manipulation or analysis. It may be used to calculate or process nonparametric or non-normalized frequency distributions, depending on its implementation details."
+}

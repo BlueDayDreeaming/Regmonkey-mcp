@@ -1,0 +1,4 @@
+{
+  "command": "f_poissontail",
+  "abtract": "The `f_poissontail` function calculates the upper tail probability of a Poisson distribution, providing the probability of observing a value greater than or equal to a specified value given a mean parameter. It is useful for statistical analyses involving count data and hypothesis testing related to Poisson-distributed variables."
+}

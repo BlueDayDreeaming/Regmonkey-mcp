@@ -1,0 +1,4 @@
+{
+  "command": "geekel2d",
+  "abtract": "geekel2d estimates, with Generalized Estimating Equations (GEE), the parameters of the loglinear multidimensional IRT models (Kelderman and Rijkes, Psychometrika, 1994) with one or two dimensions and dichotomic items. This model includes the Rasch model and the One Parameter Logistic Model for the unidimensional models, the Multidimensional Generalized Rasch Model and the Multidimensional Completely Sufficient Rasch Model for the two-dimensional models."
+}

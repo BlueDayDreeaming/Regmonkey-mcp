@@ -1,0 +1,4 @@
+{
+  "command": "omninorm",
+  "abtract": "omninorm implements an omnibus test for normality proposed by Doornik and Hansen (1994), who find that the test has superior size and power properties when compared to many in the literature. omninorm requires Stata 9 or 10. omninorm7 is the previously circulated routine, compatible with Stata 7 or 8."
+}

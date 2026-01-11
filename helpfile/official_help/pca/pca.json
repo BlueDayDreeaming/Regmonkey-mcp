@@ -1,0 +1,4 @@
+{
+  "command": "pca",
+  "abtract": "The `pca` command performs principal component analysis (PCA) on a set of variables, displaying eigenvalues and eigenvectors, which can be used to reduce dimensionality or explore data structure. Eigenvectors are returned in orthonormal form, ensuring they are uncorrelated and normalized. The `pcamat` command provides the correlation or covariance matrix directly, serving as an alternative approach to PCA."
+}

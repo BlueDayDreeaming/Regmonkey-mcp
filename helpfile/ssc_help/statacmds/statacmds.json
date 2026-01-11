@@ -1,0 +1,4 @@
+{
+  "command": "statacmds",
+  "abtract": "statacmds searches Stata's help file directories for command and function names, and returns them in a local. The result may be used as a basis for implementing convenience features like syntax highlighting or autocompletion in external editors. It is heavily inspired by Jeff Pitblado's -getcmds-. statacmds requires the author's program -filesearch-, available from SSC, for recursively searching for files."
+}

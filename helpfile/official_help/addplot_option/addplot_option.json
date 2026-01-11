@@ -1,0 +1,4 @@
+{
+  "command": "addplot_option",
+  "abtract": "The `addplot()` option is available in several Stata commands that generate graphs but do not begin with the word \"graph.\" It enables users to overlay the results of these commands onto `graph twoway` plots, facilitating the combination of multiple visual elements in a single graph."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "expandrank",
+  "abtract": "expandrank is a wrapper for expand which runs the command and creates a ranking variable that assigns values 1...n to the 1st...nth duplicate observations."
+}

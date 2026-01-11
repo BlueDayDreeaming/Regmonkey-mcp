@@ -1,0 +1,4 @@
+{
+  "command": "lrecomp",
+  "abtract": "The `lrecomp` command in Stata generates tables that assess the accuracy of calculated results by comparing them to known correct values, reporting the number of correctly estimated digits (LREs). It allows users to specify points for calculating the minimum LRE up to that point, enabling detailed tracking of precision across multiple comparisons."
+}

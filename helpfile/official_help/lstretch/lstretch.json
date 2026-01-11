@@ -1,0 +1,4 @@
+{
+  "command": "lstretch",
+  "abtract": "The `lstretch` command in Stata controls whether the coefficient table is automatically widened to fit the Results window, allowing for longer variable names. By default, this feature is enabled."
+}

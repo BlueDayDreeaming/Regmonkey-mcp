@@ -1,0 +1,4 @@
+{
+  "command": "revrs",
+  "abtract": "This is a module to reverse the order of a variable's values and maintain specified value labels. `revrs' is especially helpful for quickly recoding multiple categorical or ordinal response variables to follow a similar direction. Roger Newson's sencode package is required."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "xtfixedcoeftvcu",
+  "abtract": "xtfixedcoeftvcu performs estimations of panel data models with coefficients that vary over time and cross-sectional units. This command allows estimation of: firstly coefficients that are common to all cross-sectional units and time, secondly parameters that vary over cross-sectional units, and thirdly coefficients that change over time. All three parameter groups previously cited are considered fixed, hence the command xtfixedcoeftvcu estimates a fixed-effects model. It is specifically called the Fixed-Coefficient Model or Fixed-Effects ANOVA Model. The theory behind the command xtfixedcoeftvcu is provided by Hsiao (2014)."
+}

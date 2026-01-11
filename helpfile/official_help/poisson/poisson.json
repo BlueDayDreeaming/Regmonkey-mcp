@@ -1,0 +1,4 @@
+{
+  "command": "poisson",
+  "abtract": "The `poisson` command in Stata fits a Poisson regression model, where the dependent variable is a nonnegative count variable. It is used to analyze the relationship between the count variable and one or more independent variables, assuming a Poisson distribution for the dependent variable. For panel data, alternative commands are available."
+}

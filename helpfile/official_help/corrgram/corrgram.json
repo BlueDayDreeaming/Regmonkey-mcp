@@ -1,0 +1,4 @@
+{
+  "command": "corrgram",
+  "abtract": "The `corrgram` command in Stata generates a table and graphical representations of autocorrelations, partial autocorrelations, and portmanteau (Q) statistics for time series data. It displays a correlogram with confidence intervals based on Bartlett's formula for MA(q) processes and a partial correlogram with standard error-based confidence intervals, optionally including residual variances for each lag."
+}

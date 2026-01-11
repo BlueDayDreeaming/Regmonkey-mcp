@@ -1,0 +1,4 @@
+{
+  "command": "args",
+  "abtract": "The `args` command in Stata assigns command-line arguments to local macros, allowing programs to access and utilize these arguments by referencing the macros within the program. It processes positional arguments in the order they are entered, enabling structured handling of user inputs in Stata programs."
+}

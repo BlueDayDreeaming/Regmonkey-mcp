@@ -1,0 +1,4 @@
+{
+  "command": "power_pairedmeans",
+  "abtract": "The `power_pairedmeans` command in Stata is used to calculate sample size, power, or the target mean difference for a two-sample paired-means test. It allows users to compute sample size for a specified power and mean differences, determine power for a given sample size, or find the target mean difference based on sample size and power. This command is part of Stata's power analysis tools and complements other commands for precision and sample-size analysis related to paired sample means."
+}

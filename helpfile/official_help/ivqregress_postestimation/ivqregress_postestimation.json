@@ -1,0 +1,4 @@
+{
+  "command": "ivqregress_postestimation",
+  "abtract": "The `ivqregress_postestimation` command provides tools for analyzing results after running `ivqregress`, including plotting coefficients and confidence intervals at different quantiles, testing for endogeneity, and reporting dual confidence intervals for endogenous variables. Additional postestimation commands offer functionalities such as calculating marginal means, predictive margins, and residuals, with options to specify equations and restrict predictions to the estimation sample."
+}

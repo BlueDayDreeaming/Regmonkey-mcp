@@ -1,0 +1,4 @@
+{
+  "command": "pperron",
+  "abtract": "The `pperron` command conducts the Phillips-Perron test to determine whether a variable has a unit root, with the null hypothesis assuming the presence of a unit root and the alternative suggesting stationarity. It employs Newey-West standard errors to address serial correlation, distinguishing it from the augmented Dickey-Fuller test, which uses additional lags of the first-differenced variable."
+}

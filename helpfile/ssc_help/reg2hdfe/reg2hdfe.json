@@ -1,0 +1,4 @@
+{
+  "command": "reg2hdfe",
+  "abtract": "This command implements the algorithm of Guimaraes & Portugal for estimation of a linear regression model with two high dimensional fixed effects. The command is particularly suited for use with large data sets because you can \"store\" the transformed variables and reuse them in alternative specifications. The command is based on the algorithm presented in Carneiro, Guimaraes and Portugal (2009) and explained in more detail in Guimaraes and Portugal (2009)."
+}

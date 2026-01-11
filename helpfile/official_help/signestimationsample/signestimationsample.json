@@ -1,0 +1,4 @@
+{
+  "command": "signestimationsample",
+  "abtract": "The `signestimationsample` command generates a data signature for the estimation sample and stores it in `e()`, while `checkestimationsample` compares this signature with a previously stored one to detect any changes in the data since estimation. If differences are found, it reports an error (r(459)), indicating that the data have changed. For general data change detection, `describe` can be used to check the `r(changed)` result, which indicates whether any data in memory have been altered since the last save."
+}

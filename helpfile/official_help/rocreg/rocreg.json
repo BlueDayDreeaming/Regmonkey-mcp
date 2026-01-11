@@ -1,0 +1,4 @@
+{
+  "command": "rocreg",
+  "abtract": "The `rocreg` command in Stata is used for conducting ROC analyses with rating and discrete classification data, accounting for covariates. It requires two numeric variables: `refvar` to indicate the true state (e.g., diseased or normal) and `classvar` to record the ordinal test outcome, where higher values signify higher risk. The command supports fitting nonparametric and parametric probit models, with options for bootstrap inference or maximum likelihood estimation."
+}

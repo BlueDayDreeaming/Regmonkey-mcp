@@ -1,0 +1,4 @@
+{
+  "command": "twoway_estfit",
+  "abtract": "estfit is a modified copy of graph twoway lfit that allows you to specify any Stata estimation command instead of the default regress built into lfit (or the other defaults of qfit, fpfit, etc.). For example, you can specify using rreg or qreg to get more robust linear fits, or even use it with logit or probit to show the fitted relationships. It should work with any estimation command that has a working predict option and can be estimated on a simple x/y pair. Although you can get the same effect by just running your estimation command, running predict and then making a line graph of the fitted values, by making it a full twoway graph type you get access to the power of all of Stata's twoway options, by() is especially useful."
+}

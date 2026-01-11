@@ -1,0 +1,4 @@
+{
+  "command": "lxhuse",
+  "abtract": "lxhuse provides easy access to a number of Stata-format datasets used in blogs of lianxh.cn. Those blogs can be easily searched with lianxh command in Stata Command Window. To use the auto_test.dta dataset, give the command lxhuse auto_test. If you receive an error message, check the web page listing these datasets. If a Stata data file has been saved in .zip format on the server (usually because it is very large), you may give the filename, including .zip, and the zip file will be copied to your working directory, unzipped, and read into Stata. If the dataset is declared as a timeseries or panel, the tsset command will be issued to display those characteristics. The ancilliary files can be downloaded using lxh get command."
+}

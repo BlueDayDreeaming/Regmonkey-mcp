@@ -1,0 +1,4 @@
+{
+  "command": "cc_xd_didtextbook",
+  "abtract": "This package contains example do-files and Stata data files for the DiD textbook of Clément de Chaisemartin and Xavier D'Haultfoeuille. There are no installable files; give the get command to download files to your current working directory."
+}

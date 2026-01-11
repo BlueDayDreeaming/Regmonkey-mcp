@@ -1,0 +1,4 @@
+{
+  "command": "hmindex",
+  "abtract": "The command hmindex is an implementation of the Houtman-Maks index, and gives a measure of how “close” consumer demand data are to satisfy utility maximizing behavior. The command is formulated as a combinatorial algorithm that converges in a finite number of steps."
+}

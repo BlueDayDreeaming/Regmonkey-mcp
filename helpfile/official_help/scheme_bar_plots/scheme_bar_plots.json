@@ -1,0 +1,4 @@
+{
+  "command": "scheme_bar_plots",
+  "abtract": "The `scheme_bar_plots` command in Stata provides a set of graphics scheme entries specifically designed to control the appearance of bar plots. These entries include primary attributes like fill color, intensity, outline thickness, and pattern for individual bars, as well as composite entries for text, line, shade, and area styles that affect the overall look of bar plots. Adjusting these entries allows users to customize the visual characteristics of bar plots according to their preferences or the requirements of their schemes."
+}

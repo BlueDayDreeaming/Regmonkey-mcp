@@ -1,0 +1,4 @@
+{
+  "command": "q_user",
+  "abtract": "The `q_user` command provides access to datasets used in the Stata User's Guide, Release 18, which are designed to illustrate various Stata features and commands. These datasets are tailored for educational purposes and should not be used for actual data analysis. Examples include `auto.dta`, `nlswork.dta`, `lbw.dta`, and others, each associated with specific chapters in the guide."
+}

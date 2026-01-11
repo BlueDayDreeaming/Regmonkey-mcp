@@ -1,0 +1,4 @@
+{
+  "command": "power_cmh",
+  "abtract": "The `power_cmh` command calculates sample size, power, or the minimum detectable odds ratio for a Cochran-Mantel-Haenszel (CMH) test of association in stratified 2 x 2 tables, accommodating variations in stratum sizes and group sizes within each stratum."
+}

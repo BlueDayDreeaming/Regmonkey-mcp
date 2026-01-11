@@ -1,0 +1,4 @@
+{
+  "command": "collect_dims",
+  "abtract": "The `collect_dims` command lists the dimensions present in a specified collection, providing a summary of the structure and organization of the data within the collection."
+}

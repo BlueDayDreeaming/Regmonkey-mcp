@@ -1,0 +1,4 @@
+{
+  "command": "copyright_json",
+  "abtract": "The `copyright_json` command in Stata acknowledges the use of portions of JSON for Modern C++ under the permission of its author, Niels Lohmann. It outlines the copyright notice and the MIT license terms, which allow free use, modification, and distribution of the software with specific conditions, including the inclusion of the copyright notice and disclaimer of warranties."
+}

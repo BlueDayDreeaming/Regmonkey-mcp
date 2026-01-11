@@ -1,0 +1,4 @@
+{
+  "command": "file",
+  "abtract": "The `file` command in Stata is a programming tool that enables reading and writing text and binary files, allowing developers to handle complex data input scenarios. It uses file handles to manage multiple open files, providing precise control over file operations such as writing lines of text and closing files."
+}

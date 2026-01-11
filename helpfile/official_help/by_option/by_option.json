@@ -1,0 +1,4 @@
+{
+  "command": "by_option",
+  "abtract": "The `by()` option in Stata allows a graph command to be executed for each value of a specified variable, with the resulting individual graphs arranged into a single composite graph. This option supports both numeric and string variables for grouping."
+}

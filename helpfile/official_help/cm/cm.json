@@ -1,0 +1,4 @@
+{
+  "command": "cm",
+  "abtract": "The `cm` command in Stata is used for analyzing choice models, which are statistical models designed to predict and understand decision-making processes where outcomes are choices selected from a set of alternatives. These models can handle both discrete choices, where individuals select a single option, and rank-ordered choices, where individuals prioritize multiple options, providing a versatile framework for analyzing various decision-making scenarios."
+}

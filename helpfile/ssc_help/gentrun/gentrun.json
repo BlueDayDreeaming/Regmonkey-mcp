@@ -1,0 +1,4 @@
+{
+  "command": "gentrun",
+  "abtract": "gentrun generates random draws from a truncated standard normal distribution. It allows one-sided and two-sided truncations of the distribution. Random draws from a non-truncated standard normal distribution are also permissible."
+}

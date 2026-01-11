@@ -1,0 +1,4 @@
+{
+  "command": "rcl",
+  "abtract": "rcl estimates and simulates random coefficient logit models using product level data. The models covered include the random coefficient logit model of Berry, Levinsohn and Pakes (1995) (BLP), nested logit models (with one, two or three nesting level), as well as the simple logit model. The command can perform estimation, merger simulation and calculation of various descriptives (elasticities -grouped or product-level-, diversion ratios, implied marginal costs, compensating marginal cost efficiencies). rcl can also use pre-defined parameter values and/or marginal cost data in these simulations. Hence, it can be used as a basis for estimation, counter-factual simulation and calibration work as well as for data simulation."
+}

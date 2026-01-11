@@ -1,0 +1,4 @@
+{
+  "command": "power_cox",
+  "abtract": "The `power_cox` command calculates sample size, power, or effect size for survival analyses using Cox proportional hazards models, focusing on the impact of a single covariate (binary or continuous) while adjusting for other predictors. It supports expressing effect size as a regression coefficient or hazard ratio, accounts for covariate dependencies, and adjusts for censoring and subject withdrawal."
+}

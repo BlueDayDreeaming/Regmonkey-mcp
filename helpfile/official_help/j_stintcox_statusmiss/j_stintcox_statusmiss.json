@@ -1,0 +1,4 @@
+{
+  "command": "j_stintcox_statusmiss",
+  "abtract": "The `statussysmissok` option in the `stintcox` command allows system missing values (.) in the event-time variable to be treated specially, excluding them from interval and censoring calculations but still using them for covariate values during estimation. This is useful for creating time-varying covariates in a multiple-record-per-subject format, while extended missing values should be used to exclude observations entirely from all computations."
+}

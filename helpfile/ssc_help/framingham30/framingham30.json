@@ -1,0 +1,4 @@
+{
+  "command": "framingham30",
+  "abtract": "framingham30 calculates 30-year risk of \"hard\" and \"full\" cardiovascular disease (CVD), based on the Framingham Heart Study (Pencina, D'Agostino, Larson, Massaro, Vasan 2009). Hard CVD is defined as coronary death, myocardial infarction, fatal or non-fatal stroke. Full CVD is defined as hard CVD or coronary insufficiency, angina pectoris, transient ischemic attack, intermittent claudication or congestive heart failure."
+}

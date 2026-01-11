@@ -1,0 +1,4 @@
+{
+  "command": "wordcb",
+  "abtract": "wordcb Creates a Microsoft Word file similar to output from the the built-in command codebook. The output file is useful for deposit in data archives or for initial data exploration."
+}

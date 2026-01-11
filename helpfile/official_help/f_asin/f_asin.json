@@ -1,0 +1,4 @@
+{
+  "command": "f_asin",
+  "abtract": "The `f_asin` command in Stata computes the arcsine (inverse sine) of a specified value or variable, returning the angle in radians whose sine is the given value. It is useful for trigonometric calculations and transformations in data analysis."
+}

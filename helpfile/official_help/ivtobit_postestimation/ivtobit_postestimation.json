@@ -1,0 +1,4 @@
+{
+  "command": "ivtobit_postestimation",
+  "abtract": "The `ivtobit_postestimation` command provides tools for analyzing models estimated using the `ivtobit` command, which combines instrumental variables with a Tobit model. It offers specialized postestimation commands for reporting error correlations and covariances, as well as standard commands for predictions, marginal effects, and likelihood-ratio tests, though some are restricted in two-step or survey estimation contexts."
+}

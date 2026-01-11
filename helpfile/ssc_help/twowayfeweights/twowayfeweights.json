@@ -1,0 +1,4 @@
+{
+  "command": "twowayfeweights",
+  "abtract": "twowayfeweights estimates the weights and the measure of robustness to treatment effect heterogeneity attached to the two-way fixed effects regressions studied in Chaisemartin & D'Haultfoeuille (2018), it can also compute inference measures for the weights."
+}

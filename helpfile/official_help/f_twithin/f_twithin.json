@@ -1,0 +1,4 @@
+{
+  "command": "f_twithin",
+  "abtract": "The `f_twithin` function is designed to calculate within-group statistics for panel data, typically used in econometric analyses to isolate within-group variation. It computes statistics such as means, deviations, or other transformations for each individual or group over time, facilitating the analysis of fixed effects or within-group dynamics."
+}

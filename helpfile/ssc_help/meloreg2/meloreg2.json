@@ -1,0 +1,4 @@
+{
+  "command": "meloreg2",
+  "abtract": "meloreg2 performs Minimum Expected Loss (MELO) Instrumental Variables Regression"
+}

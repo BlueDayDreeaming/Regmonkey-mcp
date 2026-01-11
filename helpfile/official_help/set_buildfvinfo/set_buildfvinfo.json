@@ -1,0 +1,4 @@
+{
+  "command": "set_buildfvinfo",
+  "abtract": "The `set_buildfvinfo` command in Stata enables control over whether factor-variable information is built from the dataset and stored in the column stripe of `e(b)`. This information aids in identifying empty cells in factors and interactions, as well as estimable functions, but turning it off can improve performance for simulations and replication-based variance estimation."
+}

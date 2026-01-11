@@ -1,0 +1,4 @@
+{
+  "command": "eui",
+  "abtract": "eui calculates the Environmental Uncertainty Index (EUI) using the standard deviation of industry sales growth rates over a specified time window (3-5 years). The program implements a comprehensive data processing pipeline including data cleaning, industry classification, growth rate calculation, and uncertainty measurement."
+}

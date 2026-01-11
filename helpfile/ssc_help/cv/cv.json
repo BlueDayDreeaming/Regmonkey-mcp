@@ -1,0 +1,4 @@
+{
+  "command": "cv",
+  "abtract": "Coefficient of variation (CV) is the ratio of the standard deviation of residuals (Root MSE) to the sample mean of the dependent variable (Y-bar). The coefficient is then multiplied by 100 to express it in terms of a percentage."
+}

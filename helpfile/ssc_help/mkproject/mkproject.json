@@ -1,0 +1,4 @@
+{
+  "command": "mkproject",
+  "abtract": "mkproject creates a new folder for a data analysis project with a structure that is inspired by the book \"The Workflow of Data Analysis Using Stata\" by J. Scott Long. It contains some .do files with some boilerplate code, and the beginning of a research log."
+}

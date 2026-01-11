@@ -1,0 +1,4 @@
+{
+  "command": "mlcoint",
+  "abtract": "This is a corrected version of mlcoint from that originally published in STB-21 and updated to work under Stata 6, available in the Becketti tslib. That version failed when more than 9 variables were included in the varlist. This version will probably not work with 14 or more variables. Modifications were made by Kit Baum (baum@bc.edu) with advice from Statalist members."
+}

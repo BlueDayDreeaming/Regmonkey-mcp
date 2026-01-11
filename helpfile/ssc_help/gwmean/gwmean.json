@@ -1,0 +1,4 @@
+{
+  "command": "gwmean",
+  "abtract": "This package provides the egen function wmean(), mnemonic for weighted mean: it calculates (optionally) byable, (optionally) weighted, Arithmetic, Geometric or Harmonic mean."
+}

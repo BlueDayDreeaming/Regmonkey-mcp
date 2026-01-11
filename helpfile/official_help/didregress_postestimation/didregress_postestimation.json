@@ -1,0 +1,4 @@
+{
+  "command": "didregress_postestimation",
+  "abtract": "The `didregress_postestimation` command provides a suite of postestimation tools for analyzing and interpreting results from `didregress` and `xtdidregress` commands. These tools include graphical diagnostics for parallel trends, a parallel-trends test, a Granger causality test, analysis of time-specific treatment effects, and a treatment-effect decomposition. Additionally, standard postestimation commands such as `predict` for generating predictions and residuals, and `estat` for various diagnostic tests, are available."
+}

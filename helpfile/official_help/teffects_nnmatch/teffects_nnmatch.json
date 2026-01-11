@@ -1,0 +1,4 @@
+{
+  "command": "teffects_nnmatch",
+  "abtract": "teffects nnmatch estimates treatment effects using nearest-neighbor matching, imputing missing potential outcomes by averaging outcomes of similar subjects with the opposite treatment level, based on covariate similarity. It supports various outcome types and computes treatment effects by averaging the differences between observed and imputed outcomes."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "staggered",
+  "abtract": "The staggered package computes the efficient estimator for settings with randomized treatment timing, based on the theoretical results in Roth and Sant'Anna (2023). If units are randomly (or quasi-randomly) assigned to begin treatment at different dates, the efficient estimator can potentially offer substantial gains over methods that only impose parallel trends. The package also allows for calculating the generalized difference-in-differences estimators of Callaway and Sant'Anna (2020) and Sun and Abraham (2020) and the simple-difference-in-means as special cases. This is the Stata version of the R package of the same name."
+}

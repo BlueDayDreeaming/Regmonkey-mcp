@@ -1,0 +1,4 @@
+{
+  "command": "scmd_ttlring",
+  "abtract": "The `scmd_ttlring` command specifies the distance of graph objects from the plot region and determines their placement order, moving outward. It is typically used in conjunction with a direction parameter to control the positioning of elements relative to the plot area."
+}

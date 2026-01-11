@@ -1,0 +1,4 @@
+{
+  "command": "scheme_titles",
+  "abtract": "The `scheme_titles` command in Stata allows users to customize the appearance of graph titles across various graph families by controlling elements such as text size, color, alignment, margins, positioning, and overall style. These settings are shared with legend titles in many schemes, and the composite style specified in the scheme (e.g., `textboxstyle`) determines which entries influence the title's appearance."
+}

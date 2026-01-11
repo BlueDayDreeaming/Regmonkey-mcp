@@ -1,0 +1,4 @@
+{
+  "command": "ic_note",
+  "abtract": "The `ic_note` command addresses the complexities of using Bayesian Information Criterion (BIC), Consistent Akaike's Information Criterion (CAIC), and Corrected Akaike's Information Criterion (AICc) for model comparison in Stata. It highlights that Stata typically uses e(N) for these calculations, but allows for customization via the n() option when different definitions of observations or independence are used across estimation commands. Proper consideration of these factors is crucial, especially when comparing models estimated by different commands, to ensure meaningful and comparable results."
+}

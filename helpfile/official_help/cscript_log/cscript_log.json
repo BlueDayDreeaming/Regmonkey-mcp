@@ -1,0 +1,4 @@
+{
+  "command": "cscript_log",
+  "abtract": "The `cscript_log` command is an internal tool used by StataCorp for managing log files during testing procedures, specifically to start and stop SMCL logs named based on Stata's console and version settings. It is not intended for general use and is subject to change, as it pertains to StataCorp's testing processes. Users are advised to avoid this command and instead refer to recommended testing commands for their own purposes."
+}

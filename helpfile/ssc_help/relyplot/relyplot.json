@@ -1,0 +1,4 @@
+{
+  "command": "relyplot",
+  "abtract": "relyplot examines reliability of predicted risks following a logistic model. It creates categories of predicted risk, divided either into fractions, e.g. tenths, or any number of equal size groups (percentiles). It then calculates proportions of observed \"events\" among subjects within similar predictive probability categories. These proportions are plotted against a diagonal line for perfect fit (observed=predicted). Deviations from the line indicate worse prediction in those categories. relyplot can be repeated on a new sample using logistic regression estimates from another sample."
+}

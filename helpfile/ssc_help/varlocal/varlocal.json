@@ -1,0 +1,4 @@
+{
+  "command": "varlocal",
+  "abtract": "varlocal transforms values of a variable in local. The order is the same as the sort of the variable in the dataset and repeated value of the variable is kept.{p_end}"
+}

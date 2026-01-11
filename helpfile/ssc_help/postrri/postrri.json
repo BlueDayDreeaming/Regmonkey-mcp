@@ -1,0 +1,4 @@
+{
+  "command": "postrri",
+  "abtract": "postrri provides an easy way to do Bayesian analyses via inverse-variance (information) weighted averaging of the prior with the frequentist relative risk. It is an immediate command, see help immed."
+}

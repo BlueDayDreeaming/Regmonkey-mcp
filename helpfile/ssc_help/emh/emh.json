@@ -1,0 +1,4 @@
+{
+  "command": "emh",
+  "abtract": "This module computes chi-square tests of association for stratified cross-tabulations. These tests are also known as Cochran-Mantel-Haenszel tests."
+}

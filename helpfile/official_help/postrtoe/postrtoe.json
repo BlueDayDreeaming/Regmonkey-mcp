@@ -1,0 +1,4 @@
+{
+  "command": "postrtoe",
+  "abtract": "The `postrtoe` command clears the contents of the `e()` macro and transfers results from the `r()` macro to `e()`. Optionally, you can prefix the stored results with a string of up to 10 characters."
+}

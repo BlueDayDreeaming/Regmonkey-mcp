@@ -1,0 +1,4 @@
+{
+  "command": "adjmean",
+  "abtract": "adjmean calculates and optionally graphs adjusted means and confidence intervals from linear regression estimates for one or two nominal X variables, adjusted for covariates. If a second X is specified, means are calculated for all possible combinations of X categories, and an interaction effect is tested. Default shows estimated means and confidence intervals only. Optionally, model estimates and/or a graph may be displayed. Dummy variables are created for xvar1. The lowest dummy variable defaults to the reference group. If xvar2 is specified, dummy variables are created for it also, as well as interaction terms. This version replaces adjmean2, posted earlier. This version of the software appears in STB-43."
+}

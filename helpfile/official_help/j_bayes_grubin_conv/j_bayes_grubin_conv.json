@@ -1,0 +1,4 @@
+{
+  "command": "j_bayes_grubin_conv",
+  "abtract": "The `j_bayes_grubin_conv` command provides convergence rules for the Gelman-Rubin statistic, which assesses the convergence of Markov Chain Monte Carlo (MCMC) simulations based on multiple chains. It measures the between-chain variability relative to within-chain variability, with convergence declared when the statistic Rc is below a threshold (commonly 1.2 or 1.1). The command allows users to sort parameters by Rc and includes options for reporting convergence statistics for random-effects parameters in multilevel models."
+}

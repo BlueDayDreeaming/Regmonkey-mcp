@@ -1,0 +1,4 @@
+{
+  "command": "f_nchi2tail",
+  "abtract": "The `f_nchi2tail` function calculates the upper-tail probability of the F distribution, which is the probability that an F-distributed random variable exceeds a specified value. It is commonly used in statistical hypothesis testing to determine the significance of results based on the F-test."
+}

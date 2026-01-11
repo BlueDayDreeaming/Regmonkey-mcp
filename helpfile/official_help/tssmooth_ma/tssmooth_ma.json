@@ -1,0 +1,4 @@
+{
+  "command": "tssmooth_ma",
+  "abtract": "`tssmooth ma` generates a new time series where each value is the average of adjacent observations from the original series, using either uniform or custom weights, while excluding missing values from the calculations."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "deci",
+  "abtract": "deci provides a base conversion within various number system, for example, decimal, binary, hexadecimal, octal etc, which is based on the command inbase and inten."
+}

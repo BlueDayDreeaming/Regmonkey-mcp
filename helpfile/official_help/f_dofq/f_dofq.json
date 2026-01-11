@@ -1,0 +1,4 @@
+{
+  "command": "f_dofq",
+  "abtract": "The `f_dofq` function calculates the quantile of the F distribution, which is commonly used in statistical hypothesis testing, particularly in the context of analysis of variance (ANOVA) and regression analysis. It determines the critical value for a given significance level and degrees of freedom, facilitating the comparison of variances or the assessment of model fit."
+}

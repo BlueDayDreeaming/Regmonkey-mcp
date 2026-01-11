@@ -1,0 +1,4 @@
+{
+  "command": "npregress_series",
+  "abtract": "`npregress series` performs nonparametric series estimation using flexible basis functions like B-splines, piecewise polynomials, or polynomials to model the mean of an outcome variable conditional on covariates without assuming a specific functional form, making it suitable for continuous, count, or binary outcomes."
+}

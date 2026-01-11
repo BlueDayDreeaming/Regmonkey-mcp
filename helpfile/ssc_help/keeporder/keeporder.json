@@ -1,0 +1,4 @@
+{
+  "command": "keeporder",
+  "abtract": "Keep and then order variables, eliminating the need to run -keep varlist- and then -order varlist-"
+}

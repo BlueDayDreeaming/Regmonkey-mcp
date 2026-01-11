@@ -1,0 +1,4 @@
+{
+  "command": "ranksum",
+  "abtract": "The `ranksum` command tests whether two independent samples come from populations with the same distribution using the Wilcoxon rank-sum test (also known as the Mann-Whitney U test). This nonparametric test is suitable for unmatched data and assesses the null hypothesis of equal distributions by comparing the ranks of observations across the two samples."
+}

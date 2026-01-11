@@ -1,0 +1,4 @@
+{
+  "command": "bootstrap_postestimation",
+  "abtract": "The `bootstrap_postestimation` command provides tools for analyzing results after bootstrap estimation in Stata. It includes commands like `estat bootstrap` for generating confidence intervals (percentile, bias-corrected, BCa, and normal-based) and standard postestimation commands such as `margins` and `predict`, which depend on the specific command used with `bootstrap`."
+}

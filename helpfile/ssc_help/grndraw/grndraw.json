@@ -1,0 +1,4 @@
+{
+  "command": "grndraw",
+  "abtract": "_grndraw is an egen function for random number generation from the GB2, Singh-Maddala, Dagum, Fisk and Pareto distributions. Simulation relies on standard inverse transform sampling methods."
+}

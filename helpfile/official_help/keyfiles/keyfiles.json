@@ -1,0 +1,4 @@
+{
+  "command": "keyfiles",
+  "abtract": "The `keyfiles` command is related to the `search` command in Stata, which uses a keyword database stored in \"key\" files to perform local searches. This description focuses on explaining the structure and purpose of these key files in the context of keyword-based searching."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "gnpoisson",
+  "abtract": "gnpoisson fits a maximum-likelihood generalized Poisson regression model of depvar on indepvars, where depvar is a non-negative count variable."
+}

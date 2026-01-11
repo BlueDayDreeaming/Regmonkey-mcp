@@ -1,0 +1,4 @@
+{
+  "command": "collect_style_putdocx",
+  "abtract": "The `collect_style_putdocx` command in Stata allows users to specify styles for tables exported using `putdocx collect`. When invoked without options, it clears the current styles for the active collection."
+}

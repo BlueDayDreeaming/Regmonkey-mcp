@@ -1,0 +1,4 @@
+{
+  "command": "rmhbounds",
+  "abtract": "rmhbounds calculates Rosenbaum (2002) bounds for average treatment effects on the treated in the presence of unobserved heterogeneity (hidden bias) between treatment and control cases. rmhbounds refines mhbounds (see net sj 7-1 st0121) by removing the cap on the number of strata and replacing the large sample approximation for E and V with exact moments. The latter refinement improves performance of the command for strata with a small number of observations."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "ssaggregate",
+  "abtract": "Converts variables of a shift-share IV dataset into a dataset of weighted shock-level aggregates, as described in Borusyak, Hull, and Jaravel (2019), to implement quasi-experimental shift-share (Bartik) designs via shock-level IV regressions."
+}

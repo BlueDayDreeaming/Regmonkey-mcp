@@ -1,0 +1,4 @@
+{
+  "command": "baing",
+  "abtract": "baing determines and estimates the number of common factors following Bai and Ng (Econometrica, 2002)."
+}

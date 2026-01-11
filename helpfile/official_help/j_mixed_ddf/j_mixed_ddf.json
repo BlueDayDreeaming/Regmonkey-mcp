@@ -1,0 +1,4 @@
+{
+  "command": "j_mixed_ddf",
+  "abtract": "Small-sample inference and denominator degrees of freedom (DDF) may be unavailable in mixed models when using `dfmethod(anova)` or `dfmethod(repeated)` due to inconsistencies in DDF calculations for multiple hypotheses or fixed effects with differing DDFs. This issue arises when the DDFs for single-hypothesis t-tests are not uniform or when combining fixed effects with varying DDFs."
+}

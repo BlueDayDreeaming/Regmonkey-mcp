@@ -1,0 +1,4 @@
+{
+  "command": "q_sem",
+  "abtract": "The `q_sem` command provides datasets for demonstrating Stata's structural equation modeling (SEM) capabilities, as outlined in the Stata Structural Equation Modeling Reference Manual, Release 18. These datasets include examples of single-factor and two-factor measurement models, goodness-of-fit statistics, modification indices, linear regression, and nonrecursive structural models, among others, and are designed for instructional purposes rather than for actual data analysis."
+}

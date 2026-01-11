@@ -1,0 +1,4 @@
+{
+  "command": "fmm_oprobit",
+  "abtract": "The `fmm: oprobit` command in Stata fits finite mixtures of ordered probit regression models, allowing for the modeling of data that may come from multiple latent subpopulations with distinct ordered outcomes. This approach is useful for analyzing data where the underlying population structure is not homogeneous."
+}

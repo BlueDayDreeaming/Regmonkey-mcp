@@ -1,0 +1,4 @@
+{
+  "command": "markovci",
+  "abtract": "markovci bootstraps randomly generated data sequences based on the transition probabilities from an underlying discrete time Markov chain (using randmarkovseq as the data generating process) and produces nonparametric confidence intervals."
+}

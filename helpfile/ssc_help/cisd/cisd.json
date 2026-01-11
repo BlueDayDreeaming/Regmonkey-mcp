@@ -1,0 +1,4 @@
+{
+  "command": "cisd",
+  "abtract": "cisd performs estimation with CI of the residual standard deviation after regress or anova. cisd1 performs estimation with CI of the standard deviation based on a normal sample."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "gpreset",
+  "abtract": "gpreset resets the preferences for a specified customized graphics scheme to their original values as shipped with Stata. That is to say, custom1 is set to be the same as blackbg, custom2 is set to be the same as whitebg, and custom3 is set to be the same as monochrome. The user can therefore change the preferences of scheme custom# temporarily, and return them to their original values afterwards. For further details on graphics preference schemes, see help for gprefs."
+}

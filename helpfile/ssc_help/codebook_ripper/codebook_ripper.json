@@ -1,0 +1,4 @@
+{
+  "command": "codebook_ripper",
+  "abtract": "Metadata such as labels for variables, value labels and other information are sometimes saved or managed in sheets from a Excel workbook. The command codebook_ripper can convert that information into a do file template that adds this information to the dataset. codebook_ripper imports the specified sheet table into Stata and from there the necessary commands are generated and saved into the do file. The dataset possibly present at Stata will be preserved in the process."
+}

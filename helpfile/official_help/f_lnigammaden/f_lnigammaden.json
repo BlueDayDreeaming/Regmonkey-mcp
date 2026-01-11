@@ -1,0 +1,4 @@
+{
+  "command": "f_lnigammaden",
+  "abtract": "The `f_lnigammaden` function computes the natural logarithm of the density function for the inverse gamma distribution, which is useful in statistical modeling and Bayesian analysis. It takes parameters such as shape and scale to evaluate the log-density at specified points."
+}

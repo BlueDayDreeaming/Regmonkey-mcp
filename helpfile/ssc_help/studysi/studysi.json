@@ -1,0 +1,4 @@
+{
+  "command": "studysi",
+  "abtract": "studysi calculates sample size and power for comparative studies with either binary or time-to-event outcome."
+}

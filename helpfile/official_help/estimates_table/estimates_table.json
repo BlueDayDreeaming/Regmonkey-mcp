@@ -1,0 +1,4 @@
+{
+  "command": "estimates_table",
+  "abtract": "The `estimates table` command in Stata organizes and presents estimation results from one or more models in a neatly formatted table, facilitating comparison and analysis of different model outputs."
+}

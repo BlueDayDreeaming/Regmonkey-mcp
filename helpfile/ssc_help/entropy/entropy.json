@@ -1,0 +1,4 @@
+{
+  "command": "entropy",
+  "abtract": "entropy calculates Shannon(1948) entropy, alpha parameterized Renyi(1961), HCT {Havrda, Charvat (1967), Tsallis (1988)} entropy and Hill's (1973) diversity measure for given parameter value. Renyi and HCT are special case of Shannon entropy and tend to Shannon as alpha --> 1. Renyi and HCT reproduce Shannon results for alpha=1, while Hill’s measure equals to exponential (Shannon) for alpha(1)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "joyplot",
+  "abtract": "This program produces joy plots, or ridgeline plots, as described in the Medium ridgeline plots feature."
+}

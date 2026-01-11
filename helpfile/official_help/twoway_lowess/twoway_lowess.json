@@ -1,0 +1,4 @@
+{
+  "command": "twoway_lowess",
+  "abtract": "The `twoway lowess` command in Stata creates a lowess smooth plot of `yvar` against `xvar`, providing a non-parametric regression line that helps visualize the relationship between the two variables by fitting a locally weighted regression."
+}

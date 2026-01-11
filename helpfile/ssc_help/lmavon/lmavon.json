@@ -1,0 +1,4 @@
+{
+  "command": "lmavon",
+  "abtract": "lmavon computes Von Neumann Ratio Autocorrelation Test at Higher Order AR(p) after OLS Regression"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "hmap",
+  "abtract": "hmap uses three variables to graph a heatmap. The first two variables specify x and y coordinates; the third specifies the \"heat\" or amplitude to graph at that (x,y) coordinate."
+}

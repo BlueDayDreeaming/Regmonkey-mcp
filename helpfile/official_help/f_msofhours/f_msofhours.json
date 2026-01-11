@@ -1,0 +1,4 @@
+{
+  "command": "f_msofhours",
+  "abtract": "The `f_msofhours` command is a function designed to calculate the total hours worked or spent on a specific activity, typically used in data analysis to aggregate time-related metrics. It is particularly useful for summarizing work hours or other time-based data in datasets."
+}

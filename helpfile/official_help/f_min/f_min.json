@@ -1,0 +1,4 @@
+{
+  "command": "f_min",
+  "abtract": "The `f_min` function is designed to calculate the minimum value of a specified function over a given range or set of inputs. It is useful for optimization tasks where identifying the lowest point of a function is required."
+}

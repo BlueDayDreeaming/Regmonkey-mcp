@@ -1,0 +1,4 @@
+{
+  "command": "doedit",
+  "abtract": "The `doedit` command opens the Do-file Editor in Stata, allowing users to create and edit do-files, which are scripts containing Stata commands. If a filename is specified, it opens an existing text file, such as a do-file or ado-file, for editing."
+}

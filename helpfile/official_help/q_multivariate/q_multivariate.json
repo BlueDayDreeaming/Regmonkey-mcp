@@ -1,0 +1,4 @@
+{
+  "command": "q_multivariate",
+  "abtract": "The `q_multivariate` command provides datasets for the Stata Multivariate Statistics Reference Manual, Release 18. These datasets are designed to illustrate various statistical techniques and features within Stata, though they are not intended for actual data analysis. Examples include datasets like `automiss.dta`, `renpainters.dta`, and `ca_smoking.dta`, each with specific uses for demonstration purposes."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "cochran",
+  "abtract": "-cochran- performs a test for equality of two or more proportions in matched samples. The chi-squared calculated by -cochran- is known as Cochran's Q (Cochran 1950)."
+}

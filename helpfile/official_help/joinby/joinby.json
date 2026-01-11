@@ -1,0 +1,4 @@
+{
+  "command": "joinby",
+  "abtract": "The `joinby` command in Stata creates all pairwise combinations of observations between the dataset in memory and another Stata-format dataset, forming a new dataset. It matches observations based on specified variables (or common variables if none are specified) and combines them, retaining values from the master dataset for any overlapping variables unless otherwise modified by options."
+}

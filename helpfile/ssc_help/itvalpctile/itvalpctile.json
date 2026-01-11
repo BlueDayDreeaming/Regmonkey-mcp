@@ -1,0 +1,4 @@
+{
+  "command": "itvalpctile",
+  "abtract": "itvalpctile executes estimation of percentiles (quantiles) for interval-valued data based on Beresteanu and Sasaki (Econometric Reviews, 2020). It applies to interval-valued survey and questionnaire responses. The command takes the lower bound (lower) and the upper bound (upper) of the intervals. It returns interval-valued percentiles (and their valid confidence sets if lower and upper are continuous). The command can also compute conditional interval-valued percentiles and their confidence sets by calling the option conditional."
+}

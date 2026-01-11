@@ -1,0 +1,4 @@
+{
+  "command": "irt_grm_postestimation",
+  "abtract": "The `irt_grm_postestimation` command provides postestimation tools for models estimated using the `irt grm` command, offering specialized commands for analyzing graded response models. It includes options for predicting item probabilities, obtaining estimated latent variables with standard errors, and calculating parameter-level scores, with flexibility for conditional or marginal computations and integration methods."
+}

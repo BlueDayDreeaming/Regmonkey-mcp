@@ -1,0 +1,4 @@
+{
+  "command": "hetsar",
+  "abtract": "hetsar fits spatial autoregressive panel data models with heterogeneous coefficients. The estimation is performed via quasi maximum-likelihood. hetsar allows the automatic estimation of Durbin and dynamic models. Stata matrices, spmat or spmatrix objects can be used to specify the spatial weights matrix. See Aquaro, Bailey and Pesaran (J. Appl. Econometrics, 2021) for technical details."
+}

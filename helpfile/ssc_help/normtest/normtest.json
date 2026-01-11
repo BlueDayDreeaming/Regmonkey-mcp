@@ -1,0 +1,4 @@
+{
+  "command": "normtest",
+  "abtract": "Computes measures and tests of univariate skew (g1, sqrt(b1)) and kurtosis (g2 and b2-3), and two omnibus tests of normality: namely D'agostino & Pearson K sq, and Jarque-Bera LM. This is version 1.2 of the software."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "tsspell",
+  "abtract": "tsspell examines the data, which must be tsset time series, to identify spells or runs, which are contiguous sequences defined by some condition. tsspell generates new variables indicating distinct spells, giving sequence in spell, and indicating whether observations occur at the end of spells. If the data are panel data, all operations are automatically performed separately within panels."
+}

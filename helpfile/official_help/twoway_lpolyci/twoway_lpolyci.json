@@ -1,0 +1,4 @@
+{
+  "command": "twoway_lpolyci",
+  "abtract": "The `twoway_lpolyci` command in Stata creates a twoway graph that displays a local polynomial smooth of the variable `yvar` against `xvar`, accompanied by a confidence interval, providing a visual representation of the smoothed relationship and its uncertainty."
+}

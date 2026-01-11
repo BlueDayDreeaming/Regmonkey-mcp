@@ -1,0 +1,4 @@
+{
+  "command": "bf",
+  "abtract": "bf creates a standardized directory structure for Dingyuan Accounting academic projects. The command automatically detects available hard drives and prioritizes E drive, then D drive, avoiding the system C drive (unless only C drive is available). The language() option allows creating directory structures with either English or Chinese names."
+}

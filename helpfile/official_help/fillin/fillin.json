@@ -1,0 +1,4 @@
+{
+  "command": "fillin",
+  "abtract": "The `fillin` command in Stata creates additional observations to ensure all combinations of variables in `varlist` exist, resulting in a complete rectangular dataset. It also adds a new variable indicating whether each observation was newly created (1) or originally present (0)."
+}

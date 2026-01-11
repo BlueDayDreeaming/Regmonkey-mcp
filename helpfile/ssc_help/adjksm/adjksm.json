@@ -1,0 +1,4 @@
+{
+  "command": "adjksm",
+  "abtract": "adjksm calculates locally weighted regression scatterplot smoothing with an uniform band width along the x interval by a modification of the original ksm Stata ado-file. The robust iterative procedure is implemented in two additional modified ado-files: lorobwei and roblowes. This is an updated version of that published in STB-25 and STB-26, with corrections to enable use in Stata version 7.0."
+}

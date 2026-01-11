@@ -1,0 +1,4 @@
+{
+  "command": "irt_pcm",
+  "abtract": "The `irt_pcm` command fits partial credit models to ordinal items, where items differ in difficulty but have a shared discrimination parameter. The `irt_gpcm` command fits generalized partial credit models (GPCMs) to ordinal items, allowing both difficulty and discrimination to vary across items."
+}

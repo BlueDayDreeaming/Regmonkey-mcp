@@ -1,0 +1,4 @@
+{
+  "command": "discrim_qda_postestimation",
+  "abtract": "The `discrim_qda_postestimation` command provides a suite of tools for analyzing and interpreting results after performing quadratic discriminant analysis (QDA) using the `discrim qda` command. These tools include generating classification tables, group summaries, error-rate estimates, and various distance metrics, as well as standard postestimation commands for cataloging and summarizing estimation results. Additionally, the `predict` command offers options for calculating group membership probabilities, Mahalanobis distances, and classification functions, with support for leave-one-out estimations."
+}

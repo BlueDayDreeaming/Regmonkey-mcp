@@ -1,0 +1,4 @@
+{
+  "command": "astx",
+  "abtract": "This program finds descriptive statistics for a specific variable over a grouping variable. Further, it estimates t-statistics and sends the output to MS Excel file."
+}

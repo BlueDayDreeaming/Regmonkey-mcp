@@ -1,0 +1,4 @@
+{
+  "command": "f_tc",
+  "abtract": "The `f_tc` command is a function in Stata designed to calculate the critical value for the t-distribution, which is commonly used in hypothesis testing and confidence interval estimation. It takes into account the degrees of freedom and the desired significance level to determine the appropriate critical value for statistical inference."
+}

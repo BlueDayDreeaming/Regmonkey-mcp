@@ -1,0 +1,4 @@
+{
+  "command": "lincom2",
+  "abtract": "lincom2 computes multiple lincom expression, and puts them into a matrix. This matrix can be used with lrplot (q.v.)."
+}

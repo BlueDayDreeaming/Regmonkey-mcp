@@ -1,0 +1,4 @@
+{
+  "command": "mark_changes",
+  "abtract": "A program to detect changes -- or the starts of spells of same-valued observations with respect to a given varlist. While the basic idea is simple, the capacity for a varlist and the use of -by- make it particularly useful."
+}

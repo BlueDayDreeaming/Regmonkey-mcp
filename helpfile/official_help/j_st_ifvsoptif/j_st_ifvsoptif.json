@@ -1,0 +1,4 @@
+{
+  "command": "j_st_ifvsoptif",
+  "abtract": "The `j_st_ifvsoptif` command highlights the differences between the `if()` option and the `if exp` qualifier in Stata, emphasizing that `if()` is generally preferred as it applies restrictions after derived variables are calculated, whereas `if exp` removes data before calculations, potentially affecting derived variables. The choice between the two depends on whether the goal is to exclude errors or to filter observations based on conditions after all calculations are complete."
+}

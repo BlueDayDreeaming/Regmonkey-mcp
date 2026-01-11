@@ -1,0 +1,4 @@
+{
+  "command": "query",
+  "abtract": "The `query` command in Stata displays the current settings of various system parameters, providing users with an overview of the active configurations and options."
+}

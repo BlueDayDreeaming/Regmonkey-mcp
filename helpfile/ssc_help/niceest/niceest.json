@@ -1,0 +1,4 @@
+{
+  "command": "niceest",
+  "abtract": "niceest relies on parmest to export regression results into a formatted Excel-file. As input niceest takes the most recently executed regression analysis and as ouput creates an excel-file with labeled regression coefficients, estimates and confidence intervals. If requested by the user, p-values, standard error and degrees of freedom will be included in the Excel-file. Excel 2007/2010(.xlsx) files are supported."
+}

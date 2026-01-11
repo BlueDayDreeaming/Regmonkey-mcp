@@ -1,0 +1,4 @@
+{
+  "command": "xtreghet",
+  "abtract": "xtreghet estimates MLE Random-Effects with Multiplicative Heteroscedasticity Panel Data Regression and calculate Panel Heteroscedasticity, Model Selection Diagnostic Criteria, and Marginal Effects and Elasticities."
+}

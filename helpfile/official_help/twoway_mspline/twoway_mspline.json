@@ -1,0 +1,4 @@
+{
+  "command": "twoway_mspline",
+  "abtract": "The `twoway mspline` command calculates cross medians from the data and uses these medians as knots to fit a cubic spline. The fitted spline is then displayed as a line plot in a twoway graph."
+}

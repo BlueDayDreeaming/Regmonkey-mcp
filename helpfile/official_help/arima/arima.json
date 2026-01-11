@@ -1,0 +1,4 @@
+{
+  "command": "arima",
+  "abtract": "The `arima` command in Stata fits univariate models for time series data, allowing disturbances to follow an ARMA specification. It can accommodate ARMAX models with independent variables or reduce to ARIMA models when no independent variables are specified."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "estimates",
+  "abtract": "The `estimates` command in Stata enables users to store and manage estimation results, allowing them to save results for future sessions, switch between stored results in memory, and combine results into tables for comparative analysis."
+}

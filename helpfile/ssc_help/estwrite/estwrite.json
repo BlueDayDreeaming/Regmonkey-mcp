@@ -1,0 +1,4 @@
+{
+  "command": "estwrite",
+  "abtract": "estwrite exports models previously fitted and stored by estimates store to a file on disk. estread is used to reimport the saved estimates. estwrite and estread were previously circulated as eststo and estget."
+}

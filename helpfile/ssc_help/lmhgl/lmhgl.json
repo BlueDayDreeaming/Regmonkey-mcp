@@ -1,0 +1,4 @@
+{
+  "command": "lmhgl",
+  "abtract": "lmhgl Computes Glejser Lagrange Multiplier Heteroscedasticity Test for Residuals after OLS Regression"
+}

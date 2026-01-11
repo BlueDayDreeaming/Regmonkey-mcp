@@ -1,0 +1,4 @@
+{
+  "command": "timestamp",
+  "abtract": "Timestamp displays a UNIX timestamp as well as the current time and date in both coordinated universal time (UTC) and the local time of a timezone specified by the user. The data is obtained from the application programming interface (API) provided by http://www.convert-unix-time.com/. Timestamp_zones lists all valid timezones for which the local time and date can be obtained."
+}

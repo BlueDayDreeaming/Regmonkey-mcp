@@ -1,0 +1,4 @@
+{
+  "command": "doseresponse",
+  "abtract": "doseresponse estimates the generalized propensity score (GPS), verifies the normal model used for the GPS, and tests the balancing property by calling the routine gpscore. Then it estimates the conditional expectation of the outcome given the observed treatment and the estimated GPS by calling the routine doseresponse_model. Finally, doseresponse estimates the average potential outcome for each level of the treatment in which the user is interested. This is an update of the version published in Stata Journal 8:4 which permits use on Stata version 11."
+}

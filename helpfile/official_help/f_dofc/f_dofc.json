@@ -1,0 +1,4 @@
+{
+  "command": "f_dofc",
+  "abtract": "The `f_dofc` command is a function designed to calculate degrees of freedom for a specified statistical test or model. It is typically used in the context of hypothesis testing or model diagnostics to determine the appropriate degrees of freedom for a given dataset or analysis."
+}

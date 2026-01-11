@@ -1,0 +1,4 @@
+{
+  "command": "sto",
+  "abtract": "sto (set trace on/off) toggles the current setting of the trace switch. This is useful only in Stata 6 or Stata 7. in Stata 8, set trace is pushed and popped within a program, meaning that sto has no effect beyond its own termination, and thus no useful consequence."
+}

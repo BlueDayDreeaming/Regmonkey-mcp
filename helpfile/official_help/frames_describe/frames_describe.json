@@ -1,0 +1,4 @@
+{
+  "command": "frames_describe",
+  "abtract": "The `frames describe` command provides a summary of frames currently in memory or within a Stata frameset (.dtas) file, offering an overview of their structure and contents."
+}

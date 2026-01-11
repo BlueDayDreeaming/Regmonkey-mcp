@@ -1,0 +1,4 @@
+{
+  "command": "language",
+  "abtract": "The `language` command in Stata allows users to set or display the language used for Stata's output and help files, enabling localization of messages and documentation to suit different linguistic preferences."
+}

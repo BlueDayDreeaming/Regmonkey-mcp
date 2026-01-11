@@ -1,0 +1,4 @@
+{
+  "command": "xtpsse",
+  "abtract": "The xtpsse command runs a conditional fixed-effects Poisson panel regression, computes sandwich and spatial standard errors, and tests for time-invariant spatial dependence according to Bertanha and Moser (2016)."
+}

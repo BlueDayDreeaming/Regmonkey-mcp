@@ -1,0 +1,4 @@
+{
+  "command": "f_hypergeometricp",
+  "abtract": "The `f_hypergeometricp` function calculates the probability of observing a specific number of successes in a hypergeometric distribution, which models sampling without replacement from a finite population. It is useful for statistical analyses involving scenarios where the probability of success changes with each draw."
+}

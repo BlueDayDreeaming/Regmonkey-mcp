@@ -1,0 +1,4 @@
+{
+  "command": "svysd",
+  "abtract": "-svysd- returns the pooled standard deviation sd* that is weighted by within-group sample size."
+}

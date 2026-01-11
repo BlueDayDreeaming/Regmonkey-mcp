@@ -1,0 +1,4 @@
+{
+  "command": "estimation_options",
+  "abtract": "This abstract describes the common options available across various estimation commands in Stata, noting that not all options are applicable to every command. Users should consult the specific documentation for each estimation command to determine which options are supported."
+}

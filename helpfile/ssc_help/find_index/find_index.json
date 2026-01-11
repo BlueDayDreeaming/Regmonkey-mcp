@@ -1,0 +1,4 @@
+{
+  "command": "find_index",
+  "abtract": "This command returns the observation number (the index) of the observation that satisfies exp. By default, it requires that there be a unique observation that satisfies exp, but the low and high options loosen this requirement."
+}

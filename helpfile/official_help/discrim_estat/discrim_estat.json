@@ -1,0 +1,4 @@
+{
+  "command": "discrim_estat",
+  "abtract": "The `estat` command provides postestimation tools for various discriminant analysis models, including `candisc`, `discrim knn`, `discrim lda`, `discrim logistic`, and `discrim qda`. It offers functionalities such as generating classification tables, estimating classification error rates, summarizing group characteristics, listing classification results, and summarizing the estimation sample. Additional specialized commands are available for `discrim lda` and `discrim qda`."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "j_bma_jointness_threshold",
+  "abtract": "The `j_bma_jointness_threshold` command provides thresholds for assessing variable-inclusion dependence using measures such as Doppelhofer-Weeks, Ley-Steel, and Yule's Q. These thresholds help categorize the relationship between covariates as disjoint, independent, or joint, based on their tendency to be included together or exclusively across models. Yule's Q measures further refine this by indicating very strong jointness, disjointness, or independence based on specific value ranges."
+}

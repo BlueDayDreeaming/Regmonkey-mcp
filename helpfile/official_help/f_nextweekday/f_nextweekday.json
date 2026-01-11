@@ -1,0 +1,4 @@
+{
+  "command": "f_nextweekday",
+  "abtract": "The `f_nextweekday` function calculates the next weekday after a specified date, skipping weekends and holidays if applicable. It is useful for scheduling or analyzing events that occur only on weekdays."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_pharmacokinetic",
+  "abtract": "The `contents_stat_pharmacokinetic` command provides a listing of help files related to pharmacokinetic statistical analyses in Stata, offering a structured overview of available resources for this specific area of statistical modeling."
+}

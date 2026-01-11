@@ -1,0 +1,4 @@
+{
+  "command": "grprod",
+  "abtract": "rprod provides a multiplicative row function for egen analogous to the additive rsum function. The product of observations of meeting optional in and if conditions is returned in . rprod insists that is calculated in double precision."
+}

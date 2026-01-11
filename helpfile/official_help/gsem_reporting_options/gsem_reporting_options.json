@@ -1,0 +1,4 @@
+{
+  "command": "gsem_reporting_options",
+  "abtract": "The `gsem_reporting_options` control the display format and presentation of estimation results produced by the `gsem` command in Stata. These options allow users to customize how results are reported, enhancing clarity and usability for various analytical needs."
+}

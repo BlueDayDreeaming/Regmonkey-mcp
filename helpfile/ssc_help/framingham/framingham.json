@@ -1,0 +1,4 @@
+{
+  "command": "framingham",
+  "abtract": "framingham calculates the 10-year risk of having a cardiovascular disease event, based on the Framingham Heart Study. framinghami is the immediate form of framingham."
+}

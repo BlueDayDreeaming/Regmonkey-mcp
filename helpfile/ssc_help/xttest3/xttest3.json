@@ -1,0 +1,4 @@
+{
+  "command": "xttest3",
+  "abtract": "xttest3 calculates a modified Wald statistic for groupwise heteroskedasticity in the residuals of a fixed effect regression model. It is for use after xtreg, fe or xtgls (with the default panels option)."
+}

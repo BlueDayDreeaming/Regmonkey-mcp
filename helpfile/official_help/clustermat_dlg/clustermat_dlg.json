@@ -1,0 +1,4 @@
+{
+  "command": "clustermat_dlg",
+  "abtract": "The `clustermat_dlg` command in Stata provides tools for performing hierarchical cluster analysis, including various linkage methods (e.g., single, average, complete, weighted-average, median, centroid, and Ward's), generating dendrograms, determining stopping rules, creating grouping variables, managing cluster notes, listing clusters, and renaming clusters or cluster variables."
+}

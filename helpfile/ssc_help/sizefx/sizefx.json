@@ -1,0 +1,4 @@
+{
+  "command": "sizefx",
+  "abtract": "sizefx computes Cohen's d, Hedges' g, and effect size (ES) correlations (r) for the two variables specified in varlist. The two variables specified in varlist correspond to the variables in the command \"ttest varname1 == varname2, unpaired unequal\" although the \"==\" is not used for the sizefx command. The command displays Cohen's d statistic (Cohen 1988) using the pooled variance of the variables, Cohen's d using the t-statistic from the unpaired t-test assuming unequal variances, and Hedges' g statistic. The unpaired t-test is used to calculate effect size even when using a dependent sample or correlated designs (Dunlap et al. 1996). Additionally, effect size (ES) correlations (r) are displayed using Cohen's d, the t-statistic from the unpaired t-test, and the correlation using Hedges' g."
+}

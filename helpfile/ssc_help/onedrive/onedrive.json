@@ -1,0 +1,4 @@
+{
+  "command": "onedrive",
+  "abtract": "onedrive locates a user's Microsoft OneDrive directory and sets Stata's working directory to that location. The command is useful for running do-files saved in OneDrive across different computers (e.g., office or home) or shared between colleagues without the need to manually amend the working directory in the do-file."
+}

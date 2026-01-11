@@ -1,0 +1,4 @@
+{
+  "command": "tryem",
+  "abtract": "tryem calculates all possible regressions of a given subset size."
+}

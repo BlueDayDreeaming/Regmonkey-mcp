@@ -1,0 +1,4 @@
+{
+  "command": "cmclogit",
+  "abtract": "The `cmclogit` command in Stata fits McFadden's choice model, a variant of conditional logistic regression, by analyzing multiple observations per case to represent alternatives chosen by individuals or decision makers. It accommodates both alternative-specific variables, which vary across cases and alternatives, and case-specific variables, which vary only across cases."
+}

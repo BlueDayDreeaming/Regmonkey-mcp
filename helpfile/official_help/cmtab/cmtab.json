@@ -1,0 +1,4 @@
+{
+  "command": "cmtab",
+  "abtract": "The `cmtab` command in Stata generates tabulations of chosen alternatives, offering one-way or two-way tabulations. It is particularly useful for panel choice data, allowing for two-way tabulations by time or three-way tabulations that include time, chosen alternatives, and another variable."
+}

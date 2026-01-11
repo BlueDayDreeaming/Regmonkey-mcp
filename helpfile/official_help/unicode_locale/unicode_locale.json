@@ -1,0 +1,4 @@
+{
+  "command": "unicode_locale",
+  "abtract": "The `unicode_locale` command provides tools to list available locales and localization packages for Stata. It allows users to view all locales or filter by specific criteria, enabling the selection of a locale for functions or settings, and lists GUI localization packages for changing the language of Stata's graphical interface."
+}

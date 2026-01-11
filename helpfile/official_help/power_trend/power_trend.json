@@ -1,0 +1,4 @@
+{
+  "command": "power_trend",
+  "abtract": "The `power_trend` command calculates sample size or power for the Cochran-Armitage trend test, which assesses linear trends in response probabilities across J x 2 tables. It supports unbalanced designs and unequally spaced exposure levels, with an optional continuity correction for equally spaced doses."
+}

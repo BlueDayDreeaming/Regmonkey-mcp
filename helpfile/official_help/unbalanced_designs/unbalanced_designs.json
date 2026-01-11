@@ -1,0 +1,4 @@
+{
+  "command": "unbalanced_designs",
+  "abtract": "The `unbalanced_designs` command provides specifications for unbalanced designs in two-sample studies, enabling power and sample-size analysis for hypothesis tests and precision and sample-size analysis for confidence intervals. It builds upon the `power` and `ciwidth` commands for comprehensive power and precision evaluations."
+}

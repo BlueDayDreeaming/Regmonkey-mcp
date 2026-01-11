@@ -1,0 +1,4 @@
+{
+  "command": "reshape_example",
+  "abtract": "The `reshape_example` command demonstrates the transformation of data between long and wide formats in Stata. It illustrates how to reshape data with repeated observations (e.g., income and unemployment status over years) for multiple individuals, using variables like `id`, `year`, `sex`, `inc`, and `ue`. The example shows how to specify variables for identification (`id`), subobservation (`year`), and those that vary across subobservations (`inc` and `ue`)."
+}

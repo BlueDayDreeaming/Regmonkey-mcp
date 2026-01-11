@@ -1,0 +1,4 @@
+{
+  "command": "f_invbinomial",
+  "abtract": "The `f_invbinomial` function calculates the inverse of the cumulative distribution function (CDF) for the binomial distribution, returning the value of the random variable for a given probability, number of trials, and success probability. It is used to determine the quantile corresponding to a specified cumulative probability in binomial distribution scenarios."
+}

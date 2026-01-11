@@ -1,0 +1,4 @@
+{
+  "command": "j_table_stars_results",
+  "abtract": "The `j_table_stars_results` command allows users to specify which statistical result determines the placement of significance stars in a table. Users can choose or type the name of a result, such as a p-value (e.g., `_r_p`), to determine the number of stars, and optionally attach these stars to another result, such as coefficients (`_r_b`) or means (`r(mean)`), by specifying the corresponding result name."
+}

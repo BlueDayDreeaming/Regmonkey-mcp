@@ -1,0 +1,4 @@
+{
+  "command": "ca_postestimation",
+  "abtract": "The `ca_postestimation` command provides a suite of postestimation tools for correspondence analysis (`ca`) and matrix correspondence analysis (`camat`). These tools include biplots, dimension projection plots, coordinate displays, chi-squared distance calculations, inertia contributions, profile correlations, and fitted table generation. Standard postestimation commands like `estat` and `predict` are also available, though some are restricted or unavailable after `camat`."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_ustrlen",
+  "abtract": "The `f_ustrlen` function calculates the length of a Unicode string, returning the number of Unicode characters in the input string. It is particularly useful for handling strings with multibyte characters, ensuring accurate length measurement in Stata."
+}

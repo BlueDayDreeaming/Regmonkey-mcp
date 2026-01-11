@@ -1,0 +1,4 @@
+{
+  "command": "f_invibetatail",
+  "abtract": "The `f_invibetatail` function in Stata calculates the inverse of the incomplete beta function, which is useful for statistical computations involving cumulative distribution functions and quantiles. It is particularly relevant for working with beta distributions and related statistical models."
+}

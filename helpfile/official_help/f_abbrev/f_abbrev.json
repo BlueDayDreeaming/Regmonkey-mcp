@@ -1,0 +1,4 @@
+{
+  "command": "f_abbrev",
+  "abtract": "The `f_abbrev` function in Stata is used to abbreviate strings while ensuring that the resulting abbreviations are unique. It is particularly useful for creating concise labels or identifiers from longer text strings, maintaining clarity and uniqueness in the output."
+}

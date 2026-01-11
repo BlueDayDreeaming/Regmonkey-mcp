@@ -1,0 +1,4 @@
+{
+  "command": "nwstrengthcent",
+  "abtract": "nwstrengthcent computes Freeman's centrality index (1979) for strength centrality."
+}

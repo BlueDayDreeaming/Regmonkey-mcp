@@ -1,0 +1,4 @@
+{
+  "command": "f_exponentialden",
+  "abtract": "The `f_exponentialden` function calculates the probability density function (PDF) of the exponential distribution for given values, typically used in statistical modeling and analysis to describe events that occur independently at a constant average rate. It is useful for evaluating the likelihood of outcomes in scenarios such as reliability analysis, survival analysis, or modeling waiting times."
+}

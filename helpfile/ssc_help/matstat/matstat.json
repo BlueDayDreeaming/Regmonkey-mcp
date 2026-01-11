@@ -1,0 +1,4 @@
+{
+  "command": "matstat",
+  "abtract": "matstat executes Stata command tabstat and then assembles results in one matrix. Rationale: tabstat, with the \"save\" option, saves the results in a set of r() matrices, one matrix for each category of the \"by( )\" variable. matstat combines these separate matrices in one matrix, making results from tabstat available in convenient form for further use (for example putdocx, putexcel, estout, or author's procedure mswtable). When more than one statistic is requested, several different matrix layouts are offered. matstat is more versatile than community-written procedures the author has located that offer some/most of the same functionality."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "unitchg",
+  "abtract": "This routine, available as an egen function and a Stata command, handles conversion of units."
+}

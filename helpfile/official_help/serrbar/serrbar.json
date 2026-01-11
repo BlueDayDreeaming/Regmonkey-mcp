@@ -1,0 +1,4 @@
+{
+  "command": "serrbar",
+  "abtract": "The `serrbar` command in Stata is used to create a standard error bar chart, plotting means against an x-variable with error bars determined by standard deviations or standard errors. It is commonly used with datasets containing summary statistics but can also generate scatterplots with error bars for other data types."
+}

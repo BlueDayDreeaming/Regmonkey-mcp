@@ -1,0 +1,4 @@
+{
+  "command": "cprplots",
+  "abtract": "The package provides wrappers for official Stata's cprplot and acprplot and may be used to graph several (augmented) component-plus-residual plots (a.k.a. partial residual plots) in a single image."
+}

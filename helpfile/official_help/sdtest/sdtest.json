@@ -1,0 +1,4 @@
+{
+  "command": "sdtest",
+  "abtract": "The `sdtest` command in Stata performs tests for equality of standard deviations (variances) across groups or between variables. It offers robust alternatives to traditional F-tests and Bartlett's test, including Levene's test and its reformulations by Brown and Forsythe, which use the median and trimmed mean to improve robustness against non-normality and skewed distributions."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "map",
+  "abtract": "This command maps an existing string variable using an external dictionary file. It accepts .csv and .dta dictionary files. The variable to map and the variable in the dictionary files containing the mapping keys should have the same name."
+}

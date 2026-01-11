@@ -1,0 +1,4 @@
+{
+  "command": "rpaxioms",
+  "abtract": "The package contains three commands. checkax allows the user to test whether consumer demand data satisfy certain revealed preference axioms at a given efficiency level. The command aei calculates measures of goodness-of-fit when the data violates the axioms. The command powerps calculates the power against uniform random behaviour and predictive success for the axioms at any given efficiency level."
+}

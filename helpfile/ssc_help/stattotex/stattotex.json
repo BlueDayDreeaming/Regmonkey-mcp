@@ -1,0 +1,4 @@
+{
+  "command": "stattotex",
+  "abtract": "stattotex is a simple Stata program to name and export a value from Stata into a LaTeX document, for easy entry, updating, checking and replicating with minimal errors. In order to utilize the output of stattotex, you must include the file called in using filename at the beginning of your LaTeX document."
+}

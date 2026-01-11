@@ -1,0 +1,4 @@
+{
+  "command": "centile",
+  "abtract": "The `centile` command in Stata estimates specified centiles and computes confidence intervals for variables in the dataset. If no specific centiles are provided, it reports medians, and by default, it uses a binomial method for confidence intervals that does not assume any underlying distribution."
+}

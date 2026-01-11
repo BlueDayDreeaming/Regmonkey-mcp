@@ -1,0 +1,4 @@
+{
+  "command": "pwcompare",
+  "abtract": "The `pwcompare` command in Stata performs pairwise comparisons across levels of factor variables from the most recently fitted model, comparing various types of margins such as cell means, intercepts, or slopes. It reports contrasts (differences) of these margins, along with significance tests or confidence intervals, and can adjust for multiple comparisons. It is also compatible with survey estimation results."
+}

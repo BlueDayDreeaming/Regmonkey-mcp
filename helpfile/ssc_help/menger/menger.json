@@ -1,0 +1,4 @@
+{
+  "command": "menger",
+  "abtract": "menger computes the Menger curvature, which is a concept from geometry that measures how \"curved\" a triplet of points is, based on the circle that passes through them (see the wikipedia entry for greater detail). menger iterates through each triplet of values in yvar and finds the curvature value. The maximum curvature point indicates where the curve becomes more \"flat\" -- generally referred to as the \"elbow\" or \"knee\". menger_estat computes the Menger curvature as a post-estimation command following factor and pca, as a means of finding an alternative number of factors (components) to that used in Stata’s official factor or \"eye-balled\" with screeplot."
+}

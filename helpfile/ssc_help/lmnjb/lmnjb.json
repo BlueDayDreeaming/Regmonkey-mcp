@@ -1,0 +1,4 @@
+{
+  "command": "lmnjb",
+  "abtract": "lmnjb computes Lagrange Multiplier Jarque-Bera normality test for OLS residuals after regression."
+}

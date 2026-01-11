@@ -1,0 +1,4 @@
+{
+  "command": "solve",
+  "abtract": "Numerically seeks a solution to equations of the form F(x) = y, where F is implemented as an rclass Stata program, using the bisection method."
+}

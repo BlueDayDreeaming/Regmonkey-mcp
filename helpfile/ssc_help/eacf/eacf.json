@@ -1,0 +1,4 @@
+{
+  "command": "eacf",
+  "abtract": "eacf computes the Extended Sample Autocorrelation Function. This approach was put forward by Tsay, Ruey S. and George C. Tiao in their paper 1984 JASA \"Consistent Estimates of Autoregressive Parameters and Extended Sample Autocorrelation Function for Stationary and Nonstationary ARMA Models\"."
+}

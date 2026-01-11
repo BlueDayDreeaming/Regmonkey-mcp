@@ -1,0 +1,4 @@
+{
+  "command": "destring",
+  "abtract": "The `destring` command in Stata converts string variables to numeric, handling missing values and extended missing values appropriately. It can process all variables in the dataset or a specified list, ignoring numeric variables and removing unnecessary characters. Leading and trailing spaces are ignored, ensuring consistent conversion."
+}

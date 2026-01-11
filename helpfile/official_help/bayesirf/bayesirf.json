@@ -1,0 +1,4 @@
+{
+  "command": "bayesirf",
+  "abtract": "The `bayesirf` command in Stata is used to create and manipulate Bayesian impulse-response function (IRF) files, which store estimates of IRFs, dynamic-multiplier functions, and forecast-error variance decompositions (FEVDs). These files are generated after Bayesian estimation using commands like `bayes: var`, `bayes: dsge`, or `bayes: dsgenl`, allowing for the analysis of dynamic relationships and uncertainty in economic models."
+}

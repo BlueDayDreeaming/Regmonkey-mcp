@@ -1,0 +1,4 @@
+{
+  "command": "power_errors",
+  "abtract": "The `power_errors` command helps diagnose why certain entries in power or confidence interval width (ciwidth) tables are missing, indicating failed computations. It typically occurs due to overlapping parameter values in power calculations or invalid parameter combinations, such as specifying a sample size larger than the population size in ciwidth. By examining the error codes, users can identify and resolve the specific issues causing these failures."
+}

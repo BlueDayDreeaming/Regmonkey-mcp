@@ -1,0 +1,4 @@
+{
+  "command": "bihist",
+  "abtract": "bihist makes a bihistogram, with frequencies (optionally fraction/density) of one variable by two categories of another variable shown above and below the abscissa (the x axis). Which category's histogram is above the axis and which is below depends on the ordering of the by() variable. fweights, aweights, and pweights are allowed (at user's own risk)."
+}

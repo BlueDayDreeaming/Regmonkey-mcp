@@ -1,0 +1,4 @@
+{
+  "command": "j_cmrisk",
+  "abtract": "The `j_cmrisk` command provides odds ratios and relative-risk ratios for multinomial choice models estimated using `cmclogit`, `cmmixlogit`, and `cmxtmixlogit`. When the `or` option is specified, exponentiated coefficients are displayed, with alternative-specific variables yielding odds ratios and case-specific variables interpreted as relative-risk ratios, similar to conventional multinomial logistic regression."
+}

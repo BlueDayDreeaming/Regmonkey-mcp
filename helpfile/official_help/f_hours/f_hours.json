@@ -1,0 +1,4 @@
+{
+  "command": "f_hours",
+  "abtract": "The `f_hours` command is a function designed to calculate or manipulate hours-related data, likely for time-series or duration analysis in Stata. It may be used to convert, aggregate, or analyze hour-based variables, providing flexibility for handling time-related computations."
+}

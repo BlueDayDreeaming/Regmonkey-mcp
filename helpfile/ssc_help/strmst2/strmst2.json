@@ -1,0 +1,4 @@
+{
+  "command": "strmst2",
+  "abtract": "strmst2 performs k-sample comparisons using the restricted mean survival time (RMST) as a summary measure of the survival time distribution. Three kinds of between-group constrast metrics (i.e. the difference in RMST, the ratio of RMST and the ratio of the restricted mean time lost (RMTL)) are computed. It performs an ANCOVA-type covariate adjustment as well as unadjusted analyses for those measures. strmst2pw is a postestimation command that can be used after strmst2 with the covariates option specified, and summarizes pairwise comparisons for the previous analysis."
+}

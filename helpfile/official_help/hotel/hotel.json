@@ -1,0 +1,4 @@
+{
+  "command": "hotel",
+  "abtract": "The `hotel` command performs Hotelling's T-squared test to determine if a set of means is zero or if they are equal between two groups, assuming equal covariance matrices. It is useful for comparing multivariate means and can be generalized using the `mvtest means` command for more complex hypotheses or scenarios."
+}

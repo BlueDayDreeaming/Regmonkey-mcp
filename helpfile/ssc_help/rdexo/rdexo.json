@@ -1,0 +1,4 @@
+{
+  "command": "rdexo",
+  "abtract": "The rdexo command produces relevant estimates for testing the external validity of LATE to other compliance groups at the threshold in fuzzy regression discontinuity designs, according to Bertanha and Imbens (2019). This package includes the ikbw command, which is used by rdexo to compute optimal bandwidths following Imbens and Kalyanaraman (2012)."
+}

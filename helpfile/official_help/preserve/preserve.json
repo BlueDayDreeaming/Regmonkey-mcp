@@ -1,0 +1,4 @@
+{
+  "command": "preserve",
+  "abtract": "The `preserve` command saves the current dataset, ensuring it can be restored after program termination. The `restore` command forces an immediate restoration of the preserved dataset, while `set max_preservemem` (available in Stata/MP) limits the memory used for preserving datasets, storing them on disk once the memory limit is reached."
+}

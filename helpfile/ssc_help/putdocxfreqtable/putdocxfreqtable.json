@@ -1,0 +1,4 @@
+{
+  "command": "putdocxfreqtable",
+  "abtract": "putdocxfreqtable produces a one-way table when there is one categorical variable in varlist."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "scheme_ukri",
+  "abtract": "SCHEME-UKRI and SCHEME-UKRIPRES are graph schemes that adhere to UKRI (UK Research and Innovation) brand guidelines, and are written to be a convenient tool for UKRI-funded researchers. SCHEME-UKRI is general; SCHEME-UKRIPRES makes some minor adjustments so that graphs work better in 16:9 format presentations. Each of the research councils has its own ‘primary’ colours; since the author is funded by the MRC, the scheme uses the MRC’s primary colours first, but implements the other colours."
+}

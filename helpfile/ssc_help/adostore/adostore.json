@@ -1,0 +1,4 @@
+{
+  "command": "adostore",
+  "abtract": "adostore stores the current ado-file path to a global macro, which defaults to S_ADOSTORE. adorestore restores a stored ado-path to the current ado-file path from a global macro, which defaults to S_ADOSTORE. These commands enable the user to practice safe ado-path management by storing the current ado-path before temporarily modifying the ado-path, and restoring the stored ado-path after using the modified ado-path."
+}

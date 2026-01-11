@@ -1,0 +1,4 @@
+{
+  "command": "lms",
+  "abtract": "lms fits a least median squares regression of varlist on depvar. Least Median Squares is a robust fitting approach which attempts to minimize the median squared residual of the regression (equivalent to minimizing the median absolute residual). The algorithm here works by exactly fitting lines (or planes or hyperplanes) to random subsets of observations of size n=# parameters. Based on the number of parameters, 300 to 3000 of these random subsets are fit and the one with the minimum median residual is selected as best."
+}

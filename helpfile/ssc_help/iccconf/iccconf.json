@@ -1,0 +1,4 @@
+{
+  "command": "iccconf",
+  "abtract": "iccconf is an immediate command that computes a confidence interval for a single intraclass correlation (ICC). The procedure is based on Rosner's approach using the F-test."
+}

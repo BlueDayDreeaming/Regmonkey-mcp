@@ -1,0 +1,4 @@
+{
+  "command": "smooth",
+  "abtract": "The `smooth` command applies a specified resistant, nonlinear smoother to a dataset and stores the resulting smoothed series in a new variable. It is designed to handle outliers effectively while producing a smooth representation of the data."
+}

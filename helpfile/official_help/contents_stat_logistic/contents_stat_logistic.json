@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_logistic",
+  "abtract": "The `contents_stat_logistic` command provides a listing of help files related to logistic regression and related statistical methods in Stata, offering a structured overview of available resources for users."
+}

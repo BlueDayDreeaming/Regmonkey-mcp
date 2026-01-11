@@ -1,0 +1,4 @@
+{
+  "command": "mces",
+  "abtract": "-mces- computes Hedges’s g for marginal comparisons produced by -margins- or -mimrgns- with the -pwcompare- option, including in complex samples. In order to facilitate effect size calculations with complex samples, -svysd- returns a pooled standard deviation sd* that is weighted by within-group sample size."
+}

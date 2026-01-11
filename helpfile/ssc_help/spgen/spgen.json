@@ -1,0 +1,4 @@
+{
+  "command": "spgen",
+  "abtract": "spgen creates a spatially lagged variable in the dataset. The advantage of the spgen command is to enable us to calculate a spatial lagged variable even if a suitable shape file is not available. In other words, the spatial weight matrix is constructed only from the geographical information on latitude and longitude in the dataset."
+}

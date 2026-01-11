@@ -1,0 +1,4 @@
+{
+  "command": "hbox",
+  "abtract": "hbox plots data as one or more horizontal box plots. The help file contains a detailed comparison of hbox and the official Stata commands graph, box and graph, oneway box. hbox requires installation of svmat2 from STB-56 and univstat from this archive. This is version 1.2.0 of the software."
+}

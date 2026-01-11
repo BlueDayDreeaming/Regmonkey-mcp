@@ -1,0 +1,4 @@
+{
+  "command": "discrim_knn",
+  "abtract": "The `discrim_knn` command in Stata performs kth-nearest-neighbor discriminant analysis, offering a variety of similarity and dissimilarity measures. It classifies or predicts outcomes by identifying the k nearest observations in the training data, but this approach can be computationally intensive and memory-demanding for large datasets."
+}

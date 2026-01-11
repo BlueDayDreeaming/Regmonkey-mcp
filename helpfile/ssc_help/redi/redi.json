@@ -1,0 +1,4 @@
+{
+  "command": "redi",
+  "abtract": "redi is a method for cold-deck imputation of a continuous distribution from binned incomes, using a real-world reference dataset (in this case, the CPS ASEC). The Random Empirical Distribution Imputation (redi) method imputes discrete observations using binned income data. The user may wish to combine or compare income data across years or surveys, stymied by incompatible categories. The redi package converts categorical to continuous incomes through random cold-deck imputation from a real world reference dataset. The redi method reconciles bins between datasets or across years and handles top incomes. redi has other advantages of computing an income distribution that is nonparametric, bin consistent, area- and variance-preserving, and continuous."
+}

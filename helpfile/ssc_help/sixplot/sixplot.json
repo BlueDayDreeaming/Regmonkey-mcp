@@ -1,0 +1,4 @@
+{
+  "command": "sixplot",
+  "abtract": "sixplot displays six diagnostic and descriptive graphs for a single variable formatted as a 2 row, 3 column array."
+}

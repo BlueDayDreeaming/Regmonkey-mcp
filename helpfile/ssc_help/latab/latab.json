@@ -1,0 +1,4 @@
+{
+  "command": "latab",
+  "abtract": "latab tabulates the varlist (max of 2 variables) and produces a display with LaTeX code embedded in the output. The user may then copy from this display (or copy from a log file) and paste into a LaTeX document. Companion program latabstat produces LaTeX output from the tabstat command."
+}

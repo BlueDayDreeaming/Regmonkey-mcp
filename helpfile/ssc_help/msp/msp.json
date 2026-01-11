@@ -1,0 +1,4 @@
+{
+  "command": "msp",
+  "abtract": "MSP implements the Mokken Scale Procedure defined by Hemker, Sijtsma and Molenaar (1995). This procedure construct sub-scales based on Loevinger H coefficients computed by Loevh (q.v.). The results depend of a threshold \"c\" fixed by the user : the authors of the procedure recommend to use a c exceeding 0.3. The kernel of the first sub-scale can be fixed."
+}

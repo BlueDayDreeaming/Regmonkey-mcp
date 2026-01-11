@@ -1,0 +1,4 @@
+{
+  "command": "mfcurve",
+  "abtract": "mfcurve plots an outcome across multifactorial treatment combinations. The ado facilitates the visualization of results from factorial survey experiments, conjoint analysis, and other related research designs. mfcurve produces a plot that consists of two subgraphs: an upper panel, displaying the mean outcome per group; and a lower panel, indicating the presence/absence of each factor level. The graph mimics the aesthetics of a specification curve but displays effect variation across treatment specifications (instead of variation across model specifications)."
+}

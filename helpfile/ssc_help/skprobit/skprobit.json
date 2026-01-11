@@ -1,0 +1,4 @@
+{
+  "command": "skprobit",
+  "abtract": "skprobit performs a Lagrange Multiplier Test for the Normality of the residuals of a Probit model of depvar on indepvars."
+}

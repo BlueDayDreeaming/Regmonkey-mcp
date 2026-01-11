@@ -1,0 +1,4 @@
+{
+  "command": "reset2",
+  "abtract": "reset computes several forms of the Ramsey Specification Error Test after an IV-2SLS regression."
+}

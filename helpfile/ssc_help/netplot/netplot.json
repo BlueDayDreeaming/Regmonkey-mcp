@@ -1,0 +1,4 @@
+{
+  "command": "netplot",
+  "abtract": "netplot produces a graphical representation of a network stored as an extended edgelist or arclist in var1 and var2."
+}

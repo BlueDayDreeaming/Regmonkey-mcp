@@ -1,0 +1,4 @@
+{
+  "command": "f_poissonp",
+  "abtract": "The `f_poissonp` function calculates probabilities associated with the Poisson distribution, providing the probability mass function (PMF) or cumulative distribution function (CDF) values for given parameters. It is useful for statistical analysis involving count data or events occurring at a constant rate."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "titebeta",
+  "abtract": "titebeta is a routine for safety monitoring of late onset toxicities in phase 2 (and 3) clinical trials. It calculates the posterior probability that the toxicity event rate exceeds a limit, based on censored data for toxicities and a beta prior. Data are entered as a list of two variables, with the first depvar being a 0/1 toxicity outcome, and the second {indepvar} being an elapsed time variable. The calculation uses the weighting scheme described by Cheung & Thall (Biometrics, 2002), for the simple case that considers only toxicity monitoring, and not complex trial outcomes."
+}

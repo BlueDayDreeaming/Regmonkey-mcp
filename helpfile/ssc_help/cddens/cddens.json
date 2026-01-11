@@ -1,0 +1,4 @@
+{
+  "command": "cddens",
+  "abtract": "cddens consistently estimates the density of a variable that is only observed with error using parameter estimates of the conditional density of the true value given the observed value. It can also be used to generate a set of random draws from the density in order to estimate models that include the mismeasured variable."
+}

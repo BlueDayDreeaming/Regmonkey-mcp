@@ -1,0 +1,4 @@
+{
+  "command": "outseries",
+  "abtract": "outseries writes quarterly or monthly timeseries currently in memory to external files, one file per series. A varlist (using wildcards or hyphenated syntax) may be used to write a subset of variables."
+}

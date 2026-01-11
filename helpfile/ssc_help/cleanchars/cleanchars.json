@@ -1,0 +1,4 @@
+{
+  "command": "cleanchars",
+  "abtract": "cleanchars is a program that helps out with replacing unwanted/inconvenient characters/strings in the currently active dataset. Entities searched through, and where changes could be applied, are (i) variable names (ii) variable labels (iii) string variable values (iv) value label names and corresponding level-labels. Moreover, an option directly putting all variable names into lower case is available. Note: Changes related to variable names depend on the user-written command ‘renvars’ (Weesie & Cox, 2005)."
+}

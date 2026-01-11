@@ -1,0 +1,4 @@
+{
+  "command": "f_reldif",
+  "abtract": "The `f_reldif` function calculates the relative difference between two values, typically used to compare the magnitude of differences in numerical computations. It is particularly useful for assessing the accuracy of approximations or for comparing floating-point numbers where absolute differences may not provide meaningful insights."
+}

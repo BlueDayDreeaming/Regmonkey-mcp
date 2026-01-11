@@ -1,0 +1,4 @@
+{
+  "command": "copyright_autolink",
+  "abtract": "The `copyright_autolink` command in Stata acknowledges the use of autolink software under a permissive license granted by Robin Stocker in 2015. This license allows unrestricted use, modification, and distribution of the software, provided that the original copyright and permission notices are retained, and it comes with no warranties or liabilities."
+}

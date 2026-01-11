@@ -1,0 +1,4 @@
+{
+  "command": "f_daysuntilweekday",
+  "abtract": "The `f_daysuntilweekday` function calculates the number of days until the next occurrence of a specified weekday from a given date. It is useful for scheduling or date-related calculations where the focus is on determining the time until a specific weekday arrives."
+}

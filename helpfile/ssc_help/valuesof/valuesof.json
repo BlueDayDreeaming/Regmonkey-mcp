@@ -1,0 +1,4 @@
+{
+  "command": "valuesof",
+  "abtract": "valuesof displays and returns in r(values) the values of a variable joined together in a single string. The values are listed in the current sort order of the dataset and are separated by blanks."
+}

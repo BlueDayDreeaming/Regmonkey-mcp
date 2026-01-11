@@ -1,0 +1,4 @@
+{
+  "command": "datetime_durations",
+  "abtract": "The `datetime_durations` command provides functions for calculating precise durations between dates, including accounting for leap years and leap days, and converting durations between different units of time. These functions offer more accurate results than simple arithmetic differences, ensuring consistency in time-based calculations."
+}

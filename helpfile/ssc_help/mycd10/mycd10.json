@@ -1,0 +1,4 @@
+{
+  "command": "mycd10",
+  "abtract": "This is a set of commands, based on the Stata icd9 commands, that can be used to check and clean data sets with ICD-10 diagnosis and procedure codes, as well as to look up the description of a certain code or search for keywords in a code description. Support for ICD-10 diagnosis code chapters and block groups is also provided. Because of licensing issues with the WHO, StataCorp is unable to provide to users the ICD-10 code lookup data set, as they were with the icd9 commands. In the meantime, users can obtain the lookup database directly from WHO and use the mycd10 commands to create and use that database. ICD-10 procedure codes are from CMS and the lookup data set included with the program. These commands have not been exhaustively tested with real-life data, so users are encouraged to provide feedback to the author for future updates."
+}

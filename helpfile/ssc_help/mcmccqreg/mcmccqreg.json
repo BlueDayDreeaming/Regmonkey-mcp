@@ -1,0 +1,4 @@
+{
+  "command": "mcmccqreg",
+  "abtract": "mcmccqreg can be used to \"fit\" Powell's (1984, 1986) censored quantile regression model(s) using adaptive Markov chain Monte Carlo simulation. More precisely, mcmccqreg produces draws from the parameter distribution implied by the objective function, and then presents summary statistics describing the results of the draws. Detailed analysis of the draws is left to the user. Implementation details are discussed in Baker (2013), and the general theory in Chernozhukov and Hong (2003)."
+}

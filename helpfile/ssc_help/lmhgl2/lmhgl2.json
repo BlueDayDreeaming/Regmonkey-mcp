@@ -1,0 +1,4 @@
+{
+  "command": "lmhgl2",
+  "abtract": "lmhgl2 computes 2SLS-IV Heteroscedasticity Glejser Test"
+}

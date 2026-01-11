@@ -1,0 +1,4 @@
+{
+  "command": "gphprint",
+  "abtract": "The `gphprint` command is an outdated feature in Stata, having been replaced by the `graph print` command as of Stata 7.0. For converting graphs to other formats, users should use the `graph export` command instead."
+}

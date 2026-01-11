@@ -1,0 +1,4 @@
+{
+  "command": "gengroup",
+  "abtract": "gengroup creates groups of individuals by using the values of an ordinal variable. The module creates groups of individuals by recoding several adjacent values of the ordinal variable, until obtaining groups with more than individuals than the number defined in the minsize option."
+}

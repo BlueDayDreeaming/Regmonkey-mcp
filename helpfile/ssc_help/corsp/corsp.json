@@ -1,0 +1,4 @@
+{
+  "command": "corsp",
+  "abtract": "corsp displays a correlation matrix of the variables in varlist. Pearson's correlation coefficients are shown in the lower triangle while Spearman's rank correlations appear above the diagonal."
+}

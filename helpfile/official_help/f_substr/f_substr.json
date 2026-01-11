@@ -1,0 +1,4 @@
+{
+  "command": "f_substr",
+  "abtract": "The `f_substr` function extracts a substring from a given string, allowing users to specify the starting position and length of the substring. It is designed to handle Unicode characters, ensuring compatibility with strings containing non-ASCII characters."
+}

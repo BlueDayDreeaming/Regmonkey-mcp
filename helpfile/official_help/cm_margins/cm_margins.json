@@ -1,0 +1,4 @@
+{
+  "command": "cm_margins",
+  "abtract": "The `cm_margins` command in Stata calculates statistics based on predictions from a previously fitted choice model, offering options to average over all covariates or fix values for specific covariates. It provides estimates such as marginal predicted choice probabilities, adjusted predictions, and marginal effects, with specialized options for selecting outcomes or alternatives to focus on contrasts within choice models."
+}

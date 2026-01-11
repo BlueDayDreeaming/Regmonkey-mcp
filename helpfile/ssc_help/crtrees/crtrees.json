@@ -1,0 +1,4 @@
+{
+  "command": "crtrees",
+  "abtract": "crtrees performs Classification and Regression Trees (see Breiman et al. 1984). The procedure consists of three algorithms: tree-growing, tree-pruning, and finding the honest tree."
+}

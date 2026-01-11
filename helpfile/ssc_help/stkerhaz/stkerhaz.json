@@ -1,0 +1,4 @@
+{
+  "command": "stkerhaz",
+  "abtract": "stkerhaz computes nonparametric estimates of the baseline hazard or baseline SMR and draws the graph of the results. This command can be used after stcox. In this case it requires that you previously specified stcox's basech option. Otherwise you can specify varname storing cumulative baseline hazard."
+}

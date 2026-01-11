@@ -1,0 +1,4 @@
+{
+  "command": "nlist",
+  "abtract": "The `numlist` command in Stata expands a numeric list provided as a string, evaluates any sequence operators, and performs error checking based on specified options. The resulting expanded list of numbers is stored in `r(numlist)`."
+}

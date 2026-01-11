@@ -1,0 +1,4 @@
+{
+  "command": "ivtreatreg",
+  "abtract": "ivtreatreg estimates five different (binary) treatment models with and without idiosyncratic (or heterogeneous) average effect. Depending on the model specified, ivtreatreg provides consistent estimation of average treatment effects either under the hypothesis of \"selection on observables\" or \"selection on unobservables\" by suitably using Ordinary Least Squares (OLS), Instrumental-Variables (IV) and Selection-Model regression depending on the case."
+}

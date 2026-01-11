@@ -1,0 +1,4 @@
+{
+  "command": "bayesirf_create",
+  "abtract": "The `bayesirf create` command computes posterior summaries of impulse-response functions (IRFs), dynamic-multiplier functions, and forecast-error variance decompositions (FEVDs) in a Bayesian framework. It calculates posterior means, medians, and credible intervals for these functions, collectively referred to as Bayesian IRF results, and saves them in an IRF file for further analysis."
+}

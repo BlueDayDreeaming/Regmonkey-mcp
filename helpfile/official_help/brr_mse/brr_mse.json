@@ -1,0 +1,4 @@
+{
+  "command": "brr_mse",
+  "abtract": "The \"BRR *\" notation in Stata indicates that standard errors were computed using balanced repeated replication (BRR) with the mean squared error (MSE) formula for variance estimation, as specified by the `mse` option in `svyset` or `svy brr`. This method calculates variance by analyzing deviations of replicates from their mean, providing a robust approach to estimating standard errors in complex survey data."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "robreg10",
+  "abtract": "robreg10 provides a number of robust estimators for linear regression models. Among them are the high breakdown-point and high efficiency MM-estimator, the Huber and bisquare M-estimator, and the S-estimator, each supporting classic or robust standard errors. Furthermore, basic versions of the LMS/LQS (least median of squares) and LTS (least trimmed squares) estimators are provided. Note that the moremata package, also available from SSC, is required. A newer version of this routine is available as -robreg-."
+}

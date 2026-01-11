@@ -1,0 +1,4 @@
+{
+  "command": "ipshin",
+  "abtract": "ipshin estimates the t-test for unit roots in heterogeneous panels developed by Im, Pesaran and Shin (IPS, 1997). It allows for individual effects, time trends, and common time effects. Based on the mean of the individual Dickey-Fuller t-statistics of each unit in the panel, the IPS test assumes that all series are non-stationary under the null hypothesis. Lags of the dependent variable may be introduced to allow for serial correlation in the errors. The exact critical values of the t-bar statistic are given in IPS. After transformation by factors provided in the paper (available for no more than 8 lags on any series), the Psi[t-bar] statistic is distributed standard normal under the null hypothesis of nonstationarity. Users of Stata 11+ should use the official xtunitroot ips command."
+}

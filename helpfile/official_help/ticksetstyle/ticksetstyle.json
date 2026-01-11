@@ -1,0 +1,4 @@
+{
+  "command": "ticksetstyle",
+  "abtract": "The `ticksetstyle` command defines a composite style for axis ticks in Stata, encompassing attributes such as tick appearance, label formatting, default tick count, angle, label alternation, grid style, and labeling behavior. This style is used within scheme files and is not directly accessible through commands."
+}

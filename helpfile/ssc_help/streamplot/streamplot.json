@@ -1,0 +1,4 @@
+{
+  "command": "streamplot",
+  "abtract": "This package produces streamplots, as described in the Medium stream plots feature."
+}

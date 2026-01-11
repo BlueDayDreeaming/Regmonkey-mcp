@@ -1,0 +1,4 @@
+{
+  "command": "f_m",
+  "abtract": "The `m()` option is a synonym for `tm()` and is now considered outdated. For current usage, refer to the documentation for `tm()`."
+}

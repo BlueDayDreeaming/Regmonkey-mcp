@@ -1,0 +1,4 @@
+{
+  "command": "classmacro",
+  "abtract": "The `classmacro` command is designed to manage and manipulate class macros in Stata, providing functionality to create, modify, and utilize macros within specific classes or groups. It offers tools for organizing and accessing macro values in a structured manner, enhancing efficiency in data management and programming tasks."
+}

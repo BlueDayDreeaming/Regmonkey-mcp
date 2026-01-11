@@ -1,0 +1,4 @@
+{
+  "command": "gsem_path_notation_extensions",
+  "abtract": "This entry describes the extended path notation in Stata's `gsem` command, which allows for modeling generalized linear response variables, multilevel latent variables, categorical latent variables, and group comparisons, expanding the capabilities of generalized structural equation models (SEMs)."
+}

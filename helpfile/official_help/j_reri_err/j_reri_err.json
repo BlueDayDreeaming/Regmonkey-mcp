@@ -1,0 +1,4 @@
+{
+  "command": "j_reri_err",
+  "abtract": "The `j_reri_err` command addresses issues arising when one or more interactions yield nonpositive estimates for excess relative risk (ERR), which can complicate the interpretation of relative excess risk due to interaction, attributable proportion, and synergy index. These statistics assume positive ERR values, and nonpositive estimates may indicate incorrectly specified base levels for exposure variables, requiring careful selection of base levels to ensure positive exposure is associated with a greater probability of a positive outcome."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "weeklyclaims",
+  "abtract": "weeklyclaims (indirectly) queries the website of the US Dept. of Labor at workforcesecurity.doleta.gov and gets the latest weekly initial unemployment claims across the US or any state, whichever specified."
+}

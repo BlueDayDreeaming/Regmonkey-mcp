@@ -1,0 +1,4 @@
+{
+  "command": "ds",
+  "abtract": "The `ds` command in Stata lists variable names from the current dataset in a compact or detailed format, allowing users to specify subsets based on variable names or properties. It also stores the selected variable names in `r(varlist)` for use in subsequent commands, with no arguments listing all variables in a compact format."
+}

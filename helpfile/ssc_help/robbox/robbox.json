@@ -1,0 +1,4 @@
+{
+  "command": "robbox",
+  "abtract": "-robbox- is a command to produce (robust) box plots. Supported are the standard box plot (equivalent to -graph box-), the skewness-adjusted box plot based on the medcouple by Hubert and Vandervieren (2008), and the generalized box plot based on Tukey's g-and-h distribution by Bruffaerts et al. (2014). By default, -robbox- computes the generalized box plot."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "gr7box",
+  "abtract": "The `gr7box` command in Stata is used to create a box-and-whisker plot, which visually summarizes the distribution of up to six variables. It is part of the `graph7` suite of commands, offering a graphical representation of data spread and central tendency. For more information on `graph7`, refer to the introductory documentation."
+}

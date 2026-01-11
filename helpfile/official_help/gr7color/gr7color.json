@@ -1,0 +1,4 @@
+{
+  "command": "gr7color",
+  "abtract": "The `gr7color` command provides options for specifying colors and shading in Stata's older `graph7` command, which is used for creating graphs under version control or when explicitly invoking the legacy graph system. It allows users to define pen colors and shading styles, with pens numbered 1 through 9, and supports different visual outputs depending on the monitor or printer type."
+}

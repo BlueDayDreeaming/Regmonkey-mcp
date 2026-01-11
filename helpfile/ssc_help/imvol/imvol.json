@@ -1,0 +1,4 @@
+{
+  "command": "imvol",
+  "abtract": "imvol Computes Implied Volatility in the Black-Scholes European Option Pricing Model"
+}

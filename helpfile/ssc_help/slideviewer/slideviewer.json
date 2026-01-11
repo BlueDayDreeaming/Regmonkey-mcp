@@ -1,0 +1,4 @@
+{
+  "command": "slideviewer",
+  "abtract": "Stata module to manage and view inter-linked SMCL files displayed in the Viewer window, including subdirectory navigation to access SMCL files. slideviewer can be used to show a series of linked SMCL files (like in a slideshow or presentation using the Viewer) that are stored in sub-directories and post information about progress through the slides to r-class scalars."
+}

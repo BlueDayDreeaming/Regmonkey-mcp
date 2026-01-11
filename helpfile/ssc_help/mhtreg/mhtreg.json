@@ -1,0 +1,4 @@
+{
+  "command": "mhtreg",
+  "abtract": "mhtreg is a module for multiple hypothesis testing that asymptotically controls familywise error rate and is asymptotically balanced. It is based on List et al. (Experimental Economics, 2019) but modified to be used in a multivariate regression setting."
+}

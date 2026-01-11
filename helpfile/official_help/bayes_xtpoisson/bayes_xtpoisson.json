@@ -1,0 +1,4 @@
+{
+  "command": "bayes_xtpoisson",
+  "abtract": "The `bayes: xtpoisson` command fits a Bayesian panel-data random-effects Poisson model to analyze nonnegative count outcomes, leveraging Bayesian estimation methods for panel data."
+}

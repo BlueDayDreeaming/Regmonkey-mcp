@@ -1,0 +1,4 @@
+{
+  "command": "bayes_meprobit",
+  "abtract": "The `bayes_meprobit` command fits a Bayesian multilevel probit regression model to binary outcome data, allowing for the estimation of hierarchical or clustered effects in a Bayesian framework."
+}

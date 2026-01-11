@@ -1,0 +1,4 @@
+{
+  "command": "drarea",
+  "abtract": "The command drarea allows two range area plots to be overlapped in an intelligent way. At the moment Stata does not allow a level of transparency in the graphics engine and adopts a \"last drawn first seen\" rule. This command actually averages the colours in the overlapping area to give the illusion of transparency."
+}

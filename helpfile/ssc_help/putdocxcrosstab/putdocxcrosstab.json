@@ -1,0 +1,4 @@
+{
+  "command": "putdocxcrosstab",
+  "abtract": "putdocxcrosstab produces a twoway crosstabulation of the two variables in varlist."
+}

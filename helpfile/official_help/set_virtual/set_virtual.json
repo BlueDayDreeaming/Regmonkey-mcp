@@ -1,0 +1,4 @@
+{
+  "command": "set_virtual",
+  "abtract": "The `set_virtual` command is an outdated feature in Stata and is no longer supported or recommended for use."
+}

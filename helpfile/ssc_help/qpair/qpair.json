@@ -1,0 +1,4 @@
+{
+  "command": "qpair",
+  "abtract": "qpair performs by-person factor analysis on paired Q-sorts. The command performs factor analysis on pairs of Q-sorts (matched Q-sorts) using either principal factor, iterated principal factor, or principal-component factor extraction methods. qpair is also able to rotate factors using all factor rotation techniques available in Stata (orthogonal and oblique) including varimax, quartimax, equamax, obminin, and promax. qpair displays the eigenvalues of the correlation matrix, the factor loadings, and the uniqueness of the variables. It also provides number of Q-sorts loaded on each factor, distinguishing statements for each factor, and consensus statements. qpair is able to handle bipolar factors and identify distinguishing statements based on Cohen's effect size (d)."
+}

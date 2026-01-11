@@ -1,0 +1,4 @@
+{
+  "command": "tpoisson",
+  "abtract": "The `tpoisson` command fits a truncated Poisson regression model, accommodating scenarios where the number of event occurrences is restricted above, below, or between specific truncation points. It is suitable when data is not observed in the truncated range, with default left-truncation at zero but allowing for customizable truncation points."
+}

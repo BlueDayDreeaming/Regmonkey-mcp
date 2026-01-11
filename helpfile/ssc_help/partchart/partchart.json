@@ -1,0 +1,4 @@
+{
+  "command": "partchart",
+  "abtract": "partchart is used for the automatic output of a participant's characteristics, baseline characteristics, or demographics table to a variety of formats, while also giving the user control over formatting, and thus facilitating complete reproducibility."
+}

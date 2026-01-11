@@ -1,0 +1,4 @@
+{
+  "command": "sptobitmstardxt",
+  "abtract": "sptobitmstardxt module to estimate Tobit (m-STAR) Spatial Multiparametric Spatio Temporal AutoRegressive Regression for Spatial Durbin Panel Models sptobitmstardxt calculates Spatial Autocorrelation, Non Normality, Heteroscedasticity, and Total, Direct, and InDirect Marginal Effects and Elasticities."
+}

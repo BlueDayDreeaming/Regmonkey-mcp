@@ -1,0 +1,4 @@
+{
+  "command": "adofile",
+  "abtract": "An ado-file is a text file containing a Stata program that extends Stata's functionality by allowing users to create custom commands. When Stata encounters an unrecognized command, it searches for an ado-file with the same name along the ado-file path, executing it as if it were a built-in command. Users can write and store ado-files in the current directory for project-specific use or in their PERSONAL directory for broader utility, and they can share ado-files online for collaboration."
+}

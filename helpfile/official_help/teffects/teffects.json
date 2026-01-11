@@ -1,0 +1,4 @@
+{
+  "command": "teffects",
+  "abtract": "The `teffects` command in Stata estimates potential-outcome means, average treatment effects, and average treatment effects on the treated using observational data. It offers various estimation methods, including regression adjustment, inverse-probability weighting, matching, and doubly robust techniques, and supports a range of outcome types and multivalued treatments."
+}

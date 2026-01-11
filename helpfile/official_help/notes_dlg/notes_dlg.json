@@ -1,0 +1,4 @@
+{
+  "command": "notes_dlg",
+  "abtract": "The `notes_dlg` command provides a dialog-based interface for managing notes in Stata, allowing users to list, search, and renumber notes associated with variables. This tool simplifies the process of organizing and accessing variable notes through an intuitive graphical interface."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_latent",
+  "abtract": "The `contents_stat_latent` command provides a listing of help files related to latent variable models in Stata, offering a structured overview of available statistical tools and resources for latent variable analysis."
+}

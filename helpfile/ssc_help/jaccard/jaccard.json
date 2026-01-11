@@ -1,0 +1,4 @@
+{
+  "command": "jaccard",
+  "abtract": "jaccard calculates the Jaccard measure of similarity of two or more sets, or its complement, and plots results in a tabular bar chart. Set membership is specified by a bundle of indicator variables. Optionally, the count in each intersection may be plotted instead. For sets A, B the number of elements in their intersection is divided by the number of elements in their union to give a measure between 0 (A and B are disjoint) and 1 (A and B are identical)."
+}

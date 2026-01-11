@@ -1,0 +1,4 @@
+{
+  "command": "eventstudy",
+  "abtract": "eventstudy can carry out a standard market model event study. it calculate the abnormal returns and Cumulative abnormal returns for each event. To run this command, you have to specify the parameters on event file, trading file, and event windows by using option."
+}

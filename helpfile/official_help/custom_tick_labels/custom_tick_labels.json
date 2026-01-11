@@ -1,0 +1,4 @@
+{
+  "command": "custom_tick_labels",
+  "abtract": "The `custom_tick_labels` command allows users to specify non-numeric labels for axis ticks in Stata by pairing numeric positions with corresponding text labels enclosed in double quotes. This feature is useful for customizing axis labels with meaningful text, such as categories, abbreviations, or specific identifiers, enhancing the clarity and interpretability of visualizations."
+}

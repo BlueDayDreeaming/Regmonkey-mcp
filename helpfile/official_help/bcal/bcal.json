@@ -1,0 +1,4 @@
+{
+  "command": "bcal",
+  "abtract": "The `bcal` command in Stata manages business calendars, allowing users to list, describe, load, and create calendars. It provides tools to check existing calendars, explore available calendars, and generate new ones based on date variables, with options to exclude specific dates. Programmers can use it to load and debug custom calendars."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "kit_livingincome",
+  "abtract": "kitli_gap2bm produces tables and bar charts of the Gap to the Living Income Benchmark, optionally per group. kitli_compare2bm produces tables, bar charts and density (kernel smoothened) plots as fractions about the distribution of total household income with the goal of comparing to the benchmark value. Optionally it includes the intrinsic value of food crops produced and consumed at home. If a grouping variable is used, it creates, optionally, a detailed graph per group and a combined graph."
+}

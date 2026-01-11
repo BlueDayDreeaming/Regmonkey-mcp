@@ -1,0 +1,4 @@
+{
+  "command": "cluster_utility",
+  "abtract": "The `cluster_utility` commands in Stata provide tools for managing and inspecting cluster objects, including listing, renaming, and removing clusters, as well as updating variable names within cluster analyses. These utilities offer both user-level and programming-level control over cluster objects, enabling detailed manipulation and organization of cluster-related data and analyses."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "eprobit",
+  "abtract": "The `eprobit` command fits a probit regression model that handles endogenous covariates, nonrandom treatment assignment, and endogenous sample selection, accommodating continuous, binary, and ordinal endogenous variables. It allows for treatment assignment to be either endogenous or exogenous and can use probit or tobit models for sample selection. The `xteprobit` variant extends this by incorporating random effects to account for correlation within panels or groups."
+}

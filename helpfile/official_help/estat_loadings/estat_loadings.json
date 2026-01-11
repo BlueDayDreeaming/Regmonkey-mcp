@@ -1,0 +1,4 @@
+{
+  "command": "estat_loadings",
+  "abtract": "The `estat loadings` command is used after estimation commands to display factor loadings, which represent the relationship between observed variables and latent factors in factor analysis or structural equation models. It provides insights into how strongly each observed variable is associated with the underlying factors."
+}

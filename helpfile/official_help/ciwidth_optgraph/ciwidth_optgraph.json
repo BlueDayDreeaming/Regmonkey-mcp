@@ -1,0 +1,4 @@
+{
+  "command": "ciwidth_optgraph",
+  "abtract": "The `ciwidth_optgraph` option allows users to generate a graph of the results from the `ciwidth` command in Stata. It provides flexibility for customizing the graph's appearance, though often the basic graph option suffices for most needs."
+}

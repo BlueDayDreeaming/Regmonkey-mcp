@@ -1,0 +1,4 @@
+{
+  "command": "isa",
+  "abtract": "isa produces a figure for the sensitivity analysis developed by Imbens (American Economic Review, 2003). Observational studies cannot control for the bias due to the omission of unobservables. The sensitivity analysis provides a benchmark about how strong assumption about unobservables researchers need to make to maintain the causal interpretation."
+}

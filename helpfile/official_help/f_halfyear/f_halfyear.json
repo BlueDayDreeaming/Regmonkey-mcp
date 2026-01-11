@@ -1,0 +1,4 @@
+{
+  "command": "f_halfyear",
+  "abtract": "The `f_halfyear` function in Stata is designed to calculate or manipulate data related to half-year periods, likely converting or categorizing dates or time variables into half-year intervals. It may be useful for time-series analysis or data aggregation tasks where half-year groupings are required."
+}

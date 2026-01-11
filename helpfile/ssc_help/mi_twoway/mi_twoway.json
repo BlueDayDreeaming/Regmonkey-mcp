@@ -1,0 +1,4 @@
+{
+  "command": "mi_twoway",
+  "abtract": "mi_twoway is an implementation of the multiple imputation procedure proposed by Van Ginkel for computing scores on questionnaires containing missing item responses. Two methods are available: imputations based on a fixed effects two-way ANOVA, and imputations generated using data augmentation based on a mixed effect two-way ANOVA (with a random person effect assumed to follow a Normal distribution and a fixed item effect. mi_twoway is fully compatible with all the Sata mi procedures. The data is set and imputed using mi_twoway, but all the estimations using multiple imputations are performed using the standard mi procedures."
+}

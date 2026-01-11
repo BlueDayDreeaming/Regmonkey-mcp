@@ -1,0 +1,4 @@
+{
+  "command": "svycanon",
+  "abtract": "The post estimation command svycanon extends the functionality of canon by calculating the test statistics, degrees of freedom and p-values necessary to assess the statistical significance of the secondary canonical correlations. This is done according to the methods Wilks' lambda, Pillai's trace, and Hotelling-Lawley trace and Roy's largest root. svycanon also implements a novel algorithm that allows the inclusion of complex survey design factors, e.g., strata, cluster and replicate weights, in the estimation of the statistical significance of the canonical correlations. The units and variables graphs drawn by svycanon further complement the information listed by the existing canon post estimation commands."
+}

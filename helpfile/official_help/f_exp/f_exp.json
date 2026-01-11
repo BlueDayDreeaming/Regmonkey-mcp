@@ -1,0 +1,4 @@
+{
+  "command": "f_exp",
+  "abtract": "The `f_exp` function in Stata calculates the exponential of a number, returning the value of e raised to the power of the specified argument. It is commonly used in mathematical and statistical computations to model exponential growth or decay."
+}

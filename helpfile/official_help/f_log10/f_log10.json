@@ -1,0 +1,4 @@
+{
+  "command": "f_log10",
+  "abtract": "The `f_log10` function calculates the base-10 logarithm of a given value, which is useful for transforming data to a logarithmic scale or performing logarithmic calculations in Stata."
+}

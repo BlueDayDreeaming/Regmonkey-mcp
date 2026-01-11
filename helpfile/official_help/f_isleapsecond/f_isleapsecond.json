@@ -1,0 +1,4 @@
+{
+  "command": "f_isleapsecond",
+  "abtract": "The `f_isleapsecond` function determines whether a given timestamp includes a leap second, returning a value indicating the presence of a leap second in the specified time. It is useful for precise time calculations that account for leap seconds in the Coordinated Universal Time (UTC) system."
+}

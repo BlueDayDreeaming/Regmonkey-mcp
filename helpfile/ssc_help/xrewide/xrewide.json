@@ -1,0 +1,4 @@
+{
+  "command": "xrewide",
+  "abtract": "The xrewide package is an extended version of reshape wide, which saves results in variable characteristics, in addition to the dataset characteristics saved by reshape. This is done using additional options for assigning the values and/or value labels of the j-variable to characteristics of the corresponding generated output variables. These characteristics can be useful for defining column headings if the reshaped output dataset is output to a table using the listtab package, which can be downloaded from SSC."
+}

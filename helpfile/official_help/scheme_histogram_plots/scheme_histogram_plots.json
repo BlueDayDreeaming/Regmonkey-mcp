@@ -1,0 +1,4 @@
+{
+  "command": "scheme_histogram_plots",
+  "abtract": "The `scheme_histogram_plots` command in Stata provides scheme entries to customize the appearance of histogram plots. It includes primary entries for controlling features like bar fill color, intensity, outline, and markers, as well as composite entries that define styles for bars, outlines, and markers. These entries allow users to tailor the visual characteristics of histogram plots according to their preferences or specific requirements."
+}

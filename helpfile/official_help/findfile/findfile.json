@@ -1,0 +1,4 @@
+{
+  "command": "findfile",
+  "abtract": "The `findfile` command searches for a specified file along a predefined path, typically the ado-path used by Stata for locating ado-files and help files. If the file is found, it displays the fully qualified name and stores it in `r(fn)`; otherwise, it issues a file-not-found error (r(601)). In programming, `findfile` is often used quietly to avoid displaying output."
+}

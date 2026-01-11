@@ -1,0 +1,4 @@
+{
+  "command": "graph_height",
+  "abtract": "The `graph_height` command allows users to specify the height of graphs when exporting them to portable network graphics (PNG) or tagged image file format (TIFF). It also enables customization of textbox heights and concept definitions within graph layouts."
+}

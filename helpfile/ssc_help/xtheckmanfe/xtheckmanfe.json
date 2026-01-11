@@ -1,0 +1,4 @@
+{
+  "command": "xtheckmanfe",
+  "abtract": "xtheckmanfe estimates fixed effects panel models in the presence of endogeneity and sample selection using a Mundlak estimation device, following the estimator proposed in Wooldridge (J. Econometrics, 1995) and Semykina and Wooldridge (J. Econometrics, 2010). xtheckmanfe provides standard errors using a bootstrap procedure."
+}

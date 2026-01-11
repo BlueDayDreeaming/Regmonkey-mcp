@@ -1,0 +1,4 @@
+{
+  "command": "marhis",
+  "abtract": "marhis generates predictive margins and marginal effects plots with a histogram summarizing the distribution of the variable on the x-axis."
+}

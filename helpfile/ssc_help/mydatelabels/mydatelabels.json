@@ -1,0 +1,4 @@
+{
+  "command": "mydatelabels",
+  "abtract": "mydatelabels generate axis labels with a label every time a component (hour, month, year) changes."
+}

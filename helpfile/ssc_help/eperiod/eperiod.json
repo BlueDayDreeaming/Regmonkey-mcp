@@ -1,0 +1,4 @@
+{
+  "command": "eperiod",
+  "abtract": "For the elapsed time between final_date and initial_date, eperiod calculates the number of Years, Month, or days according to the specified option. Input variables could either have a date format or not."
+}

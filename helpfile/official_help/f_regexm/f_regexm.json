@@ -1,0 +1,4 @@
+{
+  "command": "f_regexm",
+  "abtract": "The `f_regexm` command in Stata allows users to perform pattern matching using regular expressions, enabling efficient data manipulation and filtering based on text patterns. It can be used to identify and list observations that match specific patterns, generate new variables based on pattern matches, and replace values conditionally, making it a powerful tool for text-based data analysis."
+}

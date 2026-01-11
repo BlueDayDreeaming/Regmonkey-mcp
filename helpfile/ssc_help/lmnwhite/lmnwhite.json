@@ -1,0 +1,4 @@
+{
+  "command": "lmnwhite",
+  "abtract": "lmnwhite Computes White Non Normality Lagrange Multiplier Test after OLS Regression"
+}

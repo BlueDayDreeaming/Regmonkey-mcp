@@ -1,0 +1,4 @@
+{
+  "command": "tssmooth_dexponential",
+  "abtract": "`tssmooth_dexponential` models the trend of a variable where the differences between consecutive values exhibit serial correlation, specifically by assuming that the second difference of the variable follows a low-order moving-average process."
+}

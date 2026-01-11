@@ -1,0 +1,4 @@
+{
+  "command": "socstrat",
+  "abtract": "socstrat is designed to calculate and analyze social stratification variables based on two variables: the National Statistics Socio-Economic Classification (NS-SEC) or Registrar General's Social Class (RGSC). The command requires at least two variables to define the standard occupation classification (SOC) code and the employment status (via the socstatus() option) and generates a new variable that represents the computed social stratification variable."
+}

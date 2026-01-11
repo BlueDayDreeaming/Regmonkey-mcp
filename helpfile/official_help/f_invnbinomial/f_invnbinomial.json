@@ -1,0 +1,4 @@
+{
+  "command": "f_invnbinomial",
+  "abtract": "The `f_invnbinomial` function computes the inverse cumulative distribution function (CDF) for the negative binomial distribution, returning the value of the random variable corresponding to a given probability. It is used to determine the quantile associated with a specified probability level in a negative binomial distribution."
+}

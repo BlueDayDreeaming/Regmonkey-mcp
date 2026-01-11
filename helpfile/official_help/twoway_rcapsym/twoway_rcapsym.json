@@ -1,0 +1,4 @@
+{
+  "command": "twoway_rcapsym",
+  "abtract": "The `twoway rcapsym` command in Stata creates a range plot that displays two y-variables, such as high and low values or confidence limits, using spikes capped with marker symbols. This visualization is useful for representing ranges, such as daily stock price fluctuations or statistical confidence intervals."
+}

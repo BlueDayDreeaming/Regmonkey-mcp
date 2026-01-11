@@ -1,0 +1,4 @@
+{
+  "command": "ts_glossary",
+  "abtract": "The `ts_glossary` command provides definitions for commonly used terms in time series analysis, serving as a reference for understanding key concepts and terminology in this field."
+}

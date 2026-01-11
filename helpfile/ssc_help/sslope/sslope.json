@@ -1,0 +1,4 @@
+{
+  "command": "sslope",
+  "abtract": "This routine calculates simple slopes for interactions between continuous variables in regression analysis."
+}

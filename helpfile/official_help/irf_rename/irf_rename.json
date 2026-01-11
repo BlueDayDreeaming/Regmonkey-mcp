@@ -1,0 +1,4 @@
+{
+  "command": "irf_rename",
+  "abtract": "The `irf_rename` command allows users to change the name of a set of impulse response function (IRF) results stored in the active IRF file, facilitating organization and management of multiple IRF sets within a single file."
+}

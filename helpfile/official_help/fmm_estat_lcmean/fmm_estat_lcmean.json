@@ -1,0 +1,4 @@
+{
+  "command": "fmm_estat_lcmean",
+  "abtract": "The `fmm_estat_lcmean` command generates a table displaying the marginal predicted means of the outcome variable within each latent class. For models with multiple outcomes, a separate table is produced for each outcome. This command can also be used after `fmm` to visualize the marginal predicted means for each class."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "gsem_postestimation",
+  "abtract": "The `gsem_postestimation` command provides a suite of tools for analyzing and interpreting models estimated using the `gsem` command in Stata. These tools include displaying exponentiated coefficients, assessing latent class models, calculating marginal effects, conducting hypothesis tests, and more, offering comprehensive postestimation features for generalized structural equation models."
+}

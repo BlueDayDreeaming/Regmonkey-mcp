@@ -1,0 +1,4 @@
+{
+  "command": "sublime",
+  "abtract": "sublime automates the installation process of StataEditor, a Sublime Text package enabling Stata users to interactively send code to Stata from Sublime Text. After getting StataEditor and Pywin32 via Package Control, to run Stata and execute this command will finish the setup of StataEditor."
+}

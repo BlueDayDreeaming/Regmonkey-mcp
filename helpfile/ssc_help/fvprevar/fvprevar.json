@@ -1,0 +1,4 @@
+{
+  "command": "fvprevar",
+  "abtract": "fvprevar is an extended version of fvrevar, which returns the generated result variables as permanent variables (instead of as temporary variables), with names prefixed with a user-specified stub."
+}

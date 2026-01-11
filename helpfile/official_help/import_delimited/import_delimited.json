@@ -1,0 +1,4 @@
+{
+  "command": "import_delimited",
+  "abtract": "The `import_delimited` command in Stata is used to read text files into memory, where each line represents an observation and values are separated by delimiters such as commas, tabs, or other specified characters. It is commonly used for importing comma-separated values (.csv) or tab-separated text files, and there are additional Stata commands available for other data import needs."
+}

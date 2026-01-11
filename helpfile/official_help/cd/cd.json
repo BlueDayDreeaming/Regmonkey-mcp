@@ -1,0 +1,4 @@
+{
+  "command": "cd",
+  "abtract": "The `cd` command in Stata is used to change or display the current working directory. In Windows, it changes the directory to the specified path or displays the current directory, while in Mac and Unix, it changes to the specified directory or the home directory if none is specified. It is important to note that using the shell command `!cd` does not affect Stata's working directory."
+}

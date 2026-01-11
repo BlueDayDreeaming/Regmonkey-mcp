@@ -1,0 +1,4 @@
+{
+  "command": "ameans",
+  "abtract": "The `ameans` command calculates the arithmetic, geometric, and harmonic means along with their confidence intervals for each variable in the dataset, or for a specified list of variables. It provides a comprehensive summary of central tendencies and their variability, with `gmeans` and `hmeans` serving as aliases for the same functionality."
+}

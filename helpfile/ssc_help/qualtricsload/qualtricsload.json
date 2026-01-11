@@ -1,0 +1,4 @@
+{
+  "command": "qualtricsload",
+  "abtract": "qualtricsload downloads survey responses directly from Qualtrics using the Qualtrics API and optionally translates the dataset to Stata format. Your Qualtrics account must have API access enabled, and you must obtain an API token. See Generating an API Token for instructions on checking access and obtaining a token from Qualtrics. You also need to know your Qualtrics datacenter id, which is usually the two or three letters and a number that preceed \"qualtrics\" in the URL for your Qualtrics login. See Locating the Datacenter ID for help finding it."
+}

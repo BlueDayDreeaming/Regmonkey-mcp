@@ -1,0 +1,4 @@
+{
+  "command": "confall",
+  "abtract": "confall plots and displays effect estimates from models with all possible combinations of potential confounders.The first independent variable is the exposure of interest and all other independent variables are potential confounders."
+}

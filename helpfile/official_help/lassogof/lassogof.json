@@ -1,0 +1,4 @@
+{
+  "command": "lassogof",
+  "abtract": "The `lassogof` command calculates goodness-of-fit measures for predictions after various estimation commands, including linear models, logit, probit, Poisson, and Cox models. It displays mean squared error and R-squared for linear models, and deviance and deviance ratio for other models, enabling comparisons across different estimation methods."
+}

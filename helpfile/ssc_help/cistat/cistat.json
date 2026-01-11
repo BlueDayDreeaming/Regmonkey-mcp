@@ -1,0 +1,4 @@
+{
+  "command": "cistat",
+  "abtract": "cistat calculates and displays for the groups or variables specified the number of observations, mean, standard error of the mean and confidence interval for the mean. The results may be stored in a matrix for further use, which is its main advantage over the ci command of official Stata. Stata 6.0 is required."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "asclogit",
+  "abtract": "The `asclogit` command in Stata fits McFadden's choice model, a type of conditional logistic regression, by analyzing multiple observations per case (e.g., individual or decision) where each observation represents a potential alternative. It supports both alternative-specific variables, which vary across cases and alternatives, and case-specific variables, which vary only across cases."
+}

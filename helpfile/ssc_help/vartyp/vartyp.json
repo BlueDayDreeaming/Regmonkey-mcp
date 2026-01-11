@@ -1,0 +1,4 @@
+{
+  "command": "vartyp",
+  "abtract": "The vartyp command can be used to set a variable characteristic describing what type it is (ID, discrete, ordinal, continuous, or date) to determine what information to display."
+}

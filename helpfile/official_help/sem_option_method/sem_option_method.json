@@ -1,0 +1,4 @@
+{
+  "command": "sem_option_method",
+  "abtract": "The `sem_option_method` specifies the estimation method used to calculate parameters and the variance-covariance matrix of estimates (VCE), which includes standard errors, in structural equation modeling (SEM) analyses."
+}

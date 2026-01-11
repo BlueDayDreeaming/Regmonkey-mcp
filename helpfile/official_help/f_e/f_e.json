@@ -1,0 +1,4 @@
+{
+  "command": "f_e",
+  "abtract": "The `f_e` command is a function in Stata used to calculate the exponential function, returning the value of e raised to the power of a specified argument. It is commonly used in mathematical and statistical computations within Stata."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "apch",
+  "abtract": "apch is an age-period-cohort model packages that tests effects of hysteresis. It handles and APC model with 0-sum 0-slope coefficients and then tests the stability of cohort effect over life course with a hysteresis coefficient =0 in case of hysteresis, 1 in case of mathew effect, -1 in case of perfect resilience This package is based on the Stata's glm command."
+}

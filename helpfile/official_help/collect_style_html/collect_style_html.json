@@ -1,0 +1,4 @@
+{
+  "command": "collect_style_html",
+  "abtract": "The `collect_style_html` command in Stata is used to specify styles for exporting tables from a collection to an HTML file. When invoked without options, it clears the existing HTML appearance styles for the current collection."
+}

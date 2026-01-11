@@ -1,0 +1,4 @@
+{
+  "command": "twoway_qfit",
+  "abtract": "The `twoway qfit` command in Stata performs a quadratic regression of `yvar` on `xvar` and its squared term, calculates the predicted values, and plots the resulting quadratic curve."
+}

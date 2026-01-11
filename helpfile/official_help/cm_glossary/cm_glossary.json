@@ -1,0 +1,4 @@
+{
+  "command": "cm_glossary",
+  "abtract": "This command provides definitions for commonly used terms in the context of the command or package it belongs to, serving as a glossary for users."
+}

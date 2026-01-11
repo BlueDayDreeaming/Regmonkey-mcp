@@ -1,0 +1,4 @@
+{
+  "command": "opts_exclusive",
+  "abtract": "`opts_exclusive` is a programming tool in Stata that checks for mutually exclusive options or suboptions. If more than one option from a specified list is encountered, it displays an error message and sets a return code, defaulting to 198, unless a custom code is provided. For suboptions, it can also specify the parent option name in the error message. If fewer than two options are listed, it exits silently with a return code of 0."
+}

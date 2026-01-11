@@ -1,0 +1,4 @@
+{
+  "command": "fedistr",
+  "abtract": "fedistr allows the user to visualize how much variance is left and what the residualized distribution looks like after accounting for fixed effects and/or linear covariates."
+}

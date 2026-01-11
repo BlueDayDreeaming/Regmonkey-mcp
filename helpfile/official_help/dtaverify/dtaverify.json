@@ -1,0 +1,4 @@
+{
+  "command": "dtaverify",
+  "abtract": "dtaverify checks if a file adheres to StataCorp's specified standard and provides details on any deviations if the file is improperly constructed."
+}

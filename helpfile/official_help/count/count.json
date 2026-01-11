@@ -1,0 +1,4 @@
+{
+  "command": "count",
+  "abtract": "The `count` command in Stata calculates and displays the number of observations that meet specified conditions. If no conditions are provided, it shows the total number of observations in the dataset."
+}

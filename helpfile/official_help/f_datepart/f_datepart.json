@@ -1,0 +1,4 @@
+{
+  "command": "f_datepart",
+  "abtract": "The `f_datepart` function extracts specific components (e.g., year, month, day) from a date variable in Stata, allowing users to manipulate or analyze date parts separately. It is useful for data cleaning, time-series analysis, or creating new variables based on date components."
+}

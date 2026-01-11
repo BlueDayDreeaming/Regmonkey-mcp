@@ -1,0 +1,4 @@
+{
+  "command": "gsdesign_usermethod",
+  "abtract": "The `gsdesign_usermethod` command enables users to incorporate custom methods for designing group sequential trials, allowing them to generate stopping boundaries and produce corresponding tables and graphs."
+}

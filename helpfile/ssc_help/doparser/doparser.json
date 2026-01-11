@@ -1,0 +1,4 @@
+{
+  "command": "doparser",
+  "abtract": "Using regular expressions, doparser reads plain-text files and analyzes them looking for dta-files used in them (whatever form of how are used) and builds a summary table pointing every dta-files including name, type (usage), line number and location (directory)."
+}

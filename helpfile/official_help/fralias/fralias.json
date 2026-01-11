@@ -1,0 +1,4 @@
+{
+  "command": "fralias",
+  "abtract": "The `fralias` command in Stata allows users to define variable aliases that reference variables from linked frames. These aliases act like copies of variables but consume minimal memory and cannot be modified, enabling efficient use of linked frame data in statistical and data management commands. The `fralias describe` subcommand provides a summary of alias variables in the current frame."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "graph_describe",
+  "abtract": "The `graph describe` command provides detailed information about the contents of a graph, whether it is stored in memory or on disk, allowing users to inspect its structure and components."
+}

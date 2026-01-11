@@ -1,0 +1,4 @@
+{
+  "command": "fieldarea",
+  "abtract": "fieldarea computes the area of an irregularly shaped plot from GPS coordinates of its vertices."
+}

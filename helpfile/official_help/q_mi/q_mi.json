@@ -1,0 +1,4 @@
+{
+  "command": "q_mi",
+  "abtract": "The `q_mi` command provides access to datasets used in the Stata Multiple-Imputation Reference Manual, Release 18. These datasets are designed to illustrate various features of Stata's multiple-imputation capabilities and should not be used for actual data analysis. Examples include datasets such as `mheart0.dta`, `mheart5.dta`, and others, each demonstrating specific functionalities or concepts related to multiple imputation."
+}

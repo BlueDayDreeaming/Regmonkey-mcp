@@ -1,0 +1,4 @@
+{
+  "command": "roctab",
+  "abtract": "The `roctab` command in Stata performs receiver operating characteristic (ROC) analyses for rating and discrete classification data, requiring a reference variable (`refvar`) coded as 0 and 1 to indicate true states and a classification variable (`classvar`) with at least ordinal values representing diagnostic test outcomes. It calculates the area under the ROC curve by default and offers options to plot the ROC curve, display data in tabular form, and generate Lorenz-like plots."
+}

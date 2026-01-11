@@ -1,0 +1,4 @@
+{
+  "command": "j_collect_tags",
+  "abtract": "The `j_collect_tags` command allows users to add custom tags to collected results in Stata, organizing them by dimensions and levels for later use in table layout and customization. Tags can include numerical or string levels, with string levels requiring quotation marks if they contain spaces, and multiple tags can be attached to the same result for more detailed categorization."
+}

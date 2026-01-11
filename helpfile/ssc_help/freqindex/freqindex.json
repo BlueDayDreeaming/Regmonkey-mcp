@@ -1,0 +1,4 @@
+{
+  "command": "freqindex",
+  "abtract": "freqindex indexes each singular term in a given string variable from the current dataset and computes its frequencies. It returns a new dataset containing a string variable listing the terms and a numeric variable with the corresponding frequencies."
+}

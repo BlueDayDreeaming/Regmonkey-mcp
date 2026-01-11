@@ -1,0 +1,4 @@
+{
+  "command": "psidtools",
+  "abtract": "psid is an interface to the \"Panel Study of Income Dynamics\" (PSID) and to the American branch of the \"Cross National Equivalence File\" (CNEF)."
+}

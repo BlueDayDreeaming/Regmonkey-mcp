@@ -1,0 +1,4 @@
+{
+  "command": "nbreg_postestimation",
+  "abtract": "The `nbreg_postestimation` command provides postestimation tools for models estimated using `nbreg` or `gnbreg`, allowing users to calculate various predictions such as marginal means, predictive margins, and average marginal effects. It also supports generating predictions like the number of events, incidence rates, probabilities, and standard errors, with additional options for `gnbreg`-specific predictions such as alpha values and their standard errors."
+}

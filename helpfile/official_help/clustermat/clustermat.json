@@ -1,0 +1,4 @@
+{
+  "command": "clustermat",
+  "abtract": "`clustermat` performs hierarchical cluster analysis on a dissimilarity matrix, offering all Stata's hierarchical clustering methods. It is part of the cluster suite and can be used to analyze data, determine groupings, and generate dendrograms, with additional commands for managing cluster results."
+}

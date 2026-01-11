@@ -1,0 +1,4 @@
+{
+  "command": "dstdize",
+  "abtract": "The `dstdize` command calculates standardized rates by computing a weighted average of stratum-specific rates, while `istdize` generates indirectly standardized rates suitable for scenarios where stratum-specific rates for the study population are unavailable or unreliable. Additionally, `istdize` provides a point estimate and exact confidence interval for the standardized mortality ratio (SMR) or standardized incidence ratio."
+}

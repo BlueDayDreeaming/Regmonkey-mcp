@@ -1,0 +1,4 @@
+{
+  "command": "clogit_postestimation",
+  "abtract": "The `clogit_postestimation` command provides postestimation tools for conditional logistic regression models estimated using the `clogit` command in Stata. It offers a range of statistics and diagnostics, including marginal effects, predictive margins, influence statistics, and residuals, with some options restricted based on the model specification or survey design."
+}

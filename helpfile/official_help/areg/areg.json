@@ -1,0 +1,4 @@
+{
+  "command": "areg",
+  "abtract": "The `areg` command in Stata fits a linear regression model while absorbing the effects of a categorical factor, suitable for datasets with a fixed number of groups. It is particularly efficient for large datasets with many groups but is not designed for scenarios where the number of groups grows with the sample size, unlike the `xtreg, fe` command."
+}

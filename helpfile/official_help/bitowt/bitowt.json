@@ -1,0 +1,4 @@
+{
+  "command": "bitowt",
+  "abtract": "The `bitowt` command in Stata converts binary frequency records into frequency-weighted data by using a specified variable for case counts (`case#_var`) and another for the total population (`pop_var`). This transformation modifies the dataset in memory to reflect weighted observations."
+}

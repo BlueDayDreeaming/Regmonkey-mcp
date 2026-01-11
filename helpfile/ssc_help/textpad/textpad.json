@@ -1,0 +1,4 @@
+{
+  "command": "textpad",
+  "abtract": "textpad calls the TextPad text editor, if this editor is installed on the user's system. The TextPad text editor is a powerful multi-purpose text editor, available under Microsoft Windows operating environments."
+}

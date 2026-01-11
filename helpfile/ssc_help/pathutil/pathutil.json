@@ -1,0 +1,4 @@
+{
+  "command": "pathutil",
+  "abtract": "path is a bundle of utility commands for file path manipulation."
+}

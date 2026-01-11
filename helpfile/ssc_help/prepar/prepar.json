@@ -1,0 +1,4 @@
+{
+  "command": "prepar",
+  "abtract": "This program writes the input code and data file for PARSCALE, which is a real time-saver if you aren't familiar with PARSCALE."
+}

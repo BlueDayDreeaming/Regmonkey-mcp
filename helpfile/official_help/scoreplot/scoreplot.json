@@ -1,0 +1,4 @@
+{
+  "command": "scoreplot",
+  "abtract": "The `scoreplot` command generates scatterplots of score variables after factor analysis or principal component analysis (PCA), and discriminant score variables after linear discriminant analysis (LDA). The `loadingplot` command creates scatterplots of loadings (factors or components) from factor analysis or PCA, as well as standardized discriminant function loadings from LDA."
+}

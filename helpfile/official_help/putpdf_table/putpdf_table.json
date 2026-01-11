@@ -1,0 +1,4 @@
+{
+  "command": "putpdf_table",
+  "abtract": "The `putpdf_table` command in Stata creates a new table in the active PDF file, allowing users to generate tables from various data sources such as memory data, matrices, and estimation results."
+}

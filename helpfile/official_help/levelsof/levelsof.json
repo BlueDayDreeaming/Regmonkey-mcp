@@ -1,0 +1,4 @@
+{
+  "command": "levelsof",
+  "abtract": "The `levelsof` command in Stata displays a sorted list of the unique values of a specified variable, providing a concise overview of its distinct levels."
+}

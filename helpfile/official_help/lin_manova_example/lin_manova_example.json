@@ -1,0 +1,4 @@
+{
+  "command": "lin_manova_example",
+  "abtract": "This command provides examples of linear expressions used to test specific hypotheses about coefficients in a multivariate analysis of variance (MANOVA) model. It demonstrates how to compare coefficients across different levels of categorical variables, test interactions, and evaluate relationships involving continuous variables within the context of MANOVA."
+}

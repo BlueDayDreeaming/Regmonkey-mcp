@@ -1,0 +1,4 @@
+{
+  "command": "r2sem",
+  "abtract": "r2sem computes overall system R-squared (R2), overall system F-Test significance, and overall system Chi2-Test significance after (SEM) Structural Equation Modeling"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "infile2",
+  "abtract": "The `infile2` command in Stata reads datasets stored in text format by first interpreting a dictionary file that specifies the data structure, then importing the data file. It supports ASCII and UTF-8 encoded strings, with options for converting EBCDIC to ASCII and handling string lengths up to 100,000 bytes. While it can import both numeric and string data, alternative commands like `infix` may offer more flexibility for specific file formats."
+}

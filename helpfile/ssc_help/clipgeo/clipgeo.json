@@ -1,0 +1,4 @@
+{
+  "command": "clipgeo",
+  "abtract": "This package is a collection of two commands clippolyline and clippolygon."
+}

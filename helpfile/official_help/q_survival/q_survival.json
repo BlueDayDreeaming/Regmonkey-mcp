@@ -1,0 +1,4 @@
+{
+  "command": "q_survival",
+  "abtract": "The `q_survival` command provides datasets for demonstrating Stata's survival analysis capabilities in Release 18. These datasets are designed to illustrate various features and are not intended for actual analysis. Examples include datasets like `ctset1.dta`, `ctset2.dta`, and others, each with specific use cases for survival analysis techniques."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "moments",
+  "abtract": "moments calculates mean, standard deviation, skewness and kurtosis for a list of variables. moments differs from summarize and tabstat mainly in offering greater user control over form of output."
+}

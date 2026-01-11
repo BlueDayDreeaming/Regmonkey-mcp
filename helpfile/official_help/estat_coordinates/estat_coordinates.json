@@ -1,0 +1,4 @@
+{
+  "command": "estat_coordinates",
+  "abtract": "The `estat_coordinates` command provides information about the coordinate system used in spatial data analysis, typically following a spatial estimation command. It helps users understand the spatial reference system and coordinate transformations applied to the data."
+}

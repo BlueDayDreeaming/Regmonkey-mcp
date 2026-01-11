@@ -1,0 +1,4 @@
+{
+  "command": "arfima_postestimation",
+  "abtract": "The `arfima_postestimation` command provides tools for analyzing and interpreting results after fitting an ARFIMA model in Stata. It includes specialized commands for estimating autocorrelations, autocovariances, impulse response functions, and spectral densities, as well as standard postestimation features for hypothesis testing and prediction. Additionally, the `predict` command allows users to generate various types of predictions, such as expected values, innovations, and differenced series, with options for forecasting and error estimation."
+}

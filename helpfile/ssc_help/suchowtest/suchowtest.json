@@ -1,0 +1,4 @@
+{
+  "command": "suchowtest",
+  "abtract": "suchowtest performs successive Chow tests on cross-section and time series data. Habitually, when we are doing the Chow test, we split the sample of study in two subsamples using an exogenous break point. Unlike the previous method, the command suchowtest finds the break point endogenously. We do not have to supply a break point. If there is a threshold, the command finds it by using the information given by the data. If there is no break point the command will inform us too. This method of finding thresholds appears to be more reasonable in cases where the researcher does not know a priori the breaking point. The theory behind the command suchowtest is provided by Berthelemy and Varoudakis (1996)."
+}

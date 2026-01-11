@@ -1,0 +1,4 @@
+{
+  "command": "return",
+  "abtract": "The `return` command in Stata is used to store results of calculations in the `r()` class, enabling easy access and substitution in subsequent commands. It is part of a broader system for storing results, alongside `ereturn` for `e()` and `sreturn` for `s()`, which are designed to help programmers manage and utilize output from various Stata commands effectively."
+}

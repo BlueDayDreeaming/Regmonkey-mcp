@@ -1,0 +1,4 @@
+{
+  "command": "blood_glucose",
+  "abtract": "The blood glucose package converts glycated hemoglobin (HbA1c) values to blood glucose values and vice versa. HbA1c is a measure of the average blood glucose levels over the past three months. bg2hba1ci and hba1c2bgi are immediate forms of bg2hba1c and hba1c2bg, respectively; see immed."
+}

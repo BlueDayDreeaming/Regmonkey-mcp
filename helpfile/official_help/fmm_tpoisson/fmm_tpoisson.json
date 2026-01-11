@@ -1,0 +1,4 @@
+{
+  "command": "fmm_tpoisson",
+  "abtract": "The `fmm_tpoisson` command in Stata fits finite mixtures of truncated Poisson regression models, allowing for the analysis of count data with truncation. This command is useful for modeling data where the Poisson distribution is appropriate but observations are restricted to a specific range."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "roc",
+  "abtract": "The `roc` command suite in Stata provides tools for conducting ROC (Receiver Operating Characteristic) analysis, which evaluates the accuracy of diagnostic tests or classifiers in distinguishing between two states (e.g., normal vs. abnormal). It offers both nonparametric and parametric methods for estimating ROC curves, comparing multiple classifiers, and assessing the impact of covariates on classification performance. Key outputs include the area under the ROC curve (AUC) and other summary measures, such as partial AUC and ROC values at specific false-positive rates, to quantify diagnostic test performance."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "tabulate_oneway",
+  "abtract": "The `tabulate_oneway` command in Stata generates a one-way frequency table for each specified variable, providing a straightforward summary of categorical data distributions. For more complex analyses, including two-way tables with association measures and epidemiological statistics, additional commands like `tabulate twoway` and `tabulate, summarize()` offer expanded functionality."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "interactplot",
+  "abtract": "interactplot is a tool for generating plots of predicted values or marginal effects for polynomials or interaction terms after a multiplicative regression. The program detects multiplicative terms within the last estimated regression model, automatically calculates statistics calculated from predictions and automatically generates a combined graph. That combined graph contains 1) a adjusted predictions or conditional marginal effect plot and 2) a subplot with the frequency/density of the predictor variable."
+}

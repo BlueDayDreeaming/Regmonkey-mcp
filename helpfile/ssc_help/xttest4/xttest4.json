@@ -1,0 +1,4 @@
+{
+  "command": "xttest4",
+  "abtract": "This package provides new commands for calculating statistics for heteroscedasticity in the residuals of fixed effects models on panel data."
+}

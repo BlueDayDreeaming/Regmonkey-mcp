@@ -1,0 +1,4 @@
+{
+  "command": "bicdrop1",
+  "abtract": "bicdrop1 is a post-estimation command that uses the Bayesian Information Criterion (BIC) to estimate the probability that the model would be more likely after dropping one of the explanatory variables. The BIC was developed by Raftery (1995). It works after the following estimation commands: regress, logistic, logit, ologit, oprobit, mlogit, poisson, nbreg. It also reports Akaike's AIC, an earlier measure of model likelihood, and BIC' (BIC prime), an alternative measure proposed by Raftery for model comparison."
+}

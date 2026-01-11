@@ -1,0 +1,4 @@
+{
+  "command": "set_fvtrack",
+  "abtract": "The `set fvtrack` command in Stata allows users to manage how factor levels are tracked when using factor-variable notation, offering options to behave as if `set fvtrack factor` or `set fvtrack term` is in effect, regardless of the current setting."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "svybsamp2",
+  "abtract": "-svybsamp2- creates a new data set with _N randomly drawn observations (with replacement). As with -svysamp-, the procedure respects survey design, re-sampling within different combinations of strata and PSU. Therefore using the inflation factors (pweights), the new sample can be used to get to the original \"super-population\"."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "gsdesign_twomeans",
+  "abtract": "The `gsdesign_twomeans` command in Stata calculates stopping boundaries and sample sizes for interim analyses in clinical trials using a two-sample mean test with a group sequential design. It supports stopping for efficacy, futility, or both, and is useful for planning adaptive trials with multiple interim looks."
+}

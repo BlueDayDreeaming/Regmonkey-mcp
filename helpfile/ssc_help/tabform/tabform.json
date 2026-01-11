@@ -1,0 +1,4 @@
+{
+  "command": "tabform",
+  "abtract": "tabform exports tables of means, standard deviations and confidence intervals to a text file. svytabform does the same for survey data."
+}

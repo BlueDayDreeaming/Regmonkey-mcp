@@ -1,0 +1,4 @@
+{
+  "command": "rrcalc",
+  "abtract": "The rrcalc module calculates AAPOR compliant outcome rates, such as response, refusal, cooperation and contact rates based on a variable which contains the final dispositions of case codes from a survey. Values that are not compliant with the AAPOR code scheme are treated as missing and are displayed at the end of the output."
+}

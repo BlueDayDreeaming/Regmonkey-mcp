@@ -1,0 +1,4 @@
+{
+  "command": "csranks",
+  "abtract": "csranks implements the methods in \"Inference on Ranks with Applications to Mobility Across Neighborhoods and Academic Achievement Across Countries\" by Magne Mogstad, Joseph P. Romano, Azeem M. Shaikh, and Daniel Wilhelm (2020). They introduce methods to construct uniformly asymptotically valid two-sided confidence intervals on the ranks of observations in a distribution. These methods require only the means and standard error of means of observations of the observations to be ranked, under an independence assumption across observations. This program implements their methods for marginal confidence intervals that are valid for individual observations as well as for the simultaneous confidence set over all observations."
+}

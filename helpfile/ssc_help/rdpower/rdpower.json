@@ -1,0 +1,4 @@
+{
+  "command": "rdpower",
+  "abtract": "rdpower computes power for a variety of randomized designs: a single level randomized design where there is no clustering, a two-level cluster randomized design where treatment is at level 2, a three-level cluster randomized design where treatment is at level 2, a two-level block randomized design where treatment is at level 1, and a three-level randomized block design where treatment is at level 2."
+}

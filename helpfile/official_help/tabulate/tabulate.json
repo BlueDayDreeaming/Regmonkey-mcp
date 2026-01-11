@@ -1,0 +1,4 @@
+{
+  "command": "tabulate",
+  "abtract": "The `tabulate` command in Stata is used to generate frequency tables, including one-way and two-way tables. It can also display summary statistics for one or two variables when combined with the `summarize()` option."
+}

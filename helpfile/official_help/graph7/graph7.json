@@ -1,0 +1,4 @@
+{
+  "command": "graph7",
+  "abtract": "`graph7` (or `gr7`) is a command in Stata that provides access to the older graphing functionality available before Stata 8, ensuring compatibility with legacy ado-files and commands that rely on the previous graphing system. It allows users to maintain the use of older graphing features without adopting the new capabilities introduced in Stata 8."
+}

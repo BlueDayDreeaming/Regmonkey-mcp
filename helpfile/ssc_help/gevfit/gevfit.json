@@ -1,0 +1,4 @@
+{
+  "command": "gevfit",
+  "abtract": "gevfit fits a three parameter gev distribution, optionally as dependent on covariates."
+}

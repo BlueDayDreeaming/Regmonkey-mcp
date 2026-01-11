@@ -1,0 +1,4 @@
+{
+  "command": "collect_title",
+  "abtract": "The `collect_title` command facilitates the creation and management of a custom table title within a collection, allowing users to define and organize titles for tabular data outputs."
+}

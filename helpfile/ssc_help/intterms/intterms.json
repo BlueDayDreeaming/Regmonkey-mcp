@@ -1,0 +1,4 @@
+{
+  "command": "intterms",
+  "abtract": "intterms generates a set of indicators for all intersections of two categorical variables."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "contents_data_loading",
+  "abtract": "The `contents_data_loading` command provides a structured overview of help files related to data manipulation and management in Stata, specifically focusing on data loading processes. It serves as a guide to navigate and access detailed documentation for various data loading commands and techniques."
+}

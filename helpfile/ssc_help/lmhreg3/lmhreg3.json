@@ -1,0 +1,4 @@
+{
+  "command": "lmhreg3",
+  "abtract": "lmhreg3 computes Overall System Heteroscedasticity Tests after (3SLS-SURE) Regressions"
+}

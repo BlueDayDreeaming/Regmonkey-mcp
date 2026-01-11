@@ -1,0 +1,4 @@
+{
+  "command": "q_survey",
+  "abtract": "The `q_survey` command provides access to datasets used in the Stata Survey Data Reference Manual, Release 18, which are designed to demonstrate various Stata survey data analysis techniques. These datasets, including examples like `smho.dta`, `stdize.dta`, and `nhanes2.dta`, are intended for instructional purposes and should not be used for actual data analysis."
+}

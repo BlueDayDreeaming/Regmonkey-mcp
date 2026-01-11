@@ -1,0 +1,4 @@
+{
+  "command": "rsgt",
+  "abtract": "rsgt creates random variates from the Skewed Generalized T Distribution. Mu, Lambda, Sigma, p, and q are specified by the user. Note that sigma, p, and q are positive and -1"
+}

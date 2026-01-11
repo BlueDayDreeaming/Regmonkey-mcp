@@ -1,0 +1,4 @@
+{
+  "command": "teffects_ipwra",
+  "abtract": "The `teffects ipwra` command estimates treatment effects, including average treatment effects and potential-outcome means, using inverse-probability-weighted regression adjustment (IPWRA). It applies weights based on estimated inverse probabilities of treatment to compute predicted outcomes and contrasts these averages to estimate treatment effects, offering the double-robust property. The command supports various outcome types and multivalued treatments."
+}

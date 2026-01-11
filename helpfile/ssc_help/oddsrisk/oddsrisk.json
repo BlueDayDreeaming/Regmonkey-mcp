@@ -1,0 +1,4 @@
+{
+  "command": "oddsrisk",
+  "abtract": "oddsrisk converts logistic regression odds ratios to relative risk ratios. When the incidence of an outcome is common in the study population; i.e. greater than 10%, the logistic regression odds ratio no longer approximates the risk ratio. As the incidence rate becomes more frequent, the more the odds ratio overestiamtes the risk ratio when its value is greater than 1, and the more it underestiamtes the risk ratio when under one. J. Zhang and K. Yu proposed a method of adjusting the logistic regression odds ratio in a cohort study or clinical trial so that it approximates the risk ratio. This is particularly important when the odds ratio is greater than 2.5 or under 0.5. The method has also been shown to be applicable for retrospective and observational studies as well."
+}

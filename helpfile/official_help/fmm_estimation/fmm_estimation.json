@@ -1,0 +1,4 @@
+{
+  "command": "fmm_estimation",
+  "abtract": "Finite mixture models (FMMs) are statistical models used to classify observations, account for clustering, and model unobserved heterogeneity by assuming that data belong to unobserved subpopulations. These models use mixtures of probability densities or regression models to analyze outcomes, and after fitting, they can predict class membership probabilities for each observation."
+}

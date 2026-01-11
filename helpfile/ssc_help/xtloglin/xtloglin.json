@@ -1,0 +1,4 @@
+{
+  "command": "xtloglin",
+  "abtract": "xtloglin implements a Lagrange multiplier test for testing the null of linear and log-linear regression models against Box-Cox alternatives. The test can be run after regress or xtreg and is based on a non-linear instrumental variables estimator of the Box-Cox model proposed by Amemiya and Powell (1981). For further details, please see Vincent, D., UK Stata Conference 2023."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "twolevelr2",
+  "abtract": "twolevelr2 computes the within, between, and overall R-squared for a linear two-level model using the approach proposed by Holm, Jann, and Karlson (forthcoming in Sociological Methodology)."
+}

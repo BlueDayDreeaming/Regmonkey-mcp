@@ -1,0 +1,4 @@
+{
+  "command": "matdrop",
+  "abtract": "Given a matrix, matdrop deletes all specified row names, or all specified column names, or both together. matdrop command will not delete (i.e. annihilate) entire row vectors or entire column vectors."
+}

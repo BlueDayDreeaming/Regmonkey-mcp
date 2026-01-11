@@ -1,0 +1,4 @@
+{
+  "command": "tmpdir",
+  "abtract": "tmpdir is designed for programmers who want to know what directory Stata writes temp files to. This can be helpful when using the file command to write intermediary files for a program. Since spaces in directory names can cause problems for programs running in Windows operating system, tmpdir replaces directory / subdirectory names that contain spaces, or optionally any name longer than 8 characters, with the first 6 non-space characters plus \"~1\" or \"~2\" (up to \"~4\"). After that it gets a bit crazy with hexadecimal replacements. Tmpdir shells out to DOS and finds the short directory name that DOS has come up with, so there's no attempt to guess the short name. This makes it possible to use this program on many different versions of Windows and always get the short name right. Tmpdir works on all operating systems."
+}

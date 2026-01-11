@@ -1,0 +1,4 @@
+{
+  "command": "ivvif",
+  "abtract": "ivvif extends Stata's official vif/estat vif command, which reports variance inflation factors. It differs in two ways. As well as working after regress, it can run after instrumented regressions done with ivreg or ivreg2. In this case, it projects regressors onto instruments before computing VIFs. In other words, it reports the VIFs for the second stage of two-stage least squares. The other difference is that it makes the results available in a return matrix, named \"vif\", along with vif's return macros, which can ease working with the results in Stata code."
+}

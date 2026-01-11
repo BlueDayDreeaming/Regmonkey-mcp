@@ -1,0 +1,4 @@
+{
+  "command": "floattolong",
+  "abtract": "Wherever possible, this changes float variables to long by issuing -recast long-. This is intended as a companion to -compress-, but the emphasis is on the appropriateness of the type rather than the storage space."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "frames_reset",
+  "abtract": "The `frames reset` command clears all frames and their data from memory, returning Stata to its default state with a single, empty frame named \"default.\" This is equivalent to using the `clear frames` command."
+}

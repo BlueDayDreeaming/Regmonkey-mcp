@@ -1,0 +1,4 @@
+{
+  "command": "wosaddress",
+  "abtract": "wosaddress convert datasets from Web of Science data from wide to long"
+}

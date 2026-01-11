@@ -1,0 +1,4 @@
+{
+  "command": "irf_create",
+  "abtract": "The `irf_create` command estimates multiple sets of impulse-response functions (IRFs), dynamic-multiplier functions, and forecast-error variance decompositions (FEVDs), along with their standard errors, and saves these results in an IRF file for further analysis using other commands."
+}

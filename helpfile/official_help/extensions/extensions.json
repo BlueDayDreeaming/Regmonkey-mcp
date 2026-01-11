@@ -1,0 +1,4 @@
+{
+  "command": "extensions",
+  "abtract": "Stata automatically appends default file extensions for various commands, such as `.dta` for data files, unless an explicit extension is provided. Users can override these defaults by specifying their own extensions or using a null extension by appending a period to the filename. Stata supports a range of file formats for different purposes, including datasets, logs, and graphical outputs."
+}

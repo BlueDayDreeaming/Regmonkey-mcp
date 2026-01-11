@@ -1,0 +1,4 @@
+{
+  "command": "glm",
+  "abtract": "The `glm` command in Stata fits generalized linear models using either iteratively reweighted least squares (IRLS) for maximum quasilikelihood or Newton-Raphson for maximum likelihood optimization, with the latter being the default method. It provides flexibility in modeling various types of data and is one of several estimation commands available in Stata for fitting diverse models."
+}

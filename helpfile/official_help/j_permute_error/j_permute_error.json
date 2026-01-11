@@ -1,0 +1,4 @@
+{
+  "command": "j_permute_error",
+  "abtract": "The `j_permute_error` command calculates Monte Carlo errors and confidence intervals for p-values obtained from permutation tests, helping users assess the precision of these approximations and decide whether additional permutations are needed to improve accuracy. It does not support traditional inference but serves as a guide for refining the test's reliability."
+}

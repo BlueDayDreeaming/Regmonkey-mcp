@@ -1,0 +1,4 @@
+{
+  "command": "pwcorrf",
+  "abtract": "pwcorrf uses mata code to calculate pairwise correlations significantly faster than the original pwcorr command (10x faster is not uncommon). It has two additional features. First, it will return the matrix of joint observation counts for all pairs. Second, the “reshape” option allows you to calculate correlations across panel units, without having to use the slow Stata reshape command."
+}

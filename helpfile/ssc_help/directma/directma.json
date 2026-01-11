@@ -1,0 +1,4 @@
+{
+  "command": "directma",
+  "abtract": "directma conducts multiple pair-wise meta-analysis (head-to-head comparisons) in one single command. All pooled results are suppressed (aka. no terminal/windows output) and exported to a Microsoft Excel file. directMA supports multiple random effects models, including the DerSimonian and Laird (D-L) method, Peto's method for odds ratio, Restricted Maximum Likelihood, Maximum Likelihood, Profile Likelihood, Knapp and Hartung method, and Empirical Bayes. Fixed effect model is also supported."
+}

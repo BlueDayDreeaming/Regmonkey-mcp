@@ -1,0 +1,4 @@
+{
+  "command": "sptobitsacxt",
+  "abtract": "spregsacxt estimates Tobit MLE Spatial AutoCorrelation (SAC) Panel Regression and calculates Spatial Autocorrelation, Non Normality, Heteroscedasticity, and Total, Direct, and InDirect Marginal Effects and Elasticities"
+}

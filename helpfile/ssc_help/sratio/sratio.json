@@ -1,0 +1,4 @@
+{
+  "command": "sratio",
+  "abtract": "The sratio command calculates and displays a variety of ratio study statistics, particularly for mass appraisal performance evaluation. These include measures of appraisal level, appraisal uniformity (dispersion and concentration), and reliability. The sratio takes, as input, a list of two scales variables that have positive values. This command implicitly computes the ratio of these two variables by dividing the first variable (the numerator) by the second variable (denominator) on the list provided. In appraisal ratio studies, the numerator could be the appraisal or assessment value and the denominator could be the market value."
+}

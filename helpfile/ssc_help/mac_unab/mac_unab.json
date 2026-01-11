@@ -1,0 +1,4 @@
+{
+  "command": "mac_unab",
+  "abtract": "mac_unab unabbreviates a global macro list. Similar to unab it finds all macros (rather than variables) that exist and match a pattern and places them in a macro list."
+}

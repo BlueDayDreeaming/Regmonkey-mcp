@@ -1,0 +1,4 @@
+{
+  "command": "gsem_group_options",
+  "abtract": "The `gsem_group_options` allows the `gsem` command to fit models across different subgroups of data, enabling some parameters to vary while constraining others to be equal across groups. This is useful for analyzing data with distinct subgroups, such as gender or age categories, by specifying which parameters should remain consistent across these groups."
+}

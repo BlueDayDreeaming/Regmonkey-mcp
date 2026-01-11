@@ -1,0 +1,4 @@
+{
+  "command": "regmain",
+  "abtract": "regmain allows the user to run regressions specifying a specific distribution for the error term. This program also calculates distributional parameters and displays graphically the fit of the distribution. Users can also compare the fit of various distributions within the same distribution family."
+}

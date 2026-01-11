@@ -1,0 +1,4 @@
+{
+  "command": "richness",
+  "abtract": "richness computes the following richness measures based on the (income) distribution for each variable specified: headcount ratio and PSS (a series of Peichl, Schaefer and Scheicher (2006) indices)"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "irr",
+  "abtract": "irr calculates the (periodic) internal rate of return for a series of periodic cash flows. These cash flows do not have to be constant, however, the cash flows must occur at regular intervals, such as months or years (if the cash flow payments are monthly, then the resulting rate of return is multiplied by 12 for the annual rate of return)."
+}

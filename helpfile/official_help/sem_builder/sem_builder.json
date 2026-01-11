@@ -1,0 +1,4 @@
+{
+  "command": "sem_builder",
+  "abtract": "The SEM Builder is a tool in Stata for creating path diagrams for structural equation models (SEMs), fitting these models, and visualizing the results directly on the diagram. It supports standard linear SEMs, with additional resources available for models with generalized responses and multilevel structures."
+}

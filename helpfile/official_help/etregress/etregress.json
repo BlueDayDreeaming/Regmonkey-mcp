@@ -1,0 +1,4 @@
+{
+  "command": "etregress",
+  "abtract": "The `etregress` command estimates the average treatment effect and other parameters in a linear regression model that includes an endogenous binary treatment variable. It supports full maximum likelihood, a two-step consistent estimator, or a control-function estimator, and can also estimate the average treatment effect on the treated when the outcome is not conditionally independent of the treatment."
+}

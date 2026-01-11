@@ -1,0 +1,4 @@
+{
+  "command": "rollreg",
+  "abtract": "rollreg computes three different varieties of rolling regression estimates. With the move() option, moving-window estimates of the specified window width are computed for the available sample period. With the add() option, that number of periods are initially used for estimation, and the sample is extended one period at a time through the remaining sample. With the dropfirst() option, the regression is estimated for the entire sample, and then repeated, dropping initial observations until that number of observations have been excluded. All three forms of the command generate timeseries of R^2s, RMSEs, coefficient estimates and their estimated standard errors for each period. Graphs are also optionally provided, juxtaposing the rolling regression estimates with those resulting from a single regression over the entire sample period. The routine can also be applied to either a single unit's data from a panel or to panel data."
+}

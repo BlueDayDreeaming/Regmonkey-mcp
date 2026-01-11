@@ -1,0 +1,4 @@
+{
+  "command": "lasso_estimates_store",
+  "abtract": "The `lasso_estimates_store` command allows users to store, restore, save, and load estimation results in Stata. It functions similarly to other estimation commands but saves two files (`filename.ster` and `filename.stxer`) when using `estimates save`, unlike the single file saved by standard commands."
+}

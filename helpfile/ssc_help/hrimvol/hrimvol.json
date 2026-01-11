@@ -1,0 +1,4 @@
+{
+  "command": "hrimvol",
+  "abtract": "We use bisection algorithm to compute the European call option implied volatility. If you want to compute put option volatility, you can use call-put parity to compute the corresponding call price."
+}

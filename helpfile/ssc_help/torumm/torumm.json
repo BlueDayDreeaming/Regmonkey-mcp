@@ -1,0 +1,4 @@
+{
+  "command": "torumm",
+  "abtract": "torumm converts and formats Stata data into 3 files required to run RUMM 2010. RUMM 2010 (Rasch Unidimensional Measurement Models) is program for Rasch analysis. torumm will work with Stata 6 and Stata 7 data."
+}

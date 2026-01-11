@@ -1,0 +1,4 @@
+{
+  "command": "newvar",
+  "abtract": "A newvar refers to a variable name that is not currently present in the dataset, allowing for the creation of new variables such as `x`, `myvar`, `Myvar`, `inc92`, `reciprocal_of_miles_per_gallon`, `_odd`, or `_1994`. For more information on creating a list of new variables, refer to the relevant documentation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "power_oneprop_dlg",
+  "abtract": "The `power_oneprop_dlg` command in Stata is used for conducting power analysis for a one-sample proportion test, offering options for binomial, score, and Wald tests. It helps users determine the statistical power or required sample size for testing hypotheses about a single proportion."
+}

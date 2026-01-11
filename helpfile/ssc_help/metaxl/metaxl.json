@@ -1,0 +1,4 @@
+{
+  "command": "metaxl",
+  "abtract": "metaxl is a Stata package that provides a set of tools to help users handling metadata. Almost every subcommand of this package uses an Excel file to store or retrieve metadata."
+}

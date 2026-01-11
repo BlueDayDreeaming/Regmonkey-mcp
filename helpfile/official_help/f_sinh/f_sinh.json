@@ -1,0 +1,4 @@
+{
+  "command": "f_sinh",
+  "abtract": "The `f_sinh` command in Stata is a function that calculates the hyperbolic sine of a specified value or expression. It is useful for performing mathematical operations involving hyperbolic functions in data analysis and modeling."
+}

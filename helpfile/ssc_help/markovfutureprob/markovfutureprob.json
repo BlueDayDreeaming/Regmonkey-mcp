@@ -1,0 +1,4 @@
+{
+  "command": "markovfutureprob",
+  "abtract": "markovfutureprob computes the probability distribution of expected states in future periods, given the specified current state."
+}

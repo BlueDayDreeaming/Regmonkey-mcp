@@ -1,0 +1,4 @@
+{
+  "command": "irtgraph_tif",
+  "abtract": "The `irtgraph_tif` command generates a plot of the test information function (TIF) for the IRT model that is currently fitted, providing a visual representation of the test's ability to measure different levels of the latent trait."
+}

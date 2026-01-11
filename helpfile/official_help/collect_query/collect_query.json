@@ -1,0 +1,4 @@
+{
+  "command": "collect_query",
+  "abtract": "The `collect_query` command in Stata displays the current settings of various parameters used in data collection processes, providing a summary of configuration details for collection-related operations."
+}

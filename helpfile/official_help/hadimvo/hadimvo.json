@@ -1,0 +1,4 @@
+{
+  "command": "hadimvo",
+  "abtract": "The `hadimvo` command identifies multiple outliers in multivariate datasets using Hadi's method (1992, 1994), generating a binary variable (`newvar1`) that marks outliers with a value of 1 and non-outliers with 0. Optionally, it can also create a second variable (`newvar2`) containing the distances of observations from a basic subset."
+}

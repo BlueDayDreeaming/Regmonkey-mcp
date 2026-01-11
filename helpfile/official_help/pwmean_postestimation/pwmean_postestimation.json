@@ -1,0 +1,4 @@
+{
+  "command": "pwmean_postestimation",
+  "abtract": "The `pwmean_postestimation` command provides postestimation tools for analyzing pairwise comparisons of means after using the `pwmean` command. It allows users to perform tests, such as evaluating whether the mean of one group is a specified percentage larger than another, and includes options for detailed documentation and examples."
+}

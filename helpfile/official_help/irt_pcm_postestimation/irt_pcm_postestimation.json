@@ -1,0 +1,4 @@
+{
+  "command": "irt_pcm_postestimation",
+  "abtract": "The `irt_pcm_postestimation` command provides postestimation tools for models estimated using `irt pcm` and `irt gpcm`, offering commands to obtain predictions of item probabilities, estimated latent variables, and parameter-level scores. It supports options for specifying item variables, computing statistics conditionally or marginally, and integrating over latent variables, with additional features for handling empirical Bayes means and modes of latent traits."
+}

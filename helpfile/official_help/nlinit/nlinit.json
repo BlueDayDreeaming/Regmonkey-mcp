@@ -1,0 +1,4 @@
+{
+  "command": "nlinit",
+  "abtract": "The `nlinit` command, which was used to supply initial values for nonlinear least-squares estimation in earlier versions of Stata, is now outdated as of Stata 9. Users should refer to the documentation for the `nl` command to learn how to provide initial values in current versions of Stata."
+}

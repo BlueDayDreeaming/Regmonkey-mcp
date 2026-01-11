@@ -1,0 +1,4 @@
+{
+  "command": "pace",
+  "abtract": "The pace package converts between miles per hour and minutes per mile. This is intended to be a useful tool for runners who may know their pace in one metric but would like to compute their pace in the other metric (such as when running on the treadmill and the pace is presented only in miles per hour)."
+}

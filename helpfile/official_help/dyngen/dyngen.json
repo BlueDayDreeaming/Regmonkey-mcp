@@ -1,0 +1,4 @@
+{
+  "command": "dyngen",
+  "abtract": "`dyngen` is a command used to replace variable values when multiple variables depend on each other's lagged values, ensuring that all variables in a set are computed for an observation before proceeding to the next one. It is particularly useful for dynamic models where interdependencies between variables require sequential computation."
+}

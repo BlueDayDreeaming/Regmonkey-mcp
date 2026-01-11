@@ -1,0 +1,4 @@
+{
+  "command": "autorename",
+  "abtract": "autorename renames variables according to a row in the dataset."
+}

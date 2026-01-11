@@ -1,0 +1,4 @@
+{
+  "command": "sem_option_select",
+  "abtract": "The `sem_option_select` command in Stata allows users to fit structural equation models (SEMs) using summary statistics data (SSD), which includes means, standard deviations, variances, and correlations or covariances, rather than raw data. This is achieved by entering SSD using the `ssd` command and specifying the SSD option in place of a traditional `if` condition when running the `sem` command."
+}

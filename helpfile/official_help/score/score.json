@@ -1,0 +1,4 @@
+{
+  "command": "score",
+  "abtract": "The `score` command is outdated as of Stata 9. For generating scores after factor analysis or principal component analysis, use the `predict` command with `factor` or `pca` postestimation options instead."
+}

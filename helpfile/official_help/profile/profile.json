@@ -1,0 +1,4 @@
+{
+  "command": "profile",
+  "abtract": "The `profile` command in Stata allows users to execute a set of predefined commands automatically when Stata starts. Stata searches for and executes commands from `sysprofile.do` and `profile.do` files, if present, to customize the startup environment. For more details on operating system-specific configurations, additional help is available."
+}

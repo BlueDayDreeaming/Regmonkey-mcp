@@ -1,0 +1,4 @@
+{
+  "command": "doubletofloat",
+  "abtract": "This is a companion to compress as well as floattolong. Whenever possible, this recasts double variables to float--an operation not covered by compress."
+}

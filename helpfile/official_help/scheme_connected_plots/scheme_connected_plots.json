@@ -1,0 +1,4 @@
+{
+  "command": "scheme_connected_plots",
+  "abtract": "The `scheme_connected_plots` command in Stata manages the visual appearance of connected plots by controlling various attributes such as line color, thickness, pattern, and handling of missing values. It includes primary entries for customizing individual plots and composite entries for defining styles across multiple plots, with default settings shared among different plot types if specific entries are not defined in the scheme."
+}

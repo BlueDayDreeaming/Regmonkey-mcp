@@ -1,0 +1,4 @@
+{
+  "command": "omegacoef",
+  "abtract": "-omegacoef- calculates McDonald’s omega to estimate scale reliability. Omega has many desirable statistical properties that make it preferable to the widely used Cronbach’s alpha."
+}

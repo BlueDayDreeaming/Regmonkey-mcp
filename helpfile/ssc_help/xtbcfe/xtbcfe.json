@@ -1,0 +1,4 @@
+{
+  "command": "xtbcfe",
+  "abtract": "xtbcfe is a bootstrap-corrected fixed effects (LSDV) estimator for dynamic panel data models of general order. It estimates the specified model with the fixed effects estimator and corrects its small T bias (see Nickell, 1981) using a simplified but extended version of the approach presented in Everaert and Pozzi (2007). The algorithm evaluates the bias of the fixed effects estimator in a numerical way to avoid the use of analytical correction formulas. xtbcfe is therefore also applicable to higher order (more than one lag of the dependent variable) models with a potential non-standard error structure. With an appropriate choice of the resampling scheme, xtbcfe can take into account several heteroscedasticity and cross-sectional dependence patterns that would invalidate the standard (analytical) correction methods. Inference can be performed using either parametric or non-parametric bootstrap."
+}

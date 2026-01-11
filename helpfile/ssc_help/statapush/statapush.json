@@ -1,0 +1,4 @@
+{
+  "command": "statapush",
+  "abtract": "statapush is a simple Stata module for sending push notifications. It is designed to be used when you have an analysis that will take a long time to process; the module will let you know your code has finished running (or if an error is produced) via an alert on your mobile device. It was inspired by the R package pushoverr."
+}

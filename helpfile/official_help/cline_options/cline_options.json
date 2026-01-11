@@ -1,0 +1,4 @@
+{
+  "command": "cline_options",
+  "abtract": "The `cline_options` in Stata define how points on a graph are connected, allowing customization of line patterns, widths, colors, and styles. In specific contexts like `graph twoway scatter`, these options can be applied to multiple variables using a list, where each element corresponds to a variable in sequence."
+}

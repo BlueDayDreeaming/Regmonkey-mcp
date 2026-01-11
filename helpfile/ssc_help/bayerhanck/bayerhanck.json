@@ -1,0 +1,4 @@
+{
+  "command": "bayerhanck",
+  "abtract": "bayerhanck produces a joint test-statistic for the null of no-cointegration based on Engle-Granger, Johansen maximum eigenvalue, Boswijk, and Banerjee tests."
+}

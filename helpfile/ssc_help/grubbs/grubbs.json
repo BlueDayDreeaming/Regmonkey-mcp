@@ -1,0 +1,4 @@
+{
+  "command": "grubbs",
+  "abtract": "grubbs test (Grubbs, 1969 and Stefansky, 1972) can be used to detect outliers in a data set, either creating a new variable (equal to 1 if the observation is an outlier and 0 otherwise) or dropping outliers out of the data set. The Grubbs test is also known as the maximum normed residual test. The Grubbs test detects one outlier at each iteration. The outlier is expunged from the data set and the test is iterated until no outliers remain."
+}

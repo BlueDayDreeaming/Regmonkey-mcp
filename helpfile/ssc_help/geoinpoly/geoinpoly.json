@@ -1,0 +1,4 @@
+{
+  "command": "geoinpoly",
+  "abtract": "-geoinpoly- finds, for geographic locations in memory, polygons from a shapefile that spatially overlay the points. This is a point-in-polygon operation, also known as a spatial join in GIS (geographic information system) terminology."
+}

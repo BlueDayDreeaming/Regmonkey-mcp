@@ -1,0 +1,4 @@
+{
+  "command": "pcorrmat",
+  "abtract": "pcorrmat displays a matrix of partial correlation coefficients of varlist1 with each other, while holding the variable(s) in varlist2 constant."
+}

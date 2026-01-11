@@ -1,0 +1,4 @@
+{
+  "command": "seg",
+  "abtract": "SEG calculates a variety of indices to measure diversity and mutual segregation among multiple groups. A 'by' option allows the calculation of the indices within different organizational levels, and a Unit option allows calculation of the indices between different organizational levels. Generate and File options allow the indices to be output to either the current data set or a new data set."
+}

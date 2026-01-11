@@ -1,0 +1,4 @@
+{
+  "command": "lmadurm2",
+  "abtract": "lmadurm2 computes 2SLS-IV Autocorrelation Dynamic Durbin m Test at Higher Order AR(p)"
+}

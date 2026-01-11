@@ -1,0 +1,4 @@
+{
+  "command": "forecast_estimates",
+  "abtract": "The `forecast estimates` command in Stata adds stored estimation results to a forecast model in memory. It requires that a forecast model has been created using `forecast create` and that the estimation results have been stored using either `estimates store` or `estimates save`."
+}

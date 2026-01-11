@@ -1,0 +1,4 @@
+{
+  "command": "graph_lstyle",
+  "abtract": "The `graph_lstyle` command allows users to customize the appearance of lines and range spikes in graphs by specifying line styles, enhancing the visual representation of data points and ranges."
+}

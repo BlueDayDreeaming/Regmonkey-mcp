@@ -1,0 +1,4 @@
+{
+  "command": "twoway_bar",
+  "abtract": "The `twoway bar` command in Stata is used to display numeric (y,x) data as bars, making it ideal for creating bar plots of time-series or equally spaced data. It serves as a versatile programming tool and is particularly useful for visualizing data with fine spacing, though alternative commands like `graph twoway spike`, `graph bar`, and `graph twoway histogram` may be more suitable for different types of data or chart styles."
+}

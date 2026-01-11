@@ -1,0 +1,4 @@
+{
+  "command": "rollbook",
+  "abtract": "rollbook is a Stata program designed to facilitate student sampling from class roll Excel files. It provides multiple sampling methods including random sampling, sampling by serial number, sampling by student ID parity (odd/even), and sampling by major. The program reads Excel files with specific column names (序号, 学号, 姓名, 专业) and displays the sampling results in a formatted output."
+}

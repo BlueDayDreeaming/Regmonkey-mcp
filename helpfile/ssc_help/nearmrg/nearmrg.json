@@ -1,0 +1,4 @@
+{
+  "command": "nearmrg",
+  "abtract": "Stata module to provide nearest-match merging of datasets. nearmrg performs nearest match merging of two datasets. nearmrg matches observations that are closest on the variable specified in nearvar() and can limit the range of the values matched (e.g., limiting matches to 90 days with a date variable)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "xtregmle",
+  "abtract": "xtregmle estimates Trevor Breusch MLE Random-Effects Panel Data: Ridge and Weighted Regression and calculate Panel Heteroscedasticity, Model Selection Diagnostic Criteria, and Marginal Effects and Elasticities."
+}

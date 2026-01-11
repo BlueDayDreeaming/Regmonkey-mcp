@@ -1,0 +1,4 @@
+{
+  "command": "riflogit",
+  "abtract": "riflogit fits an unconditional logistic regression by applying least-squares estimation to the RIF (recentered influence function) of the marginal log odds of a positive outcome. The exponents of the coefficients have an (approximate) marginal odds ratio interpretation."
+}

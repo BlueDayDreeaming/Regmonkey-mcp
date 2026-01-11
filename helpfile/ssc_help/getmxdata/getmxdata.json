@@ -1,0 +1,4 @@
+{
+  "command": "getmxdata",
+  "abtract": "getmxdata is a module to directly import historic economic series of Mexico from the National Institute of Statistics and Geography (INEGI) & from the Bank of Mexico (Banxico) into Stata."
+}

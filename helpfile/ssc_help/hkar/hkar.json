@@ -1,0 +1,4 @@
+{
+  "command": "hkar",
+  "abtract": "Downloads stock names and stock codes for Hong Kong's listed companies."
+}

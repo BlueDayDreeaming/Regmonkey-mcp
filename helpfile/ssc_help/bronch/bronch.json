@@ -1,0 +1,4 @@
+{
+  "command": "bronch",
+  "abtract": "A new command has been developed implementing a previously validated tool for describing bronchiolitis severity. Bronchiolitis is one of the most common causes of hospital admission for infants and it is widely studied. This command classifies predicted severity of illness using an ordinal regression model. Optionally, the user can obtain the predicted probability of hospital admission and the probability of an infant falling into a severity of illness classification different than that predicted."
+}

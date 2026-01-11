@@ -1,0 +1,4 @@
+{
+  "command": "f_quarterly",
+  "abtract": "The `f_quarterly` command is a function designed to process or analyze quarterly data in Stata, likely facilitating tasks such as data transformation, aggregation, or visualization specific to quarterly time series. It may be used to extract, manipulate, or summarize data based on quarterly intervals, providing tools for efficient handling of temporal data in a quarterly format."
+}

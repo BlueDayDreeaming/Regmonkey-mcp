@@ -1,0 +1,4 @@
+{
+  "command": "safedrop",
+  "abtract": "safedrop drops the variable(s) named if and only if every variable name is fully spelled out; that is, even unambiguous abbreviations are not indulged."
+}

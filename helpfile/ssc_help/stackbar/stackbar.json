@@ -1,0 +1,4 @@
+{
+  "command": "stackbar",
+  "abtract": "stackbar creates stacked percentage bar charts (ideally suited for visualization of survey data). The command automatically handles two distinct types of survey questions: single categorical variables (showing percentage distributions within each group with bars totaling 100%) and multiple binary variables (showing independent response rates that are particularly relevant for \"select all that apply\" questions)."
+}

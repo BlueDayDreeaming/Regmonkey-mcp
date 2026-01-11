@@ -1,0 +1,4 @@
+{
+  "command": "binreg",
+  "abtract": "The `binreg` command in Stata fits generalized linear models for the binomial family, estimating measures such as odds ratios, risk ratios, health ratios, and risk differences. It supports various link functions and, by default, uses the logit link, producing results equivalent to Stata's `logistic` and `logit` commands."
+}

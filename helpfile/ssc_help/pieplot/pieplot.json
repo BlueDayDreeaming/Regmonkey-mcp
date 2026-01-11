@@ -1,0 +1,4 @@
+{
+  "command": "pieplot",
+  "abtract": "pieplot plots pie charts of categorical frequencies. This command is a convenience command providing an alternative to graph pie, over() for pie charts showing categorical frequencies."
+}

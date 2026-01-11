@@ -1,0 +1,4 @@
+{
+  "command": "irt_rsm_postestimation",
+  "abtract": "The `irt_rsm_postestimation` command provides tools for analyzing results after fitting a rating scale model using `irt rsm`. It includes specialized postestimation commands and standard options for obtaining predictions, such as item probabilities, latent variable estimates, and parameter-level scores, with flexibility for conditional or marginal computations and integration methods."
+}

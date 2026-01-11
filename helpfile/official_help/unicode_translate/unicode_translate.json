@@ -1,0 +1,4 @@
+{
+  "command": "unicode_translate",
+  "abtract": "The `unicode_translate` command in Stata converts files containing extended ASCII characters to Unicode (UTF-8) format. This is particularly useful for translating older Stata files (from version 13 or earlier) that use extended ASCII, ensuring compatibility with Unicode-aware Stata versions, and for reading text files with extended ASCII characters into Stata."
+}

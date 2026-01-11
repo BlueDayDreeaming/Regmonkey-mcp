@@ -1,0 +1,4 @@
+{
+  "command": "addnotes",
+  "abtract": "Addnotes appends notes to the end of a text file. Addnotes is useful for adding footnotes to the output of outsheet or outreg."
+}

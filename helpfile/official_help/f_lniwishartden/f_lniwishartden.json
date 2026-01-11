@@ -1,0 +1,4 @@
+{
+  "command": "f_lniwishartden",
+  "abtract": "The `f_lniwishartden` function computes the natural logarithm of the density of the inverse Wishart distribution, which is commonly used in multivariate statistical analysis, particularly in Bayesian inference and modeling of covariance matrices. It is designed to handle the complexities of multivariate data and is essential for applications requiring precise calculations of likelihoods or posterior distributions involving covariance structures."
+}

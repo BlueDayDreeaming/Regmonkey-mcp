@@ -1,0 +1,4 @@
+{
+  "command": "er",
+  "abtract": "er computes the polarization measure proposed by Esteban and Ray (Econometrica, 1994) for different values of alpha (degree of sensitivity to polarization)."
+}

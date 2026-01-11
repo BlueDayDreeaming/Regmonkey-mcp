@@ -1,0 +1,4 @@
+{
+  "command": "j_stslist_netlost",
+  "abtract": "The `j_stslist_netlost` command calculates \"net lost,\" which is the difference between the number of subjects lost or censored and the number who enter the study. This measure is particularly useful for complex survival data involving delayed entry, gaps, or multiple records per subject, as it accounts for changes in the study population more accurately than simply reporting the number lost. Negative net lost values indicate a net gain in subjects, reflecting the dynamic nature of such data."
+}

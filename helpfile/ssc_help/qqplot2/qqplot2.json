@@ -1,0 +1,4 @@
+{
+  "command": "qqplot2",
+  "abtract": "qqplot2 plots the quantiles of varname1 against the quantiles of varname2. qqplot2 minutely generalises qqplot in the sense that the user can control the main title through the title() option."
+}

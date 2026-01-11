@@ -1,0 +1,4 @@
+{
+  "command": "slist",
+  "abtract": "slist displays compact lists fitting current width of output window. If more than one line is needed, a new block of variables is created."
+}

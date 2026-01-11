@@ -1,0 +1,4 @@
+{
+  "command": "ivcrc",
+  "abtract": "This Stata module implements the instrumental variables correlated random coefficients estimator, described in Benson, Masten, and Torgovitsky (2020), which was proposed in Masten and Torgovitsky (Rev. Econ. Stat., 2016) and analyzed in more detail in Masten and Torgovitsky (Cemmap, 2014). The linear CRC model is a generalization of the standard linear IV model that allows for endogenous, multivalued treatments and unobserved heterogeneity in treatment effects. ivcrc allows for flexible functional forms and permits instruments that may be binary, discrete, or continuous. The module also allows users to estimate varying coefficient models, which are closely related in structure."
+}

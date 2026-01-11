@@ -1,0 +1,4 @@
+{
+  "command": "density_functions",
+  "abtract": "The `density_functions` command in Stata provides a comprehensive set of probability distribution and density functions, organized under various statistical distributions such as Beta, Binomial, Cauchy, Chi-squared, Dunnett's, Exponential, Gamma, Hypergeometric, Inverse Gaussian, Laplace, Logistic, Negative Binomial, Normal, Poisson, Student's, Tukey's, Weibull, and Wishart. These functions are essential for statistical modeling and analysis, drawing from foundational references in statistical literature."
+}

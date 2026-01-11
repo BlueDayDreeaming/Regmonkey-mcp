@@ -1,0 +1,4 @@
+{
+  "command": "import_shp",
+  "abtract": "The `import_shp` command in Stata imports shapefile (.shp) data, which contains geometric location and attribute information for geographic features such as points, lines, or polygons. Shapefiles are often paired with dBase files for additional attributes, which can be joined to the imported data. Stata offers other commands for importing data if `import_shp` does not meet specific needs."
+}

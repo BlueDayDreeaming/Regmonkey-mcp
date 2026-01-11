@@ -1,0 +1,4 @@
+{
+  "command": "erm_intro",
+  "abtract": "ERM (Extended Regression Model) is a Stata-developed framework for regression analysis that unifies the handling of continuous, binary, and ordered outcomes, while addressing complications like endogenous covariates, sample selection, and nonrandom treatment assignment through maximum likelihood estimation."
+}

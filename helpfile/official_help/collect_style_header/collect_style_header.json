@@ -1,0 +1,4 @@
+{
+  "command": "collect_style_header",
+  "abtract": "The `collect_style_header` command allows users to customize the display of dimensions and levels in table headers, enabling control over how dimension names, labels, level labels, and values are shown in row, column, and table headers. This style provides flexibility in formatting table headers by specifying which elements to include or exclude for each dimension and level."
+}

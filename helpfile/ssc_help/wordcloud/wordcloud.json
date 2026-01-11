@@ -1,0 +1,4 @@
+{
+  "command": "wordcloud",
+  "abtract": "wordcloud is a program for drawing word clouds based on changes made to echarts for the Stata programming style. It relies heavily on the versatility and interactivity of HTML mapping. Note that since the final HTML file generated contains online scripts, you need to make sure that your computer is connected to the Internet, otherwise you may not be able to load the final image."
+}

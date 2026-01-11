@@ -1,0 +1,4 @@
+{
+  "command": "f_invlaplace",
+  "abtract": "The `f_invlaplace` function computes the inverse Laplace transform of a given function, facilitating the transformation of frequency-domain expressions back into the time domain. It is particularly useful for solving differential equations and analyzing systems in engineering and physics."
+}

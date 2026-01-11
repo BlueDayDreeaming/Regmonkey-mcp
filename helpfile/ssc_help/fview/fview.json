@@ -1,0 +1,4 @@
+{
+  "command": "fview",
+  "abtract": "module to find and view a file description: fview looks for a file along the adopath and, if found, displays the file in the Viewer."
+}

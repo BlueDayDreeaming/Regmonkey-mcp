@@ -1,0 +1,4 @@
+{
+  "command": "oprobpr",
+  "abtract": "oprobpr plots (and optionally lists) the predicted probabilities from a previously-estimated ordered dependent variable model against a single covariate from the model, holding the other covariates constant. This version has been revised for Stata 8 graphics and now operates as a post-estimation command; the prior version remains available as oprobpr7."
+}

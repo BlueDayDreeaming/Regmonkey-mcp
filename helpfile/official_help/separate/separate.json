@@ -1,0 +1,4 @@
+{
+  "command": "separate",
+  "abtract": "The `separate` command in Stata creates new variables by splitting the values of an existing variable based on a specified delimiter, allowing for the extraction of distinct components into separate variables."
+}

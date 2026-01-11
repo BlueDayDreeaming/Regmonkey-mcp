@@ -1,0 +1,4 @@
+{
+  "command": "sem_estat_teffects",
+  "abtract": "The `estat teffects` command, used after `sem`, calculates and reports direct, indirect, and total effects for each path in a structural equation model, following the methodology outlined by Sobel (1987), and provides standard errors estimated using the delta method."
+}

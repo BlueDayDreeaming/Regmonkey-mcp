@@ -1,0 +1,4 @@
+{
+  "command": "testcase",
+  "abtract": "This module provides a framework for testing user-written Mata code. The functionality of the module comes from a Mata class, also called -testcase-. Users write 'unit tests' by extending -testcase- and writing test methods within the extension class. See the help file for more information and examples."
+}

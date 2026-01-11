@@ -1,0 +1,4 @@
+{
+  "command": "medsem",
+  "abtract": "medsem conducts a mediation analysis based on a model (including observed or latent variables as well as combination of observed and latent variables) estimated using Stata's -sem- command. There are two methods medsem uses as the basis for its procedures. The first method is the commonly known Baron and Kenny approach which is adjusted by Iacobucci et al. (2007) for use with structural equation modelling. The second approach is that of Zhao et al. (2010)."
+}

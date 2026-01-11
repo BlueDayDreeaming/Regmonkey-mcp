@@ -1,0 +1,4 @@
+{
+  "command": "arima_postestimation",
+  "abtract": "The `arima_postestimation` command provides tools for analyzing and interpreting ARIMA models in Stata, including commands for estimating autocorrelations, checking model stability, creating impulse response functions, and estimating spectral density. Additionally, it offers standard postestimation features such as marginal means, predictive margins, and residuals, with the `predict` command allowing users to generate various types of predictions, though predictions are not available for conditional ARIMA models fit to panel data."
+}

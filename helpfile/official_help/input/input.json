@@ -1,0 +1,4 @@
+{
+  "command": "input",
+  "abtract": "The `input` command in Stata enables users to manually enter data directly into the dataset in memory. It is particularly useful for adding observations, as it automatically adjusts variable storage types to accommodate new values, ensuring efficient data management."
+}

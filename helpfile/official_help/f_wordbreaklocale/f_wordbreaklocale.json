@@ -1,0 +1,4 @@
+{
+  "command": "f_wordbreaklocale",
+  "abtract": "The `f_wordbreaklocale` function in Stata is designed to handle word-breaking based on locale-specific rules, enabling proper text processing and formatting that respects language-specific conventions for word division and spacing. This is particularly useful for applications involving multilingual text analysis or localization."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "ivtobit",
+  "abtract": "The `ivtobit` command in Stata fits tobit models when one or more covariates are endogenous, using maximum likelihood estimation by default or Newey's (1987) minimum chi-squared estimator as an alternative. It assumes continuous endogenous covariates and is not suitable for discrete endogenous variables."
+}

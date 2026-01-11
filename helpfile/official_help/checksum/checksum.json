@@ -1,0 +1,4 @@
+{
+  "command": "checksum",
+  "abtract": "The `checksum` command generates optional checksum files that Stata uses to verify the integrity of files read over a network. These files help ensure that files are not corrupted during transfer, and Stata will alert users if any errors are detected during the verification process."
+}

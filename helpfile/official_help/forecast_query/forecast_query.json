@@ -1,0 +1,4 @@
+{
+  "command": "forecast_query",
+  "abtract": "The `forecast_query` command checks whether a forecast model has been initiated and provides a message indicating the status."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "favplots",
+  "abtract": "favplot graphs an added-variable plot (a.k.a. partial-regression leverage plot, partial regression plot, or adjusted partial residual plot) after regress. favplots graphs all the added-variable plots in a single image. These commands differ from official commands avplot and avplots only in presentation, including the ability to control the formats of coefficient estimates and t statistics. Note that added variable plots for anova are not supported."
+}

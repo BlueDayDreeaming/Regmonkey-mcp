@@ -1,0 +1,4 @@
+{
+  "command": "dsge_estat_stable",
+  "abtract": "The `dsge_estat_stable` command in Stata evaluates model parameters to determine saddle-path stability, which is crucial for solving and estimating DSGE models. It provides insights to identify initial parameter values that ensure the model's stability, aiding in the model's estimation process."
+}

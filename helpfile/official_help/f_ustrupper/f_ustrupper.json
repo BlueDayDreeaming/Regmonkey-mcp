@@ -1,0 +1,4 @@
+{
+  "command": "f_ustrupper",
+  "abtract": "The `f_ustrupper` function is designed to convert only ASCII letters within a string to uppercase, leaving non-ASCII characters unchanged. It is part of a set of functions used for case conversion in Stata, specifically targeting ASCII characters for transformation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "scheme_dot_plots",
+  "abtract": "The `scheme_dot_plots` command in Stata provides scheme entries to customize the appearance of dot plots. It includes primary entries for controlling marker symbols, sizes, outlines, and colors, as well as composite entries that define marker styles and overall plot styles. These entries allow users to tailor the visual characteristics of dot plots within a scheme, either by directly modifying individual attributes or by altering composite styles that affect multiple elements simultaneously."
+}

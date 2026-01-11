@@ -1,0 +1,4 @@
+{
+  "command": "scheme_graph_matrix",
+  "abtract": "The `scheme_graph_matrix` command provides settings to customize the appearance of graphs created by `graph matrix`, including markers, marker labels, and diagonal titles. These settings allow users to control various aspects such as marker styles, label positions, text sizes, and background colors, enabling detailed customization of scatter plot matrices."
+}

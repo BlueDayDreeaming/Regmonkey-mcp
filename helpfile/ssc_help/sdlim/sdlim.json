@@ -1,0 +1,4 @@
+{
+  "command": "sdlim",
+  "abtract": "sdlim rescales the standard deviation of a variable such that the result is the proportion of the raw standard deviation at the maximum standard deviation for a given mean."
+}

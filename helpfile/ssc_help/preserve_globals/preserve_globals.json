@@ -1,0 +1,4 @@
+{
+  "command": "preserve_globals",
+  "abtract": "preserve_globals preserves global macros and restores their contents when a command has concluded. Any changes that the command makes to existing global macros are undone as soon as it concludes."
+}

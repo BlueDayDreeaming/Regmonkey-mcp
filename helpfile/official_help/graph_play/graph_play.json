@@ -1,0 +1,4 @@
+{
+  "command": "graph_play",
+  "abtract": "The `graph play` command applies previously recorded graph editing commands using the Graph Recorder to the current graph, allowing for the replay of saved graph modifications."
+}

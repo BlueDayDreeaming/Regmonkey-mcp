@@ -1,0 +1,4 @@
+{
+  "command": "reset",
+  "abtract": "reset computes several forms of the Ramsey Specification Error Test after an OLS regression."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "bayes_glm",
+  "abtract": "The `bayes_glm` command fits Bayesian generalized linear models to various types of outcomes, including continuous, binary, and count data, leveraging the flexibility of the `glm` framework within a Bayesian modeling context."
+}

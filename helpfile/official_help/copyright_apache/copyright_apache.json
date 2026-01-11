@@ -1,0 +1,4 @@
+{
+  "command": "copyright_apache",
+  "abtract": "The `copyright_apache` command in Stata provides information about the use of Apache-licensed components within Stata, including libraries such as Apache Commons, log4j, docx4j, FlatLaf, JSON.simple, and Apache Batik. It outlines the terms and conditions of the Apache License, version 2.0, which governs the use, reproduction, and distribution of these components, ensuring compliance with the license requirements."
+}

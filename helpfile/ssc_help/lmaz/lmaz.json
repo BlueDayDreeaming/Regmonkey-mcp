@@ -1,0 +1,4 @@
+{
+  "command": "lmaz",
+  "abtract": "lmaz computes OLS Autocorrelation Z Test at Higher Order AR(p)"
+}

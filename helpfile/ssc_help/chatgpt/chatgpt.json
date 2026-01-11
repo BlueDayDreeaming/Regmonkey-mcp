@@ -1,0 +1,4 @@
+{
+  "command": "chatgpt",
+  "abtract": "chatgpt uses the API Key(https://platform.openai.com/account/api-keys) provided by OpenAI to create an interface that allows users to have a conversation with ChatGPT within Stata software. chatgpt can not only provide quick responses to Stata-related content, but it also supports in-context learning, just like when users use ChatGPT on the official website(https://chat.openai.com/chat). This makes it easier to have a continuous and in-depth discussion about a Stata technical issue."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "asclogit_postestimation",
+  "abtract": "`asclogit_postestimation` provides postestimation tools for the `asclogit` command, which is no longer an official part of Stata as of version 16. It offers specialized commands like `alternative` for summary statistics and `marginal effects`, as well as standard commands such as `predict` for generating probabilities, linear predictions, and standard errors, with options to customize computations based on alternatives per case or observed alternatives."
+}

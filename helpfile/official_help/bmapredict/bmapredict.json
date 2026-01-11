@@ -1,0 +1,4 @@
+{
+  "command": "bmapredict",
+  "abtract": "`bmapredict` computes Bayesian model averaging (BMA) predictions based on current estimation results, with additional features like credible intervals available when using the `saving()` option. It also generates random subsets of MCMC replicates for simulated outcomes, stored as new variables, to aid in model fit assessment. This command relies on previously saved MCMC samples obtained using the `bmacoefsample` command."
+}

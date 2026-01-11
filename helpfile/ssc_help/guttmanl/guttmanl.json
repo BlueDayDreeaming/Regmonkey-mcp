@@ -1,0 +1,4 @@
+{
+  "command": "guttmanl",
+  "abtract": "guttmanl computes lower bound reliability coefficients as proposed by Guttman (Psychometrika, 1945)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "teffects_multivalued",
+  "abtract": "This abstract discusses the application of the `teffects` command in Stata for analyzing multivalued treatments, assuming familiarity with the potential-outcome framework and binary treatment analysis. It provides guidance on using `teffects` for scenarios where treatments have more than two levels."
+}

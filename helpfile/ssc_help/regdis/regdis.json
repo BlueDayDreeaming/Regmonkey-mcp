@@ -1,0 +1,4 @@
+{
+  "command": "regdis",
+  "abtract": "regdis provides a fast and easy way to control variables and decimals in regression displays. In addition to setting the number of decimals to be displayed, regdis will also drop/keep variables from the standard Stata table in the results window."
+}

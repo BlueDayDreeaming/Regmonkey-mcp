@@ -1,0 +1,4 @@
+{
+  "command": "povimp",
+  "abtract": "povimp provides poverty estimates in the absence of actual consumption data."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "yrdif",
+  "abtract": "yrdif Calculates people's ages from data on their birth date and some \"current\" daily date."
+}

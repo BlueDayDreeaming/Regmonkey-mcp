@@ -1,0 +1,4 @@
+{
+  "command": "strgroup",
+  "abtract": "strgroup matches similar strings together. This can be useful when merging data that contain typos. For example, \"widgets\" will not merge with \"widgetts\" because the strings are not identical. strgroup provides a way to match strings in an objective and automated manner."
+}

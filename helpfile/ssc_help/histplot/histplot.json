@@ -1,0 +1,4 @@
+{
+  "command": "histplot",
+  "abtract": "histplot plots a histogram showing the frequency distribution of varname. The range of varname is divided into bins or classes of width given by width( ) and the limits of each class are multiples of that width. This is version 1.0.3 of the software."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "bfmcorr",
+  "abtract": "The bfmcorr and postbfm commands implements the survey correction method of Blanchet, Flores and Morgan (2018) to improve survey estimates of the income and wealth distributions using tax data."
+}

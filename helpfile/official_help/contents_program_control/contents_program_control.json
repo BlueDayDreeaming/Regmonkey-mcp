@@ -1,0 +1,4 @@
+{
+  "command": "contents_program_control",
+  "abtract": "The `contents_program_control` command provides a listing of help files related to programming in Stata, focusing on program control structures and functionalities. It is useful for developers and advanced users seeking detailed documentation on programming topics within the software."
+}

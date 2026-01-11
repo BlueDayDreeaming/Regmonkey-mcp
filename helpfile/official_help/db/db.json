@@ -1,0 +1,4 @@
+{
+  "command": "db",
+  "abtract": "The `db` command opens the dialog box for a specified Stata command, enabling users to interact with command options through a graphical interface. Programmers can use the dialog SMCL directive to allow dialogs to be launched from help files, and the `set maxdb` command adjusts the maximum number of dialog box contents remembered across sessions, with a default limit of 50."
+}

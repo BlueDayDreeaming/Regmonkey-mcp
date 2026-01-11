@@ -1,0 +1,4 @@
+{
+  "command": "ttestplus",
+  "abtract": "ttestplus automates and tabulates t-tests on one or more dimensions across two populations indicated by a categorical variable. It can also cut a continuous variable at a specified value."
+}

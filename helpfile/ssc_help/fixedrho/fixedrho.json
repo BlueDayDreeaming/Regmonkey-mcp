@@ -1,0 +1,4 @@
+{
+  "command": "fixedrho",
+  "abtract": "fixedrho provides commands for estimating endogenous treatment and sample-selection models that enable fixing the value of the correlation between the unobservables."
+}

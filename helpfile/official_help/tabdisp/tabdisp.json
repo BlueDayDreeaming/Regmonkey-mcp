@@ -1,0 +1,4 @@
+{
+  "command": "tabdisp",
+  "abtract": "tabdisp is a Stata command that displays data in a table format without calculating any statistics, primarily designed for programming use but also suitable for interactive data listing."
+}

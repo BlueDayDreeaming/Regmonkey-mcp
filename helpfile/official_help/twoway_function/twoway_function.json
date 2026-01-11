@@ -1,0 +1,4 @@
+{
+  "command": "twoway_function",
+  "abtract": "The `twoway function` command in Stata is used to plot a mathematical function of the form y = f(x), where f(x) represents any function of x. This command allows users to visualize functions without requiring y and x to be pre-existing variables in the dataset."
+}

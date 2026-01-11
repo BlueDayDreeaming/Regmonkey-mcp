@@ -1,0 +1,4 @@
+{
+  "command": "putdocx_intro",
+  "abtract": "The putdocx suite of commands in Stata enables users to create, format, and populate Office Open XML (.docx) documents with text, images, and tables of Stata estimation results and summary statistics. It provides tools for managing .docx files, including creating, saving, appending, and formatting content, as well as integrating tables and images into documents compatible with Microsoft Word 2007 and later."
+}

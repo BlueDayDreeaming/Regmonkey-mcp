@@ -1,0 +1,4 @@
+{
+  "command": "tables_intro",
+  "abtract": "The `tables_intro` command in Stata facilitates the creation of customizable tables for presenting analysis results. Researchers can collect outputs from various Stata commands, organize them into one-way, two-way, or multiway tables, and customize their appearance. Finalized tables can be exported to multiple formats, and styles can be saved for consistent use across similar tables."
+}

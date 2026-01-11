@@ -1,0 +1,4 @@
+{
+  "command": "asroprobit",
+  "abtract": "The `asroprobit` command fits rank-ordered probit (ROP) models using maximum simulated likelihood, allowing for the estimation of variance-covariance parameters of latent-variable errors to relax the independence of irrelevant alternatives (IIA) assumption. It accommodates multiple alternatives per case, ranked by preference, and supports both alternative-specific and case-specific independent variables, with options for interpreting ranks and handling tied rankings."
+}

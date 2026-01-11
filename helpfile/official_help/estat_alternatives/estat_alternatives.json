@@ -1,0 +1,4 @@
+{
+  "command": "estat_alternatives",
+  "abtract": "The `estat alternatives` command provides information about alternative estimation methods or models that can be used after a specific estimation command. It helps users explore different modeling options or techniques that may be applicable to their data or research question."
+}

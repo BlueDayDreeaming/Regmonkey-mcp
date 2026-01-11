@@ -1,0 +1,4 @@
+{
+  "command": "estat_residuals",
+  "abtract": "The `estat residuals` command in Stata provides a suite of post-estimation tools for analyzing residuals after fitting a model. It allows users to examine various aspects of residuals, such as their distribution, patterns, and potential issues like heteroskedasticity or autocorrelation, to assess model fit and identify potential problems."
+}

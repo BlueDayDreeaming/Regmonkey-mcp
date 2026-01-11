@@ -1,0 +1,4 @@
+{
+  "command": "arrowplot",
+  "abtract": "arrowplot creates graphs showing inter-group and intra-group variation by overlaying arrows for intra-group (regression) trends on an inter-group scatter plot. The graphical output is similar to the well known Stevenson-Wolfers happiness graphs, allowing for data to be visualised at both a macro- and micro-scale."
+}

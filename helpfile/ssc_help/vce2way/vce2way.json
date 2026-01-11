@@ -1,0 +1,4 @@
+{
+  "command": "vce2way",
+  "abtract": "vce2way is a module to adjust an existing Stata estimation command's standard errors for two-way clustering. The module works with any Stata command which allows one-way clustering in each dimension of interest separately via -vce(cluster varname)- option. The results are compatible with the underlying command's postestimation tools that make use of -ereturn- matrix e(V) including -test-, -nlcom-, -margins- to name a few."
+}

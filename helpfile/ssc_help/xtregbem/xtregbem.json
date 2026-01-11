@@ -1,0 +1,4 @@
+{
+  "command": "xtregbem",
+  "abtract": "xtregbem estimates Between-Effects Panel Data with Ridge and Weighted Regression and calculate Panel Heteroscedasticity, Model Selection Diagnostic Criteria, and Marginal Effects and Elasticities."
+}

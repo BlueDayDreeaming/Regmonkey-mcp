@@ -1,0 +1,4 @@
+{
+  "command": "is_svy",
+  "abtract": "The `is_svy` command determines whether the most recent estimation command is part of the survey (svy) command class, returning 1 if it is and 0 if not. It recognizes both summary commands like `svymean` and regression-type commands like `svyregress` as svy estimation commands."
+}

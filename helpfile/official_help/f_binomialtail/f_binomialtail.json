@@ -1,0 +1,4 @@
+{
+  "command": "f_binomialtail",
+  "abtract": "The `f_binomialtail` function calculates the probability of observing a certain number of successes or more in a binomial distribution, given the number of trials and the probability of success. It is useful for statistical hypothesis testing and evaluating the likelihood of extreme outcomes in binary data."
+}

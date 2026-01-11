@@ -1,0 +1,4 @@
+{
+  "command": "bayes_hetprobit",
+  "abtract": "Bayes_hetprobit is a command that fits a Bayesian heteroskedastic probit regression model to binary outcome data, allowing for variation in error variance across observations. It is an extension of the standard probit model, incorporating heteroskedasticity to improve model fit and provide more accurate parameter estimates."
+}

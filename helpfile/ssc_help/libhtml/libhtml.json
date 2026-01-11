@@ -1,0 +1,4 @@
+{
+  "command": "libhtml",
+  "abtract": "This package contains Mata objects for HTML5 elements that can be used to construct HTML documents within Stata. In addition to providing the source for each of the classes, the package also includes an ado wrapper used to compile the classes locally for users that may want to further customize functionality in the classes. Each class uses a consistent API to minimize any challenges with specific element implementation. To insert content in a tag element use the .setClassArgs() method and the class will place the argument in the appropriate location (e.g., within or between element tags, etc...). To see how these objects can be used, users should see the libd3 examples at https://github.com/wbuchanan/d3mata-examples Note: After downloading/installing run the command -libhtml, rep lib- to build the libhtml Mata library."
+}

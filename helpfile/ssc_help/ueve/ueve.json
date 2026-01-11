@@ -1,0 +1,4 @@
+{
+  "command": "ueve",
+  "abtract": "ueve fits a linear regression using one of three estimators for grouped data: Devereux (2007) errors-in-variables estimator that is approximately unbiased (UEVE); Deaton (1985) errors-in-variables estimator (EVE) that was shown to be equivalent to Jackknife Instrumental Variable Estimator in Devereux (2007); and Efficient Wald estimator (EWALD) (Angrist 1991)."
+}

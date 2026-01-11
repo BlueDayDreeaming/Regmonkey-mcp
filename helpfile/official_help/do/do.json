@@ -1,0 +1,4 @@
+{
+  "command": "do",
+  "abtract": "The `do` command in Stata executes commands stored in a file, echoing each command as it runs, while the `run` command performs the same execution but without displaying the commands."
+}

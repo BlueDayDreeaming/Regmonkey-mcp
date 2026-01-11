@@ -1,0 +1,4 @@
+{
+  "command": "insheet",
+  "abtract": "The `insheet` command in Stata is used to import non-Stata formatted datasets, typically created by spreadsheet or database programs, into Stata's memory. It reads text (ASCII) files where each line represents one observation, with values separated by tabs or commas, and optionally includes variable names in the first line. The command is straightforward to use, requiring only the filename, with `.raw` assumed if no extension is provided."
+}

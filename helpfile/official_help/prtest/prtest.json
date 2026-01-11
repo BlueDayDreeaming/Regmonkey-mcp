@@ -1,0 +1,4 @@
+{
+  "command": "prtest",
+  "abtract": "`prtest` performs hypothesis tests on proportions using large-sample statistics, allowing for testing a single sample against a hypothesized value or comparing proportions from two samples. It supports clustered data and provides a robust method for assessing equality of proportions."
+}

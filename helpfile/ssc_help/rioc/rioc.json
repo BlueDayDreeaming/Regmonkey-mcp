@@ -1,0 +1,4 @@
+{
+  "command": "rioc",
+  "abtract": "rioc calculates the relative improvement over chance (RIOC) coefficient for 2 x 2 tables (Farrington & Loeber 1989, Copas & Loeber 1990). The RIOC corrects the observed proportion of correctly classified subjects for chance agreement and maximum ceiling."
+}

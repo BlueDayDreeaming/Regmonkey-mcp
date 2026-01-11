@@ -1,0 +1,4 @@
+{
+  "command": "f_fmtwidth",
+  "abtract": "The `f_fmtwidth` function in Stata calculates the width of a formatted string, taking into account the specified format and any additional padding or alignment settings. It is useful for determining the display width of formatted numbers or strings, ensuring proper alignment in tables or formatted output."
+}

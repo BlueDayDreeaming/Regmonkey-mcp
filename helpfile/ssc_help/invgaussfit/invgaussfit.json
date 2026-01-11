@@ -1,0 +1,4 @@
+{
+  "command": "invgaussfit",
+  "abtract": "invgaussfit fits a two-parameter inverse Gaussian distribution with a location parameter and a scale parameter, optionally as dependent on covariates. invgausscf does the same using closed form solutions, except that no covariates are allowed. Stata 8.1 is required for both. qinvgauss and pinvgauss plot q-q and p-p plots for observed data versus results from a fitted inverse Gaussian. Stata 9 is required for both. Various Mata functions for the inverse Gaussian for density, cdf and quantile (inverse cdf) calculations are included in the code for qinvgauss."
+}

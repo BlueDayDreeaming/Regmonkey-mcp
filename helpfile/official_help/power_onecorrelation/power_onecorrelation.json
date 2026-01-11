@@ -1,0 +1,4 @@
+{
+  "command": "power_onecorrelation",
+  "abtract": "The `power onecorrelation` command in Stata is used to calculate sample size, power, or the target correlation for a one-sample correlation test. It allows users to compute sample size based on specified power and correlation parameters under the null and alternative hypotheses, or to determine power or the target correlation given other parameters."
+}

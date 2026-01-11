@@ -1,0 +1,4 @@
+{
+  "command": "sempath_examples",
+  "abtract": "The `sempath_examples` command provides access to example path diagrams and associated datasets from Stata's Structural Equation Modeling (SEM) Reference Manual. These examples cover a range of SEM models, including measurement models, regression analyses, latent growth models, and item response theory (IRT) models, and require web access to view or download the materials."
+}

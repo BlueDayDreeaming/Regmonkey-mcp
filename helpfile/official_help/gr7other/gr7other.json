@@ -1,0 +1,4 @@
+{
+  "command": "gr7other",
+  "abtract": "The `gr7other` command provides details for the outdated `graph7` command in Stata, which is invoked under version control or when explicitly using `graph7` or `gr7`. It outlines options for saving, printing, and managing multiple images, as well as specific options for graph types and file handling. This command is primarily for backward compatibility and is no longer recommended for modern use."
+}

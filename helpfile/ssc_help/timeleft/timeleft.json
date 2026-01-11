@@ -1,0 +1,4 @@
+{
+  "command": "timeleft",
+  "abtract": "This program counts the number of days until 20 January 2029. Credit due to The Economist, cover story of 26 April 2025."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "graph_box",
+  "abtract": "The `graph_box` command in Stata creates vertical box plots, where the y-axis represents numerical data and the x-axis represents categorical data. It displays key statistics such as the median, quartiles, adjacent values, and outliers, with options to include multiple variables and categorical grouping. The `graph hbox` variant generates horizontal box plots with the same statistical features but with axes oriented horizontally and vertically, respectively."
+}

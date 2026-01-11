@@ -1,0 +1,4 @@
+{
+  "command": "f_roweqnumb",
+  "abtract": "The `f_roweqnumb` function in Stata is designed to generate a row number for each observation within groups defined by specified variables, effectively numbering rows sequentially within each group. This is particularly useful for tasks requiring row-based operations or indexing within grouped data."
+}

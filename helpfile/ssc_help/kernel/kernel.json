@@ -1,0 +1,4 @@
+{
+  "command": "kernel",
+  "abtract": "kernel computes several kernel functions. The following kernel functions are included: epanechnikov, normal/gaussian, triangle, beta, logit, uniform, cosine, parzn. The module exports the estimated function as a new variable, which can then be used for various non-parametric estimation procedures."
+}

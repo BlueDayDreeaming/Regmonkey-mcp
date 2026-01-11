@@ -1,0 +1,4 @@
+{
+  "command": "reghdfejl",
+  "abtract": "reghdfejl is a slot-in replacement for reghdfe and ivreghdfe, which uses a Julia back-end for speed. It requires Stata 15 or later, as well as Julia, which is freely available."
+}

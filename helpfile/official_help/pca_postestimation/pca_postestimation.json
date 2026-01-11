@@ -1,0 +1,4 @@
+{
+  "command": "pca_postestimation",
+  "abtract": "The `pca_postestimation` command provides a suite of tools for analyzing and interpreting results after performing principal component analysis (PCA) or matrix-based PCA using the `pca` and `pcamat` commands in Stata. These tools include options for examining anti-image matrices, assessing sampling adequacy, visualizing component loadings, and comparing rotated components, among other functionalities. Additionally, standard postestimation commands for inference and hypothesis testing are available, depending on the estimation options used."
+}

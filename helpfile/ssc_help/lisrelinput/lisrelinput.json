@@ -1,0 +1,4 @@
+{
+  "command": "lisrelinput",
+  "abtract": "lisrelinput is a program to enable the interface between Stata and LISREL (the structural equation modeling program)."
+}

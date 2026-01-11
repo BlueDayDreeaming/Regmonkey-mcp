@@ -1,0 +1,4 @@
+{
+  "command": "varlmhet",
+  "abtract": "This package provides new commands for calculating LM statistics for heteroscedasticity in the residuals of time-series VAR and VEC model, following Doornik (1996)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "nwcluster",
+  "abtract": "nwcluster computes the clustering coefficient of a network's vertices."
+}

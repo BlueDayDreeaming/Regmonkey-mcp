@@ -1,0 +1,4 @@
+{
+  "command": "q_cross",
+  "abtract": "The `q_cross` command provides access to datasets used in Stata's Longitudinal-Data/Panel-Data Reference Manual, Release 18. These datasets are designed to illustrate various Stata features and commands, with some datasets modified to highlight specific functionalities. They are intended for educational purposes only and should not be used for actual data analysis."
+}

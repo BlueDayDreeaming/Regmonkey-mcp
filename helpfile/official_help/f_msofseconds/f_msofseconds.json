@@ -1,0 +1,4 @@
+{
+  "command": "f_msofseconds",
+  "abtract": "The `f_msofseconds` function converts a given number of seconds into milliseconds, facilitating the transformation of time units for analysis or computation purposes."
+}

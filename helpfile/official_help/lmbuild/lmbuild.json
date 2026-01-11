@@ -1,0 +1,4 @@
+{
+  "command": "lmbuild",
+  "abtract": "lmbuild simplifies the process of building Mata function libraries compared to the earlier mata mlib command, which was more complex. It is designed to be easier to use and is accessed from Stata's dot prompt, making library creation more straightforward."
+}

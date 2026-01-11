@@ -1,0 +1,4 @@
+{
+  "command": "r2_mz",
+  "abtract": "r2_mz is a post-estimation command that computes McKelvey & Zavoina's R2 for multilevel logistic regression, random effects, and fixed effects logit and probit models."
+}

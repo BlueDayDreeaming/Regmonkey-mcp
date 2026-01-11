@@ -1,0 +1,4 @@
+{
+  "command": "radar",
+  "abtract": "radar produces a radar plot from at least two variables."
+}

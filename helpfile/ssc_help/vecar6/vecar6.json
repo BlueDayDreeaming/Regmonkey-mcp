@@ -1,0 +1,4 @@
+{
+  "command": "vecar6",
+  "abtract": "vecar6 estimates vector autoregression (VAR) models. Version 7 users should use vecar (q.v.)"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "factorn",
+  "abtract": "factorn simply calculates and displays all the factors of an integer. It also indicates if a number is prime or a perfect number."
+}

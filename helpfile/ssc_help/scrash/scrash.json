@@ -1,0 +1,4 @@
+{
+  "command": "scrash",
+  "abtract": "scrash calculates quarterly stock crash risk measures (NCSKEW and DUVOL) using daily return data. The command processes individual stock returns and market returns from Excel files, performs required data transformations, and outputs quarterly crash risk measures."
+}

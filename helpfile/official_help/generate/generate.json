@@ -1,0 +1,4 @@
+{
+  "command": "generate",
+  "abtract": "The `generate` command in Stata creates a new variable with values determined by an expression. If no specific type is specified, the variable's type is automatically determined based on the result of the expression, defaulting to numeric or string as appropriate. String variables exceeding 2,045 characters or containing binary zeros are stored as `strL`, while others use the smallest string type sufficient to hold the data."
+}

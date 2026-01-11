@@ -1,0 +1,4 @@
+{
+  "command": "sem_examples",
+  "abtract": "The `sem_examples` command provides a comprehensive collection of examples demonstrating various structural equation modeling (SEM) techniques in Stata, ranging from basic measurement models and regression analyses to advanced multilevel models, latent growth models, and item response theory (IRT) models. These examples cover a wide array of applications, including goodness-of-fit testing, modification indices, constrained parameter estimation, and handling missing data, making it a valuable resource for both beginners and advanced users of SEM in Stata."
+}

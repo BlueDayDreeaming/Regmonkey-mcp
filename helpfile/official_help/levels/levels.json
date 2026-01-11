@@ -1,0 +1,4 @@
+{
+  "command": "levels",
+  "abtract": "The `levels` command is an outdated feature in Stata, retained for backward compatibility but no longer recommended for use. Users are advised to explore alternative commands for similar functionality."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_today",
+  "abtract": "The `f_today` function in Stata returns the current date in the format of a Stata date, which is the number of days since January 1, 1960. This function is useful for generating or referencing the current date within Stata commands or programs."
+}

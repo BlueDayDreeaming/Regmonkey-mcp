@@ -1,0 +1,4 @@
+{
+  "command": "xtcce",
+  "abtract": "xtcce is a Stata command that implements the Pesaran (2006) Common Correlated Effects estimator ('CCE') for static panel data models with strictly exogenous regressors, the Chudik and Pesaran (2015) Dynamic CCE estimator ('DCCE') for dynamic panel data models, and also the Neal (2015) 2SLS/GMM extension to account for any endogenous regressors and improve the efficiency of the DCCE estimator."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "genicv",
+  "abtract": "genicv multiplies variables to create two or three-way interactions. If two variables are specified in varlist, one new variable varname1_varname2 is created as the product of var1 and var2. If three variables are specified, genicv creates varname1_varname2_varname3 and all three two-way interactions (varname1_varname2, varname1_varname3, varname2_varname3). If all variables in varlist are labeled, new variable labels will be \"labeli * labelj [* labelk]\". If one or more variables in varlist are not labeled, new variables will not be labeled."
+}

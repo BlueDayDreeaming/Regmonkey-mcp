@@ -1,0 +1,4 @@
+{
+  "command": "contents_graphics_bma",
+  "abtract": "The `contents_graphics_bma` command provides a listing of help files related to graphics in Stata, specifically within the context of Bayesian model averaging (BMA). It helps users navigate and access documentation for graphical tools and commands associated with BMA analysis."
+}

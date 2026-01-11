@@ -1,0 +1,4 @@
+{
+  "command": "dockable",
+  "abtract": "The `dockable` command in Stata enables or disables the ability to dock or tab certain windows into others on Windows computers. Setting it to `on` allows users to manipulate window docking behavior, while `off` restricts such functionality, with the default being `on`."
+}

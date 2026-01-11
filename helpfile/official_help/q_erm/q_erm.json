@@ -1,0 +1,4 @@
+{
+  "command": "q_erm",
+  "abtract": "The `q_erm` command provides datasets for demonstrating Stata Extended Regression Models (ERMs) in the Stata Reference Manual, Release 18. These datasets are specifically curated to illustrate various modeling techniques, including linear regression, interval regression, and models with endogenous covariates, but are not intended for actual data analysis. Each dataset corresponds to specific examples in the documentation, such as `ermexample.dta` for model interpretation and `wellness.dta` for a conceptual introduction."
+}

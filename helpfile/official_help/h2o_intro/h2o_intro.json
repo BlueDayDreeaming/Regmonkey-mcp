@@ -1,0 +1,4 @@
+{
+  "command": "h2o_intro",
+  "abtract": "H2O is a scalable machine learning platform, and Stata is providing early access to experimental integration with H2O through the `_h2oframe` command, designed for programmatic use and intended to serve as a foundation for user-friendly wrappers. This integration allows Stata users to explore H2O's features, with documentation available online, and encourages community contributions for further development."
+}

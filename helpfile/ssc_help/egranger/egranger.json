@@ -1,0 +1,4 @@
+{
+  "command": "egranger",
+  "abtract": "egranger conducts tests for cointegration proposed by Engle and Granger (1987), reporting test statistics plus critical values calculated by MacKinnon (1990, 2010). egranger will also estimate an ECM (Error Correction Mechanism) model using the two-step procedure proposed by Engle and Granger (1987)."
+}

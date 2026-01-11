@@ -1,0 +1,4 @@
+{
+  "command": "episens",
+  "abtract": "episens provides basic sensitivity analysis of the observed relative risks adjusting for unmeasured confounding and misclassification of the exposure. episensi is the immediate form of episens."
+}

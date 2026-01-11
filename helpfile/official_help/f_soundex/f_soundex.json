@@ -1,0 +1,4 @@
+{
+  "command": "f_soundex",
+  "abtract": "The `f_soundex` function in Stata generates a Soundex code for a given string, which is a phonetic algorithm used to encode names by their pronunciation. This function is useful for matching names that may be spelled differently but sound similar."
+}

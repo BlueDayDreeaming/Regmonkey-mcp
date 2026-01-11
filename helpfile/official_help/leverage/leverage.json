@@ -1,0 +1,4 @@
+{
+  "command": "leverage",
+  "abtract": "The `leverage` command is outdated and should no longer be used; for related functionality, refer to the `regress postestimation` commands."
+}

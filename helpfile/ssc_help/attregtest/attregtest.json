@@ -1,0 +1,4 @@
+{
+  "command": "attregtest",
+  "abtract": "attregtest implements the two regression-based attrition tests proposed in Ghanem et al. (J. Hum.Res., 2024). The first test is based on the testable implication of the identifying assumption of internal validity for the respondent subpopulation (IVal-R). The second test is based on the testable implication of the identifying assumption of internal validity for the study population (IVal-P). These tests can be implemented for completely or cluster randomized experiments as well as experiments with stratified randomization."
+}

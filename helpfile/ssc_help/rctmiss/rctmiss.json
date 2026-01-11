@@ -1,0 +1,4 @@
+{
+  "command": "rctmiss",
+  "abtract": "rctmiss analyses a randomised controlled trial with missing outcome data under a range of assumptions about the missing data. The data and missingness are modelled jointly using either a pattern-mixture model (modelling the differences between missing and observed data) or a selection model (modelling the missing data mechanism). Assumptions about the missing data are expressed via a sensitivity parameter delta which measures the degree of departure from missing at random. Results can be obtained for a single assumption (a single value of delta, possibly varying between individuals), or graphed over a range of assumptions (a range of values of delta)."
+}

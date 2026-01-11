@@ -1,0 +1,4 @@
+{
+  "command": "lnmor",
+  "abtract": "lnmor is a post-estimation command to compute (adjusted) marginal odds ratios after logit or probit using G-computation. By default, lnmor obtains marginal ORs by applying fractional logit to averaged counterfactual predictions from the original model. Alternatively, for continuous predictors, lnmor can obtain derivative-based or discrete-change-based marginal ORs."
+}

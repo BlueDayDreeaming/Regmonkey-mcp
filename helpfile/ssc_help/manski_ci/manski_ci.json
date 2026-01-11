@@ -1,0 +1,4 @@
+{
+  "command": "manski_ci",
+  "abtract": "manski_ci is designed for use in the context of randomized controlled trials (RCTs) with missing outcomes (usually with different rates of missingness across experimental arms). The command infers worst case and best case values of an outcome as described in Manski (2003). This command takes the lower bound of the (covariate-adjusted) regression that assumes the worst case outcomes and the upper bound of the (covariate-adjusted) regression that assumes the best case outcome. This gives the user a more conservative confidence interval around their (covariate-adjusted) regression estimate of the treatment effect."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "tw3xls",
+  "abtract": "tw3xls exports three- and four-way frequency tables for the variables in varlist into *.xls and *.xlsx. The output matrices are saved in rclass and/or in matrices defined by stub(string). Number of variables is limited to three, one more is allowed in by(varname) making four-way tables."
+}

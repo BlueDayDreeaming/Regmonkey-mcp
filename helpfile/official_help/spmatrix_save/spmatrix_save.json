@@ -1,0 +1,4 @@
+{
+  "command": "spmatrix_save",
+  "abtract": "The `spmatrix save` command saves a specified spatial weighting matrix to disk while keeping it in memory. The matrix can be loaded later using the same name, and if you want to remove it from memory, you can use the `spmatrix drop` command."
+}

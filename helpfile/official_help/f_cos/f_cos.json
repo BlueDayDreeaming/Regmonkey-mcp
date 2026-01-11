@@ -1,0 +1,4 @@
+{
+  "command": "f_cos",
+  "abtract": "The `f_cos` command is a function in Stata that calculates the cosine of a specified angle, typically used in mathematical and trigonometric computations within data analysis and modeling tasks. It is particularly useful for operations requiring periodic or oscillatory behavior, such as signal processing or wave analysis."
+}

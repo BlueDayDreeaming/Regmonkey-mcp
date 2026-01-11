@@ -1,0 +1,4 @@
+{
+  "command": "f_regexmatch",
+  "abtract": "The `f_regexmatch` command in Stata allows users to perform pattern matching using regular expressions, enabling the identification and manipulation of text data based on defined patterns. It can be used to validate strings, such as email addresses, and extract specific parts of text, such as separating first and last names from full names, by leveraging named capture groups."
+}

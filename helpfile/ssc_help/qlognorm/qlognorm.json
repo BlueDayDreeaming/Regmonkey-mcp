@@ -1,0 +1,4 @@
+{
+  "command": "qlognorm",
+  "abtract": "qlognorm plots the quantiles of varname against the quantiles of the corresponding lognormal distribution. plognorm graphs a standardized lognormal probability plot for varname. The (two-parameter) lognormal distribution fitted corresponds to a normal distribution with the mean and standard deviation of log(varname)."
+}

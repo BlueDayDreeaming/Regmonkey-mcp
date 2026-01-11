@@ -1,0 +1,4 @@
+{
+  "command": "discrim_lda_postestimation",
+  "abtract": "Postestimation tools for `discrim lda` in Stata provide a suite of commands to analyze and interpret results from linear discriminant analysis, including ANOVA summaries, classification functions, correlation matrices, covariance matrices, error-rate estimation, Mahalanobis distances, group means, MANOVA tables, canonical structure matrices, and various plots. These tools facilitate detailed examination of discriminant functions, group comparisons, and classification outcomes. Additionally, standard postestimation commands for cataloging and predicting outcomes are available."
+}

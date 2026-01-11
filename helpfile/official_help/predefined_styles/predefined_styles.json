@@ -1,0 +1,4 @@
+{
+  "command": "predefined_styles",
+  "abtract": "Predefined styles in Stata allow users to easily customize the appearance of tables by using built-in or user-created style files, which can be applied during table creation with commands like `collect` or specified options. These styles provide a consistent and reusable way to format tables, either by leveraging installed styles or by creating personalized ones."
+}

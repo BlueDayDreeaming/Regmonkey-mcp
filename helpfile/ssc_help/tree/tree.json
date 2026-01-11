@@ -1,0 +1,4 @@
+{
+  "command": "tree",
+  "abtract": "Facilitates the modeling of decision trees, and the evaluation of payoff variables toward the roots of trees according to given probability values. Facilitates the process of populating the initial (terminal node) payoff values and probability values within Stata. Also models hierarchical structures as trees, calculating sums and means toward the roots."
+}

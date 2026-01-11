@@ -1,0 +1,4 @@
+{
+  "command": "snapspan",
+  "abtract": "Snapspan transforms snapshot data into time-span data suitable for survival analysis in Stata, converting variables to represent either instantaneous events or retrospective information spanning the period up to the snapshot time."
+}

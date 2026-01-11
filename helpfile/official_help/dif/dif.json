@@ -1,0 +1,4 @@
+{
+  "command": "dif",
+  "abtract": "The `dif` command in Stata is used to assess differential item functioning (DIF), which occurs when test items unfairly favor one group over another in measuring a latent trait. This command provides various DIF tests, such as logistic regression and Mantel-Haenszel, to identify and analyze these biases. For detailed syntax and examples, refer to the individual help files for each test."
+}

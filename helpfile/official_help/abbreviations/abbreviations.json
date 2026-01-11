@@ -1,0 +1,4 @@
+{
+  "command": "abbreviations",
+  "abtract": "Stata allows users to abbreviate commands, options, and variable names to the shortest unique string, with exceptions for commands that alter data or have special cases. The manual typically uses full names for clarity, while experienced users often abbreviate for brevity. Abbreviations are determined by syntax diagrams, with underlining indicating the minimal allowed abbreviation, and some commonly used commands have even shorter abbreviations."
+}

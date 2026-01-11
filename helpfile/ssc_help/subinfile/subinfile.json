@@ -1,0 +1,4 @@
+{
+  "command": "subinfile",
+  "abtract": "subinfile is intended for use by programmers who want to perform byte-based substitution for the contents of a text-formatted file."
+}

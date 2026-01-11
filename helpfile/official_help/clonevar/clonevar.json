@@ -1,0 +1,4 @@
+{
+  "command": "clonevar",
+  "abtract": "The `clonevar` command creates an exact duplicate of an existing variable, preserving its storage type, values, display format, variable label, value labels, notes, and characteristics."
+}

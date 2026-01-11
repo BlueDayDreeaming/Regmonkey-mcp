@@ -1,0 +1,4 @@
+{
+  "command": "lmasem",
+  "abtract": "lmasem Computes Overall System Autocorrelation Tests, after Structural Equation Modeling (SEM) Regressions"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "oeratio",
+  "abtract": "oeratio calculates the ratio of the number of observed and expected outcomes of note. If depvar and predictvar (the variable specifying the individual probability of a positive outcome for each subject) are not specified, the command must follow a logit or logistic command."
+}

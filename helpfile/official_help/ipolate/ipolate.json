@@ -1,0 +1,4 @@
+{
+  "command": "ipolate",
+  "abtract": "The `ipolate` command in Stata performs linear interpolation to estimate missing values of a variable (`yvar`) based on another variable (`xvar`). It also interpolates `yvar` for tied values of `xvar` to ensure `yvar` is a function of `xvar`. When both `yvar` and `xvar` are valid and unique, the interpolated variable (`newvar`) takes the value of `yvar`."
+}

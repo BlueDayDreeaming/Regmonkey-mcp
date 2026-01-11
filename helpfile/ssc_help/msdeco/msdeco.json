@@ -1,0 +1,4 @@
+{
+  "command": "msdeco",
+  "abtract": "msdeco calculates the Mookherjee & Shorrocks over-time decomposition (Ec.J., 1982) for the specified varname with respect to groups in groupvar, from startyear to endyear. The decomposition is based on the GE(0) (Generalized Entropy of class 0) inequality measure, also known as the mean logarithmic deviation. As such, values of the primary input variable are restricted to positive numbers. msdeco depends upon ineqdeco, an excellent user-written routine by Jenkins (2015), which computes a panel of inequality indices and associated statistics that provide the building blocks of the Mookherjee & Shorrocks decomposition."
+}

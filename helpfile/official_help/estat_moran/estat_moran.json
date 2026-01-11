@@ -1,0 +1,4 @@
+{
+  "command": "estat_moran",
+  "abtract": "The `estat moran` command is a postestimation tool used to assess spatial correlation in residuals after fitting a model with spatial data. It performs the Moran test to determine whether the residuals exhibit significant spatial autocorrelation."
+}

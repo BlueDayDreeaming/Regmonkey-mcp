@@ -1,0 +1,4 @@
+{
+  "command": "moranplot",
+  "abtract": "moranplot draws Moran scatterplots. Although it is currently possible to draw Moran scatterplots using the spatlsa command, but the graphics are not pretty. The scatterplots has an ugly black background and cannot be further edited. It cannot be published in academic papers. To solve this problem, we developed the moranplot command. This command can draw Moran scatterplots of multiple variables simultaneously, graphics are standard and pretty. In addition, using grss command solves the problem that the current picture will automatically cover the previous picture in the drawing process of Stata."
+}

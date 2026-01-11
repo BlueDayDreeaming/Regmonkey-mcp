@@ -1,0 +1,4 @@
+{
+  "command": "sem_estat_mindices",
+  "abtract": "The `estat mindices` command, used after `sem`, provides modification indices for path coefficients and covariances that were constrained or omitted in the model. These indices are score tests (Lagrange multiplier tests) that assess the statistical significance of releasing these constraints, helping to identify potential model improvements."
+}

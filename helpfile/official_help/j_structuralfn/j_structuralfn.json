@@ -1,0 +1,4 @@
+{
+  "command": "j_structuralfn",
+  "abtract": "The `j_structuralfn` command in Stata ensures that derivatives and contrasts have a structural function interpretation by conditioning on residuals, requiring instrumental and endogenous variables to retain their original values or have endogeneity correlations fixed to zero. It supports both average structural function (using `asf`) and fixed average structural function (using `fixedasf`) interpretations, depending on the specified conditions. For more information, refer to [ERM] Intro 7."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "java_integration",
+  "abtract": "The `java_integration` command in Stata enables the execution of Java code directly within Stata's environment, eliminating the need for compilation or JAR files. It supports interactive use, do-files, and ado-files, allowing seamless integration with Stata's datasets, matrices, macros, and scalars via the Java-Stata API. The command provides options for creating, executing, and clearing Java environments, facilitating dynamic and flexible code execution."
+}

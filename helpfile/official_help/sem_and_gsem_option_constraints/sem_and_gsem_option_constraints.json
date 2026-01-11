@@ -1,0 +1,4 @@
+{
+  "command": "sem_and_gsem_option_constraints",
+  "abtract": "The `sem_and_gsem_option_constraints` allows users to impose constraints on estimated parameters in structural equation models (SEMs) and generalized SEMs (GSEMs). These constraints can specify that a parameter equals a fixed value, that multiple parameters are equal, or that parameters are related through a linear equation, offering flexibility in model specification."
+}

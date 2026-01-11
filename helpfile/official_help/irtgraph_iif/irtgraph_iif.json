@@ -1,0 +1,4 @@
+{
+  "command": "irtgraph_iif",
+  "abtract": "The `irtgraph_iif` command generates plots of item information functions (IIFs) for items in the currently fitted item response theory (IRT) model, providing a visual representation of the information each item contributes across different ability levels."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "677",
+  "abtract": "Error 677 in Stata indicates a failed remote connection, typically due to an inability to establish a connection with the specified host, which may be down or inaccessible. This issue can also arise if web access is routed through a proxy server, requiring users to configure Stata with the proxy server's host and port settings."
+}

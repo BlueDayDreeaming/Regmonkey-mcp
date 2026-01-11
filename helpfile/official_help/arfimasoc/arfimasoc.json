@@ -1,0 +1,4 @@
+{
+  "command": "arfimasoc",
+  "abtract": "The `arfimasoc` command calculates Akaike's AIC, Schwarz's BIC, and Hannan-Quinn HQIC for ARFIMA models, aiding in the selection of appropriate AR and MA lags for model specification."
+}

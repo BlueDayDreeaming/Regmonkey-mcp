@@ -1,0 +1,4 @@
+{
+  "command": "infile_dlg",
+  "abtract": "The `infile_dlg` command is used to import unformatted text data in fixed format, utilizing a dictionary to define the structure of the data. It facilitates the efficient reading of structured text files by specifying variable positions and types."
+}

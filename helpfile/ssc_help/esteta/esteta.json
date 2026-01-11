@@ -1,0 +1,4 @@
+{
+  "command": "esteta",
+  "abtract": "esteta estimates the long-run effect of an endogenous contemporary factor instrumented by a historical instrument (Casey and Klemp, J. Development Econ., 2021). The estimator requires two variables representing the endogenous factor measured at two different points in time. It uses these two variables to estimate and adjust for the persistency of the endogenous contemporary factor in the estimation of the long-run effect. y is the dependent variable. x2 is a variable measuring the endogenous contemporary factor at some time period. x1 is a variable measuring the endogenous contemporary factor at some earlier time period. The required settings (see below) specifies the time periods for these variables as well as for the dependent variable and the time period of impact of the historical instrument."
+}

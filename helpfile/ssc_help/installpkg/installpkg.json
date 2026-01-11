@@ -1,0 +1,4 @@
+{
+  "command": "installpkg",
+  "abtract": "installpkg installs Stata packages by specifying zipfile/pkgfile or local directory"
+}

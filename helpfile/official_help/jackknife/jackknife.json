@@ -1,0 +1,4 @@
+{
+  "command": "jackknife",
+  "abtract": "The `jackknife` command in Stata estimates statistics or expressions by systematically leaving out one observation or cluster at a time, recalculating the specified statistic for each omission. It is designed for use with nonestimation commands, functions of coefficients, or user-written programs, offering a robust method for variance estimation and bias reduction."
+}

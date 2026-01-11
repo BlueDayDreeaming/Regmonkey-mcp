@@ -1,0 +1,4 @@
+{
+  "command": "polar",
+  "abtract": "This command takes data expressed in polar coordinates and plots the points on a polar grid. The input data set must have at least two variables: one for the polar radius and one for the polar angle. By default, the command assumes that angles are specified in radians, but there is an option to use degrees instead. The polar grid includes several concentric circles and several grid lines. By default, three concentric circles are plotted, along with grid lines at 0, 30, 60, 90, 120, and 150 degrees from the positive x-axis. Any twoway and twoway scatter options can also be specified."
+}

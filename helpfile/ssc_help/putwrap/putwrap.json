@@ -1,0 +1,4 @@
+{
+  "command": "putwrap",
+  "abtract": "putwrap is a simple wrapper to make writing documents via putdocx and putpdf easier to write and easier to read. putwrap consumes a file where blank lines are used to delimit paragraphs, narrative text is free-flowing, and Stata code is contained within processing blocks. It writes out a do-file which then can be used to create a docx/pdf document."
+}

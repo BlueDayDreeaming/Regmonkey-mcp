@@ -1,0 +1,4 @@
+{
+  "command": "lmadw",
+  "abtract": "lmavon computes Durbin-Watson Autocorrelation Test after OLS Regression"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "bap",
+  "abtract": "The command bap is yet another Bland-Altman plot generator. It is fairly simple and quite flexible to use. There is an option for having a lowess curve to visualize a trend instead of the mean line. Further, the command bap returns a matrix containing key information on the measurements: The mean measurements with 95% CI, the bias with 95% CI, the SEM, and the LOA limits."
+}

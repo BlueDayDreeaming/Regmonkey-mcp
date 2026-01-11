@@ -1,0 +1,4 @@
+{
+  "command": "f_sum",
+  "abtract": "The `f_sum` command is a function designed to calculate the sum of values, typically used within Stata for aggregating numerical data. It is particularly useful for performing summation operations on datasets or variables, providing a straightforward way to compute total sums efficiently."
+}

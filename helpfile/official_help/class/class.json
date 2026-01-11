@@ -1,0 +1,4 @@
+{
+  "command": "class",
+  "abtract": "Stata supports object-oriented programming through its ado and Mata languages, with ado classes being particularly useful for graphics and GUI tasks, though Mata is generally preferred for advanced programming. Ado classes are an advanced feature that may not be necessary for most programmers. For detailed information, refer to the class command and related documentation."
+}

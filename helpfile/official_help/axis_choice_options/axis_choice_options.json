@@ -1,0 +1,4 @@
+{
+  "command": "axis_choice_options",
+  "abtract": "The `axis_choice_options` specify which y and x axes (or axes) a plot should be displayed on."
+}

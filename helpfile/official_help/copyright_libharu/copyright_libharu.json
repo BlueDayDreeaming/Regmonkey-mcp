@@ -1,0 +1,4 @@
+{
+  "command": "copyright_libharu",
+  "abtract": "The `copyright_libharu` command in Stata acknowledges the use of portions of the HARU library, which is copyrighted by Takeshi Kanno from 1999-2006. The software is provided without warranty and can be used freely for any purpose, including commercial applications, with specific conditions regarding attribution, modification, and redistribution."
+}

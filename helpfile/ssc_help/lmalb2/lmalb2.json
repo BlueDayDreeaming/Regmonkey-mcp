@@ -1,0 +1,4 @@
+{
+  "command": "lmalb2",
+  "abtract": "lmalb2 computes 2SLS-IV Autocorrelation Ljung-Box Test at Higher Order AR(p)"
+}

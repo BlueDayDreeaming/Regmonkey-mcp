@@ -1,0 +1,4 @@
+{
+  "command": "graph_width",
+  "abtract": "The `graph_width` command allows users to specify the width of various graphical elements in Stata, including histogram plots, textboxes, and exported images in PNG and TIFF formats. This option provides flexibility in customizing the appearance and dimensions of visual outputs for better presentation and analysis."
+}

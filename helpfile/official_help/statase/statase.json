@@ -1,0 +1,4 @@
+{
+  "command": "statase",
+  "abtract": "Stata/SE is an edition of Stata that supports large datasets, offering enhanced capabilities compared to the basic Stata/BE edition. It allows users to manage up to 32,767 variables in a dataset, with options to customize memory limits and utilize parallel processing features available in Stata/MP. Starting Stata/SE is similar to Stata/BE, with specific commands for different operating systems, and users can adjust settings such as the maximum number of variables using the `set maxvar` command."
+}

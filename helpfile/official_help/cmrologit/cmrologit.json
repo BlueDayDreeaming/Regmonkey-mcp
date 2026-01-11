@@ -1,0 +1,4 @@
+{
+  "command": "cmrologit",
+  "abtract": "The `cmrologit` command fits a rank-ordered logistic regression model using maximum likelihood estimation, commonly referred to as the Plackett-Luce model, exploded logit model, or choice-based conjoint analysis method. This model is used to analyze ranked data and assess preferences or choices among multiple alternatives."
+}

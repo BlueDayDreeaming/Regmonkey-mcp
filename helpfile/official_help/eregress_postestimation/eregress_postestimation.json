@@ -1,0 +1,4 @@
+{
+  "command": "eregress_postestimation",
+  "abtract": "The `eregress_postestimation` command provides postestimation tools for models estimated using `eregress` and `xteregress`, including commands for treatment effects, potential-outcome means, and standard postestimation statistics. It supports survey data adjustments and offers predictions for various outcomes, such as mean responses, probabilities, and treatment effects, while noting limitations for certain commands like `forecast`, `hausman`, and `lrtest` with survey data."
+}

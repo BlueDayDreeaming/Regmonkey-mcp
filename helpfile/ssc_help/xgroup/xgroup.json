@@ -1,0 +1,4 @@
+{
+  "command": "xgroup",
+  "abtract": "xgroup is an extended version of the egen function group(varlist). It inputs a varlist of existing variables, and generates as output a new variable, defining a grouping of the observations by the varlist, and also an output dataset (or resultsset), with 1 observation per non-missing value of the new output variable, and data on the values of the input variables corresponding to that value of the output variable. The output dataset is sorted primarily by the new grouping variable, and secondarily by the variables in the varlist, allowing the output dataset to be merged into other datasets, using the official Stata command merge or the SSC package addinby. xgroup is typically used together with the SSC packages parmest and factext when a multiple-intercept model is fitted to the data, with 1 intercept for each combination of values for the varlist."
+}

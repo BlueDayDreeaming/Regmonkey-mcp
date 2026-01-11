@@ -1,0 +1,4 @@
+{
+  "command": "butterworth",
+  "abtract": "butterworth filters one or more time series using the Butterworth square-wave highpass filter described in Pollock (J. Econometrics, 2000). It has somewhat similar behavior to the Hodrick-Prescott filter (see hprescott) but is more tunable."
+}

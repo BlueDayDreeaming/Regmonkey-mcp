@@ -1,0 +1,4 @@
+{
+  "command": "hetprob",
+  "abtract": "hetprob is experimental code to estimate heteroskedastic-corrected probits. Please read hetprob.doc before relying on this code."
+}

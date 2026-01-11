@@ -1,0 +1,4 @@
+{
+  "command": "j_asf",
+  "abtract": "The average structural function (ASF) addresses the challenges of parameter interpretation in models with endogenous covariates by margining out heterogeneity, allowing for the estimation of structural effects. By applying the ASF to conditional means or probabilities, it produces average structural means (ASMs) or probabilities (ASPs), enabling contrasts that reflect true structural relationships while controlling for other variables."
+}

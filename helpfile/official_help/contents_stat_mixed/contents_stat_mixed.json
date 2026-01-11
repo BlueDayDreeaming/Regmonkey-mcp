@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_mixed",
+  "abtract": "The `contents_stat_mixed` command provides a listing of help files related to mixed-effects models in Stata, offering a comprehensive guide to available statistical resources and commands for analyzing data with both fixed and random effects."
+}

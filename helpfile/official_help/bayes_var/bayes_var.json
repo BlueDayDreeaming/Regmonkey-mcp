@@ -1,0 +1,4 @@
+{
+  "command": "bayes_var",
+  "abtract": "The `bayes: var` command in Stata fits Bayesian vector autoregressive (VAR) models, which regress each dependent variable on its own lags and the lags of other dependent variables. It also supports Bayesian VARX models, which include exogenous variables, and offers four classes of priors, including the original and conjugate Minnesota priors. For more details, refer to the `bayes` and `var` commands."
+}

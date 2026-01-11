@@ -1,0 +1,4 @@
+{
+  "command": "rdcont",
+  "abtract": "Regression discontinuity designs operate under the assumption that the running variable is continuous at a threshold. rdcont tests that assumption using a non-randomized approximate sign test, as per Bugni and Canay (Rev. Ec. Stud., 2018)."
+}

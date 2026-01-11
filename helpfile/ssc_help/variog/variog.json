@@ -1,0 +1,4 @@
+{
+  "command": "variog",
+  "abtract": "variog calculates and graphs a semi-variogram for regularly spaced data in one dimension. variog2 calculates and graphs a semi-variogram for point-based data in two dimensions, whether regularly or irregularly spaced. Note that these are minimal programs only and do not support model fitting or kriging."
+}

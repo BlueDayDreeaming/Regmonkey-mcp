@@ -1,0 +1,4 @@
+{
+  "command": "smfit",
+  "abtract": "smfit fits by ML the 3 parameter Singh-Maddala distribution to sample observations on a random variable. smpred calculates statistics summarizing a Singh-Maddala distribution which has been fitted using smfit. Unit record data are assumed (rather than grouped data)."
+}

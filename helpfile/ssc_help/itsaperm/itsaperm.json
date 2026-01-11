@@ -1,0 +1,4 @@
+{
+  "command": "itsaperm",
+  "abtract": "itsaperm performs a robustness check in the form of permutation tests to assess whether the treatment effect (identified in a multiple group interrupted time series analysis with matched sets), remains plausible under a pseudo-treatment assignment process. itsaperm iteratively casts each unit into the role of “treated”, creating a comparable control group from other units in the sample using itsamatch, and then evaluates treatment effects using itsa. The specific treatment effect evaluated is the differences-in-differences in trends (see Remarks section below). The results of the permutation tests are presented in a forest plot. If statistically significant “treatment effects” are estimated for pseudo-treated units, then any significant changes in the outcome of the true treatment unit cannot be attributed to the intervention."
+}

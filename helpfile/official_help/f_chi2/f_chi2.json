@@ -1,0 +1,4 @@
+{
+  "command": "f_chi2",
+  "abtract": "The `f_chi2` function calculates the F distribution's cumulative distribution function (CDF) value for a given chi-squared statistic, degrees of freedom, and significance level, facilitating statistical hypothesis testing and model comparisons."
+}

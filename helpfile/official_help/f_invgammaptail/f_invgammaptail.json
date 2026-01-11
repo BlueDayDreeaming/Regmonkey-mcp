@@ -1,0 +1,4 @@
+{
+  "command": "f_invgammaptail",
+  "abtract": "The `f_invgammaptail` function computes the inverse of the upper tail probability of the gamma distribution, returning the value of the random variable for a given probability and shape parameter. It is useful for statistical analyses involving gamma distributions, particularly when working with tail probabilities."
+}

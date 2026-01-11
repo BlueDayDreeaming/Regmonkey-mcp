@@ -1,0 +1,4 @@
+{
+  "command": "nb_adjust",
+  "abtract": "nb_adjust identifies and adjusts (or removes) outliers of a variable assumed to follow a negative binomial distribution."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "hreg",
+  "abtract": "The `hreg` command is an outdated Stata command for robust regression that has been replaced by the `regress` command with the `robust` and `cluster()` options. These newer options provide improved functionality, including a degree-of-freedom correction to the variance-covariance matrix (VCE), which was not included in the older `h*` commands. Programmers should use the `regress` command with the appropriate options instead of `hreg`."
+}

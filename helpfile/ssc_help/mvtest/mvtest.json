@@ -1,0 +1,4 @@
+{
+  "command": "mvtest",
+  "abtract": "mvtest tests linear hypotheses about the estimated parameters from the most recently estimated multivariate regression using Wilks' lambda, Pillai's trace and Hotelling-Lawley's trace. An optional transformation matrix to be applied to the dependent variables prior to testing may be supplied."
+}

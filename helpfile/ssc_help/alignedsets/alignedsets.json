@@ -1,0 +1,4 @@
+{
+  "command": "alignedsets",
+  "abtract": "alignedsets is the Hodges & Lehmann (1962) extension to the Wilcoxon signed-ranks test for matching with multiple controls. The approach involves ranking observations after they have undergone alignment within their respective sets, thereby removing set-specific effects from the data. More specifically, each matched set is first centered by subtracting the set's mean from each outcome, next the aligned outcomes are ranked over all sets, and finally the sum of ranks is calculated for the treated participants. alignedsets produces the Hodges & Lehmann aligned rank statistic which is used to test the null hypothesis of no difference between an outcome for the treated unit(s) in the set compared to the outcomes of matched controls."
+}

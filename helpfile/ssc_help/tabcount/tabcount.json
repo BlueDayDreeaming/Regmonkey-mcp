@@ -1,0 +1,4 @@
+{
+  "command": "tabcount",
+  "abtract": "tabcount tabulates frequencies for up to 7 variables. Its main distinctive features are that zero frequencies of one or more specified values or conditions are always shown in the table (i.e. entirely empty rows, columns, etc. are not omitted) and that reduced datasets and/or matrices containing the frequencies may also be saved. This version of tabcount is 2.0.0 and requires Stata 8. A previous version, much restricted, of tabcount for Stata 7 is included in this package as tabcount7."
+}

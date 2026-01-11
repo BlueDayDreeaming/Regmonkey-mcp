@@ -1,0 +1,4 @@
+{
+  "command": "cnmapsearch",
+  "abtract": "Baidu Map API is widely used in China. cnmapsearch use Baidu Map API to extract the specified information by keyword around the specified location. The keyword and the size of range could be specified by users. Before using this command, a Baidu secret key from Baidu Map API is needed."
+}

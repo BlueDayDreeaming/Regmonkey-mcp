@@ -1,0 +1,4 @@
+{
+  "command": "povguide",
+  "abtract": "This generates the official Poverty Guideline value as established by the United States Department of Health and Human Services. This is one of two official poverty levels, the other being the Poverty Threshold. This is the simpler of the two, but is widely used. The years covered are 1973-2008. This computation is not considered valid for Alaska and Hawaii."
+}

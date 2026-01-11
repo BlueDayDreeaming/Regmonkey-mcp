@@ -1,0 +1,4 @@
+{
+  "command": "kappa",
+  "abtract": "The `kap` and `kappa` commands calculate the kappa-statistic, a measure of interrater agreement. `kap` is used for two unique raters or multiple nonunique raters, while `kappa` specifically handles nonunique raters and accommodates data recorded as rating frequencies. `kapwgt` defines weights for measuring the importance of disagreements in `kap`."
+}

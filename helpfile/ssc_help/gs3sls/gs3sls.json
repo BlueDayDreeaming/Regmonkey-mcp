@@ -1,0 +1,4 @@
+{
+  "command": "gs3sls",
+  "abtract": "gs3sls estimates Generalized Spatial Three Stage Least Squares (3SLS)"
+}

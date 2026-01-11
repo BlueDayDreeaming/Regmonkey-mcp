@@ -1,0 +1,4 @@
+{
+  "command": "scheme_by_graphs",
+  "abtract": "The `scheme_by_graphs` command in Stata provides settings to control the appearance and layout of graphs created using the `by()` option. It includes options for customizing the graph and plot regions, as well as configuring how subgraphs are constructed, including axis scaling, title placement, and overall styling."
+}

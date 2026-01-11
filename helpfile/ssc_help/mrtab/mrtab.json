@@ -1,0 +1,4 @@
+{
+  "command": "mrtab",
+  "abtract": "mrtab tabulates multiple responses which are held as a set of indicator variables or as a set of polytomous response variables."
+}

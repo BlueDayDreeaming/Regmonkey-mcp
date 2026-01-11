@@ -1,0 +1,4 @@
+{
+  "command": "gcrobustvar",
+  "abtract": "gcrobustvar computes a VAR-based Granger-causality Test in the Presence of Instabilities."
+}

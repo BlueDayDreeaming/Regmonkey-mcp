@@ -1,0 +1,4 @@
+{
+  "command": "f_chop",
+  "abtract": "The `f_chop` command is a function designed to process and manipulate data, typically by dividing or segmenting variables into smaller, more manageable parts or categories. It is useful for data cleaning, analysis, or preparing data for further statistical operations."
+}

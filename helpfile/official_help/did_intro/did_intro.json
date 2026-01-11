@@ -1,0 +1,4 @@
+{
+  "command": "did_intro",
+  "abtract": "The `did_intro` command provides an overview of difference-in-differences (DID) methods for estimating the average treatment effect on the treated (ATET) using observational data, including repeated cross-sections and panel data. It introduces commands for both homogeneous and heterogeneous treatment effects, such as `didregress` and `xtdidregress` for linear models with fixed effects, and `hdidregress` and `xthdidregress` for models that account for time-varying and cohort-specific effects, with options for regression adjustment, inverse-probability weighting, and augmented inverse-probability weighting."
+}

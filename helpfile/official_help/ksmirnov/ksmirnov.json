@@ -1,0 +1,4 @@
+{
+  "command": "ksmirnov",
+  "abtract": "The `ksmirnov` command in Stata performs Kolmogorov-Smirnov tests to assess whether one or two samples come from the same distribution. It can compare a single sample's distribution to a specified theoretical distribution or evaluate the equality of distributions between two samples. For testing normality, alternative commands are recommended."
+}

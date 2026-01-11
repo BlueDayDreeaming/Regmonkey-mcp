@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_ts_univariate",
+  "abtract": "This command provides a listing of help files related to univariate time series analysis in Stata, offering access to documentation and resources for statistical methods and procedures in this domain."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "j_vuong",
+  "abtract": "The Vuong test, originally proposed for comparing nonnested models, is not suitable for testing zero inflation due to violations of its regularity conditions when nesting occurs. Specifically, the test statistic's distribution is non-standard and unknown, making it unreliable for inference in zero-inflation contexts. Alternative methods, such as information criteria, are recommended for model selection."
+}

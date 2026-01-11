@@ -1,0 +1,4 @@
+{
+  "command": "mimpt",
+  "abtract": "mimpt is a wrapper for mi impute that does not stop if the imputation model fails to converge. Instead of stopping if the imputation model fails to converge, mimpt repeats the imputation process for the respective dataset."
+}

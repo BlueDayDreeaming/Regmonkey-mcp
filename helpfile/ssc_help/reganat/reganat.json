@@ -1,0 +1,4 @@
+{
+  "command": "reganat",
+  "abtract": "reganat is a graphical tool for inspecting the effect of a covariate on a dependent variable in the context of multivariate OLS estimation. The name is an acronym for the expression regression anatomy, a result in OLS' algebra originally due to Frisch and Waugh (1933) and recently revived by Angrist and Pischke's Mostly Harmless Econometrics (2009)."
+}

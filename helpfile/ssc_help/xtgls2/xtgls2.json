@@ -1,0 +1,4 @@
+{
+  "command": "xtgls2",
+  "abtract": "xtgls2 estimates General GLS estimator for large N, small T linear panel data models (Pooled, FE, FD), aiming to obtain (asymptotically) efficient estimates in the context of non-spherical characteristic errors. Specifically, in each estimator, the error covariance matrix is assumed to have a general (or restricted) form within panels, and to be the same across panels. These assumptions can be relaxed, for example, there is no correlation between observations within panels. In the context of heteroscedastic errors across panels, panelvar-clustered standard errors (Arellano, 1987) can be used. For more details, see Kiefer (1980) and Wooldridge (2002, 2010). In summary, xtgls2 allows researchers to control for heteroscedasticity across panels, over time periods, and general correlation within panels. xtgls2 is used for balanced panel data with N>>T and data must be xtset."
+}

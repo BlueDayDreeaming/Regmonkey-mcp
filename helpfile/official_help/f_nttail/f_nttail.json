@@ -1,0 +1,4 @@
+{
+  "command": "f_nttail",
+  "abtract": "The `f_nttail` function computes the tail probabilities of the noncentral t-distribution, which is useful for statistical hypothesis testing involving noncentrality parameters. It calculates the probability that a noncentral t-distributed random variable exceeds a specified value."
+}

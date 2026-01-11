@@ -1,0 +1,4 @@
+{
+  "command": "gsdesign_twoproportions",
+  "abtract": "The `gsdesign twoproportions` command in Stata calculates stopping boundaries and sample sizes for interim analyses in clinical trials using a two-sample proportions test with a group sequential design, allowing for stopping rules based on efficacy, futility, or both. It is specifically designed for adaptive trial designs and complements fixed-sample size calculations available through other commands."
+}

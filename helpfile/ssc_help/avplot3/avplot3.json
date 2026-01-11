@@ -1,0 +1,4 @@
+{
+  "command": "avplot3",
+  "abtract": "avplot3 generates \"partial regression plots\" from an analysis of covariance model, where a category variable has been included in dummy-variable form among the regressors along with a constant term (that is, a dummy for all but one categories appears) and that variable has been interacted with a continuous variable. The \"partial predictions\" of such a model are then defined, for each category, as the category-specific constant term plus the category-specific slope multiplied by the continuous variable. Any number of additional covariates, continuous or discrete, may appear in the regression model. Nick Cox' keyplot routine is included in the package, and utilized to generate the graphs."
+}

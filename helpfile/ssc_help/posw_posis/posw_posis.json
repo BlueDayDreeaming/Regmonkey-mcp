@@ -1,0 +1,4 @@
+{
+  "command": "posw_posis",
+  "abtract": "posis implements the partialling-out estimator based on iterative sure independence screening. posw implements the Partialling-out estimator based on stepwise-BIC or stepwise-testing."
+}

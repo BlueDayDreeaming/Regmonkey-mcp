@@ -1,0 +1,4 @@
+{
+  "command": "lv",
+  "abtract": "The `lv` command in Stata generates a letter-value display, a graphical summary of data distribution, for each specified variable or all numeric variables in the dataset if none are specified. This display, based on methods by Tukey and Hoaglin, provides a concise visual representation of data spread and central tendency."
+}

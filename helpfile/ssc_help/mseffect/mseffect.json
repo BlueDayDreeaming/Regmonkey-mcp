@@ -1,0 +1,4 @@
+{
+  "command": "mseffect",
+  "abtract": "This command is a part of the online appendix for Lavy et al. (NBER, 2016) \"Empowering Mothers and Enhancing Early Childhood Investment: Effect on Adults Outcomes and Children Cognitive and Non-Cognitive Skills\". It is designed to calculate the mean effect size on multiple outcome variables (summary index) with the advantage that we account for different weights, reversibility of outcome sign, multiple treatment groups and different types of robust standard errors. The command can estimate the effect by taking account covariance of treatment effects using a seemingly uncorrelated regression; or direct estimate the effect using a linear regression with missing data imputation (at group means)."
+}

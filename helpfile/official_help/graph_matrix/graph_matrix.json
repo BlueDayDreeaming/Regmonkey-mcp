@@ -1,0 +1,4 @@
+{
+  "command": "graph_matrix",
+  "abtract": "The `graph matrix` command in Stata is used to create scatterplot matrices, which display pairwise scatterplots of multiple variables in a grid format, allowing for the visualization of relationships between all combinations of variables."
+}

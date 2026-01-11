@@ -1,0 +1,4 @@
+{
+  "command": "codebook_problems",
+  "abtract": "The `codebook_problems` command in Stata identifies potential issues with variables, such as constant values (including always-missing variables), improperly labeled variables, string variables with formatting issues, and noninteger date variables. It helps diagnose problems like superfluous variables, incorrect value labels, and inefficient storage, providing guidance on resolving these issues to ensure data integrity and efficient use of resources."
+}

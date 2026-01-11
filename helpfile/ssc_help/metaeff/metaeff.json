@@ -1,0 +1,4 @@
+{
+  "command": "metaeff",
+  "abtract": "The metaeff command provides a way to calculate the effect sizes (and the respective standard errors) of research studies, for use with meta-analysis methods (see meta, metan & metaan). The methods used for the calculations have been derived from the Cochrane Collaboration handbook."
+}

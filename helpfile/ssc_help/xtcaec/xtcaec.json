@@ -1,0 +1,4 @@
+{
+  "command": "xtcaec",
+  "abtract": "xtcaec augments error correction models with cross-sectional averages of all variables in order to eliminate the differential impacts of unobserved common factors. The routine estimates individual error correction models for each panel member i and, then, calculates mean-group estimates of the error correction and the long-run coefficients. In addition, it investigates whether the empirical model can remove cross-sectional dependence from the model residual. xtcaec is a wrapper and executes existing user written Stata routines, in particular xtmg and xtcd2."
+}

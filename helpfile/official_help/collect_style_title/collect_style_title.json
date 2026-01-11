@@ -1,0 +1,4 @@
+{
+  "command": "collect_style_title",
+  "abtract": "The `collect_style_title` command in Stata allows users to define appearance styles for table titles within a collection, such as bolding, italics, font type, text color, and shading. These styles can be customized, though some formatting options may only be supported in specific export formats."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_weibulltail",
+  "abtract": "The `f_weibulltail` command is a function designed to calculate the Weibull tail distribution, which is particularly useful for modeling extreme values or tail behavior in datasets. It provides a flexible approach to analyzing data with heavy tails, allowing for the estimation of parameters that describe the shape and scale of the distribution."
+}

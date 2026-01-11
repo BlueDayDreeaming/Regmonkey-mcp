@@ -1,0 +1,4 @@
+{
+  "command": "q_causal",
+  "abtract": "The `q_causal` command provides datasets for demonstrating causal inference and treatment-effects estimation in Stata, as detailed in the Stata Causal Inference and Treatment-Effects Estimation Reference Manual, Release 18. These datasets are specifically curated to illustrate various features and methods within Stata but are not intended for actual analysis."
+}

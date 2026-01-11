@@ -1,0 +1,4 @@
+{
+  "command": "sbmeff",
+  "abtract": "sbmeff selects the input and output variables from the user designated data file or in the opened data set and solves Slack-based Measure of Efficiency models by options specified."
+}

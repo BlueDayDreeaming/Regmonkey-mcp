@@ -1,0 +1,4 @@
+{
+  "command": "gif_options",
+  "abtract": "The `gif_options` are used with the `graph export` command in Stata to customize the export of graphs in GIF format. These options are specific to Stata for Mac, as GIF support is only available on that platform."
+}

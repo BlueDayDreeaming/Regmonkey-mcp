@@ -1,0 +1,4 @@
+{
+  "command": "twoway_parea",
+  "abtract": "twoway parea is a modification of standard Stata twoway area command. It uses some undocumented features of Stata to enable pattern fills (tested in MS Windows only). It might be particularly helpful for the purpose of creating graphs suitable for monochrome print."
+}

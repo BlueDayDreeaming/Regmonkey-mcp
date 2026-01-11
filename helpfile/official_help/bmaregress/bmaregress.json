@@ -1,0 +1,4 @@
+{
+  "command": "bmaregress",
+  "abtract": "The `bmaregress` command performs Bayesian model averaging (BMA) for linear regression, accounting for uncertainty in predictor selection by considering multiple models. It supports inference on model probabilities, predictor importance, and regression coefficients, and allows for grouped predictors and interaction terms, with various prior specifications for models and coefficients."
+}

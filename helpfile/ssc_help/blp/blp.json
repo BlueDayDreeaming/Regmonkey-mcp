@@ -1,0 +1,4 @@
+{
+  "command": "blp",
+  "abtract": "blp estimates the random parameters logit demand model from product market shares, using the algorithm proposed by Berry Levinsohn and Pakes(1995). This allows for endogenous prices, and individual specific coefficients, that can be partially explained by observed variation in demographic variables. The heterogeneity parameters are estimated using the modified Newton-Raphson method with analytic gradient."
+}

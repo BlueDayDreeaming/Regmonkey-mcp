@@ -1,0 +1,4 @@
+{
+  "command": "operator",
+  "abtract": "The `operator` command in Stata defines the syntax and precedence for various relational, arithmetic, and logical operators used in expressions. These operators include comparison symbols (e.g., `>`, `<`, `==`), arithmetic operations (e.g., `+`, `-`, `*`), logical operators (e.g., `&`, `|`, `!`), and string concatenation (`+`). The operators are evaluated in a specific order, starting with negation and power, followed by arithmetic operations, and then relational and logical comparisons."
+}

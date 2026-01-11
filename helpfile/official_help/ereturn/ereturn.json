@@ -1,0 +1,4 @@
+{
+  "command": "ereturn",
+  "abtract": "The `ereturn` command in Stata is used to manage and manipulate estimation results stored in the `e()` system area. It allows users to set, clear, list, post, and repost macros, scalars, and matrices related to estimation commands, including coefficient vectors, variance-covariance matrices, and constraint matrices. Additionally, it provides functionality to display or re-display coefficient tables based on previously posted results."
+}

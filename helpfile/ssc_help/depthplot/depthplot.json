@@ -1,0 +1,4 @@
+{
+  "command": "depthplot",
+  "abtract": "depthplot and wallplot are intended primarily for researchers with environmental data to be plotted with depth as vertical axis. depthplot by default plots line plots in separate panels. wallplot by default plots touching shaded areas."
+}

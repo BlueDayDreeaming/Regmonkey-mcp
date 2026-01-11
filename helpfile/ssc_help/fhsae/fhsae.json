@@ -1,0 +1,4 @@
+{
+  "command": "fhsae",
+  "abtract": "fhsae Supports Fay-Herriot's EBLUP small area estimation methods. Translated from R's SAE package from Molina and Marhuenda."
+}

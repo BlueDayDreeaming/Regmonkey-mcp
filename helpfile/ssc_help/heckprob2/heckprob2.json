@@ -1,0 +1,4 @@
+{
+  "command": "heckprob2",
+  "abtract": "These variations on official heckprob and svyheckprob perform the same estimation, but using a d2 (second derivative) evaluator, roughly three times faster than the official commands. The help files for heckprob and svyheckprob may be used as reference."
+}

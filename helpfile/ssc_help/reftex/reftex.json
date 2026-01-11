@@ -1,0 +1,4 @@
+{
+  "command": "reftex",
+  "abtract": "reftex converts plain text bibliographies into formatted LaTeX bibliographies with proper escaping of special characters. It supports Chinese, English, and mixed-language bibliographies with intelligent formatting rules for each language."
+}

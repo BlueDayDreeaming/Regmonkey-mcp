@@ -1,0 +1,4 @@
+{
+  "command": "icd10pcs",
+  "abtract": "The `icd10pcs` suite of commands in Stata facilitates working with ICD-10-PCS procedure codes from U.S. federal fiscal year 2016 onwards, offering tools for querying, verifying, cleaning, and generating variables related to these codes. It includes commands for checking code validity, standardizing formats, creating indicators or descriptions, and interactively looking up or searching codes based on keywords."
+}

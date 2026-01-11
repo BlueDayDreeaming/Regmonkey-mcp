@@ -1,0 +1,4 @@
+{
+  "command": "contents_graphics_roc",
+  "abtract": "This command provides a listing of help files related to ROC (Receiver Operating Characteristic) graphics in Stata, offering access to detailed documentation and examples for creating and customizing ROC plots."
+}

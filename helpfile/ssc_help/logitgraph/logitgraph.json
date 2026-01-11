@@ -1,0 +1,4 @@
+{
+  "command": "logitgraph",
+  "abtract": "logitgraph is a chart that horizontally displays the probabilities and their confidence intervals for all combinations of categories of each independent variable in a logistic regression model."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "elasticnet",
+  "abtract": "The `elasticnet` command in Stata performs model selection and fitting for linear, logistic, probit, Poisson, and Cox proportional hazards models using the elastic net regularization method. It selects covariates and fits models, saving estimated coefficients for use in prediction and further analysis, while postestimation commands can be used to generate predictions, report coefficients, and assess model fit."
+}

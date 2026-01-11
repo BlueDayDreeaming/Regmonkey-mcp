@@ -1,0 +1,4 @@
+{
+  "command": "graph_dot",
+  "abtract": "The `graph_dot` command in Stata creates horizontal dot charts, where the categorical axis is displayed vertically and the numerical axis horizontally. Despite this orientation, the numerical axis is referred to as the y-axis, and the categorical axis as the x-axis. The syntax mirrors that of bar charts, and the chart consists of lines representing groups, each marked by a dot at the corresponding numerical value."
+}

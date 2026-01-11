@@ -1,0 +1,4 @@
+{
+  "command": "q_me",
+  "abtract": "The `q_me` command provides access to datasets used in Stata's Multilevel Mixed-Effects Reference Manual, Release 18. These datasets are designed to illustrate various features of Stata and are not intended for actual analysis. They include examples such as `veneer.dta`, `childweight.dta`, `pig.dta`, and others, each with specific use cases for demonstrating Stata functionalities."
+}

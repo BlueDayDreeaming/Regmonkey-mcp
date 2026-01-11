@@ -1,0 +1,4 @@
+{
+  "command": "xtab",
+  "abtract": "xtab, a generalization of tabulate, performs one-way tabulations of cross-sectional time-series (xt) data. It is more flexible than xttab, allowing several choices of the occasion within cluster to tabulate."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "tarow",
+  "abtract": "tarow tabulates two numeric variables in order, row by column. Thereafter, provides, by each row level defined by the first variable, varname1, (1st level, 2nd level, ...) a 2Xn table where n equals the number of columns defined by the levels of the second variable, varname2. The two rows for each 2Xn table are level i and all other. tarowi tabulates row by column a table defined by the matrix definition syntax. Thereafter, provides, by each row level (row==1, row==2, ...) a 2Xn table where n equals the number of columns defined by the columns of the matrix definition. The two rows for each 2Xn table are row==i and all other."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "rolling",
+  "abtract": "The `rolling` command in Stata executes a specified command across a series of observation windows, storing the results for each window. It is commonly used for rolling, recursive, and reverse recursive regressions but is versatile enough to work with any command that stores results in `e()` or `r()`."
+}

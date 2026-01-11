@@ -1,0 +1,4 @@
+{
+  "command": "gr7matrix",
+  "abtract": "The `gr7matrix` command in Stata generates a scatterplot matrix, allowing up to 30 variables to be visualized simultaneously. This tool is part of the `graph7` suite and is useful for exploring relationships among multiple variables. For more information on `graph7`, refer to the introductory documentation."
+}

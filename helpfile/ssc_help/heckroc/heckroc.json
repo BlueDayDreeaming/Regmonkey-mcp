@@ -1,0 +1,4 @@
+{
+  "command": "heckroc",
+  "abtract": "heckroc plots ROC curves that are robust to how the sample was selected. The ROC curves are inferred from the data under assumptions that are similiar to those of type II Tobit models."
+}

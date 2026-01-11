@@ -1,0 +1,4 @@
+{
+  "command": "tolong",
+  "abtract": "tolong transforms data from wide to long, faster than reshape."
+}

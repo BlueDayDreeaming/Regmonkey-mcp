@@ -1,0 +1,4 @@
+{
+  "command": "frause",
+  "abtract": "frause provides access to Stata-format datasets used in \"Introductory Econometrics: a Modern Approach\" by Wooldridge. This should contain all datasets that the book uses in their examples and exercises, and we will be using this for the Research Methods class at Levy."
+}

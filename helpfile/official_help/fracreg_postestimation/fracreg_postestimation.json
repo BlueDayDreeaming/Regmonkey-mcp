@@ -1,0 +1,4 @@
+{
+  "command": "fracreg_postestimation",
+  "abtract": "The `fracreg_postestimation` command provides tools for analyzing and predicting outcomes after fitting fractional response models using the `fracreg` command in Stata. It includes commands for generating marginal means, predictive margins, and various types of predictions such as conditional means, linear predictions, standard errors, and equation-level scores. Additionally, it offers options to customize predictions, such as calculating standard deviations of error terms or ignoring offset variables."
+}

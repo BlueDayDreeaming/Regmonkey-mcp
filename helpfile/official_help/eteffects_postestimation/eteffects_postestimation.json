@@ -1,0 +1,4 @@
+{
+  "command": "eteffects_postestimation",
+  "abtract": "The `eteffects_postestimation` command provides tools for analyzing results after estimating treatment effects using `eteffects`. It includes specialized commands for testing endogeneity and standard postestimation features like hypothesis testing and model diagnostics. The `predict` command allows generating predictions such as treatment effects, conditional means, propensity scores, and linear predictions, with options to specify different statistics and customize output."
+}

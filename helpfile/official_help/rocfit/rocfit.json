@@ -1,0 +1,4 @@
+{
+  "command": "rocfit",
+  "abtract": "The `rocfit` command in Stata fits maximum-likelihood ROC models under the assumption of a binormal distribution for the latent variable. It requires two numeric variables: `refvar`, which indicates the true state (e.g., diseased or nondiseased) coded as 0 and 1, and `classvar`, which records the test outcome as at least ordinal, with higher values indicating higher risk."
+}

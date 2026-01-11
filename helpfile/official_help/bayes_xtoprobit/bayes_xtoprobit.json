@@ -1,0 +1,4 @@
+{
+  "command": "bayes_xtoprobit",
+  "abtract": "The `bayes_xtoprobit` command fits a Bayesian panel-data random-effects ordered probit model to an ordinal outcome, allowing for the estimation of parameters using Bayesian methods in the context of longitudinal data."
+}

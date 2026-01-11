@@ -1,0 +1,4 @@
+{
+  "command": "varlab",
+  "abtract": "varlab save saves the variable labels of variables in varlist using filename. varlab load loads the variable labels of variables in varlist using filename. Extraneous variable labels are ignored."
+}

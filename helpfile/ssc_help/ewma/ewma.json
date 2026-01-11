@@ -1,0 +1,4 @@
+{
+  "command": "ewma",
+  "abtract": "ewma calculates an exponentially weighted moving average of the series named in the generate() option. This is kept in the archive only for any users of Stata 5.0. Users of Stata 6.0 upwards should instead install the egenmore package, including the ewma( ) function, which requires and respects a prior tsset, and (e.g.) works properly for xt data."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "infile1",
+  "abtract": "`infile1` is a Stata command used to import datasets that are not in Stata format, specifically handling free-format data where Stata does not require predefined formatting information. It is one of several commands available for data import, offering flexibility for datasets without fixed formats, and can be complemented by other commands for more structured data types."
+}

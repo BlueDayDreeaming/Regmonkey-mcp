@@ -1,0 +1,4 @@
+{
+  "command": "labellacking",
+  "abtract": "labellacking reports on numeric variables listing observed integer values lacking assigned value labels. Reporting may be extended optionally to explicit reports confirming that there are no such values; to observed extended missing values (any of .a ... .z) not assigned value labels; and to numeric variables lacking any value labels."
+}

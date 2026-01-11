@@ -1,0 +1,4 @@
+{
+  "command": "clear",
+  "abtract": "The `clear` command in Stata is used to remove various elements from memory, including data, value labels, matrices, stored results, frames, and programs, among others. It can be used with specific options to target particular components, such as `clear mata` for removing Mata functions and objects, or `clear rngstream` for resetting random-number states. The `clear all` or `clear *` options provide a comprehensive reset, clearing nearly all memory contents except for random-number states, and preparing Stata for a fresh session."
+}

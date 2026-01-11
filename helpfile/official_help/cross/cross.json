@@ -1,0 +1,4 @@
+{
+  "command": "cross",
+  "abtract": "The `cross` command in Stata creates every possible pairwise combination of observations from the current dataset with those from another dataset specified by `filename`. If no suffix is provided for `filename`, Stata assumes a default dataset format."
+}

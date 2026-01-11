@@ -1,0 +1,4 @@
+{
+  "command": "lmhcw",
+  "abtract": "lmhcw computes OLS Heteroscedasticity Cook-Weisberg Test"
+}

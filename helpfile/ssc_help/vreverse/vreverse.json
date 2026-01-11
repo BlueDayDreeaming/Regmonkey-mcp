@@ -1,0 +1,4 @@
+{
+  "command": "vreverse",
+  "abtract": "vreverse generates a new variable as a reversed copy of an existing categorical variable with integer values. Suppose that in the observations specified values vary between minimum min and maximum max. Then values are mapped to min + max - value and value labels are mapped, or assigned, accordingly. The new variable will have the same storage type, display format, variable label and characteristics. It is the user's responsibility to consider whether the copied variable label and characteristics also apply."
+}

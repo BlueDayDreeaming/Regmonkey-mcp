@@ -1,0 +1,4 @@
+{
+  "command": "bayes_poisson",
+  "abtract": "The `bayes_poisson` command fits a Bayesian Poisson regression model to analyze nonnegative count outcomes, leveraging Bayesian inference methods to estimate parameters and quantify uncertainty."
+}

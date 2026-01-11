@@ -1,0 +1,4 @@
+{
+  "command": "bayesvarstable",
+  "abtract": "The `bayesvarstable` command evaluates the eigenvalue stability condition for a Bayesian vector autoregression (VAR) model fitted using the `bayes: var` command, ensuring the model's stability and validity."
+}

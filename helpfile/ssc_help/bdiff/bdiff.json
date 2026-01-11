@@ -1,0 +1,4 @@
+{
+  "command": "bdiff",
+  "abtract": "bdiff perform several tests (Fisher's Permutation test; Seemingly Unrelated Regression test, see suest) to determine the significance of observed differences in coefficient estimates between two groups. By default, bdiff performs traditional Fisher's permutation test (sampling without replacement) of differences in coefficient estimates between two groups It uses simulation evidence to determine the significance of observed differences in coefficient estimates between two groups. For general introduction of this method, see Efron and Tibshirani (1993, Section 15.2, pp.202)."
+}

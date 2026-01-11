@@ -1,0 +1,4 @@
+{
+  "command": "revcat",
+  "abtract": "revcat fits a reversible catalytic model, i.e. a model in which people start off negative for some measured outcome, become positive at a certain rate and then become negative at a different rate. The rate of becoming positive may change at one or more specified times, and may depend on covariates. This kind of model has been used to estimate previous exposure to an infectious disease."
+}

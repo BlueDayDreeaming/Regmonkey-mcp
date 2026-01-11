@@ -1,0 +1,4 @@
+{
+  "command": "corc",
+  "abtract": "The corc command, along with hlu and regdw, is outdated as of Stata 6.0. It has been replaced by a newer command, though the specific replacement is not detailed in the provided description."
+}

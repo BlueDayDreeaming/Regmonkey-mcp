@@ -1,0 +1,4 @@
+{
+  "command": "matsort",
+  "abtract": "matsort is a routine to sort a matrix by a given column. All columns, along with the column name, are re-arranged."
+}

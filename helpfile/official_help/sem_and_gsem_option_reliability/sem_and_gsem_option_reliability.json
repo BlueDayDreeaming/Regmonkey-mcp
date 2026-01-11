@@ -1,0 +1,4 @@
+{
+  "command": "sem_and_gsem_option_reliability",
+  "abtract": "The `reliability` option in Stata's `sem` and `gsem` commands enables users to specify the proportion of variance in measurement variables that is not attributable to measurement error, allowing for more accurate modeling of latent constructs."
+}

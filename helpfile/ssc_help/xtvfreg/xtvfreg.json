@@ -1,0 +1,4 @@
+{
+  "command": "xtvfreg",
+  "abtract": "xtvfreg implements an iterative mean-variance panel regression estimator that allows both the mean and variance of the dependent variable to be functions of covariates. The method is based on Mooi-Reci & Liao (2025) and consists of iteratively estimating (1) A mean equation using generalized linear models (GLM) with Gaussian family and identity link and (2) A variance equation using GLM with Gamma family and log link, applied to squared within-group (fixed effects) residuals. The algorithm alternates between these two steps, using the estimated variance from step (2) as analytic weights in step (1), until the change in the log-likelihood of the variance equation falls below the convergence criterion."
+}

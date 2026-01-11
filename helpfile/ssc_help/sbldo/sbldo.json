@@ -1,0 +1,4 @@
+{
+  "command": "sbldo",
+  "abtract": "sbldo can download and open the do-file of songbl command. When users search the do-file with songbl command, they can download and open it with sbldo command. In addition, sbldo can also download and open do-files on the network, such as do-files saved on GitHub or Gitee."
+}

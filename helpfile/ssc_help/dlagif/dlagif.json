@@ -1,0 +1,4 @@
+{
+  "command": "dlagif",
+  "abtract": "dlagif estimates Irving Fisher Arithmetic Distributed Lag Model for many variables with different lag order, and polynomial degree order via (ALS - ARCH - Box-Cox - GLS - GMM - OLS - QREG - Ridge) Regression models. dlagif can compute Autocorrelation, Heteroscedasticity, and Non Normality Tests, Model Selection Diagnostic Criteria, and Marginal effects and elasticities in both short and long run."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "texmerge",
+  "abtract": "texmerge combines many .tex files in order into a single .tex file with additional text included at the beginning and end of the merged file. The new merged .tex file is then compiled to .pdf"
+}

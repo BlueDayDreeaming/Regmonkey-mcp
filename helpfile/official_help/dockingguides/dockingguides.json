@@ -1,0 +1,4 @@
+{
+  "command": "dockingguides",
+  "abtract": "The `dockingguides` command in Stata enables or disables the use of blue-colored docking guides, which are arrow icons that assist users in repositioning dockable windows. When enabled, these guides appear when moving a window over another dockable window, providing options to dock the window in various positions relative to the target window or the main Stata window. The default setting is to display docking guides."
+}

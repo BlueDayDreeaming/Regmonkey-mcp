@@ -1,0 +1,4 @@
+{
+  "command": "tslist",
+  "abtract": "tslist is a wrapper for list that will automatically suppress the observation number and place separator lines according to the frequency of the data: every four lines for quarterly data, every twelve lines for monthly, every ten lines for annual, etc."
+}

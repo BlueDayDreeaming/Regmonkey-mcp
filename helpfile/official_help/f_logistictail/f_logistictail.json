@@ -1,0 +1,4 @@
+{
+  "command": "f_logistictail",
+  "abtract": "The `f_logistictail` function calculates the upper tail probability of a logistic distribution, which is useful for statistical modeling and analysis involving logistic distributions. It computes the probability that a random variable from a logistic distribution exceeds a specified value."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "dialog_programming",
+  "abtract": "Dialog-box programs, or dialog resource files, enable users to design the layout of a dialog box, control user interactions (e.g., hiding or disabling elements), and define actions (like executing Stata commands) upon user confirmation."
+}

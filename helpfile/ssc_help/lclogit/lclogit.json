@@ -1,0 +1,4 @@
+{
+  "command": "lclogit",
+  "abtract": "lclogit fits latent class conditional logit models through an EM recursion proposed in Train (2008). The module can be useful to estimate nonparametric mixed logit models, as it allows to increase exponentially the number of mass points of each coefficient without compromising convergence."
+}

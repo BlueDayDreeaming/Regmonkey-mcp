@@ -1,0 +1,4 @@
+{
+  "command": "irt_rsm",
+  "abtract": "The `irt_rsm` command in Stata fits rating scale models to ordinal items, where each item has varying difficulty levels but a shared discrimination parameter. This model assumes equal distances between adjacent outcome difficulties across all items."
+}

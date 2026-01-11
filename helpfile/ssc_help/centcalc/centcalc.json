@@ -1,0 +1,4 @@
+{
+  "command": "centcalc",
+  "abtract": "centcalc calculates distribution-based centiles from user-supplied parameter values for location (mvar), scale (svar) and shape (gamma and delta). The distributions are all transformations of the Normal (Gaussian) distribution."
+}

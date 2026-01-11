@@ -1,0 +1,4 @@
+{
+  "command": "labsort",
+  "abtract": "labsort recodes a numerical grouping (categorical) variable so that the levels are sorted according to a group statistic such as the mean or median (any statistic available from -egen , by()- ). The value labels are also reordered. The variable label of groupvar, if any, is copied to newvar."
+}

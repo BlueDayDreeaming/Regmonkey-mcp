@@ -1,0 +1,4 @@
+{
+  "command": "tr",
+  "abtract": "tr is a prefix command to trace the execution of a Stata program."
+}

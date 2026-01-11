@@ -1,0 +1,4 @@
+{
+  "command": "combomarginsplot",
+  "abtract": "combomarginsplot combines the saved results from multiple calls to margins into one marginsplot. combomarginsplot works by appending the saved margins file, treating each as a distinct level of a factor variable. By default the variable that indexes the file number is _filenumber, though an alternative variable name can be specified with the filevarname() option."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "inequal7",
+  "abtract": "inequal7 computes a series of standard inequality measures for income distributions. It is a revised and upgraded version of inequal published by Edward Whitehouse in STB-23. inequal7} also supersedes the previously released inequal2 with output format now in compliance with Stata 7 standards. The inequality measures computed are: the \"relative mean deviation\", the \"coefficient of variation\", the \"standard deviation of logs\", the\"Gini index\", the \"Mehran index\", the \"Piesch index\", the \"Kakwani index\", \"Theil entropy index\", the \"mean log deviation\" and the \"generalised entropy measure\" with sensitivity parameters -1 and 2."
+}

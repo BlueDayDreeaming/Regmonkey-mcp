@@ -1,0 +1,4 @@
+{
+  "command": "collect_style_use",
+  "abtract": "The `collect_style_use` command reads style properties and layout information from a specified file and applies them to a collection, enabling consistent styling and formatting across the collection's elements."
+}

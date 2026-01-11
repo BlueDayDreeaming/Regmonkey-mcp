@@ -1,0 +1,4 @@
+{
+  "command": "sg__constraints",
+  "abtract": "The `sg__constraints` command allows users to specify numeric or symbolic constraints for parameters. Numeric constraints fix a parameter to a specific value, while symbolic constraints enable parameters with the same name to be constrained to equality. Linear combinations of symbolic constraints can also be defined, allowing for more complex relationships between parameters."
+}

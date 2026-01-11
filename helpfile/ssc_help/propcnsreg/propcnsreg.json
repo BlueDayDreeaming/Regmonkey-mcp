@@ -1,0 +1,4 @@
+{
+  "command": "propcnsreg",
+  "abtract": "propcnsreg combines information from several observed variables into a single latent variable and estimates the effect of this latent variable on the depedent variable. These observed variables are so-called causal indicators (Bollen and Lennox, Psychological Bulletin 1991), that is, they influence the latent variable. It forms an alternative to factor analysis, which assumes that the latent variable influences the observed variables."
+}

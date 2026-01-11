@@ -1,0 +1,4 @@
+{
+  "command": "recode_rules",
+  "abtract": "The `recode_rules` command in Stata allows for flexible recoding of variable values using a series of rules, each enclosed in parentheses. Rules can specify individual values, ranges, or combinations of values to be recoded to new values, optionally with labels. Multiple rules can be applied sequentially, with special keywords like `missing`, `nonmissing`, and `else` handling unspecified cases, ensuring comprehensive data transformation."
+}

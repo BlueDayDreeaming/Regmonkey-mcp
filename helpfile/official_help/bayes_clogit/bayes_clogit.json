@@ -1,0 +1,4 @@
+{
+  "command": "bayes_clogit",
+  "abtract": "The `bayes_clogit` command fits a Bayesian conditional logistic regression model to matched case-control data, leveraging the Bayesian framework for inference. It extends the traditional conditional logistic regression (`clogit`) by incorporating prior distributions and posterior estimation."
+}

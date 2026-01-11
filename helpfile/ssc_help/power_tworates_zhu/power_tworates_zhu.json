@@ -1,0 +1,4 @@
+{
+  "command": "power_tworates_zhu",
+  "abtract": "This routine assumes analysis is by negative binomial regression: Zhu & Lakkis (2014)"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_power",
+  "abtract": "The `contents_stat_power` command provides a listing of help files related to statistical power analysis in Stata, offering a comprehensive overview of available resources for conducting and understanding power analyses."
+}

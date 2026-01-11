@@ -1,0 +1,4 @@
+{
+  "command": "est2tex",
+  "abtract": "The package est2tex creates LaTeX tables from Stata estimation results. The tables can be edited in Stata and loaded directly into LaTeX with the command \\input{table.tex}."
+}

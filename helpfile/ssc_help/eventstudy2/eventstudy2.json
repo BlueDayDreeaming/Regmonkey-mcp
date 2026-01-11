@@ -1,0 +1,4 @@
+{
+  "command": "eventstudy2",
+  "abtract": "eventstudy2 performs event studies and allows the user to specify several model specifications that have been established in the finance and related literature, e.g. raw returns, the market model, multi-factor models and buy-and-hold abnormal returns. The length of estimation and event windows can be chosen freely and cumulative (average) abnormal (buy-and-hold) returns can be calculated over up to 10 windows."
+}

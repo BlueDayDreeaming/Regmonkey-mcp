@@ -1,0 +1,4 @@
+{
+  "command": "f_epsdouble",
+  "abtract": "The `f_epsdouble()` function in Stata returns the smallest positive double-precision floating-point number such that 1 plus this number is not equal to 1, effectively providing the machine epsilon for double-precision calculations. This value is useful for understanding the precision limits of floating-point arithmetic in Stata."
+}

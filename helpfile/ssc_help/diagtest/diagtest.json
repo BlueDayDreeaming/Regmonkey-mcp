@@ -1,0 +1,4 @@
+{
+  "command": "diagtest",
+  "abtract": "diagtest displays various summary statistics for diagnostic tests: sensitivity, specificity, and predictive values, from a 2x2 table."
+}

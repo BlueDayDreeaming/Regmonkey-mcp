@@ -1,0 +1,4 @@
+{
+  "command": "f_diag0cnt",
+  "abtract": "The `f_diag0cnt` command is a function designed to count the number of zero values in a specified dataset or variable, providing a diagnostic tool for identifying the presence and frequency of zeros in data."
+}

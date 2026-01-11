@@ -1,0 +1,4 @@
+{
+  "command": "vecar",
+  "abtract": "vecar estimates vector autoregression (VAR) models. Each of the variables in depvarlist is regressed on maxlag lags of depvarlist, a constant (unless suppressed) and the exogenous variables provided in varlist (if any). varlist may contain time-series operators. A set of \"block F\" tests evaluates the joint significance of each variable's lagged values in each equation. The log determinant of the residual covariance matrix is calculated, most commonly to test the appropriateness of a model with a smaller maxlag. A portmanteau test for white noise errors, a test for cross-equation independence of errors and a multivariate normality test are available. This is version 1.1.14 of the software. Version 6 users should use vecar6 (q.v.)"
+}

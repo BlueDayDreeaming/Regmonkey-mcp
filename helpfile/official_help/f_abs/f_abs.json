@@ -1,0 +1,4 @@
+{
+  "command": "f_abs",
+  "abtract": "The `f_abs` function calculates the absolute value of a given number or expression, returning its magnitude without regard to its sign. It is useful for operations requiring non-negative values, such as distance calculations or when comparing magnitudes."
+}

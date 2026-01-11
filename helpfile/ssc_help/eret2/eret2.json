@@ -1,0 +1,4 @@
+{
+  "command": "eret2",
+  "abtract": "eret2 saves a macro, scalar, or matrix in e() and may be used after any estimation command to add additional results to the e-returns. It is implemented as a wrapper for ereturn. However, eret2 can be used in any context whereas ereturn can only be used within an e-class program. Note that eret2 has essentially been superseded by -estadd-, which offers a broader set of capabilities."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "about",
+  "abtract": "The `about` command in Stata provides detailed information about the installed version, including the edition, build date, and other relevant details."
+}

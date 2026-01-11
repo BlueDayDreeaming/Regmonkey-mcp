@@ -1,0 +1,4 @@
+{
+  "command": "scheme_legends",
+  "abtract": "The `scheme_legends` command in Stata provides a set of graphics scheme entries that control the appearance of graph legends across various graph types. These entries cover aspects such as legend positioning, key label styling, construction details, and overall settings, allowing for precise customization of legend elements in Stata graphs."
+}

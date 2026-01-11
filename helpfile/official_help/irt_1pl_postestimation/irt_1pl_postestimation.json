@@ -1,0 +1,4 @@
+{
+  "command": "irt_1pl_postestimation",
+  "abtract": "The `irt_1pl_postestimation` command provides postestimation tools for models fitted using the `irt 1pl` command, enabling users to obtain predictions such as item probabilities, latent variable estimates, and parameter-level scores. It supports various options for specifying item variables, computing statistics conditionally or marginally, and calculating standard errors, with integration options available for more precise estimation. Additionally, it offers standard postestimation commands and links to detailed PDF documentation for methods and formulas."
+}

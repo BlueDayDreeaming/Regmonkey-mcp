@@ -1,0 +1,4 @@
+{
+  "command": "graph_export",
+  "abtract": "The `graph export` command saves the graph currently displayed in a Graph window to a file, allowing for the export of visualizations in various formats."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "ipfraking",
+  "abtract": "ipfraking performs iterative proportional fitting, i.e., it adjusts the sampling weights to conform to the specified control totals. The first release of the package was documented in Kolenikov (2014, Stata Journal 14 vol 1). A preliminary version of that paper also available as ipfraking-v32.pdf. Updates of the package as of November 2017 are documented in ipfraking-v63.pdf. Some of the examples in the v63 update use simulated trips data. The code for the examples is provided in *example*.do files."
+}

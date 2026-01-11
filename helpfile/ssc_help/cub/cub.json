@@ -1,0 +1,4 @@
+{
+  "command": "cub",
+  "abtract": "cub estimates a probability model for an ordinal outcome variable, where the probability to observe a specific ordinal value (a preference for a given commodity, for instance) is modeled as a mixture of a Uniform and a shifted Binomial distribution. The Uniform distribution models individual uncertainty in setting a preference, whereas the shifted Binomial distribution is the law of probability governing individual feeling on the item. The user can specify the covariates expected to drive individual uncertainty, as well as those possibly affecting individual feeling. Furthermore, cub can handle categories presenting an exceptional large frequency (the so-called \"shelters\") thus accounting for model inflation. The parameters of the cub model are estimated via maximum likelihood."
+}

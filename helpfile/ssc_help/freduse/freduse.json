@@ -1,0 +1,4 @@
+{
+  "command": "freduse",
+  "abtract": "The FRED repository at https://research.stlouisfed.org/fred2/ contains over 3,000 U.S. economic time series. Each time series is stored in a separate file that also contains a string-date variable and header with information about the series. freduse imports a list of series into a single Stata dataset."
+}

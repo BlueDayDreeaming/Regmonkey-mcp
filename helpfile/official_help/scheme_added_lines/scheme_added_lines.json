@@ -1,0 +1,4 @@
+{
+  "command": "scheme_added_lines",
+  "abtract": "The `scheme_added_lines` command defines the appearance and construction of lines added using the `yline()` or `xline()` options in Stata. It specifies attributes such as color, thickness, and pattern for these lines, as well as how they extend within the plot region, with options to control their reach to the plot's bounding box or inner margins."
+}

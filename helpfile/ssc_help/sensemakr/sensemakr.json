@@ -1,0 +1,4 @@
+{
+  "command": "sensemakr",
+  "abtract": "sensemakr implements sensitivity analysis to omitted variables, as described in Cinelli and Hazlett (JRSS-B, 2019)."
+}

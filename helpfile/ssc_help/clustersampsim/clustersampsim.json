@@ -1,0 +1,4 @@
+{
+  "command": "clustersampsim",
+  "abtract": "clustersampsim is an extension of the clustersampsi command that allows the user to specify either 1) a range of numbers of clusters per study arm to find the required sample sizes per cluster 2) a range of cluster sizes to find the numbers of required clusters per study arm."
+}

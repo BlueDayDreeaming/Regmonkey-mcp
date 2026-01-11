@@ -1,0 +1,4 @@
+{
+  "command": "scheme_s1",
+  "abtract": "The `scheme_s1` command in Stata applies a plain background to graphs, similar to the `s2` family of schemes but without any tinting, providing a clean and unadorned visual style."
+}

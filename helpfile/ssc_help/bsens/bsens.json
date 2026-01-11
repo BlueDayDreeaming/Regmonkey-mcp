@@ -1,0 +1,4 @@
+{
+  "command": "bsens",
+  "abtract": "bsens is used for calculating the Rosenbaum sensitivity metric (gamma) using McNemar's statistic for analyses which have binary outcomes."
+}

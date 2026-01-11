@@ -1,0 +1,4 @@
+{
+  "command": "estat_policy",
+  "abtract": "The `estat_policy` command in Stata displays the estimated policy matrix derived from the state-space representation of a dynamic stochastic general equilibrium (DSGE) model, providing insights into the model's dynamic behavior."
+}

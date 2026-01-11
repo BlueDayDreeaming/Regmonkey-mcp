@@ -1,0 +1,4 @@
+{
+  "command": "play_option",
+  "abtract": "The `play_option` command allows users to replay previously recorded graph edits using the Graph Recorder, enabling the recreation of custom graph modifications without manually re-entering commands."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "diagram",
+  "abtract": "The calldiagram program tracks all of the executed ado programs, including Stata open-source programs: e.g. clear and findfile both are open source adofiles that can be viewed using viewsource command. In order to avoid including Stata adoprograms in the profile diagram, provide the list of the program names that you wish to ignore using the supress(adoname list) subcommand. This subcommand can be useful for generating profile diagrams that only include adoprograms included in a userwritten package."
+}

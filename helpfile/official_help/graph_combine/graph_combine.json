@@ -1,0 +1,4 @@
+{
+  "command": "graph_combine",
+  "abtract": "The `graph combine` command in Stata merges multiple separately drawn graphs into a single combined graph, allowing for organized and comparative visualization of different plots."
+}

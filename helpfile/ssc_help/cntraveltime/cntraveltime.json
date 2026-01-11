@@ -1,0 +1,4 @@
+{
+  "command": "cntraveltime",
+  "abtract": "Baidu Map API is widely used in China. cntraveltime use Baidu Map API to extract the time traveling from one location to another. Forthermore, it can also extract the detailed information about the route of traveling and corresponding longitude & latitude of the two locations. Before using this command, a Baidu key from Baidu Map API is needed."
+}

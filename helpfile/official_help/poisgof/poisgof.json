@@ -1,0 +1,4 @@
+{
+  "command": "poisgof",
+  "abtract": "The `poisgof` command, which was used for goodness-of-fit tests after Poisson regression, is outdated as of Stata 9. It has been replaced by the `estat gof` command, which provides similar functionality as part of the `poisson postestimation` suite."
+}

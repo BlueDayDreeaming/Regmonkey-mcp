@@ -1,0 +1,4 @@
+{
+  "command": "scheme_textbox_common",
+  "abtract": "The `scheme_textbox_common` command defines shared settings for text boxing in Stata schemes, controlling whether a box is drawn around text elements, its fill color, outer margin, and line style. These entries are used by multiple textbox styles and can affect the appearance of various graph text elements when modified."
+}

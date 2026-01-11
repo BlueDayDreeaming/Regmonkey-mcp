@@ -1,0 +1,4 @@
+{
+  "command": "mundlak",
+  "abtract": "The command mundlak estimates random-effects regression models (xtreg, re) adding group-means of variables in indepvars which vary within groups. This technique was proposed by Mundlak (1978) as a way to relax the assumption in the random-effects estimator that the observed variables are uncorrelated with the unobserved variables. Additionally, the degree of statistical significance of the estimated coefficients on the group means can be used to test whether such assumption holds for individual regressors. See also Chapter 10 in Wooldridge (2010) and Chapter 11 in Greene (2011)."
+}

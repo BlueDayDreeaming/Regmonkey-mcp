@@ -1,0 +1,4 @@
+{
+  "command": "tnbreg_postestimation",
+  "abtract": "The `tnbreg_postestimation` command provides postestimation tools for models estimated using `tnbreg`, including commands for calculating marginal means, predictive margins, marginal effects, and average marginal effects. The `predict` command is particularly useful for generating various predictions such as numbers of events, incidence rates, conditional means, probabilities, and standard errors, with options to specify different statistics based on the model's characteristics and truncation point."
+}

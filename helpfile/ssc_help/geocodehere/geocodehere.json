@@ -1,0 +1,4 @@
+{
+  "command": "geocodehere",
+  "abtract": "geocodehere uses Here Maps (Nokia) to find geo coordinates and additional information on addresses/locations."
+}

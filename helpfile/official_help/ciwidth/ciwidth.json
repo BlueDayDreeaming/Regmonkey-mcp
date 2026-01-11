@@ -1,0 +1,4 @@
+{
+  "command": "ciwidth",
+  "abtract": "The `ciwidth` command in Stata facilitates precision and sample-size analysis for confidence intervals (CIs), allowing users to compute sample size, CI width, or the probability of achieving a specified CI width based on given parameters. It supports displaying results in tables or graphs, providing a comprehensive tool for planning studies requiring precise CI estimates."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "cureregr8",
+  "abtract": "cureregr8 fits a parametric cure model in either the non-mixture or mixture class. cureregr8 requires that the data be stset prior to use. The program works with simple entry and exit in one record per observation. It also works when there are multiple records per subject. This version of cureregr.ado works when the intervals [_t0, _t] are contiguous. Time-varying-covariates also can be estimated."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "inteff3",
+  "abtract": "inteff3 computes partial effects in a probit or logit model with a triple dummy variable interaction term. These models may be applied when the effect of a binary regressor on a binary dependent variable is allowed to vary over combinations of two sub-groups. For example, one may be interested in the way a university degree and the presence of children affect the gender difference in labour market participation. To this effect, one may run a probit model of labour market participation including dummies for female, university degree and presence of children, as well as their pairwise and triple interaction terms."
+}

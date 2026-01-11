@@ -1,0 +1,4 @@
+{
+  "command": "spmatrix_note",
+  "abtract": "The `spmatrix note` command in Stata allows users to add, replace, or display a note associated with a weighting matrix stored in memory. It can be used to annotate the matrix for documentation or reference purposes."
+}

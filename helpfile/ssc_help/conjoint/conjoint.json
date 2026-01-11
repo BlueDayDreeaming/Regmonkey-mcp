@@ -1,0 +1,4 @@
+{
+  "command": "conjoint",
+  "abtract": "conjoint can analyse and visualise conjoint (factorial) experiments. More specifically, conjoint can estimate average marginal component effects (AMCE) and marginal means (MM) following the methods described in Hainmueller et al., (2014) and Leeper et al, (2020) and implemented in the R packages, cjoint (Barari et al., 2018) and cregg (Leeper and Barnfield, 2020). conjoint can estimate these for fully randomised designs and AMCEs for designs with unlimited and complex profile constraints. conjoint can also calculate estimates across subgroups, with different baselevels (AMCEs only) and null hypothesis values (MMs only). The results can be simply and easily plotted via coefplot."
+}

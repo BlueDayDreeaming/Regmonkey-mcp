@@ -1,0 +1,4 @@
+{
+  "command": "news",
+  "abtract": "The `news` command in Stata displays a summary of recent updates and information by retrieving data from Stata's website, requiring an active internet connection."
+}

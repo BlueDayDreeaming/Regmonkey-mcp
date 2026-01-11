@@ -1,0 +1,4 @@
+{
+  "command": "pwmean",
+  "abtract": "The `pwmean` command in Stata performs pairwise comparisons of means across different groups, assuming equal variances. It calculates all pairwise differences and provides confidence intervals and p-values, with options for adjusting for multiple comparisons using methods like Bonferroni, Scheffe, Tukey, and Dunnett."
+}

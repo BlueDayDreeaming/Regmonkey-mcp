@@ -1,0 +1,4 @@
+{
+  "command": "discrim_logistic_postestimation",
+  "abtract": "The `discrim_logistic_postestimation` command provides postestimation tools for models estimated using `discrim logistic`, including commands for generating classification tables, error-rate estimates, group summaries, and classification listings. It also supports standard postestimation features like cataloging results and using `predict` to create new variables for group classifications and probabilities, with options for handling ties and specifying prior probabilities."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "apoverty",
+  "abtract": "apoverty computes a series of poverty measures based on the (income) distribution described by varname. It is a revised and upgraded version of poverty published by Philippe Van Kerm."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "bicplot",
+  "abtract": "bicplot is a Stata command that visualizes the Bayesian information criterion (BIC) function following a lasso fit, enabling users to assess model selection and regularization paths after commands like lasso, elasticnet, sqrtlasso, telasso, or related inference commands."
+}

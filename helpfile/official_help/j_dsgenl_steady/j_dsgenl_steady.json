@@ -1,0 +1,4 @@
+{
+  "command": "j_dsgenl_steady",
+  "abtract": "Some standard errors are reported as missing in Stata's `estat steady`, `estat policy`, and `estat transition` commands after `dsgenl` because the model's equation structure can lead to steady-state, policy, or transition values that are independent of the estimated parameters, resulting in constrained values with no standard errors."
+}

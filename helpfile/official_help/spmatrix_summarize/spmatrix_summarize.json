@@ -1,0 +1,4 @@
+{
+  "command": "spmatrix_summarize",
+  "abtract": "The `spmatrix_summarize` command provides a summary of the elements in a weighting matrix, including key statistics such as the minimum, maximum, mean, and standard deviation. This is useful for analyzing the distribution and characteristics of spatial weights in spatial econometric models."
+}

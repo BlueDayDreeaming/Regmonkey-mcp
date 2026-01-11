@@ -1,0 +1,4 @@
+{
+  "command": "power_pairedm_dlg",
+  "abtract": "Power analysis tool for a two-sample paired-means test, allowing users to specify the standard deviation of differences and the correlation between paired observations."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "dfuller",
+  "abtract": "The `dfuller` command in Stata performs the augmented Dickey-Fuller test to determine whether a variable follows a unit-root process. It tests the null hypothesis that the variable contains a unit root against the alternative hypothesis that it is stationary, allowing for optional adjustments such as excluding a constant, including a trend term, or incorporating lagged differences of the variable."
+}

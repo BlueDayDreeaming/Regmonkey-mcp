@@ -1,0 +1,4 @@
+{
+  "command": "delimit",
+  "abtract": "The `delimit` command in Stata allows users to change the character that signifies the end of a command, but it is only applicable within do-files and ado-files."
+}

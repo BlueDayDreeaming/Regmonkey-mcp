@@ -1,0 +1,4 @@
+{
+  "command": "tmpm",
+  "abtract": "tmpm calculates probability of death (p(death)) based on the Trauma Mortality Prediction Model created by Turner Osler, MD, MSc, and Laurent Glance, MD. The tmpm uses injuries recorded in one of three lexicons ( either AIS, ICD-9 or ICD-10) and computes the probability of death (p(Death)) for each patient in the dataset. tmpm will accommodate datasets arranged in wide format (one record per patient with many injuries per record), or the long format (many records per patient, with one injury/record). tmpm will calculate a probability of death (p(Death)) value for each observation expressed as a vartype float and add this new variable (named pDeathais, pDeathicd9, or pDeathicd10, as appropriate) to the user's otherwise unchanged dataset."
+}

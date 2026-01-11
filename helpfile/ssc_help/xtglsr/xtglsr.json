@@ -1,0 +1,4 @@
+{
+  "command": "xtglsr",
+  "abtract": "Stata's [XT] xtgls fits panel-data models by using GLS estimates panel data models by generalised least squares. However xtgls cannot estimate robust or cluster-robust variance matrix and standard errors for the parameter estimates. Gueorgui I. Kolev (2014) \"Robust variance estimation in panel data generalized least squares regression\" shows the relevant formulae for robust and cluster-robust variance and standard errors, and these formulae are automatically implemented by the post-estimation command xtglsr."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "exlogistic",
+  "abtract": "`exlogistic` fits an exact logistic regression model, offering more accurate inference in small samples and handling completely determined outcomes better than standard logistic regression. It conditions on the number of positive outcomes within strata, serving as an alternative to conditional logistic regression, and uniquely performs hypothesis tests during estimation rather than post-estimation."
+}

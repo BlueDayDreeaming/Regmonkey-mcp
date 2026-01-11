@@ -1,0 +1,4 @@
+{
+  "command": "power_onevariance",
+  "abtract": "The `power_onevariance` command in Stata calculates sample size, power, or target variance for a one-sample variance test, allowing users to specify parameters under the null and alternative hypotheses. It can also compute power or target variance for given sample size and other parameters, and supports equivalent calculations using standard deviations instead of variances."
+}

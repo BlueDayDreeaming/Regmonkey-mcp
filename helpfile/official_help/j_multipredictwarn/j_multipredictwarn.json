@@ -1,0 +1,4 @@
+{
+  "command": "j_multipredictwarn",
+  "abtract": "The `j_multipredictwarn` command addresses the issue of averaging predictions in survival analysis datasets where individuals have multiple records. It highlights that averaging predictions across such datasets can lead to biased estimates due to unequal representation of individuals, and recommends using the `at()` option to compute predictions at fixed covariate values for more meaningful results."
+}

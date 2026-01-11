@@ -1,0 +1,4 @@
+{
+  "command": "f_acos",
+  "abtract": "The `f_acos` function computes the arccosine (inverse cosine) of a given value, returning the angle in radians whose cosine is the input value. It is useful for trigonometric calculations and transformations in data analysis."
+}

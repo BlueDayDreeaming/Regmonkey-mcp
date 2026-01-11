@@ -1,0 +1,4 @@
+{
+  "command": "twoway_rbar",
+  "abtract": "The `twoway rbar` command in Stata creates a range plot using bars to connect high and low values, such as daily stock price ranges or confidence intervals, offering a visual representation of variability or uncertainty."
+}

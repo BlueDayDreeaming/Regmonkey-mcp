@@ -1,0 +1,4 @@
+{
+  "command": "odk_validate",
+  "abtract": "odk_validate streamlines the survey validation process for users employing ODK/XLSForms for data collection and Stata for subsequent data analysis. It scans the ODK form for prevalent issues that can often go unnoticed prior to deployment and generates a detailed Word report outlining the specific concerns, thus facilitating preemptive corrections prior to survey deployment."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "tobit",
+  "abtract": "The `tobit` command in Stata fits models for continuous outcomes that are subject to censoring, where the outcome variable is limited or restricted to certain values. Censoring limits can be fixed for all observations or vary across them, allowing for flexible modeling of data with upper or lower bounds."
+}

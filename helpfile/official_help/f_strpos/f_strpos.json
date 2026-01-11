@@ -1,0 +1,4 @@
+{
+  "command": "f_strpos",
+  "abtract": "The `f_strpos` command is designed to search for positions within strings based on characters rather than bytes, providing a more intuitive way to handle string data in Stata. This functionality is particularly useful for working with multibyte character encodings where byte-based searches may not accurately reflect character boundaries."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "spregress",
+  "abtract": "spregress is a command for fitting spatial autoregressive (SAR) models, also known as simultaneous autoregressive models, to spatial data. It requires the data to be in Sp format and the use of spatial weighting matrices to specify spatial lags, which are essential for capturing spatial dependencies in the data."
+}

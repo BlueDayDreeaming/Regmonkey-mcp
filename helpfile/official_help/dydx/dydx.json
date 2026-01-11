@@ -1,0 +1,4 @@
+{
+  "command": "dydx",
+  "abtract": "The `dydx` command in Stata is used to calculate derivatives of numeric functions, while `integ` computes integrals of such functions. Both commands are designed to work with numerical data, allowing for the estimation of derivatives and integrals in a flexible and efficient manner."
+}

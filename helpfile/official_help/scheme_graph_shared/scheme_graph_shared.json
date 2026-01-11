@@ -1,0 +1,4 @@
+{
+  "command": "scheme_graph_shared",
+  "abtract": "The `scheme_graph_shared` command defines shared settings and composite entry definitions used across various graph families in Stata. It includes parameters for controlling graph dimensions, margins, regions, aspect ratios, and styling, ensuring consistent appearance and layout across different graph types."
+}

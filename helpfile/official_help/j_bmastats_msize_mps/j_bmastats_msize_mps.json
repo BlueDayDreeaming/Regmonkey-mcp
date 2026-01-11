@@ -1,0 +1,4 @@
+{
+  "command": "j_bmastats_msize_mps",
+  "abtract": "The `j_bmastats_msize_mps` command provides summaries and distributions of model sizes, both prior and posterior, using analytical and frequency-based methods. Analytical summaries rely on model probabilities calculated with formulas, while frequency summaries estimate probabilities from a Markov chain Monte Carlo (MCMC) sample. Availability of these summaries depends on the model space exploration and whether the g-prior is fixed or random."
+}

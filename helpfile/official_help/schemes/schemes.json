@@ -1,0 +1,4 @@
+{
+  "command": "schemes",
+  "abtract": "A scheme defines the overall appearance of a graph in Stata. The `set scheme` command sets the default scheme, while the `scheme()` option allows users to specify a different scheme for a specific graph command without altering the default setting."
+}

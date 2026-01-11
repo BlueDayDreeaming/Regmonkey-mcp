@@ -1,0 +1,4 @@
+{
+  "command": "prfunctions",
+  "abtract": "The `prfunctions` command lists previously documented Stata functions that have been superseded by newer, improved functions or renamed. These old functions still operate, often under version control, and the command provides links to the updated functions along with the release in which the old functions were last documented."
+}

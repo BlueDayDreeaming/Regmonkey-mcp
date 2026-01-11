@@ -1,0 +1,4 @@
+{
+  "command": "imputeitems",
+  "abtract": "imputeitems imputes missing responses to binary items by different ways: Item Mean Substitution (IMS), Person Mean Substitution (PMS), Corrected Item Mean Substiutution (CIM), Interitem Correlation Substitution (ICS), logistic model (LOG) and Worst Case (WORST)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "roctabi",
+  "abtract": "roctabi is the immediate form of the official Stata command roctab. roctabi is used to perform receiver operating characteristic (ROC) analyses with rating and discrete classification data when only summarized data are available."
+}

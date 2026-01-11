@@ -1,0 +1,4 @@
+{
+  "command": "estat_anti",
+  "abtract": "The `estat anti` command is used after an estimation command to compute and display anti-consistency tests, which assess the robustness of the estimated model against certain types of misspecification or violations of assumptions. It provides diagnostics to help evaluate the reliability of the estimation results."
+}

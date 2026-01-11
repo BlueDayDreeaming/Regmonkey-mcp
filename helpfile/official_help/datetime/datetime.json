@@ -1,0 +1,4 @@
+{
+  "command": "datetime",
+  "abtract": "This entry offers a comprehensive overview of Stata's date and time functionality, covering essential topics such as date and time conversions, formatting options, duration calculations, relative date functions, and business calendar management. It also provides guidance on handling datetime values from other software and includes references to detailed resources for advanced formatting and conversion techniques."
+}

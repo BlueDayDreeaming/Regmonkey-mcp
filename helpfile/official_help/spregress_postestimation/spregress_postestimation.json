@@ -1,0 +1,4 @@
+{
+  "command": "spregress_postestimation",
+  "abtract": "The `spregress_postestimation` command provides tools for analyzing spatial regression models estimated using `spregress`. It includes specialized postestimation commands for calculating direct, indirect, and total impacts, as well as standard commands for likelihood-ratio tests, marginal means, and predictive margins. Additionally, the `predict` command generates various predictions, such as reduced-form means, direct and indirect impacts, and residuals, based on the spatial regression model."
+}

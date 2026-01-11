@@ -1,0 +1,4 @@
+{
+  "command": "f_mindouble",
+  "abtract": "The `f_mindouble` function in Stata is designed to find the smallest positive double-precision floating-point number that can be represented in the system. It is useful for understanding the limits of numerical precision in Stata's computational environment."
+}

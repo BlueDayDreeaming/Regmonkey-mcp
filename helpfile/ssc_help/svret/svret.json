@@ -1,0 +1,4 @@
+{
+  "command": "svret",
+  "abtract": "svret replaces the dataset in memory with the scalars and macros stored in e(), r(), and s()."
+}

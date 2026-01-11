@@ -1,0 +1,4 @@
+{
+  "command": "sls",
+  "abtract": "sls implements the semiparametric least squares estimator developed in Ichimura, H. (1993). Semiparametric Least Squares (SLS) and Weighted SLS Estimation of Single-Index Models. Journal of Econometrics, 58(1-2), 71–120."
+}

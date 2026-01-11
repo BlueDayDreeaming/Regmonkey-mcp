@@ -1,0 +1,4 @@
+{
+  "command": "rqrs",
+  "abtract": "rqrs checks whether a specified community-contributed command is found along the ado-path and, if it is not, downloads and installs the required package that contains the command. Packages are downloaded from the SSC or, optionally, from another location indicated by a directory or URL."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "ologit",
+  "abtract": "The `ologit` command fits ordered logit models, which analyze ordinal dependent variables by modeling the cumulative probabilities of outcomes. It assumes that higher values of the dependent variable represent \"higher\" outcomes, without requiring specific numerical values for the categories."
+}

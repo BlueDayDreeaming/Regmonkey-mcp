@@ -1,0 +1,4 @@
+{
+  "command": "f_vecp",
+  "abtract": "The `f_vecp` command is a function designed to perform a specific operation on vectors, typically involving mathematical or statistical transformations. It is used to manipulate or analyze vector data within Stata, providing a flexible tool for vector-based computations."
+}

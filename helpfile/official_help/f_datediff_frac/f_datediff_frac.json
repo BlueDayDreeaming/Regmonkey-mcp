@@ -1,0 +1,4 @@
+{
+  "command": "f_datediff_frac",
+  "abtract": "The `f_datediff_frac` function calculates the fractional difference between two dates, providing a precise measure of time elapsed in terms of days, months, or years, depending on the specified format. It is useful for applications requiring accurate date-based calculations, such as financial or demographic analyses."
+}

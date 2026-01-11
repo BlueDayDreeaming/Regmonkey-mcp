@@ -1,0 +1,4 @@
+{
+  "command": "sem_estat_scoretests",
+  "abtract": "The `estat scoretests` command in Stata is used after fitting a structural equation model (SEM) with `sem` to display score tests (Lagrange multiplier tests) for each user-specified linear constraint in the model. These tests help assess the validity of the constraints by evaluating whether relaxing them would significantly improve the model fit."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "linestyle",
+  "abtract": "The `linestyle` command in Stata allows users to customize the appearance of lines in graphs by setting their pattern, thickness, color, and alignment. It is specified using options such as `lstyle()` or `<object>lstyle()`, and can accept a list of styles separated by spaces for more complex configurations."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "landemets",
+  "abtract": "landemets implements the method of Lan and DeMets (Biometrika, 1983) to compute the stopping boundaries in a group sequential clinical trial by using alpha spending functions."
+}

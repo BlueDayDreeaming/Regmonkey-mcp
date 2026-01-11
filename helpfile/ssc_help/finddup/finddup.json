@@ -1,0 +1,4 @@
+{
+  "command": "finddup",
+  "abtract": "finddup identifies values or observations which are not unique, and lists each such value or observation together with the rank order in which it occurs. Optionally, this information can be added to the data set using the keep option. finddup display all duplicates, but by the use of the nomiss option, observations with missing values can be excluded from the analysis."
+}

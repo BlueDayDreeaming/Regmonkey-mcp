@@ -1,0 +1,4 @@
+{
+  "command": "tablepc",
+  "abtract": "tablepc is a utility for calculating percents prior to their display by table. It is just a work-around possibly useful so long as table does not support direct display of percents."
+}

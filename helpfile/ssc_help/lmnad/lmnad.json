@@ -1,0 +1,4 @@
+{
+  "command": "lmnad",
+  "abtract": "lmnad computes OLS Non Normality Anderson-Darling Test"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "icd10cm",
+  "abtract": "The `icd10cm` suite of commands in Stata facilitates working with ICD-10-CM diagnosis codes from U.S. federal fiscal year 2016 onwards, offering tools for querying, verifying, standardizing, and generating variables based on these codes. It includes data management commands for checking code validity, cleaning formats, and creating derived variables, as well as interactive utilities for code lookup and keyword-based searches."
+}

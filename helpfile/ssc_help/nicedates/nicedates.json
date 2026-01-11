@@ -1,0 +1,4 @@
+{
+  "command": "nicedates",
+  "abtract": "nicedates shows a numlist of \"nice\" dates as determined by _tsnatscale for timevar, which is normally a time variable. nicedates examines the display format of timevar to determine whether it includes daily, weekly, monthly, quarterly, half-yearly or yearly dates. If in doubt, the guess will be yearly, which implies that nicedates will give sensible answers with numeric variables other than dates. The list of nice dates is accessible after nicedates as r(dates)."
+}

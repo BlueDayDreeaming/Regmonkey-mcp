@@ -1,0 +1,4 @@
+{
+  "command": "pnrcheck",
+  "abtract": "pnrcheck is an algorithm to verify the check digit in Swedish personal identification numbers (PNRs). The check digit is the tenth digit constructed from the preceding nine digits."
+}

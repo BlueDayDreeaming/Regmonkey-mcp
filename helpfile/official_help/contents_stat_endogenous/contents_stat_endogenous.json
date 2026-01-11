@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_endogenous",
+  "abtract": "The `contents_stat_endogenous` command provides a listing of help files related to endogenous variables in statistical analysis, offering guidance on handling endogeneity in econometric models."
+}

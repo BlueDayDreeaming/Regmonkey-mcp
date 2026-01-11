@@ -1,0 +1,4 @@
+{
+  "command": "weathr",
+  "abtract": "weathr is a module to display current U.S. weather conditions. It retrieves the current weather conditions and the forecast for the next 36 hours from yahoo.com for one or more US zipcodes. It requires a connection to the internet."
+}

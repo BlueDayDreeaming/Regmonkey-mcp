@@ -1,0 +1,4 @@
+{
+  "command": "fp",
+  "abtract": "The `fp` command in Stata fits models by substituting a \"best\"-fitting fractional polynomial for a specified term in an estimation command, allowing for flexible modeling of nonlinear relationships. It searches through fractional polynomial powers to find the optimal fit, unless specific powers are provided. The command also generates fractional polynomial power variables and includes a comparison table for model selection."
+}

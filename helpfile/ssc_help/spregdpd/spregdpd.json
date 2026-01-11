@@ -1,0 +1,4 @@
+{
+  "command": "spregdpd",
+  "abtract": "spregdpd estimate Spatial Panel Arellano-Bond Linear Dynamic Regression Models for both Spatial Lag and Durbin models spregdpd calculates Spatial Autocorrelation, Non Normality, Heteroscedasticity, and Marginal Effects and Elasticities, spregdpd can fit continuous and truncated dependent variables models."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "scheme_line_plots",
+  "abtract": "The `scheme_line_plots` command in Stata provides control over the appearance of line plots through various scheme entries. These entries include settings for line color, thickness, pattern, and handling of missing values, allowing users to customize the look of individual plots or apply shared settings across plot types. Composite entries can override individual attributes, enabling more flexible customization of line plot styles."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "pls",
+  "abtract": "pls calculates composite variables using the partial least squares path modeling (PLS) algorithm. The composites are calculated as weighted combinations of existing variables using the weight algorithm introduced by Wold (see Wold (1982)). The composites produced by pls are identical to the composites produced by commercial PLS software as well as the open source matrixpls R package except for small numerical differences due to different convergence criterion."
+}

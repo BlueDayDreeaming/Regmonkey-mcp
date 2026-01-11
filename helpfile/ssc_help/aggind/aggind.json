@@ -1,0 +1,4 @@
+{
+  "command": "aggind",
+  "abtract": "For every regional unit in the data aggind aggregates metric indicators among neighbouring regional units that are located within a specified radius. Operation requires a distance matrix, adressed with filename. Distance matrix has to be in .dta format."
+}

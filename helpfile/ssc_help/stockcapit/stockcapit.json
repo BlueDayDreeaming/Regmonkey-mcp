@@ -1,0 +1,4 @@
+{
+  "command": "stockcapit",
+  "abtract": "stockcapit calculates physical capital stock by the perpetual-inventory method using investvar (Investment variable) and gdpvar (GDP variable). The initial capital stock is computed as in Harberger (1978). See Nehru and Dhareshwar (1993) and King and Levine (1994) for more details concerning the measurement of initial capital stock. As pointed by Barro and Sala-i Martin (2004) the calculated capital stock for the first years depends on the initial guess of initial capital stock and hence is unreliable. But as initial capital depreciates, the computed stocks become more and more precise."
+}

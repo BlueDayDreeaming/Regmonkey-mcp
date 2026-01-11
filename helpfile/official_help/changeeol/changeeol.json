@@ -1,0 +1,4 @@
+{
+  "command": "changeeol",
+  "abtract": "The `changeeol` command converts a text file to a new file with specified end-of-line (EOL) characters, supporting Windows, Unix, Mac, and classic Mac styles, enabling seamless file compatibility across different operating systems."
+}

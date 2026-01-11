@@ -1,0 +1,4 @@
+{
+  "command": "q_cm",
+  "abtract": "The `q_cm` command provides datasets used in the Stata Choice Models Reference Manual, Release 18, designed to demonstrate various features of Stata's choice modeling capabilities. These datasets, such as `travel.dta`, `carchoice.dta`, and `transport.dta`, are tailored for instructional purposes and should not be used for actual data analysis."
+}

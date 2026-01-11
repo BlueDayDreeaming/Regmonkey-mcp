@@ -1,0 +1,4 @@
+{
+  "command": "set_collect_warn",
+  "abtract": "The `set_collect_warn` command in Stata determines whether the `collect` subcommands display notes warning about unrecognized tags. By default, it is set to on, causing warnings to appear when tags are not found in a collection. Turning it off suppresses these warning notes."
+}

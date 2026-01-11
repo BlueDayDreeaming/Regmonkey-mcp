@@ -1,0 +1,4 @@
+{
+  "command": "matvsort",
+  "abtract": "matvsort sorts a row or column vector into numeric order. matrsort sorts the rows of a matrix into numeric order. matcsort sorts the columns of a matrix into numeric order. matsusort sorts rows or columns of matrix according to row or column summaries (for example, their means). All require Stata 8. matvsort6 is also included as a clone of the previous version of matvsort, which required Stata 6."
+}

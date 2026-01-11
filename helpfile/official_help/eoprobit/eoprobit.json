@@ -1,0 +1,4 @@
+{
+  "command": "eoprobit",
+  "abtract": "The `eoprobit` command fits an ordered probit regression model that handles endogenous covariates, nonrandom treatment assignment, and endogenous sample selection, accommodating continuous, binary, or ordinal endogenous variables. It allows for either endogenous or exogenous treatment assignment and can use a probit or tobit model to address sample selection bias. The `xteoprobit` variant extends this by incorporating random effects to account for correlation within panels or groups."
+}

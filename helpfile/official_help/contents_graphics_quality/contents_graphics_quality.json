@@ -1,0 +1,4 @@
+{
+  "command": "contents_graphics_quality",
+  "abtract": "The `contents_graphics_quality` command provides a listing of help files related to graphics quality settings in Stata, offering guidance on configuring and optimizing visual output for various display and printing needs."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_udsubstr",
+  "abtract": "The `f_udsubstr` command provides functions to extract substrings from a string variable. It supports extracting substrings based on Unicode characters or bytes, offering flexibility in handling different character encodings."
+}

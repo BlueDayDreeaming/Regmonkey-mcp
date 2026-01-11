@@ -1,0 +1,4 @@
+{
+  "command": "obsdiff",
+  "abtract": "obsdiff lists the differences among observations/records in a varlist. This program is particularly useful for data where observations are near duplicates and you need to identify the variables in a varlist that differ. In this way, obsdiff operates similar to duplicates list except it lists differences (not duplicates) among the observations/records specified."
+}

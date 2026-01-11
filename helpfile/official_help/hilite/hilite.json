@@ -1,0 +1,4 @@
+{
+  "command": "hilite",
+  "abtract": "The `hilite` command is outdated as of Stata 8.0, and its functionality can now be achieved using the `graph` command, which offers multiple methods to produce similar results."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_inlist",
+  "abtract": "The `f_inlist` function in Stata checks whether a specified value is included in a given list of values. It returns 1 if the value is found in the list and 0 otherwise, facilitating conditional operations based on membership checks."
+}

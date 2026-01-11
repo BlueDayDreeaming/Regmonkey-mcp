@@ -1,0 +1,4 @@
+{
+  "command": "alphaplot",
+  "abtract": "alphaplot produces a plot of Cronbach's alpha coefficients for increasing subsets of items (k) in the varlist ranging from 2 to k. The variables specified in varlist should represent the items loaded onto a factor, ordered by their loading values from high to low. alphaplot is a useful tool to visualize the diminishing returns of reliability with an increasing number of items loaded on a factor. However, alphaplot is not a substitute for content expertise, and it is possible that a different subset of items may represent the construct better than that based on sequential loading values alone."
+}

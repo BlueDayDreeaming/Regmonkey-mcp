@@ -1,0 +1,4 @@
+{
+  "command": "lrchg",
+  "abtract": "lrchg displays the coefficients in two logistic models, and calculates the proportion of change in coefficients between two models. This is useful in logistic regression modelling in epidemiology."
+}

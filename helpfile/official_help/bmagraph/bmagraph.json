@@ -1,0 +1,4 @@
+{
+  "command": "bmagraph",
+  "abtract": "The `bmagraph` command provides graphical postestimation tools for visualizing Bayesian model outputs, including probability plots, size distribution plots, variable-inclusion maps, and coefficient posterior density plots. These tools help in interpreting and understanding the results of Bayesian models by offering various graphical representations of the model's characteristics and parameter distributions."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "biprobit_postestimation",
+  "abtract": "The `biprobit_postestimation` command provides postestimation tools for models estimated using the `biprobit` command in Stata, enabling users to calculate various predictions such as probabilities, linear predictions, and standard errors. These tools support marginal means, predictive margins, and average marginal effects, with specific options for computing bivariate and univariate probabilities for the dependent variables."
+}

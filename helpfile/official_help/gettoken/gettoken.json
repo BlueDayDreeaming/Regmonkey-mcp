@@ -1,0 +1,4 @@
+{
+  "command": "gettoken",
+  "abtract": "The `gettoken` command is a programming tool in Stata that simplifies parsing input strings by extracting the next token from a specified macro (`emname3`) and storing it in another macro (`emname1`). Optionally, the remaining part of the string can be stored in a third macro (`emname2`). Parsing is based on specified characters (`pchars`), defaulting to spaces if not defined."
+}

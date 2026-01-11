@@ -1,0 +1,4 @@
+{
+  "command": "axis_title_options",
+  "abtract": "The `axis_title_options` command allows users to define and customize the titles displayed on the axes of a graph in Stata. This includes setting the main title, subtitle, and other related text elements for both the x-axis and y-axis."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "ci_14_0",
+  "abtract": "The `ci` command in Stata calculates standard errors and confidence intervals for variables, with normal intervals as the default. Users can also request binomial or exact Poisson confidence intervals. The `cii` command is the immediate form of `ci`, allowing direct computation without loading data."
+}

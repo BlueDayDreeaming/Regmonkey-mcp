@@ -1,0 +1,4 @@
+{
+  "command": "png_options",
+  "abtract": "The `png_options` are used to customize the appearance and settings of graphs when exporting them in PNG format using the `graph export` command in Stata."
+}

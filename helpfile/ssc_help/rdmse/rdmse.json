@@ -1,0 +1,4 @@
+{
+  "command": "rdmse",
+  "abtract": "This program computes the (asymptotic) mean squared error (MSE) of a local polynomial regression discontinuity or regression kink estimator as proposed by Pei, Lee, Card, Weber (2022), \"Local Polynomial Order in Regression Discontinuity Designs.\" It displays and returns the estimated MSE for the conventional estimator and its bias-corrected counterpart as defined by Calonico, Cattaneo, Titiunik (2014), \"Robust Nonparametric Confidence Intervals for Regression Discontinuity Designs.\" The program builds on the 2014 version of the Stata command --rdrobust-- by Sebastian Calonico, Matias Cattaneo and Rocío Titiunik."
+}

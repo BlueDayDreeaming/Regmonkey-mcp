@@ -1,0 +1,4 @@
+{
+  "command": "panell",
+  "abtract": "panell displays individual and overall panel length of a given set of variables of a longitudinal/panel dataset. The output shows how many observations are non-missing for one variable or a certain combination of multiple variables."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sem_estat_framework",
+  "abtract": "The `estat framework` command is a postestimation tool for `sem` models, displaying estimation results as matrices based on the Bentler-Weeks form. It is specifically designed for use after `sem` and not applicable to `gsem` models."
+}

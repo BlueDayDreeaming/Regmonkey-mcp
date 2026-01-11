@@ -1,0 +1,4 @@
+{
+  "command": "xtnptimevar",
+  "abtract": "xtnptimevar performs estimations of non-parametric time-varying coefficients panel data models with fixed effects. Often researchers desire to estimate the effects of some regressors on the dependent variable in a nonlinear fashion in the context of panel data without imposing a specific functional form. In other words they want the data to reveal this functional form by letting them speak for themselves. The command xtnptimevar exactly does that. It offers two estimators: the local linear dummy variable estimator (the default) and the averaged local linear estimator. Both of these two techniques allow estimating coefficients that vary over time for panel data models. These two estimators were invented by Li, Chen and Gao (2011). The theory behind the command xtnptimevar is provided in their paper."
+}

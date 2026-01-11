@@ -1,0 +1,4 @@
+{
+  "command": "twoway_contourline",
+  "abtract": "The `twoway contourline` command in Stata is used to create a two-dimensional contour plot, displaying z-values as contour lines in a (y,x) coordinate system. This visualization technique helps represent three-dimensional data in a two-dimensional format, making it easier to interpret spatial patterns or relationships between variables."
+}

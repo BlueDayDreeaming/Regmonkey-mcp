@@ -1,0 +1,4 @@
+{
+  "command": "rocreg_postestimation",
+  "abtract": "The `rocreg_postestimation` command provides tools for analyzing and visualizing ROC curves after fitting a model with `rocreg`. It includes commands for plotting marginal and covariate-specific ROC curves, as well as options for calculating various ROC summary statistics, such as the area under the curve (AUC) and partial AUC, with support for confidence intervals and bootstrap inference."
+}

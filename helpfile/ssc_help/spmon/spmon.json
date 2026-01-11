@@ -1,0 +1,4 @@
+{
+  "command": "spmon",
+  "abtract": "spmon generates a spatial effect variable for analysis of spatial dependence in monadic data, i.e. where the estimation dataset consists of individual units (as in the vast majority of datasets used in the social sciences), rather than of dyads (pairs of units). It can create spatial effect variables for spatial lag, spatial-x and spatial error models."
+}

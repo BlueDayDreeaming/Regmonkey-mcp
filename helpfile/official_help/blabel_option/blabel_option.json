@@ -1,0 +1,4 @@
+{
+  "command": "blabel_option",
+  "abtract": "The `blabel()` option is used with specific Stata commands to add a label on top of or inside each bar in a bar chart, enhancing data visualization by providing additional information directly on the graph."
+}

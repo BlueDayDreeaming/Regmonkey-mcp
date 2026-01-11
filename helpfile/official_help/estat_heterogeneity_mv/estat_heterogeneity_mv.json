@@ -1,0 +1,4 @@
+{
+  "command": "estat_heterogeneity_mv",
+  "abtract": "The `estat heterogeneity` command calculates multivariate heterogeneity statistics following a random-effects multivariate meta-regression performed using `meta mvregress`. It computes the multivariate Cochran and Jackson-White-Riley statistics by default, with the option to include the White statistic."
+}

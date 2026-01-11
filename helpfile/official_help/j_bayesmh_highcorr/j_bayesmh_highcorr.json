@@ -1,0 +1,4 @@
+{
+  "command": "j_bayesmh_highcorr",
+  "abtract": "High autocorrelation after 500 lags in Bayesian models indicates that MCMC estimates remain strongly correlated even at large intervals, suggesting inefficient sampling or potential convergence issues. This can arise from nonconvergence or highly correlated parameters and may lead to imprecise parameter estimates, requiring careful model investigation and convergence diagnostics."
+}

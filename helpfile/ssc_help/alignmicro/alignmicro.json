@@ -1,0 +1,4 @@
+{
+  "command": "alignmicro",
+  "abtract": "alignmicro implements some common microsimulation alignment algorithms for binary variables as described in Li and O'Donoghue (Journal of Artificial Society and Simulation, 2014). The command creates a binary variable as an output, based on the observation's original probability, overall target probability, and the alignment method selected."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "step3",
+  "abtract": "step3 performs two bias-adjusted three-step methods to relate latent class membership to external variables: Maximum Likelihood (ML; Vermunt, 2010) and Bolck-Croon-Hagenaars (BCH; Bolck et al., 2004). The external variables can be either covariates (predictors of class membership) or distal outcomes (predicted by class membership). The command adjusts for misclassification errors that arise in three-step approaches when observations are assigned to classes based on posterior probabilities from an initial latent class model. The first step (estimating the latent class model and predicting posterior probabilities) must be done separately (e.g., with gsem or fmm). step3 uses these predicted probabilities to construct a classification error matrix and fits the structural model via ML or BCH correction."
+}

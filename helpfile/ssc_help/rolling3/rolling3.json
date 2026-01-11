@@ -1,0 +1,4 @@
+{
+  "command": "rolling3",
+  "abtract": "rolling3 generates predicted values for each rolling regression and saved them as new variables in original data file. It also allows user looping rolling predict command on data panels."
+}

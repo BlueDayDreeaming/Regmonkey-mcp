@@ -1,0 +1,4 @@
+{
+  "command": "f_lnparetoden",
+  "abtract": "The `f_lnparetoden` command calculates the natural logarithm of the Pareto density function, providing a convenient way to work with Pareto distributions in statistical analyses. This function is particularly useful for modeling heavy-tailed distributions and is often applied in fields such as economics, finance, and physics."
+}

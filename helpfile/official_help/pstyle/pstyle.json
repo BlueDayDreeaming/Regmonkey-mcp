@@ -1,0 +1,4 @@
+{
+  "command": "pstyle",
+  "abtract": "The `pstyle` option in Stata specifies the overall style of a plot, combining elements such as connected lines, markers, and handling of missing values, all defined within the `pstyle(pstyle)` syntax."
+}

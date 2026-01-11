@@ -1,0 +1,4 @@
+{
+  "command": "mrprobit",
+  "abtract": "mrprobit estimates the probit model proposed in Hausman et al. (1998) that is consistent in the presence of misreporting of the dependent variable as well as some extensions. The probability of misreporting can be allowed to differ by cells defined by observables, be a known constant or an estimate for each observation can be provided."
+}

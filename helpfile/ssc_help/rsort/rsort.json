@@ -1,0 +1,4 @@
+{
+  "command": "rsort",
+  "abtract": "-rsort- randomly sorts the dataset in memory. This is useful for various situations in which the sort order of the dataset may affect results, such as sampling without replacement in propensity score matching. -rsort- optionally supports reproducible sorting to enable completely reproducible analyses."
+}

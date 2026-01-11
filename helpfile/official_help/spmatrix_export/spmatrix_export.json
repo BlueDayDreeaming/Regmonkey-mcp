@@ -1,0 +1,4 @@
+{
+  "command": "spmatrix_export",
+  "abtract": "The `spmatrix export` command saves a weighting matrix into a text file, allowing it to be shared with other researchers. Stata users can later import these text files using the `spmatrix import` command."
+}

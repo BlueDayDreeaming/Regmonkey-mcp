@@ -1,0 +1,4 @@
+{
+  "command": "autofill",
+  "abtract": "The autofill program makes it easy to fill in missing values with existing values in the data. It applies to all types of missing values in the Stata and can operate on lots of variables simultaneously. In addition, it provides a way to fill the missing values by group."
+}

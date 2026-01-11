@@ -1,0 +1,4 @@
+{
+  "command": "f_fileexists",
+  "abtract": "The `f_fileexists` function checks whether a specified file exists in the file system. It returns a Boolean value indicating the presence of the file, which can be useful for conditional operations in Stata scripts or programs."
+}

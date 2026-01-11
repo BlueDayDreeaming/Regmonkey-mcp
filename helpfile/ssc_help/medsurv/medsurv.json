@@ -1,0 +1,4 @@
+{
+  "command": "medsurv",
+  "abtract": "This program calculates the median survival time after a Cox/Poisson model. It is able to handle multiple-record-per-subject data with time-varying covariates, and produce distinct predicted median survival time for each subject."
+}

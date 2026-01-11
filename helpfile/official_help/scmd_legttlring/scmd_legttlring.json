@@ -1,0 +1,4 @@
+{
+  "command": "scmd_legttlring",
+  "abtract": "The `scmd_legttlring` command specifies the distance between the block of keys and their labels in graph legends, with `ringpos` determining the order of placement moving away from the block, typically used alongside a direction-setting option."
+}

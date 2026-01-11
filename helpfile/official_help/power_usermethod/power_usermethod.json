@@ -1,0 +1,4 @@
+{
+  "command": "power_usermethod",
+  "abtract": "The `power_usermethod` command enables users to incorporate custom methods into power analysis, automatically generating tables and graphs of the results."
+}

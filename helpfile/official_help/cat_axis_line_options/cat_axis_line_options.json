@@ -1,0 +1,4 @@
+{
+  "command": "cat_axis_line_options",
+  "abtract": "The `cat_axis_line_options` control the appearance of the categorical x-axis in bar, dot, and box graphs in Stata. These options are infrequently used but can be specified within the `axis()` option of the `over()` command to customize the categorical axis display."
+}

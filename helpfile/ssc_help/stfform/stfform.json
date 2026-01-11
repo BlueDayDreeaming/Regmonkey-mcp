@@ -1,0 +1,4 @@
+{
+  "command": "stfform",
+  "abtract": "stfform is a postestimation tool of stcox that tests the specification of the functional form of a Cox model based on Lin et al (1993). Checking the Cox model with cumulative sums of martingale-based residuals. Biometrika, 80(3), 557-572."
+}

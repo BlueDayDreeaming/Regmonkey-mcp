@@ -1,0 +1,4 @@
+{
+  "command": "index",
+  "abtract": "index estimates Quantity, and Value Index Numbers, i.e., Divisia, Tornqvist-Theil, Paasche, Laspeyres, Fisher, Marshall-Edgeworth, Walsh, Bowley, Mitchell, Geometric Laspeyres, Harmonic Mean, and Simple Index Numbers."
+}

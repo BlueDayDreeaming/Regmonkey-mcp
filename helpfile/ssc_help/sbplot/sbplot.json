@@ -1,0 +1,4 @@
+{
+  "command": "sbplot",
+  "abtract": "sbplot plots the first-named variable against the last-named variable as a series of unshaded bars rising above or falling below one or more base lines. In addition any other variables will also be plotted against xvar. sbplot may be useful for combining bars with other styles of representing data, such as continuous lines for time series or error bars for showing uncertainties. (Version 6 users should install sbplot; version 5 users sbplot5.)"
+}

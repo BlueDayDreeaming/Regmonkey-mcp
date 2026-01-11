@@ -1,0 +1,4 @@
+{
+  "command": "twoway_lpoly",
+  "abtract": "The `twoway lpoly` command in Stata generates a local polynomial smooth of the variable `yvar` over `xvar`, creating a smoothed curve that helps visualize the relationship between the two variables."
+}

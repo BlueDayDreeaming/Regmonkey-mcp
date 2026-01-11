@@ -1,0 +1,4 @@
+{
+  "command": "countyfips",
+  "abtract": "countyfips is a simple Stata crosswalk program for adding various county-level identifiers (name, FIPS, Census codes) that may be missing from your dataset. The purpose of this program is to facilitate merging datasets that do not share a common identifier."
+}

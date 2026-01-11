@@ -1,0 +1,4 @@
+{
+  "command": "j_bayes_defaultpriors",
+  "abtract": "The `j_bayes_defaultpriors` command provides default uninformative priors for model parameters in Bayesian analysis, including independent normal priors with zero mean and a variance of 10,000 for regression coefficients. These priors are designed to minimize influence on results for small-scale parameters but may not be suitable for all models, emphasizing the need for careful prior evaluation specific to the research context."
+}

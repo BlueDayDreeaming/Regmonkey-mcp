@@ -1,0 +1,4 @@
+{
+  "command": "tabhplot",
+  "abtract": "tabhplot is a driver for hplot that produces a horizontal plot of the frequencies of the distinct values of either one or two categorical variables. With one variable, its values define the `rows' of the plot. With two variables, their values define the `rows' and `columns' of the plot. The hplot module from this archive is required. This is version 1.0.1 of the software."
+}

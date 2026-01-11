@@ -1,0 +1,4 @@
+{
+  "command": "fiskfit",
+  "abtract": "fiskfit fits by ML the 2 parameter Fisk (1961) or log-logistic distribution, optionally as dependent on covariates, to sample observations on a random variable var. Unit record data are assumed (rather than grouped data)."
+}

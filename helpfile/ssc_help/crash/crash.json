@@ -1,0 +1,4 @@
+{
+  "command": "crash",
+  "abtract": "crash calculates two measures of stock crash risk - Negative Coefficient of Skewness (NCSKEW) and Down-to-Up Volatility (DUVOL) - following the methodology described in Chen, Hong, and Stein (2001) and Kim, Li, and Zhang (2011a,b). The command processes individual stock return data and market return data from Excel files, performs necessary data transformations, estimates regressions to calculate residual returns, and finally computes the crash risk measures."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "tsfilter",
+  "abtract": "The `tsfilter` command in Stata decomposes a time series into its trend and cyclical components, allowing for either a deterministic or stochastic trend. The cyclical component is modeled as a stationary process driven by stochastic cycles at specified periods."
+}

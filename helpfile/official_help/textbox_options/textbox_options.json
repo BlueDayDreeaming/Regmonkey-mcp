@@ -1,0 +1,4 @@
+{
+  "command": "textbox_options",
+  "abtract": "The `textbox_options` command in Stata allows users to customize the appearance of textboxes, including the text content and formatting, to suit specific visualization or presentation needs."
+}

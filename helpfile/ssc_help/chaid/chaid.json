@@ -1,0 +1,4 @@
+{
+  "command": "chaid",
+  "abtract": "Implements the CHAID (Chi-square automated interaction detection; Kass, 1980; Applied Statistics) and exhaustive CHAID (Biggs et al., 1991; Journal of Applied Statistics) algorithm for uncovering relationships in the data in the form of a decision tree as well as for clustering observations."
+}

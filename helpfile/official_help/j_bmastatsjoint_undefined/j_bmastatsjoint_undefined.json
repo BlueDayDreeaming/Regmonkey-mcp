@@ -1,0 +1,4 @@
+{
+  "command": "j_bmastatsjoint_undefined",
+  "abtract": "The command `j_bmastatsjoint_undefined` identifies and reports cases where jointness measures in `bmastats jointness` are undefined, providing missing values for such pairs of variables. It outlines the specific conditions under which each type of jointness measure (Doppelhofer and Weeks, Ley and Steel type 1 and 2, Yule's Q, and Modified Yule's Q) is defined, ensuring clarity on when these measures can be reliably computed."
+}

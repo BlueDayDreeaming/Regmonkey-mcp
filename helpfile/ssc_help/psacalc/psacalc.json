@@ -1,0 +1,4 @@
+{
+  "command": "psacalc",
+  "abtract": "psacalc is performed after linear models to evaluate the possible degree of omitted variable bias under the assumption that the selection on the observed controls is proportional to the selection on the unobserved controls. Details of the calculation and theory are in Oster (2016), JBES, Forthcoming. The command requires the user to identify an independent variable of interest from the regression. The command calculates (1) a value of the relative degree of selection to match a given treatment effect or (2) a value of the treatment effect given a relative degree of selection. Options are given to specify a maximum R-squared in absence of measurement error and a set of observable controls not informative about the observables."
+}

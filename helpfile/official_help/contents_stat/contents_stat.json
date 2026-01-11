@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat",
+  "abtract": "The `contents_stat` command provides a structured listing of categories and their contents within a dataset, facilitating an overview of the data's organization and structure."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sampsi_reg",
+  "abtract": "sampsi_reg calculates the power and sample size for a simple linear regression. The theory behind this command is described in Dupont and Plummer (1998) Power and Sample Size Calculations for Studies involving Linear Regression, Controlled Clinical Trials 19:589-601."
+}

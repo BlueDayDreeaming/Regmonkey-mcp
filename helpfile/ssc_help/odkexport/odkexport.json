@@ -1,0 +1,4 @@
+{
+  "command": "odkexport",
+  "abtract": "odk2doc converts xlsForms programmed for survey tools such as ODK into easily readable docx-files. It offers a wide range of options to tailor the output to the user’s need to minimize any formatting effort. odk2doc facilitates the back-and-forth-conversion between the programmed questionnaire and the questionnaire discussed in the team or used for training or publication. odk2xls converts xlsForms programmed for survey tools such as ODK into easily readable xls/xlsx-files."
+}

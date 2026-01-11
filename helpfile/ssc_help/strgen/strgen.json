@@ -1,0 +1,4 @@
+{
+  "command": "strgen",
+  "abtract": "strgen generates a new string variable as the result of an expression with a string result. The string type, whether str1 ... str80, is determined automatically as the smallest string type which will hold the data."
+}

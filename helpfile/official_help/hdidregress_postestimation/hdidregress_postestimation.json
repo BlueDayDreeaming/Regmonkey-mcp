@@ -1,0 +1,4 @@
+{
+  "command": "hdidregress_postestimation",
+  "abtract": "The `hdidregress_postestimation` command provides a suite of postestimation tools for analyzing treatment effects estimated using `hdidregress` or `xthdidregress`. These tools include tests for parallel trends, visualization of average treatment effect on the treated (ATET) coefficients, aggregation of ATETs to assess heterogeneity, and computation of simultaneous confidence intervals using multiplier bootstrap. Certain commands are restricted when using specific estimation methods or options, such as TWFE or bootstrap/jackknife standard errors."
+}

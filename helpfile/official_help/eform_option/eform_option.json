@@ -1,0 +1,4 @@
+{
+  "command": "eform_option",
+  "abtract": "The `eform_option` in Stata transforms the coefficient table to display exponentiated values (exp(b)) instead of raw coefficients, along with transformed standard errors and confidence intervals. This option allows users to specify column titles for various interpretations of the exponentiated coefficients, such as hazard ratios, odds ratios, or incidence-rate ratios."
+}

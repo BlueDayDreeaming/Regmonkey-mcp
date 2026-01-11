@@ -1,0 +1,4 @@
+{
+  "command": "malmq2",
+  "abtract": "malmq2 selects the input and output variables in the opened data set and estimate Malmquist Productivity Index using Data Envelopment Analysis(DEA) frontier by options specified."
+}

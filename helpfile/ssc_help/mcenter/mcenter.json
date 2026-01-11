@@ -1,0 +1,4 @@
+{
+  "command": "mcenter",
+  "abtract": "This routine centers variables at their mean and creates new variables, C_varname, with a mean of zero. New variable names are unique and will append numbers to the end as needed. Variable labels specifying the variable is centered (and the subset the centering was based upon) are attached to the variables. Use of the options can center variables at mean +/- some multiple of the sd."
+}

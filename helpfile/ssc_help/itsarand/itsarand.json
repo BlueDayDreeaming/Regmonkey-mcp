@@ -1,0 +1,4 @@
+{
+  "command": "itsarand",
+  "abtract": "itsarand performs randomization tests on interrupted time series (ITS) data for a single-case AB design and multiple-baseline AB phase designs (i.e. multiple single-case AB phase designs) and estimates p-values on the basis of Monte Carlo simulations."
+}

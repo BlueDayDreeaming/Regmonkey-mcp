@@ -1,0 +1,4 @@
+{
+  "command": "contents_data_dates",
+  "abtract": "The `contents_data_dates` command provides a summary of date-related variables within a dataset, listing their names, formats, and other relevant details to help users understand and manage date data effectively."
+}

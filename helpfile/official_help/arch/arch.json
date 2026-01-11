@@ -1,0 +1,4 @@
+{
+  "command": "arch",
+  "abtract": "The `arch` command in Stata fits regression models that account for time-varying volatility, commonly known as autoregressive conditional heteroskedasticity (ARCH). It estimates future volatility based on past volatility and supports various ARCH models, including GARCH, ARCH-in-mean, and ARMA terms, with options for different error distributions and asymmetric volatility effects."
+}

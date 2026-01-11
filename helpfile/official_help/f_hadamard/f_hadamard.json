@@ -1,0 +1,4 @@
+{
+  "command": "f_hadamard",
+  "abtract": "The `f_hadamard` function computes the Hadamard product of two matrices or vectors, which is the element-wise multiplication of corresponding elements from the input matrices or vectors. This operation is commonly used in linear algebra and matrix computations."
+}

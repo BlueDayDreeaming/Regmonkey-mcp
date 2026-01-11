@@ -1,0 +1,4 @@
+{
+  "command": "multisite_regitt",
+  "abtract": "This command computes the coefficients from a regression of site-level ITTs on site-level characteristics in multi-site randomized trials studied in de Chaisemartin & Deeb (2024), the standard errors of those coefficients, and the regression's R-squared. The command can also be applied to stratified RCTs, to compute the coefficients from a regression of strata-level ITTs on strata-level characteristics."
+}

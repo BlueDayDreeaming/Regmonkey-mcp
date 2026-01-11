@@ -1,0 +1,4 @@
+{
+  "command": "f_igaussianden",
+  "abtract": "The `f_igaussianden` command is a function designed to calculate the inverse of the standard normal cumulative distribution function (CDF), also known as the quantile function. It is used to find the value of a random variable corresponding to a specified cumulative probability in a standard normal distribution."
+}

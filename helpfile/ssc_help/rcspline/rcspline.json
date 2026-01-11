@@ -1,0 +1,4 @@
+{
+  "command": "rcspline",
+  "abtract": "rcspline computes and graphs a restricted cubic spline smooth of a response given a predictor. It creates variables containing a restricted cubic spline, regresses the response against those new variables, thus obtaining predicted (smoothed) values, and finally plots data and smooth."
+}

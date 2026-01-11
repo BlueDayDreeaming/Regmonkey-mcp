@@ -1,0 +1,4 @@
+{
+  "command": "set_dots",
+  "abtract": "The `set_dots` command in Stata controls whether commands display a dot each time statistics are computed from a sample or resample of the dataset. Setting it to `on` enables dot reporting, while `off` suppresses it, affecting commands that check the `c(dots)` value for their default behavior."
+}

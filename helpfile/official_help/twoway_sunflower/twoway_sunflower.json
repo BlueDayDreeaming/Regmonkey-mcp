@@ -1,0 +1,4 @@
+{
+  "command": "twoway_sunflower",
+  "abtract": "The `twoway sunflower` command is a specialized type of twoway graph in Stata, designed to visualize the density of data points in a scatterplot by using sunflower-like patterns. It is recommended to use the `sunflower` command instead, as it provides a more straightforward and flexible approach to creating such graphs."
+}

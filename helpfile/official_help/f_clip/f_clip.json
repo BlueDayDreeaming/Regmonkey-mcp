@@ -1,0 +1,4 @@
+{
+  "command": "f_clip",
+  "abtract": "The `f_clip` function in Stata is used to clip values within a specified range, ensuring that values in a variable do not exceed predefined upper and lower bounds. It is particularly useful for data cleaning and preprocessing tasks where outliers or extreme values need to be constrained."
+}

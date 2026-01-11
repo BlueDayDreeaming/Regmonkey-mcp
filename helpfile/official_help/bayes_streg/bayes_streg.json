@@ -1,0 +1,4 @@
+{
+  "command": "bayes_streg",
+  "abtract": "The `bayes: streg` command in Stata fits a Bayesian parametric survival model to analyze survival-time outcomes, allowing for flexible modeling of time-to-event data with uncertainty quantification through Bayesian inference."
+}

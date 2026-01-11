@@ -1,0 +1,4 @@
+{
+  "command": "marginscontplot2",
+  "abtract": "marginscontplot2 provides a graph of the marginal effect of a continuous predictor on the response variable in the most recently fitted regression model. See Royston (Stata Journal, 2013) for details and examples. This routine is an extension of marginscontplot."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "forecast_list",
+  "abtract": "The `forecast_list` command displays a list of forecast commands that make up the current model, providing an overview of the components used in the forecasting process."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "ascvd",
+  "abtract": "ascvd computes 10-year risk for an initial hard atherosclerotic cardiovascular disease (ASCVD) event (defined as first occurrence of non-fatal myocardial infarction, congestive heart disease death, or fatal or nonfatal stroke), based on American College of Cardiology/American Heart Association (ACC/AHA) guidelines (Goff et al. 2014). As of early 2024, AHA has produced a new set of risk models (see Khan et al [2024]), which can be downloaded as a new package from SSC called prevent. ascvdi is the immediate form of ascvd; see immed."
+}

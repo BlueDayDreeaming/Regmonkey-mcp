@@ -1,0 +1,4 @@
+{
+  "command": "f_cauchyden",
+  "abtract": "The `f_cauchyden` function computes the probability density function (PDF) of the Cauchy distribution, which is a continuous probability distribution characterized by its heavy tails and lack of defined moments. It is often used in statistical modeling when dealing with data that exhibit extreme values or when robustness against outliers is desired."
+}

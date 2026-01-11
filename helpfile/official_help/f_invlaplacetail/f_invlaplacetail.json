@@ -1,0 +1,4 @@
+{
+  "command": "f_invlaplacetail",
+  "abtract": "The `f_invlaplacetail` function computes the inverse of the Laplace distribution's cumulative distribution function (CDF) for specified probabilities, allowing users to determine the quantiles corresponding to given tail probabilities in a Laplace distribution."
+}

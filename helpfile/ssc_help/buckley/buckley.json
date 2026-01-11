@@ -1,0 +1,4 @@
+{
+  "command": "buckley",
+  "abtract": "buckley uses the Buckley-James method (Buckley and James 1979) to estimate the regression coefficients and generate the expected value of the censored outcome. depvar is the dependent variable whose value is rightly censored when the censoring variable censorvar=1. Otherwise it is observed exactly when censorvar=0. varlist is a list of explanatory variable names. At least one explanatory variable must be specified. This is a revision of material published in SJ 5(4), 2005."
+}

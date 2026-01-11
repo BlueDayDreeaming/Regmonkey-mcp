@@ -1,0 +1,4 @@
+{
+  "command": "xtsurmg",
+  "abtract": "xtsurmg implements the Fourier Seemingly Unrelated Regression Mean Group (F-SURMG) estimator for heterogeneous panel data with smooth changes (Guliyev, Innovation and Green Development, 2025)."
+}

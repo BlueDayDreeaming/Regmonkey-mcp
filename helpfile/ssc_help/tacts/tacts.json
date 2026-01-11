@@ -1,0 +1,4 @@
+{
+  "command": "tacts",
+  "abtract": "tacts simulates data from different types of trials and summarises the results."
+}

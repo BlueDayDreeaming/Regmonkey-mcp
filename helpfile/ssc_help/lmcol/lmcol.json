@@ -1,0 +1,4 @@
+{
+  "command": "lmcol",
+  "abtract": "lmcol computes OLS Multicollinearity Diagnostic Tests"
+}

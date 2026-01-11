@@ -1,0 +1,4 @@
+{
+  "command": "asroprobit_postestimation",
+  "abtract": "The `asroprobit_postestimation` command provides postestimation tools for the `asroprobit` command, which has been renamed and is no longer officially supported in Stata 16. It offers specialized postestimation commands for analyzing alternative summary statistics, covariance and correlation matrices of latent-variable errors, covariance factor weights, and marginal effects, alongside standard commands for generating predicted probabilities, linear predictors, and their standard errors."
+}

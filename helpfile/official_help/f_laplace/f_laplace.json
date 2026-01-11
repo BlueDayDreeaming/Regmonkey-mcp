@@ -1,0 +1,4 @@
+{
+  "command": "f_laplace",
+  "abtract": "The `f_laplace` command in Stata is a function that computes the Laplace distribution, which is a continuous probability distribution often used in statistics and signal processing. It is particularly useful for modeling heavy-tailed data and can be applied in various analyses requiring robust statistical methods."
+}

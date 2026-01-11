@@ -1,0 +1,4 @@
+{
+  "command": "aspect_option",
+  "abtract": "The `aspectratio()` option in Stata adjusts the height-to-width ratio of a graph's plot region, allowing users to specify proportions such as a square plot when the ratio is set to 1."
+}

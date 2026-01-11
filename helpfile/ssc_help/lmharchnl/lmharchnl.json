@@ -1,0 +1,4 @@
+{
+  "command": "lmharchnl",
+  "abtract": "lmharchnl computes NLS Heteroscedasticity Engle (ARCH) Test"
+}

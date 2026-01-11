@@ -1,0 +1,4 @@
+{
+  "command": "silvermtest",
+  "abtract": "This is a set of Stata programs to carry out the Silverman (1981) smoothed bootstrap multimodality test. It contains updated versions of the previous programs."
+}

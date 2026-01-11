@@ -1,0 +1,4 @@
+{
+  "command": "twoway_pci",
+  "abtract": "`twoway_pci` is an immediate version of the `pci` command, designed primarily for programmer use but also useful for interactive data visualization tasks in Stata. It allows for the creation of two-way plots with specific point and confidence interval markers."
+}

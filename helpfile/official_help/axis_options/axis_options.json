@@ -1,0 +1,4 @@
+{
+  "command": "axis_options",
+  "abtract": "The `axis_options` command in Stata enables customization of numeric axis properties, including titles, labels, ticks, and scales, allowing users to override default settings defined by the active scheme."
+}

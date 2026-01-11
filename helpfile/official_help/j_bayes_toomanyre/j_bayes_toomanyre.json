@@ -1,0 +1,4 @@
+{
+  "command": "j_bayes_toomanyre",
+  "abtract": "When fitting Bayesian multilevel models with numerous random effects in Stata, the number of MCMC estimates can exceed the dataset's variable limit, requiring an increase in the maximum variable limit to accommodate all parameters, including random effects. To manage this, users can specify the `exclude()` option to omit random effects from MCMC saving, though this may limit access to certain postestimation features like Bayes factors, which may not be critical for high-dimensional models."
+}

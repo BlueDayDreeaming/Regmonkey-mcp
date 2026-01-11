@@ -1,0 +1,4 @@
+{
+  "command": "rscore",
+  "abtract": "rscore computes unit-specific responsiveness scores using an iterated Random-Coefficient-Regression (RCR). The basic econometrics of this model can be found in Wooldridge (2002, pp. 638-642). The model estimated by rscore considers a regression of a response variable y, on a series of factors (or regressors) x, by assuming a different reaction (or \"responsiveness\") of each unit to each factor contained in x. rscore allows for: (i) ranking units according to the level of the responsiveness score obtained; (ii) detecting factors that are more influential in driving unit performance; (iii) studying, more in general, the distribution (heterogeneity) of the factors' responsiveness scores across units."
+}

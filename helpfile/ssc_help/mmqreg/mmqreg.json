@@ -1,0 +1,4 @@
+{
+  "command": "mmqreg",
+  "abtract": "mmqreg estimates quantile regressions using the method of moments as proposed by Machado and Santos Silva (J. Econometrics, 2019). In contrast with xtqreg, this command allows for the estimation of quantile regressions without fixed effects, as well as when multiple fixed effects are used."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "playsnd",
+  "abtract": "The `playsnd` command in Stata controls the sound behavior for the Notification Manager, enabling or disabling an additional sound alert when a command completes execution and Stata is in the background. By default, `playsnd` is enabled, allowing Stata to play a sound alongside bouncing the Stata icon in the Dock to notify the user."
+}

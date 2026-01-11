@@ -1,0 +1,4 @@
+{
+  "command": "loocv",
+  "abtract": "This module performs leave-one-out cross-validation, and returns three goodness-of-fit measures."
+}

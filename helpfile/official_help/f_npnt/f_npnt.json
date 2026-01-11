@@ -1,0 +1,4 @@
+{
+  "command": "f_npnt",
+  "abtract": "The `f_npnt` command is a function designed to perform a specific task, likely related to nonparametric estimation or analysis, within the Stata environment. It provides functionality to handle data in a manner that does not rely on assumptions about the underlying distribution, making it useful for exploratory data analysis or when traditional parametric methods are not appropriate."
+}

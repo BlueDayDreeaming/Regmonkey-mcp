@@ -1,0 +1,4 @@
+{
+  "command": "f_invtukeyprob",
+  "abtract": "The `f_invtukeyprob` command calculates the inverse of the Tukey probability distribution, which is used for simultaneous statistical inference, particularly in multiple comparisons of means. It is based on the methodology described by Miller (1981) and is useful for determining critical values in post-hoc tests after analysis of variance."
+}

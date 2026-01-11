@@ -1,0 +1,4 @@
+{
+  "command": "cf",
+  "abtract": "The `cf` command compares specified variables between the current dataset (master) and another dataset (using) to check for differences. It returns a code of 0 if the variables are identical and 9 if any differences are found, focusing solely on variable values without comparing labels, notes, or other attributes."
+}

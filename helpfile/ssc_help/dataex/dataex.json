@@ -1,0 +1,4 @@
+{
+  "command": "dataex",
+  "abtract": "With dataex, you can produce a data example that you can then copy and paste in a post on Statalist. Readers will be able to easily recreate your dataset and note the exact variable type and content. Even date/time formatting and value labels are carried over. Providing a good data example increases the likelihood of an answer with suggestions that are on point."
+}

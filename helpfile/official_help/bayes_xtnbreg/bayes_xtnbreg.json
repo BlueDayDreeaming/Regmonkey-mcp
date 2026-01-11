@@ -1,0 +1,4 @@
+{
+  "command": "bayes_xtnbreg",
+  "abtract": "The `bayes: xtnbreg` command fits a Bayesian panel-data random-effects negative binomial model to analyze nonnegative count outcomes, leveraging Bayesian inference for parameter estimation."
+}

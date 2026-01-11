@@ -1,0 +1,4 @@
+{
+  "command": "collect_style_notes",
+  "abtract": "The `collect_style_notes` command allows users to specify appearance styles for table notes within a collection, such as bolding, italics, font type, text color, and shading. These styling options can be applied to enhance the visual presentation of notes, though some styles may only be supported in specific export formats."
+}

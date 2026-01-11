@@ -1,0 +1,4 @@
+{
+  "command": "ghansen",
+  "abtract": "ghansen performs the Gregory-Hansen test for cointegration with regime shifts (structural breaks) proposed in Gregory and Hansen (1996) The test's null hypothesis is no cointegration against the alternative of cointegration with a single shift at an unknown point in time."
+}

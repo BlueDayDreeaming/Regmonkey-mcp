@@ -1,0 +1,4 @@
+{
+  "command": "pciplot",
+  "abtract": "pciplot produces plots of pointwise confidence intervals for yvar against a continuous variable xvar. The CIs are rendered as a shaded area and the plot of yvar against xvar as a line."
+}

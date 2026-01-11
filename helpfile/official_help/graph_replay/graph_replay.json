@@ -1,0 +1,4 @@
+{
+  "command": "graph_replay",
+  "abtract": "The `graph_replay` command in Stata is used to display graphs that are either stored in memory or saved on disk in the current directory. It allows users to revisit and view previously created graphs without needing to regenerate them."
+}

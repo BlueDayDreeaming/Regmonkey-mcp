@@ -1,0 +1,4 @@
+{
+  "command": "frm",
+  "abtract": "This package includes six Stata modules for estimating and testing fractional regression models (Ramalho, Ramalho and Murteira, 2011, Alternative estimating and testing empirical strategies for fractional regression models, Journal of Economic Surveys, 25(1), 19-68). frm estimates one-part and two-part fractional regression models. frm_reset and frm_ggoff test the link specification in one-part and the individual components of two-part fractional regression models using, respectively, the RESET and the GGOFF tests. frm_ptest tests the link specification and/or alternative sets of non-nested regressors in one-part and two-part fractional regression models using the P test. frm_pe calculates average and conditional partial effects in one-part and two-part fractional regression models. frm_cauchit provides the Cauchit link function for estimating a fractional or binary regression model using the Stata module frm."
+}

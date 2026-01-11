@@ -1,0 +1,4 @@
+{
+  "command": "txt2qr",
+  "abtract": "txt2qr generates a QR code containing the specified text and saves it to disk."
+}

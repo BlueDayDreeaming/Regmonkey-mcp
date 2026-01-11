@@ -1,0 +1,4 @@
+{
+  "command": "fracreg",
+  "abtract": "The `fracreg` command in Stata fits fractional response models for dependent variables constrained between 0 and 1, using probit, logit, or heteroskedastic probit specifications for the conditional mean. This is particularly useful for analyzing outcomes like rates, proportions, or fractional data."
+}

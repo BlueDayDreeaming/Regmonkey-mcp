@@ -1,0 +1,4 @@
+{
+  "command": "scheme_s2",
+  "abtract": "The `scheme_s2` command applies the s2 family of schemes, which was Stata's default graph scheme before Stata 18, to define the overall appearance of graphs. These schemes provide a consistent and professional look for visual outputs."
+}

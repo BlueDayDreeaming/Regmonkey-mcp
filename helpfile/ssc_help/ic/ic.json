@@ -1,0 +1,4 @@
+{
+  "command": "ic",
+  "abtract": "It has become more common to investigate not only single factors effect on a outcome but also to look at the interaction between factors, as is facilitated by the last decadeís massive increase in computer resources to gather and analyses large databases. Several approaches haves been promoted. For the analyzes of binary (or count) data, a fairly well established position holds, that loglinear models estimating measures of relative risk type represent a convenient choice, whereas interactions are often best interpreted if estimated on a linear/additive scale. This code implement the procedure described in Hosmer & Lemeshow (Epidemiology, 1992) and Alfredsson et al. (Eur.J. Epidemiol. 2005) purely in Stata. These two sources however both uses odds ratios as approximations for relational risks. This code on the other hand opens up for using proper estimates of relational risks."
+}

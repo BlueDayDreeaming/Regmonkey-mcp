@@ -1,0 +1,4 @@
+{
+  "command": "bayesfcast",
+  "abtract": "The `bayesfcast` command in Stata computes and visualizes Bayesian dynamic forecasts for endogenous variables following a Bayesian vector autoregression (VAR) model estimated with `bayes: var`. It includes two subcommands: `compute` for calculating posterior means or medians, standard deviations, and credible intervals of forecasts, and `graph` for plotting Bayesian predictions, credible intervals, and observed data."
+}

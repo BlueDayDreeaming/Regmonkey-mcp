@@ -1,0 +1,4 @@
+{
+  "command": "partpred",
+  "abtract": "partpred calculates partial predictions for regression equations. Multi-equation models are supported via the eq() option."
+}

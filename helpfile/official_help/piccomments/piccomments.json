@@ -1,0 +1,4 @@
+{
+  "command": "piccomments",
+  "abtract": "The `piccomments` command, previously used to set picture comments, is now outdated as of Stata 11. It is no longer supported or recommended for use in current versions of Stata."
+}

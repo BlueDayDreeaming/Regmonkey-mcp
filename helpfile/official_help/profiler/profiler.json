@@ -1,0 +1,4 @@
+{
+  "command": "profiler",
+  "abtract": "The `profiler` command in Stata is a tool for programmers to optimize ado-files and other Stata programs by tracking the execution time of each program. When enabled, it records the number of times a program is invoked and the total time spent directly within it, excluding time spent in invoked sub-programs. The command provides options to start, stop, report, and clear profiling data, allowing for detailed analysis of program performance."
+}

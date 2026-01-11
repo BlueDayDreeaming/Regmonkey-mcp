@@ -1,0 +1,4 @@
+{
+  "command": "pem",
+  "abtract": "pem estimates Partial EquiLibrium Model (PEM) to get Net Economic Loss in Production, Net Economic Loss in Consumption, Change in Producer Surplus, Change in Consumer Surplus, Change in Government Revenue, Change in Foreign Exchange, and Net Economic Loss in (Export/Import)."
+}

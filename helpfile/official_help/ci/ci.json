@@ -1,0 +1,4 @@
+{
+  "command": "ci",
+  "abtract": "The `ci` command in Stata calculates confidence intervals for population means, proportions, variances, and standard deviations, while `cii` is its immediate form, designed for quick calculations without loading data."
+}

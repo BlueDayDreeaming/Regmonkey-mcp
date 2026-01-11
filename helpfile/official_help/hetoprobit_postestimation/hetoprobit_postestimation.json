@@ -1,0 +1,4 @@
+{
+  "command": "hetoprobit_postestimation",
+  "abtract": "The `hetoprobit_postestimation` command provides tools for analyzing results after fitting a heteroskedastic ordered probit model using `hetoprobit`. It includes postestimation commands for calculating marginal means, predictive margins, and various predictions such as probabilities, linear predictions, and standard deviations, with options to customize these calculations."
+}

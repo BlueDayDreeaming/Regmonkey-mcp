@@ -1,0 +1,4 @@
+{
+  "command": "j_exchangeable",
+  "abtract": "The `j_exchangeable` command in Stata uses GEE estimation with iteratively reweighted least squares, where observations within panels are weighted by the inverse of an estimated correlation matrix R. When using the exchangeable correlation structure, GEE estimates a single correlation value for all off-diagonal elements of R, which may not always result in a positive-definite matrix. If R is not positive definite, it leads to operational issues, such as excluding observations from estimation, and xtgee may declare nonconvergence, indicating that the model does not fit the data well enough to properly identify the correlation matrix."
+}

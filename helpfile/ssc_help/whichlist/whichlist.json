@@ -1,0 +1,4 @@
+{
+  "command": "whichlist",
+  "abtract": "whichlist inputs a list of one or more items that might be included in Stata packages and/or input to the which command, and (optionally) a list of Stata package names that might belong to packages including the input items. It outputs lists of present and absent items and (optionally) lists of complete and incomplete Stata packages. It is useful for finding out which of a list of Stata packages the user has installed."
+}

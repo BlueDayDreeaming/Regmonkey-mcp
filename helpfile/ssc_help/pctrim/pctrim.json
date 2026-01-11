@@ -1,0 +1,4 @@
+{
+  "command": "pctrim",
+  "abtract": "pctrim trims outlying observations based on percentile bounds. pctrim can operate on a varlist. The user can create an indicator variable marking outliers or recode them. Recode options include mean, median, upper/lower bounds, or system missing."
+}

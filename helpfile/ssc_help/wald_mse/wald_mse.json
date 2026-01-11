@@ -1,0 +1,4 @@
+{
+  "command": "wald_mse",
+  "abtract": "wald_mse calculates the maximum MSE of a point-estimator of the mean of a bounded outcome, from a random sample with missing data. The MSE equals regret under square loss, so the maximum MSE is the maximum regret. In the case of bounded outcomes and no missing data, Hodges and Lehmann (1950) derive the estimator with smallest maximum MSE; that is, the minimax-regret estimator. With missing data, the minimax-regret estimator has no known analytical expression and numerical computation appears intractable. wald_mse allows the user to compute the maximum MSE of any proposed estimator with a flexible specification of missing data."
+}

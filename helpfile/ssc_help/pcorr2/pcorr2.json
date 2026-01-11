@@ -1,0 +1,4 @@
+{
+  "command": "pcorr2",
+  "abtract": "pcorr2 displays partial and semipartial correlation coefficients. It is a modified and enhanced version of the pcorr command, which only displays partial correlations. The syntax and other abilities of pcorr and pcorr2 are identical."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "ciwidth_proportions_mc",
+  "abtract": "This routine adds functionality to Stata's ciwidth command."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "exlogistic_postestimation",
+  "abtract": "Postestimation tools for `exlogistic` include commands for generating single-observation predictions, reporting odds ratios or coefficients with their asymptotic standard errors, and summarizing results. These tools allow for customized predictions, such as specifying values for independent variables and setting confidence levels, while also providing exact confidence intervals for predictions based on the estimation sample."
+}

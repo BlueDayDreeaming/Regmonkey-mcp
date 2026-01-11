@@ -1,0 +1,4 @@
+{
+  "command": "lpirf",
+  "abtract": "The `lpirf` command estimates local-projection impulse-response functions (IRFs) to analyze the dynamic effects of shocks on endogenous variables. It also allows for the computation of dynamic multipliers on exogenous variables, providing insights into how these variables influence the system over time."
+}

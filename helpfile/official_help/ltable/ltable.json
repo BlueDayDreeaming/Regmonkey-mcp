@@ -1,0 +1,4 @@
+{
+  "command": "ltable",
+  "abtract": "The `ltable` command in Stata generates life tables and corresponding graphs for individual-level or aggregate survival data, optionally testing for group equivalence using likelihood-ratio and log-rank tests. It also supports the analysis of empirical hazard functions through data aggregation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "bystore",
+  "abtract": "bystore repeats an estimation command on subsets in the manner of the by prefix, storing the results of each estimation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "use10",
+  "abtract": "Use10 allows users of Stata 9 to load datasets created with Stata 10. No additional software (converters) are required. Users can easily modify the program to change the rules of how transformation of formats is performed. Default transformation corresponds to the strategy of -saveold- in Stata 10."
+}

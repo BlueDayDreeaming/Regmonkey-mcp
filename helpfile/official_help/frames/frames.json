@@ -1,0 +1,4 @@
+{
+  "command": "frames",
+  "abtract": "The `frames` command provides a quick reference to commands and functions for managing data frames in Stata, with detailed information available in the `[D] frames intro` documentation. Additionally, Mata functions prefixed with `st_frame*()` offer further capabilities for working with frames."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "cls",
+  "abtract": "The `cls` command clears the Results window in Stata, removing all displayed text. This action is irreversible."
+}

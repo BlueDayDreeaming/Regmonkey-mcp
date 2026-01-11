@@ -1,0 +1,4 @@
+{
+  "command": "use",
+  "abtract": "The `use` command in Stata loads a previously saved Stata-format dataset into memory. If no file extension is specified, `.dta` is assumed, and filenames with spaces should be enclosed in double quotes. Additionally, the command allows loading a subset of the data using the second syntax."
+}

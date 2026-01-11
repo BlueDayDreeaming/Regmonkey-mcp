@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_glm",
+  "abtract": "The `contents_stat_glm` command provides a listing of help files related to generalized linear models (GLMs) in Stata, offering a comprehensive overview of available statistical resources and documentation for GLM-related analyses."
+}

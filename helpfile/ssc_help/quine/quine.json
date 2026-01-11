@@ -1,0 +1,4 @@
+{
+  "command": "quine",
+  "abtract": "a quine is a computer program that, when run, reproduces itself verbatim. Quines have a self-referential structure characterized by the statement: Print all that follows in quotes twice, the second time in quotes: \"Print all that follows in quotes twice, the second time in quotes:\" This package gives an example of such a program written in Stata."
+}

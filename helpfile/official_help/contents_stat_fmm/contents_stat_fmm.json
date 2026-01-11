@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_fmm",
+  "abtract": "The `contents_stat_fmm` command provides a listing of help files related to finite mixture models (FMM) in Stata, offering a structured overview of available statistical resources and tools for working with FMM."
+}

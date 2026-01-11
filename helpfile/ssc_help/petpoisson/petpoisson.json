@@ -1,0 +1,4 @@
+{
+  "command": "petpoisson",
+  "abtract": "petpoisson fits an Endogenous Participation Endogenous Treatment Poisson model by Maximum Simulated Likelihood. The main count variable Y is affected by an endogenous dichotomous treatment T. In addition, Y is only defined if a dichotomous participation condition P holds. The model is a simultaneous three-equation system that is estimated by Simulated Maximum Likelihood. Halton sequences, Hammersley sets or pseudouniform random numbers can be used to simulate the likelihood."
+}

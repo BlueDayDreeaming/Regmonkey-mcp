@@ -1,0 +1,4 @@
+{
+  "command": "irt_2pl_postestimation",
+  "abtract": "The `irt_2pl_postestimation` command provides postestimation tools for models estimated using the `irt 2pl` command, offering commands for obtaining predictions, estimated latent variables, and parameter-level scores. It includes options for specifying item variables, computing statistics conditionally or marginally, and using empirical Bayes methods for latent trait estimation. Additionally, it supports integration options for more precise calculations."
+}

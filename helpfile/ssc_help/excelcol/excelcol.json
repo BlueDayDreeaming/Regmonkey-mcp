@@ -1,0 +1,4 @@
+{
+  "command": "excelcol",
+  "abtract": "The syntax for this command is excelcol # where # is a number. The command is rclass and the result is saved to the macro r(column). More substantial information about the program is available at http://radyakin.org/stata/excelcol/."
+}

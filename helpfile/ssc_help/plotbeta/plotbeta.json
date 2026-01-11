@@ -1,0 +1,4 @@
+{
+  "command": "plotbeta",
+  "abtract": "plotbeta computes point estimates and confidence intervals for linear combinations of coefficients after any estimation command, using the lincom command. The results are then displayed graphically to give the best way of viewing estimates. This takes the difficulty out of producing quality post estimation output."
+}

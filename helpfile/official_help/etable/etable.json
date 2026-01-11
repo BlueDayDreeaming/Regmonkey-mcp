@@ -1,0 +1,4 @@
+{
+  "command": "etable",
+  "abtract": "The etable command in Stata simplifies the creation of a table summarizing estimation results, allowing for customization with features like titles, notes, and significance indicators, and enabling export to various file formats."
+}

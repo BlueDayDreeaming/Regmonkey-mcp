@@ -1,0 +1,4 @@
+{
+  "command": "ivreg",
+  "abtract": "The `ivreg` command is outdated as of Stata 10 and has been replaced by a newer command. Users should use the updated command for instrumental variable regression analysis."
+}

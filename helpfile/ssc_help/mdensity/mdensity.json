@@ -1,0 +1,4 @@
+{
+  "command": "mdensity",
+  "abtract": "mdensity produces kernel density estimates for one or more variables or groups and graphs the result. mdensity is a wrapper for kdensity, which is called in turn for each variable or group specified. This is version 1.5.1 of the software."
+}

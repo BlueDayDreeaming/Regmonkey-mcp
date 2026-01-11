@@ -1,0 +1,4 @@
+{
+  "command": "lmanlsur",
+  "abtract": "Stata Module to Compute Overall System NL-SUR Autocorrelation Tests after nlsur Regressions"
+}

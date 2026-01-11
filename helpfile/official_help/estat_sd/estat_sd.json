@@ -1,0 +1,4 @@
+{
+  "command": "estat_sd",
+  "abtract": "The `estat sd` command in Stata is used after estimation commands to display the standard deviation of the residuals or errors, providing insights into the variability of the model's predictions. It is particularly useful for assessing the goodness of fit and identifying potential issues with the model's assumptions."
+}

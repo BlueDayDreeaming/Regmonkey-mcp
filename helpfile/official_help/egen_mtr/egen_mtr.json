@@ -1,0 +1,4 @@
+{
+  "command": "egen_mtr",
+  "abtract": "The `egen_mtr` command is an extension of Stata's `egen` function, which generates new variables based on specified functions (`fcn`) and arguments. These functions are specifically designed for `egen` and cannot be used with other commands, while `egen` is the sole command for running these functions. The behavior of `egen_mtr` depends on the chosen function and its arguments, and it does not support explicit subscripting like `generate`."
+}

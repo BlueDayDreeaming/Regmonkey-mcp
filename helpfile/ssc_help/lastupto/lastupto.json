@@ -1,0 +1,4 @@
+{
+  "command": "lastupto",
+  "abtract": "lastupto inputs a dataset in memory with an X-variable, a list of X-values, and (optionally) a list of by-variables. It creates an output dataset (or resultsset}, with 1 observation per provided X-value in the list (or per X-value per by-group), and data on the variable values in the last observation in the dataset (or by-group) with an X-value up to and including the provided X-value, when the observations have been sorted by by-group, then by their X-values, and then by their pre-existing order. lastupto is very useful for condensing Kaplan-Meier curves in big datasets. lastupto uses the SSC package expgen, which must be installed if lastupto is to work."
+}

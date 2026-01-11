@@ -1,0 +1,4 @@
+{
+  "command": "translog",
+  "abtract": "translog generates new variables for a translog function with the specified variables. The translog function form is widely applied in empirical studies for it is regarded as the second order approximation to the unknown function. For the regression with a translog function, it is need to create a combination of the fundmental variables. This command provides a convenient way."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "nnest",
+  "abtract": "nnest implements the J test (Davidson and MacKinnon, 1981) and the Cox-Pesaran-Deaton test (Cox 1961, 1962; Pesaran 1974; Pesaran and Deaton 1978) for non-nested models."
+}

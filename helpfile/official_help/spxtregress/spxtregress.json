@@ -1,0 +1,4 @@
+{
+  "command": "spxtregress",
+  "abtract": "The `spxtregress` command in Stata fits spatial autoregressive (SAR) models for panel data, extending the functionality of `xtreg` to account for spatial dependencies. It requires data formatted as Sp data and the use of spatial weighting matrices to specify spatial lags, making it suitable for analyzing datasets with spatial interdependencies."
+}

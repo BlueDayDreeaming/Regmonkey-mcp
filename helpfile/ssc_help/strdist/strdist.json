@@ -1,0 +1,4 @@
+{
+  "command": "strdist",
+  "abtract": "strdist calculates the Levenshtein distance, or edit distance, between strings. It is implemented in Mata, and does not require a C plugin. ustrdist handles Unicode strings."
+}

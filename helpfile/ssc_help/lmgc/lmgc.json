@@ -1,0 +1,4 @@
+{
+  "command": "lmgc",
+  "abtract": "lmgc computes Granger Causality Test at Higher Order AR(p)"
+}

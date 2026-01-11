@@ -1,0 +1,4 @@
+{
+  "command": "grexport",
+  "abtract": "module to extract all values out of the (version 8 or 9) graph currently in memory. grexport produces a resultset that contains all values of the graph. grexport is a convinient way to pass the values of your graph to non-stata users. It allows them to use their own software for re-creating your graphs."
+}

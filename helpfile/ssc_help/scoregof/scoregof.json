@@ -1,0 +1,4 @@
+{
+  "command": "scoregof",
+  "abtract": "scoregof is a postestimation command for probit, dprobit, and biprobit. It computes a goodness-of-fit score test."
+}

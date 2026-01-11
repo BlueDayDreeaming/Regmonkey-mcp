@@ -1,0 +1,4 @@
+{
+  "command": "f_month",
+  "abtract": "The `f_month` function in Stata is designed to extract or manipulate month-related information from date variables or strings. It can be used to retrieve the month number, name, or other related details from a specified date format, facilitating data analysis and processing tasks that involve temporal data."
+}

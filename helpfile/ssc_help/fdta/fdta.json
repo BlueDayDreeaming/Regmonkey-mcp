@@ -1,0 +1,4 @@
+{
+  "command": "fdta",
+  "abtract": "fdta checks the string variables, searching for st1. Whenever a matching str1 is found, it is replaced with str2."
+}

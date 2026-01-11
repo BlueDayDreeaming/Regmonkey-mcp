@@ -1,0 +1,4 @@
+{
+  "command": "tssmooth",
+  "abtract": "`tssmooth` generates a new variable by applying a specified smoother to an expression, typically a variable, to create a smoothed version of the data."
+}

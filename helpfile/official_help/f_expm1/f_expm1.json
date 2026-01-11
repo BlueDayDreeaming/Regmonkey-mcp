@@ -1,0 +1,4 @@
+{
+  "command": "f_expm1",
+  "abtract": "The `f_expm1` function computes the exponential of a number minus one (`exp(x) - 1`) with improved accuracy, especially for small values of `x`, where direct computation of `exp(x)` can lead to numerical instability. This function is useful for precise calculations in statistical and mathematical models where small differences matter."
+}

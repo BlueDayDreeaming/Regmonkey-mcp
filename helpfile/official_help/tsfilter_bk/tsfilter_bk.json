@@ -1,0 +1,4 @@
+{
+  "command": "tsfilter_bk",
+  "abtract": "The `tsfilter_bk` command applies the Baxter and King (1999) band-pass filter to decompose a time series into trend and cyclical components, allowing for either deterministic or stochastic trends, with the cyclical component modeled as stationary cycles at specified periods."
+}

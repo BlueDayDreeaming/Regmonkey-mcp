@@ -1,0 +1,4 @@
+{
+  "command": "f_ln1m",
+  "abtract": "The `f_ln1m` function computes the natural logarithm of one minus a given value, which is useful for mathematical and statistical calculations where transformations involving probabilities or proportions are required."
+}

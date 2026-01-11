@@ -1,0 +1,4 @@
+{
+  "command": "jb",
+  "abtract": "jb implements the Jarque-Bera test for normality, an alternative to Stata's sktest. Stata version 6 users should use jb6 (available on this archive)."
+}

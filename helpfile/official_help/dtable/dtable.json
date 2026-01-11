@@ -1,0 +1,4 @@
+{
+  "command": "dtable",
+  "abtract": "The `dtable` command in Stata facilitates the creation of descriptive statistics tables, often referred to as \"Table 1,\" which can include group comparisons with p-values. Users can customize the table with titles, notes, and other features before exporting it to various file formats."
+}

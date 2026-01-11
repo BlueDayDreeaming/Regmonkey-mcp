@@ -1,0 +1,4 @@
+{
+  "command": "f_strofreal",
+  "abtract": "The `f_strofreal` command is a function in Stata that converts a numeric value into a string representation, allowing for precise control over the format and display of numerical data. This is particularly useful for formatting numbers for display or for integrating numeric data into string-based operations."
+}

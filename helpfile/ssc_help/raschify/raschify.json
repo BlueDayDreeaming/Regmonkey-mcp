@@ -1,0 +1,4 @@
+{
+  "command": "raschify",
+  "abtract": "raschify transforms 1PL model estimates to the Rasch metric. All the postestimation tools available after irt 1pl can be used with the transformed results."
+}

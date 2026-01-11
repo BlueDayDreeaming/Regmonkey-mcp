@@ -1,0 +1,4 @@
+{
+  "command": "f_autocode",
+  "abtract": "The `f_autocode` command is a function designed to automate the process of generating codes or labels for categorical variables in Stata, streamlining data preparation and analysis tasks. It simplifies the creation of coding schemes by automatically assigning codes based on predefined rules or patterns, enhancing efficiency and reducing manual effort."
+}

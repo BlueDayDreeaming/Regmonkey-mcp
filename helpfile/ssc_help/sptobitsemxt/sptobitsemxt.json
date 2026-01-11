@@ -1,0 +1,4 @@
+{
+  "command": "sptobitsemxt",
+  "abtract": "sptobitsemxt module to estimate Tobit MLE Spatial Error Panel Regression and calculates Spatial Autocorrelation, Non Normality, Heteroscedasticity, and Total, Direct, and InDirect Marginal Effects and Elasticities"
+}

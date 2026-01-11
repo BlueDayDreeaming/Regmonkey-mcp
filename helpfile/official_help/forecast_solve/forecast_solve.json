@@ -1,0 +1,4 @@
+{
+  "command": "forecast_solve",
+  "abtract": "The `forecast solve` command in Stata generates static or dynamic forecasts based on a model stored in memory. To use this command, a model must first be created using `forecast create` and populated with equations and variables using related commands."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "tabstat",
+  "abtract": "tabstat is a Stata command that displays summary statistics for numeric variables in a single table, allowing users to specify which statistics to include and condition calculations on another variable. It offers flexibility in both the choice of statistics and the presentation format of the resulting table."
+}

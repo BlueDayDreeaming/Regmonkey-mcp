@@ -1,0 +1,4 @@
+{
+  "command": "simulate2",
+  "abtract": "simulate2 enhances Stata’s built-in simulate command. Simulate eases the programming task of performing Monte Carlo type simulations. By using frame post rather than postfile simulate2 allows programs to return strings (macros) to r() and e(). Results can be saved into frames and dtas. simulate2 has advanced facilities to save and assign seeds and seed streams to individual draws of the program called by simulate2. psimulate2 parallelises simulate2 and speeds up Monte Carlo type simulations. The number of replications are divided into blocks and each block is run on a separate instance of Stata."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "estat_sbsingle",
+  "abtract": "The `estat_sbsingle` command performs a test to determine if the coefficients in a time-series regression change over periods defined by an unknown break date, requiring that the current estimation results come from `regress` or `ivregress 2sls`."
+}

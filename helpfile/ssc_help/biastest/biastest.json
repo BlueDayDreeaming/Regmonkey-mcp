@@ -1,0 +1,4 @@
+{
+  "command": "biastest",
+  "abtract": "The biastest command in Stata is a powerful and user-friendly tool designed to compare the coefficients of different regression models, enabling researchers to assess the robustness and consistency of their empirical findings. This command is particularly valuable for evaluating alternative modeling approaches, such as ordinary least squares versus robust regression, robust regression versus median regression, quantile regression across different quantiles, and fixed effects versus random effects models in panel data analysis. By providing both variable-specific and joint tests, biastest command offers a comprehensive framework for detecting bias or significant differences in model estimates, ensuring that researchers can make informed decisions about model selection and interpretation."
+}

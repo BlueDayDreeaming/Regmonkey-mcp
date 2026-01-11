@@ -1,0 +1,4 @@
+{
+  "command": "sem_estimation_options",
+  "abtract": "The `sem_estimation_options` command allows users to customize the estimation process by controlling how results are obtained in structural equation modeling (SEM) analyses. These options provide flexibility in specifying estimation methods, convergence criteria, and other parameters to refine model fitting and output."
+}

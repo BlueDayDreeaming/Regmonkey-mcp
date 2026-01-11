@@ -1,0 +1,4 @@
+{
+  "command": "spmstar",
+  "abtract": "spmstar estimates (m-STAR) Spatial Multiparametric Spatio Temporal AutoRegressive Regression for Cross Sections data."
+}

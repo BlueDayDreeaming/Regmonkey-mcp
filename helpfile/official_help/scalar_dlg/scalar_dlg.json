@@ -1,0 +1,4 @@
+{
+  "command": "scalar_dlg",
+  "abtract": "The `scalar_dlg` command provides a dialog interface for defining, redefining, listing, and dropping scalar variables in Stata. It simplifies scalar management by offering a user-friendly graphical approach to these operations."
+}

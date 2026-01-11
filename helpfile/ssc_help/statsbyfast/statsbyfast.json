@@ -1,0 +1,4 @@
+{
+  "command": "statsbyfast",
+  "abtract": "statsbyfast is a direct replacement for statsby. The only difference is one of speed for large panel datasets. The syntax is the same, see help statsby."
+}

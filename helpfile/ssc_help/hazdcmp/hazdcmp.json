@@ -1,0 +1,4 @@
+{
+  "command": "hazdcmp",
+  "abtract": "hazdcmp extends the Oaxaca-Blinder decomposition to decompose a group difference in hazard rates into components reflecting the portion of the difference attributable to group differences in characteristics (endowments) and to group differences in effects (coefficients) as well as the detailed (multivariate) decomposition results as described by Powers and Yun (2009)."
+}

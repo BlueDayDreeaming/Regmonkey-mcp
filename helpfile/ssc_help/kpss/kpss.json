@@ -1,0 +1,4 @@
+{
+  "command": "kpss",
+  "abtract": "kpss performs the Kwiatkowski, Phillips, Schmidt, Shin (KPSS, 1992) test for stationarity of a time series. This test differs from those in common use (such as dfuller and pperron) by having a null hypothesis of stationarity. The test may be conducted under the null of either trend stationarity (the default) or level stationarity. Inference from this test is complementary to that derived from those based on the Dickey-Fuller distribution. The KPSS test is often used in conjunction with those tests to investigate the possibility that a series is fractionally integrated (that is, neither I(1) nor I(0)). This is version 1.2.2 of the software, updated from that published in STB-58, and compatible with Stata version 8 syntax. It may be applied to a single timeseries in a panel with the if qualifier or to all timeseries with the by prefix."
+}

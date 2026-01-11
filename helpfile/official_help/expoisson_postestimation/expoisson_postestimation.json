@@ -1,0 +1,4 @@
+{
+  "command": "expoisson_postestimation",
+  "abtract": "The `expoisson_postestimation` command provides postestimation tools for models estimated using the `expoisson` command, allowing users to report regression coefficients or incidence-rate ratios (IRRs) along with their asymptotic standard errors. The `estat se` command is particularly useful for displaying these estimates, with an option to specify whether to report IRRs or coefficients."
+}

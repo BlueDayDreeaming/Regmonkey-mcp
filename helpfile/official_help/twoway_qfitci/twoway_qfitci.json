@@ -1,0 +1,4 @@
+{
+  "command": "twoway_qfitci",
+  "abtract": "The `twoway qfitci` command in Stata performs a quadratic regression of the dependent variable `yvar` on the independent variable `xvar` and its square, then plots the predicted values along with a confidence interval for the regression line."
+}

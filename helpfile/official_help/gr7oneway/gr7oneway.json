@@ -1,0 +1,4 @@
+{
+  "command": "gr7oneway",
+  "abtract": "The `gr7oneway` command in Stata is used to create a one-way scatterplot, which can be combined with box plots for additional visualization. For more information on using `graph7`, refer to the introductory documentation provided."
+}

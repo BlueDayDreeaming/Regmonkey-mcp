@@ -1,0 +1,4 @@
+{
+  "command": "listreg",
+  "abtract": "listreg fits a linear model to data from a list experiment (a.k.a. item count technique) or to data collected by the item-sum technique. Single-list and double-list designs are supported."
+}

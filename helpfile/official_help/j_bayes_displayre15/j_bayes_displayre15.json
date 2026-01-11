@@ -1,0 +1,4 @@
+{
+  "command": "j_bayes_displayre15",
+  "abtract": "The `j_bayes_displayre15` command may not display all random effects if the total number of parameters, including random effects, exceeds the current `matsize` limit. To display more random effects, you can increase the `matsize`, or use the `showreffects()` and `show()` options to display subsets of the remaining random effects."
+}

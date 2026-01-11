@@ -1,0 +1,4 @@
+{
+  "command": "aaplot",
+  "abtract": "aaplot graphs a scatter plot for yvar versus xvar with linear and/or quadratic fit superimposed. The equation(s) and R-square statistics of the fits shown are also shown at the top of the graph. If just one fit is shown, the subtitle is used. The sample size and RMSE(s) are shown in a note."
+}

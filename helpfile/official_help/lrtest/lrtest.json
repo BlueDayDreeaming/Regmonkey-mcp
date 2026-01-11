@@ -1,0 +1,4 @@
+{
+  "command": "lrtest",
+  "abtract": "The `lrtest` command in Stata performs a likelihood-ratio test to evaluate the null hypothesis that a statistical model's parameter vector adheres to a specified constraint. It requires fitting both unrestricted and restricted models using maximum likelihood or an equivalent method, with at least one model's results stored for comparison. Additionally, `lrtest` supports composite models, where the full model's log likelihood and parameter count are derived as the sum of component models."
+}

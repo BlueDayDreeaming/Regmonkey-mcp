@@ -1,0 +1,4 @@
+{
+  "command": "tabulate_dlg",
+  "abtract": "The `tabulate_dlg` command in Stata provides a user-friendly dialog interface for generating one-way and two-way tables, including measures of association and summary statistics. It also allows for the creation of indicator variables based on the tabulated data."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_invbinomialtail",
+  "abtract": "The `f_invbinomialtail` function calculates the inverse of the binomial tail cumulative distribution function, determining the value of the random variable for a given probability and parameters of the binomial distribution. It is useful for statistical analysis involving binomial probabilities and hypothesis testing."
+}

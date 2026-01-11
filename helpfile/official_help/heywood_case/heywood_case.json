@@ -1,0 +1,4 @@
+{
+  "command": "heywood_case",
+  "abtract": "The `heywood_case` command addresses issues related to Heywood solutions in factor analysis, where boundary solutions occur, often resulting in uniqueness values of zero. These solutions can invalidate the mathematical assumptions for chi-squared tests but are still considered useful with cautious interpretation. The command also warns about other boundary solutions where the correlation matrix cannot be perfectly fit, affecting the validity of likelihood-ratio tests."
+}

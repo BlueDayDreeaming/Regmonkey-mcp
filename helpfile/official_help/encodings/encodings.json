@@ -1,0 +1,4 @@
+{
+  "command": "encodings",
+  "abtract": "The `encodings` command in Stata helps users identify and select the correct encoding for their Extended ASCII data by providing guidance on common encodings like ISO-8859-1, Windows-1252, and others. It suggests searching within the help file or using the `unicode encoding list` command to find encodings based on specific character sets, such as Latin, Japanese, or Greek, ensuring accurate data interpretation."
+}

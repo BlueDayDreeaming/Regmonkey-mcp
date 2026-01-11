@@ -1,0 +1,4 @@
+{
+  "command": "cprdentutil",
+  "abtract": "The cprdentutil library of programs is intended for use in datasets produced by the cprdutil package. The programs are used to input string variables with names of form datax, where x is an integer, found in Stata datasets produced using the cprdutil modules cprd_test or cprd_additional, and to output labelled numeric variables, containing the same information in a form usable by Stata statistical programs and understandable by human users. The names and values of these numeric variables are chosen to define CPRD entities of types indicated by the entity type number, such as test results for a specific kind of test (such as a blood metabolite measurement), or additional information for a specific kind of clinical event (such as a height measurement)."
+}

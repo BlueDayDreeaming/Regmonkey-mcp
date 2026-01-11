@@ -1,0 +1,4 @@
+{
+  "command": "bma_commands",
+  "abtract": "The `bma_commands` suite in Stata provides tools for Bayesian model averaging (BMA), a statistical method that combines results from multiple models to account for model uncertainty, offering more reliable inference and predictions compared to traditional single-model approaches. It includes commands for data management, estimation of BMA linear regression models, generation of posterior samples, graphical summaries, and postestimation statistics to analyze model and variable inclusion probabilities, jointness measures, and predictive performance."
+}

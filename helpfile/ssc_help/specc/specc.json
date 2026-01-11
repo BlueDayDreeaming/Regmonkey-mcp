@@ -1,0 +1,4 @@
+{
+  "command": "specc",
+  "abtract": "specc manages component dofiles and alternative specifications for the creation of specification curves in Stata."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_frval",
+  "abtract": "The `f_frval` function in Stata is designed to calculate the F-distribution critical value for a given significance level and degrees of freedom, which is useful for hypothesis testing and determining statistical significance in regression analysis and ANOVA."
+}

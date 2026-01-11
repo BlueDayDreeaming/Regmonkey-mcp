@@ -1,0 +1,4 @@
+{
+  "command": "estat_str",
+  "abtract": "The `estat str` command provides information about the structure of the current estimation results, typically used after a regression or similar estimation command. For details on `estat stress`, refer to the `mds postestimation` help."
+}

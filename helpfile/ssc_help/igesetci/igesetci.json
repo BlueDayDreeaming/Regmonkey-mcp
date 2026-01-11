@@ -1,0 +1,4 @@
+{
+  "command": "igesetci",
+  "abtract": "igesetci is a post-estimation command that computes confidence intervals for a partially identified parameter (rather than for the identified set) in contexts in which the parameter in question is the IGE of the expectation or the IGE of the geometric mean, and either (a) a set estimate of the IGE of the expectation has been produced by combining a lower-bound estimate obtained with the command poisson and an upper-bound estimate obtained with the command ivpoisson or (b) a set estimate of the IGE of the geometric mean has been produced by combining a lower-bound estimate obtained with the command regress and an upper-bound estimate obtained with the command ivregress."
+}

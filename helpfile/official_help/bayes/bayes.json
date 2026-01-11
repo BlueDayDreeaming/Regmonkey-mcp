@@ -1,0 +1,4 @@
+{
+  "command": "bayes",
+  "abtract": "The `bayes` prefix in Stata fits Bayesian regression models by leveraging likelihood-based estimation commands, allowing users to specify default or custom priors for model parameters. It employs Markov Chain Monte Carlo (MCMC) methods to draw simulation samples from the posterior distribution, enabling robust Bayesian inference. For more complex models, users can refer to `bayesmh` and its evaluators."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "ssci",
+  "abtract": "ssci constructs adaptive confidence intervals on a parameter of interest in the presence of nuisance parameters when some of the nuisance parameters are bounded from below or above, following Ketz and McCloskey (2021). The program uses the last estimation output and user-specified lists of nuisance parameters that are either bounded from below or from above."
+}

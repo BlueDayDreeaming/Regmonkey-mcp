@@ -1,0 +1,4 @@
+{
+  "command": "ira",
+  "abtract": "ira calculates the within-group interrater agreement indices rwg(j), r*wg(j), r'wg(j), awg(j), and AD(j)."
+}

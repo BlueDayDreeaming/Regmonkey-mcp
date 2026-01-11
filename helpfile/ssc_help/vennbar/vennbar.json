@@ -1,0 +1,4 @@
+{
+  "command": "vennbar",
+  "abtract": "vennbar produces a bar or dot chart alternative to Euler or Venn diagrams showing the frequencies (or more generally abundances) of subsets of observations as defined jointly by a bundle of numeric indicator variables. Commonly, but not necessarily, subset frequencies (or abundances) are already in a variable in the dataset. If so, that variable should be specified as frequency or analytic weights. If no weights are specified, vennbar counts observations for you. The display by default uses graph hbar but may optionally be recast as using graph bar (which is not usually advised) or as using graph dot (which may appeal). The reduced dataset used by vennbar may be saved for future work."
+}

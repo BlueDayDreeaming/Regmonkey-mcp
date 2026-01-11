@@ -1,0 +1,4 @@
+{
+  "command": "levinlin",
+  "abtract": "levinlin estimates the panel unit root test developed by Levin, Lin and Chu (2002). The test assumes that each individual unit in the panel shares the same AR(1) coefficient, but allows for individual effects, time effects and possibly a time trend. Lags of the dependent variable may be introduced to allow for serial correlation in the errors. The test may be viewed as a pooled Dickey-Fuller test, or an Augmented Dickey-Fuller (ADF) test when lags are included, with the null hypothesis that of nonstationarity (I(1) behavior). After transformation, the t-star statistic is distributed standard normal under the null hypothesis of nonstationarity. Users of Stata 11+ should use the official xtunitroot llc command."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "histbox",
+  "abtract": "histbox plots a boxplot above the bins of a histogram. The whiskers on the boxplot extend to min and max. Potential outliers are not indicated."
+}

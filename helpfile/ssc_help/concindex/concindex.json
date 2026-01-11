@@ -1,0 +1,4 @@
+{
+  "command": "concindex",
+  "abtract": "concindexi calculates the Concentration Index based on Kakwani and Wagstaff covariance formulae, while while concindexg calculates the index based on grouped data."
+}

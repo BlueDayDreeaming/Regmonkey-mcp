@@ -1,0 +1,4 @@
+{
+  "command": "asgen",
+  "abtract": "asgen creates a new variable from an existing variable or an expression. The new variable contains weighted average mean. The existing variable is supplied to asgen by the =exp. The weights are based on the values of an existing numeric variable, that is specified in the weight(varname) option."
+}

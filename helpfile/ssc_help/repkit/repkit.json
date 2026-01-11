@@ -1,0 +1,4 @@
+{
+  "command": "repkit",
+  "abtract": "repkit is a package that aims to standardize best practices for reproducibility and make them more accessible to the wider Stata community. Currently, the package consists of one command called repado. The purpose of repado is to manage command dependencies within a project, ensuring that any user running the project code utilizes the exact same version of command dependencies. This intended to be used both across all team members in a project, and by any future user reproducing the results of the project."
+}

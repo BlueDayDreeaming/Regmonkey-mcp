@@ -1,0 +1,4 @@
+{
+  "command": "ivpoisson",
+  "abtract": "The `ivpoisson` command estimates parameters for a Poisson regression model that accounts for endogenous covariates, allowing for either additive or multiplicative error terms. This model is commonly used to analyze count data or nonnegative outcomes, providing a flexible framework for addressing endogeneity in the explanatory variables."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "table1_mc",
+  "abtract": "table1_mc summarises continuous and categorical variables, optionally by group, with a p-value column. This command is essentially an extension of Phil Clayton’s table1 command."
+}

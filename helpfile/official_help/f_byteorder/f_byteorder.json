@@ -1,0 +1,4 @@
+{
+  "command": "f_byteorder",
+  "abtract": "The `f_byteorder` function in Stata is used to determine the byte order (endianness) of the system on which Stata is running, returning either \"little\" for little-endian or \"big\" for big-endian systems. This information can be useful for handling data files or ensuring compatibility across different computing environments."
+}

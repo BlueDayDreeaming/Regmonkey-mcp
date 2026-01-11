@@ -1,0 +1,4 @@
+{
+  "command": "dashgph",
+  "abtract": "dashgph is a wrapper program for graph, twoway which adds the ability to connect points with a dashed line, by using connect(D). The relative size of the dashes and space between the dashes can be controlled, or set automatically by the program. dashgph only works for twoway scatterplots."
+}

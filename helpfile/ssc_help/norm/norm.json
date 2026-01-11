@@ -1,0 +1,4 @@
+{
+  "command": "norm",
+  "abtract": "norm generates normalized variables using z-score, min-max, softmax and sigmoid techniques. The module supports multiple variables and panel dataset."
+}

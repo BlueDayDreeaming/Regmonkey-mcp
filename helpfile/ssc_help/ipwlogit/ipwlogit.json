@@ -1,0 +1,4 @@
+{
+  "command": "ipwlogit",
+  "abtract": ": ipwlogit fits marginal logistic regression of a binary dependent variable on a treatment variable, possibly adjusting for control variables by inverse probability weighting (IPW). The resulting estimate can be interpreted as a marginal (log) odds ratio of a positive outcome. The treatment variable can be categorical, continuous, or discrete."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "markovmfpt",
+  "abtract": "markovmfpt computes the mean time (number of steps) to go from one state to another state for the first time in an ergodic Markov chain, according to Grinstead and Snell (2012)."
+}

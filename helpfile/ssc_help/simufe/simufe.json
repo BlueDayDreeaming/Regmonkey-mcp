@@ -1,0 +1,4 @@
+{
+  "command": "simufe",
+  "abtract": "simufe is a Stata program that simulates panel data with fixed effects and generates scatter plots with optional fitting lines."
+}

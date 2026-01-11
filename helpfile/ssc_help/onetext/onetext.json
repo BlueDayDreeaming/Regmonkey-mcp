@@ -1,0 +1,4 @@
+{
+  "command": "onetext",
+  "abtract": "onetext By entering your variable/variables, the onetext command helps you to do some simple Chinese text analysis. It can simply count the occurrence frequency of a specified Chinese character in Chinese text through method(count), or observe whether it appears through method(exist). When you have a vector of text, you can use method(cosine) and method(jaccard) to calculate cosine similarity and jaccard similarity respectively."
+}

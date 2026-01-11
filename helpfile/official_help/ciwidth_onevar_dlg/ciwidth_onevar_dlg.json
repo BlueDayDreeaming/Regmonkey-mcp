@@ -1,0 +1,4 @@
+{
+  "command": "ciwidth_onevar_dlg",
+  "abtract": "The `ciwidth_onevar_dlg` command performs precision analysis for confidence intervals (CIs) of a variance or standard deviation, allowing users to evaluate the width of these intervals for improved statistical inference."
+}

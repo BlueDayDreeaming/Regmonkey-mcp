@@ -1,0 +1,4 @@
+{
+  "command": "demandsys_postestimation",
+  "abtract": "The `demandsys_postestimation` command provides postestimation tools for analyzing demand systems estimated using the `demandsys` command. It includes specialized commands for estimating price and expenditure elasticities, accessing estimated parameters, and calculating predicted shares, quantities, residuals, indirect utility, and expenditure functions. Additionally, it supports standard postestimation features like marginal means and effects, allowing for detailed analysis of demand system results."
+}

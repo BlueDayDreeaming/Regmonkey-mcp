@@ -1,0 +1,4 @@
+{
+  "command": "diflogistic",
+  "abtract": "The `diflogistic` command employs logistic regression to assess whether an item demonstrates differential item functioning (DIF) between two groups, testing for both uniform DIF (favoring one group across all latent trait levels) and nonuniform DIF (favoring one group at specific latent trait levels)."
+}

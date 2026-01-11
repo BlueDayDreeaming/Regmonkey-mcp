@@ -1,0 +1,4 @@
+{
+  "command": "contents_graphics_irt",
+  "abtract": "The `contents_graphics_irt` command provides a listing of help files related to graphics and item response theory (IRT) in Stata, allowing users to explore available documentation for creating and customizing IRT-related visualizations."
+}

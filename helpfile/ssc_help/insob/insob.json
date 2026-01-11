@@ -1,0 +1,4 @@
+{
+  "command": "insob",
+  "abtract": "This package inserts a specified number of empty observations before a specified observation number. The option 'after' inserts the observations after (instead of before) the specified observation number."
+}

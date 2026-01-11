@@ -1,0 +1,4 @@
+{
+  "command": "estat_wcorrelation",
+  "abtract": "The `estat wcorrelation` command is used after an estimation command to display the within-group correlation matrix, which is particularly useful in panel data analysis to understand the correlation structure among observations within groups."
+}

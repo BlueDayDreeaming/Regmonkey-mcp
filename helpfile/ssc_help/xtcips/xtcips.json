@@ -1,0 +1,4 @@
+{
+  "command": "xtcips",
+  "abtract": "xtcips estimates the CIPS test for unit roots in heterogeneous panels developed by Pesaran (2007; Section 4, p. 275-279). There are three specifications of the deterministics. It allows for individual dynamics specifications."
+}

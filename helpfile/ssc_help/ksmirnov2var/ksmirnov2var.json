@@ -1,0 +1,4 @@
+{
+  "command": "ksmirnov2var",
+  "abtract": "ksmirnov2var performs the Kolmogorov-Smirnov test of the equality of distributions for two variables."
+}

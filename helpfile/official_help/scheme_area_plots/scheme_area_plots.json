@@ -1,0 +1,4 @@
+{
+  "command": "scheme_area_plots",
+  "abtract": "The `scheme_area_plots` command in Stata provides scheme entries to customize the appearance of area plots. It includes primary entries for controlling fill color, intensity, outline thickness, pattern, and color, as well as composite entries for linestyle, shadestyle, areastyle, and pstyle, allowing for detailed customization of area plot aesthetics. If specific area-plot entries are not defined in a scheme, default entries shared across plot types are used."
+}

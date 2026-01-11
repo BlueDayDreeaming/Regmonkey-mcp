@@ -1,0 +1,4 @@
+{
+  "command": "cnborder",
+  "abtract": "Baidu Map API is widely used in China. By using the address, this STATA module aids in determining whether a point is on the boundary."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "labmatch",
+  "abtract": "labmatch lists observations where the value labels of variables listed match the string pattern given for each."
+}

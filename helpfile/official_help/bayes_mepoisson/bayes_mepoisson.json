@@ -1,0 +1,4 @@
+{
+  "command": "bayes_mepoisson",
+  "abtract": "The `bayes: mepoisson` command fits a Bayesian multilevel Poisson regression model to analyze nonnegative count outcomes, incorporating hierarchical or clustered data structures. It combines Bayesian inference with multilevel modeling to estimate parameters and account for random effects at multiple levels."
+}

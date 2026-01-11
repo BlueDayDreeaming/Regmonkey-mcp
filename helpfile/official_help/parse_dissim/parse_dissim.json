@@ -1,0 +1,4 @@
+{
+  "command": "parse_dissim",
+  "abtract": "The `parse_dissim` command validates a specified similarity or dissimilarity measure by comparing it to Stata's recognized list, including abbreviations and aliases. It resolves aliases (e.g., \"Euclidean\" to \"L2\") and returns the resolved name and related information in `s()`. If the measure is invalid, an error message is displayed, and return code 198 is returned."
+}

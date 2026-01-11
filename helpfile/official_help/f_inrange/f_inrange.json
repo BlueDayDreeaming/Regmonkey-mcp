@@ -1,0 +1,4 @@
+{
+  "command": "f_inrange",
+  "abtract": "The `f_inrange` function in Stata checks whether a specified value falls within a given range, returning 1 if the value is within the range and 0 otherwise. It is useful for conditional operations or data filtering based on range criteria."
+}

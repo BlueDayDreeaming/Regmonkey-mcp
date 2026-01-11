@@ -1,0 +1,4 @@
+{
+  "command": "fmm_intreg",
+  "abtract": "The `fmm: intreg` command in Stata fits finite mixtures of interval regression models, allowing for the analysis of data where the dependent variable is interval-censored. This command is useful for modeling situations where the outcome is not precisely observed but falls within a range of values. For more details, refer to the related documentation."
+}

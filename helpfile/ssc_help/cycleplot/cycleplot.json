@@ -1,0 +1,4 @@
+{
+  "command": "cycleplot",
+  "abtract": "cycleplot produces a graph of one or more response variables by month and year. The responses may be raw data or the seasonal components of such data. The descriptors month and year are used for concreteness. For month and year, read strictly shorter period and longer period. That is, the plot may be useful whenever periods are divided into a fixed number of shorter periods. The graph shows a fixed number of subseries. This is a rewrite for Stata 8.2 of the existing SSC module sssplot."
+}

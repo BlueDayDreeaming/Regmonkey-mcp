@@ -1,0 +1,4 @@
+{
+  "command": "simulate",
+  "abtract": "The `simulate` command in Stata simplifies the process of conducting Monte Carlo simulations by repeatedly executing a specified command, collecting results from each replication, and storing them for analysis. It allows users to define expressions to calculate from each simulation run, with default behaviors based on the type of results produced by the command, ensuring flexibility and ease of use for various Stata commands and user-written programs."
+}

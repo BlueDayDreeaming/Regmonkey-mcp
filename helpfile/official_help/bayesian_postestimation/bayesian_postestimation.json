@@ -1,0 +1,4 @@
+{
+  "command": "bayesian_postestimation",
+  "abtract": "Bayesian postestimation commands in Stata provide tools for analyzing and interpreting results from Bayesian models estimated using the `bayesmh` command or the `bayes` prefix. These commands include graphical summaries, convergence diagnostics, summary statistics, predictive p-values, model comparison criteria, hypothesis testing, and predictions, with additional specialized commands for VAR, DSGE, and DSGENL models."
+}

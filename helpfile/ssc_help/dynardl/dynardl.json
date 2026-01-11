@@ -1,0 +1,4 @@
+{
+  "command": "dynardl",
+  "abtract": "dynardl is a program to produce dynamic simulations of autoregressive distributed lag (ARDL) models. See Philips (Am.J.Pol.Sci.,2018) for a discussion of this approach, especially in regards to the error-correction ARDL representation of Pesaran, Shin, and Smith (J. Applied Econometrics,2001). See Jordan and Philips (Stata J., in press) for an in-depth discussion of this program."
+}

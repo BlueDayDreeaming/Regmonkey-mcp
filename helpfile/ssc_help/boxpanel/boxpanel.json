@@ -1,0 +1,4 @@
+{
+  "command": "boxpanel",
+  "abtract": "boxpanel creates a boxplot where the x variable represents a scalar time variable (each distinct value grouping each set of observations), such that the spacing between box plots relates to the time interval between each panel."
+}

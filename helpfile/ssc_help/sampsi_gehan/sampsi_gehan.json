@@ -1,0 +1,4 @@
+{
+  "command": "sampsi_gehan",
+  "abtract": "sampsi_gehan calculates the sample sizes for the first and second stages of the Gehan design (1961)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "j_bayesmh_nchains_avg",
+  "abtract": "The `j_bayesmh_nchains_avg` command calculates and reports average values for log marginal-likelihood, acceptance rate, and efficiency across multiple chains when the `nchains()` option is specified. For models with multiple parameters, it also provides average minimum, maximum, and overall efficiency values. The `chainsdetail` option allows viewing these metrics separately for each chain."
+}

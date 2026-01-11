@@ -1,0 +1,4 @@
+{
+  "command": "stns",
+  "abtract": "stns computes net survival as proposed by Pohar et al. (Biometrics 2012). The command lists graphs and saves the estimated net survival and related functions. stns is designed to work with large data sets. stns takes into acount the date of entry into the study (when enter() option is used in stset) Thus, period- and hybrid-analysis are available. The range of values in the vertical axis of the graphs can be restricted."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "rspike_options",
+  "abtract": "The `rspike_options` control the appearance of spikes, which are lines connecting two points vertically or horizontally, in various Stata graph contexts."
+}

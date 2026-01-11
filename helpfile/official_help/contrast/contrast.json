@@ -1,0 +1,4 @@
+{
+  "command": "contrast",
+  "abtract": "The `contrast` command in Stata tests linear hypotheses and constructs contrasts involving factor variables and their interactions from the most recently estimated model. It supports a variety of tests, including ANOVA-style analyses of main effects, simple effects, interactions, and nested effects, and allows for named contrasts such as comparisons against reference categories, adjacent levels, or the grand mean, as well as custom contrasts. It is compatible with survey estimation results and can also be used with margins for linear and nonlinear responses."
+}

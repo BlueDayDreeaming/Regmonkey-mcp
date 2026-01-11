@@ -1,0 +1,4 @@
+{
+  "command": "gsdesign_oneproportion",
+  "abtract": "The `gsdesign_oneproportion` command calculates stopping boundaries and sample sizes for interim analyses in clinical trials using a one-sample proportion test with a group sequential design, allowing for stopping rules based on efficacy, futility, or both. It is designed for adaptive trial designs where interim assessments are planned, and it complements fixed-sample size calculations available through other commands."
+}

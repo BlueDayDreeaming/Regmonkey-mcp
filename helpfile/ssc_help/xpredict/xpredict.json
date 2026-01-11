@@ -1,0 +1,4 @@
+{
+  "command": "xpredict",
+  "abtract": "xpredict gives partial predictions for variables in the most recently fitted estimation procedure (i.e. model)."
+}

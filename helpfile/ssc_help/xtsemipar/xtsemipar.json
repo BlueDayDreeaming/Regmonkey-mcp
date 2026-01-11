@@ -1,0 +1,4 @@
+{
+  "command": "xtsemipar",
+  "abtract": "This command implements Baltagi and Li's (Annals of Ec. and Fin., 2002) semiparametric series estimator of partially linear panel data models with fixed effects."
+}

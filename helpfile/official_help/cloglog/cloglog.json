@@ -1,0 +1,4 @@
+{
+  "command": "cloglog",
+  "abtract": "The `cloglog` command in Stata fits a complementary log-log model for binary outcomes, particularly useful when one outcome is rare. It supports fitting a gompit model and offers options for robust and cluster-robust standard errors, as well as adjustments for complex survey designs."
+}

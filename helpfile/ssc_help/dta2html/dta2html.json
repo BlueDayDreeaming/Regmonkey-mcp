@@ -1,0 +1,4 @@
+{
+  "command": "dta2html",
+  "abtract": "dta2html generates minimum HTML code necessary to display a Stata dataset loaded in memory on the web. At the completion of the process, the HTML file is placed in the working directory and two links are created. Whereas clicking on the first link will display the HTML file contents in Stata's result window, clicking on the second link will open the HTML file in Internet Explorer. {cmd:dta2html} is intended to provide a quick way to display a sample dataset on the web. Unless instructed otherwise (e.g., {varlist} is specified), {cmd:dta2html} will provide HTML code for the entire dataset."
+}

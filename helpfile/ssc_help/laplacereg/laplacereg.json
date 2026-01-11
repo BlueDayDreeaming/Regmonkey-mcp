@@ -1,0 +1,4 @@
+{
+  "command": "laplacereg",
+  "abtract": "laplacereg estimates Laplace regression models for percentiles of a response variable with possibly censored data. Typical applications are in time-to-event or survival analysis. For example, Laplace regression can estimate and compare median survival across treatment or exposure groups."
+}

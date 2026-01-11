@@ -1,0 +1,4 @@
+{
+  "command": "raschpower",
+  "abtract": "raschpower allows estimating the power of the Wald test comparing the means of two groups of patients in the context of the Rasch model. The estimation is based on the estimation of the variance of the difference of the means based on the Cramer-Rao lower bound."
+}

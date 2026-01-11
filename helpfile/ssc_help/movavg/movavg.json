@@ -1,0 +1,4 @@
+{
+  "command": "movavg",
+  "abtract": "movavg performs high speed Moving Average calculation using Mata-based computations. In the case of \"by\", efficiency gains are very high, in terms of computation speed, as a contrast of loop based algorithms as this implementations uses matrix algebra instead."
+}

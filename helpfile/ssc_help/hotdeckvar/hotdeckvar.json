@@ -1,0 +1,4 @@
+{
+  "command": "hotdeckvar",
+  "abtract": "The algorithm identifies all donor observations that have no missing values for any of the variables specified. Missing values from the same observation are replaced with values from the same donor observation to preserve correlations. Donor observations are chosen at random."
+}

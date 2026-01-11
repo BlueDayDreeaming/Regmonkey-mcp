@@ -1,0 +1,4 @@
+{
+  "command": "estat_programming",
+  "abtract": "The `estat_programming` command allows programmers of estimation commands to customize the behavior of `estat` after their commands. If only standard `estat` subcommands like `ic`, `summarize`, and `vce` are needed, no customization is required, as Stata handles these automatically."
+}

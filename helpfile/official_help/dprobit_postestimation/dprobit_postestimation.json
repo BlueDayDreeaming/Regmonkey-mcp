@@ -1,0 +1,4 @@
+{
+  "command": "dprobit_postestimation",
+  "abtract": "The `dprobit_postestimation` commands provide specialized postestimation tools for analyzing binary probit models, including summary statistics, goodness-of-fit tests, ROC curve analysis, and sensitivity-specificity plots. These commands are designed to assess model performance and diagnostics but are not compatible with the `svy` prefix or time-series operators."
+}

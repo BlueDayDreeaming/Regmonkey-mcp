@@ -1,0 +1,4 @@
+{
+  "command": "graph_twoway",
+  "abtract": "The `graph_twoway` command in Stata is used to create a variety of two-dimensional plots, all of which are displayed on numeric scales for both the x-axis and y-axis, allowing for the visualization of relationships between two continuous variables."
+}

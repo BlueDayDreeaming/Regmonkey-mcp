@@ -1,0 +1,4 @@
+{
+  "command": "scheme_graph_pie",
+  "abtract": "The `scheme_graph_pie` command provides settings to control the appearance and construction of pie graphs in Stata. It includes options for customizing the graph and plot regions, such as background styles and margins, as well as composite entries for overall graph styling. Additional settings for pie slice appearance and shared graph characteristics can be adjusted separately."
+}

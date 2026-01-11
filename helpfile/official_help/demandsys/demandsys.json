@@ -1,0 +1,4 @@
+{
+  "command": "demandsys",
+  "abtract": "The `demandsys` command in Stata fits demand systems, which are sets of equations based on economic theory to model consumer purchases of various goods or services. It supports eight demand systems, including Cobb-Douglas, AIDS, and translog models, and allows for the inclusion of demographic variables that influence consumer or household demands."
+}

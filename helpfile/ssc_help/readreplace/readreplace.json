@@ -1,0 +1,4 @@
+{
+  "command": "readreplace",
+  "abtract": "eadreplace modifies the dataset currently in memory by making replacements that are specified in an external dataset, the replacements file."
+}

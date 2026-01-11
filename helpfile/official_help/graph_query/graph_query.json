@@ -1,0 +1,4 @@
+{
+  "command": "graph_query",
+  "abtract": "The `graph query` command in Stata is used to display information about available graphing options. Without options, it lists all available styles, while specifying `schemes` lists available schemes, and using `stylename` shows styles within that specific style."
+}

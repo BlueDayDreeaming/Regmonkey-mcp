@@ -1,0 +1,4 @@
+{
+  "command": "bayes_mprobit",
+  "abtract": "The `bayes_mprobit` command fits a Bayesian multinomial probit regression model to a categorical outcome, allowing for the estimation of probabilities across multiple categories using Bayesian methods. It extends the traditional multinomial probit model by incorporating prior distributions and posterior inference."
+}

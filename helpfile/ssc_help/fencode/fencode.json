@@ -1,0 +1,4 @@
+{
+  "command": "fencode",
+  "abtract": "fencode provides frequency-based encoding of string and numeric variables. Unlike encode which assigns codes alphabetically, fencode assigns numeric codes ordered by frequency (descending or ascending). The command accepts both string variables and labeled numeric variables with non-sequential codes, standardizing them to sequential order. This functionality is particularly valuable for creating tables and graphs where frequency ordering improves interpretability, and for regression analysis where the most frequent category serves as a more meaningful base category."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_quality",
+  "abtract": "The `contents_stat_quality` command provides a listing of help files related to statistical quality analysis in Stata, offering access to documentation for various statistical methods and tools used for assessing data quality and reliability."
+}

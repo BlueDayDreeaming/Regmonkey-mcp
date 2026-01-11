@@ -1,0 +1,4 @@
+{
+  "command": "ivprobit",
+  "abtract": "The `ivprobit` command in Stata fits binary outcome models with endogenous covariates, assuming normally distributed errors. It supports maximum likelihood estimation by default and offers Newey's minimum chi-squared (two-step) estimator as an alternative, both requiring continuous endogenous covariates."
+}

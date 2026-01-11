@@ -1,0 +1,4 @@
+{
+  "command": "bic",
+  "abtract": "bic is a post-estimation command that uses the Bayesian Information Criterion (BIC) for estimating the probability that a variable is part of a model, the equivalent of the statistical significance of a variable's effect. bic estimates models based on all possible combinations of the independent variables - it is computationally intensive. For each of these models it calculates the BIC statistic. It then calculates the probability of each of these models, based on Bayesian principles as first proposed by Schwarz (1978) and further developed by Raftery (1995)."
+}

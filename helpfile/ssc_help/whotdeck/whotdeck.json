@@ -1,0 +1,4 @@
+{
+  "command": "whotdeck",
+  "abtract": "whotdeck will tabulate the missing data patterns within the varlist. A row of data with missing values in any of the variables in the varlist is defined as a `missing line' of data, similarly a `complete line' is one where all the variables in the varlist contain data. The whotdeck procedure replaces the varlist variables in the `missing lines' with the corresponding values in the `complete lines'. whotdeck should be used several times within a multiple imputation sequence since missing data are imputed stochastically, with weights determined by a logistic regression model of the missing data process, rather than deterministically."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_regexr",
+  "abtract": "The `f_regexr` command in Stata allows users to manipulate and search for patterns in strings using regular expressions, enabling tasks such as filtering data based on specific text patterns, replacing parts of strings, and extracting substrings. It is particularly useful for handling text data, such as extracting or modifying phone numbers, identifying patterns in text fields, or creating new variables based on string conditions."
+}

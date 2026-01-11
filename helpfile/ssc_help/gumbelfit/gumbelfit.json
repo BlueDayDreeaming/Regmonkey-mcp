@@ -1,0 +1,4 @@
+{
+  "command": "gumbelfit",
+  "abtract": "gumbelfit fits a two-parameter Gumbel distribution with a scale parameter and a location parameter, optionally as dependent on covariates. pgumbel produces a probability plot compared with a two-parameter Gumbel distribution. qgumbel plots the quantiles of a variable against the quantiles of a two-parameter Gumbel distribution. These programs all require Stata 8."
+}

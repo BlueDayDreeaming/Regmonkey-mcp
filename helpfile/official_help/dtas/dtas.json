@@ -1,0 +1,4 @@
+{
+  "command": "dtas",
+  "abtract": "The `dtas` command facilitates working with Stata frameset files (.dtas), which store multiple Stata datasets (.dta) along with additional metadata. This format is designed for programmers needing to programmatically read and write .dtas files, enabling efficient management of multiple datasets within a single file."
+}

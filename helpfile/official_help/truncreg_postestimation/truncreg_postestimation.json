@@ -1,0 +1,4 @@
+{
+  "command": "truncreg_postestimation",
+  "abtract": "The `truncreg_postestimation` command provides tools for analyzing results from truncated regression models, including options for calculating marginal means, predictive margins, and various types of predictions such as linear predictions, standard errors, probabilities, and expected values. The `predict` command is central to these tools, allowing users to generate new variables containing specific predictions based on the model, with options to compute standard errors for both predictions and forecasts."
+}

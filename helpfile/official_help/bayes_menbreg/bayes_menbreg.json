@@ -1,0 +1,4 @@
+{
+  "command": "bayes_menbreg",
+  "abtract": "The `bayes_menbreg` command fits a Bayesian multilevel negative binomial regression model to analyze nonnegative count outcomes, incorporating hierarchical structures and accounting for overdispersion in the data."
+}

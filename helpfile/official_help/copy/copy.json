@@ -1,0 +1,4 @@
+{
+  "command": "copy",
+  "abtract": "The `copy` command in Stata is used to duplicate an existing file and save it under a new name, allowing users to create a backup or modify a file without altering the original."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "regcoef",
+  "abtract": "regcoef computes the following five different coefficients first three of which are commonly used to determine the relative importance of predictors of a regression model. These are the unstandardized and fully standardized coefficients, the squared semipartial correlation, the level importance coefficient and the structure coefficient."
+}

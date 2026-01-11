@@ -1,0 +1,4 @@
+{
+  "command": "tscollap",
+  "abtract": "tscollap converts the timeseries data in memory into a dataset of means, sums, or selected values taken from the specified interval. It is a variant of collapse, which automatically forms the groups over which statistics are to be calculated from an understanding of the calendar data. For instance, monthly data may be converted to quarterly, half-yearly, or annual (yearly) data by specifying to(q), to(h), or to(y), respectively. Data may be averaged over the interval (using either an arithmetic or geometric mean), or summed. Either the first or the last observation of each interval may be selected (so that, e.g., end-of- period values may be readily assembled). More than one statistic may be generated from a single variable (q.v. collapse), and panels of timeseries are handled properly. _gfilter from N.J. Cox' egenmore package is required and included. This is version 1.0.3 of the software."
+}

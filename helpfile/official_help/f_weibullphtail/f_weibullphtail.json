@@ -1,0 +1,4 @@
+{
+  "command": "f_weibullphtail",
+  "abtract": "The `f_weibullphtail` command is a function designed to calculate the tail probabilities of the Weibull distribution, which is commonly used in survival analysis and reliability engineering. It provides a way to estimate the probability of events occurring beyond a specified threshold in a Weibull-distributed dataset."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "hlp2winpdf",
+  "abtract": "hlp2winpdf prints help files for any Stata commands to portable document format (pdf) in Windows Environment. The conversion is done via Ghostscript which must be installed for hlp2winpdf to work. A copy of Ghostscript can be found at http://pages.cs.wisc.edu/~ghost/. The DOS window will open and close as the conversion is taking place. All generated pdf files are placed in the working directory."
+}

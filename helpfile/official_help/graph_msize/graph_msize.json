@@ -1,0 +1,4 @@
+{
+  "command": "graph_msize",
+  "abtract": "The `graph_msize` option is used to specify the size of markers in graphs and to determine the appearance of range plots with capped spikes. It allows for customization of marker size, enhancing the visual representation of data in various graph types."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "rosali",
+  "abtract": "rosali performs the Response Shift ALgorithm at Item-level (ROSALI) based on partial credit models between two times of measurement, time 1 and time 2. Only uniform or non-uniform recalibration can be detected. Response shift detection is performed at item-level assuming all individuals of the sample are affected the same way by default. A dichotomous group variable can be specified with the group option to assess its impact on latent variable, item functioning and response shift. Differential Item Functioning (DIF) refers to a constant difference of item difficulties between groups over time."
+}

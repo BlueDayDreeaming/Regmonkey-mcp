@@ -1,0 +1,4 @@
+{
+  "command": "icmap",
+  "abtract": "The `icmap` command, previously used to set international country maps in Stata, is now outdated as of Stata 10 and is no longer supported. Users should consider alternative methods or commands for working with international country maps in more recent versions of Stata."
+}

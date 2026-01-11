@@ -1,0 +1,4 @@
+{
+  "command": "regxfe",
+  "abtract": "regxfe estimates a linear high order fixed effect, allowing for up to 7 fixed effects. It allows for the use of weights, robust and one way clustered standard errors. Robust and cluster errors are estimated based on the same assumptions as in the regress and areg commands. The command is based on a pre-transformation of the variables in order to absorb the effect of the FE variables of all dependent and independent variables before the model is estimated. The transformed dataset can be saved as a separate file. The degrees of freedom to estimate the standard errors are corrected using an approximation of the number of non-identifiable parameters, applying a modified Abowd, Creecy, and Kramarz (2002) algorithm."
+}

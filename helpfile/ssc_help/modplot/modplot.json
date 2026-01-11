@@ -1,0 +1,4 @@
+{
+  "command": "modplot",
+  "abtract": "modplot will help you plot the moderating effects in one click, but you need to be aware that the picture will only be available if you have used the plot option. Otherwise the default will only store the equation for the moderating effect in the return value."
+}

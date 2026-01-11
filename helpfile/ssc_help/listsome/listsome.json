@@ -1,0 +1,4 @@
+{
+  "command": "listsome",
+  "abtract": "Like the built-in -list- Stata command, -listsome- lists values of variables but only for a sample of observations. By default, a maximum of 20 observations are listed. With the -random- option, a random sample of observations is listed."
+}

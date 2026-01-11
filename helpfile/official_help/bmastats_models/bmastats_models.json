@@ -1,0 +1,4 @@
+{
+  "command": "bmastats_models",
+  "abtract": "The `bmastats_models` command in Stata provides a summary of models visited by the command, detailing their posterior model probabilities (PMPs), cumulative PMPs (CPMPs), ranks based on PMPs, and variable-inclusion patterns."
+}

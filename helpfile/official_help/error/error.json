@@ -1,0 +1,4 @@
+{
+  "command": "error",
+  "abtract": "The `error` command in Stata displays a generic error message based on the evaluation of an expression and sets the return code accordingly. If the expression evaluates to zero, no action is taken; otherwise, a nonzero return code is set, causing an exit from the current program or capture block. If an error occurs while using `error`, it sets the return code to 197."
+}

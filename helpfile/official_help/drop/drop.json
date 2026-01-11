@@ -1,0 +1,4 @@
+{
+  "command": "drop",
+  "abtract": "The `drop` command in Stata is used to permanently remove variables or observations from the dataset in memory. Unlike temporary selection methods like `if` or `in`, `drop` permanently deletes data, making it irreversible without reloading the original dataset. For reversible subset analysis, alternatives such as `if`, `in`, `preserve/restore`, or `frame put` are recommended."
+}

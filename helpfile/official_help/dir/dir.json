@@ -1,0 +1,4 @@
+{
+  "command": "dir",
+  "abtract": "The `dir` command lists the names of files in the specified directory, mirroring functionality found in Unix and Windows systems."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "power_pairedpr_dlg",
+  "abtract": "The `power_pairedpr_dlg` command performs power analysis for a two-sample paired-proportions test, allowing users to specify discordant proportions and marginal proportions to evaluate statistical power."
+}

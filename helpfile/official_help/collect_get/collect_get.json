@@ -1,0 +1,4 @@
+{
+  "command": "collect_get",
+  "abtract": "The `collect get` command and the `collect` prefix in Stata are used to gather and organize results into a collection, including scalars, macros, matrices, and expressions from `e()` and `r()`. This allows for the creation of tables from collected results and provides flexibility in specifying which results to include in automatic levels for table layouts, either during collection or later during table layout."
+}

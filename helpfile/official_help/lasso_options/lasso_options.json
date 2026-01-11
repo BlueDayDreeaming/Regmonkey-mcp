@@ -1,0 +1,4 @@
+{
+  "command": "lasso_options",
+  "abtract": "This abstract describes the options available to control lasso settings in the ds, po, and xpo estimation commands, either individually or globally, providing a guide for configuring lasso inferential models in Stata."
+}

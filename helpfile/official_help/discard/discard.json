@@ -1,0 +1,4 @@
+{
+  "command": "discard",
+  "abtract": "The `discard` command in Stata clears all automatically loaded programs, stored results, estimation information, open graphs, sersets, class definitions, business calendars, and dialog contents, effectively resetting the environment while preserving the data in memory."
+}

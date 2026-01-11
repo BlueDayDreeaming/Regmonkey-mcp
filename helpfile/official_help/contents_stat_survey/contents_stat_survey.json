@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_survey",
+  "abtract": "The `contents_stat_survey` command provides a listing of help files related to statistical survey analysis in Stata, offering an overview of available resources and tools for survey data management and analysis."
+}

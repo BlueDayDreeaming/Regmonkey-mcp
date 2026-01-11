@@ -1,0 +1,4 @@
+{
+  "command": "translate",
+  "abtract": "The `translate` command in Stata is used to convert log and SMCL files between different formats, typically for printing purposes, and can also convert SMCL logs into plain text."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "hetprobit",
+  "abtract": "The `hetprobit` command fits a maximum-likelihood heteroskedastic probit model, which allows for varying error variances across observations, providing a more flexible approach to modeling binary outcomes compared to the standard probit model."
+}

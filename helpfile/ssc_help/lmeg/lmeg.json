@@ -1,0 +1,4 @@
+{
+  "command": "lmeg",
+  "abtract": "lmeg computes Augmented Engle-Granger Cointegration Test at Higher Order AR(p)"
+}

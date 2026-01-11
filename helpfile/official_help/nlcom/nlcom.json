@@ -1,0 +1,4 @@
+{
+  "command": "nlcom",
+  "abtract": "nlcom is a Stata command that calculates point estimates, standard errors, test statistics, significance levels, and confidence intervals for nonlinear combinations of parameter estimates following any estimation command, including survey data analysis. It uses the delta method for standard error calculations, which is suitable for large samples, and presents results in a standard estimation table format."
+}

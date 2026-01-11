@@ -1,0 +1,4 @@
+{
+  "command": "anova_10",
+  "abtract": "The `anova_10` command in Stata fits analysis-of-variance (ANOVA) and analysis-of-covariance (ANCOVA) models for various designs, including balanced, unbalanced, repeated-measures, factorial, nested, and mixed designs. It can also generate regression estimates, making it versatile for users who prefer regression output over traditional ANOVA or ANCOVA results."
+}

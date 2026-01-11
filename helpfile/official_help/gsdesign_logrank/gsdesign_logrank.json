@@ -1,0 +1,4 @@
+{
+  "command": "gsdesign_logrank",
+  "abtract": "The `gsdesign_logrank` command in Stata calculates stopping boundaries and sample sizes for interim analyses in group sequential clinical trials that use a log-rank test to compare survivor functions. It supports stopping for efficacy, futility, or both, enabling flexible design and monitoring of survival studies."
+}

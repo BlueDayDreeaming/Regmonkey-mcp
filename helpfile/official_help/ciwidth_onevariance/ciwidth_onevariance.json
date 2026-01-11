@@ -1,0 +1,4 @@
+{
+  "command": "ciwidth_onevariance",
+  "abtract": "The `ciwidth onevariance` command in Stata calculates sample size, confidence interval (CI) width, and the probability of achieving a specified CI width for a population variance. It supports computations for variance or standard deviation, allowing users to determine sample size based on CI width and probability, or to compute CI width and probability given sample size. This tool is part of Stata's suite for confidence interval width analysis and complements power and sample size analysis for one-sample variance tests."
+}

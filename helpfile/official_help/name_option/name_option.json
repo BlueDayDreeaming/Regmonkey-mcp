@@ -1,0 +1,4 @@
+{
+  "command": "name_option",
+  "abtract": "The `name()` option allows users to specify a name for the graph being created, which can be useful for referencing or saving the graph later."
+}

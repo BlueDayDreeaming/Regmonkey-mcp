@@ -1,0 +1,4 @@
+{
+  "command": "savas",
+  "abtract": "The savas c-shell script requires the Stata program savasas (and all its component programs) and the SAS macro savastata which are downloadable below. savas requires some editing to setup for your Unix/Linux box and should be renamed from \"savas.csh\" to \"savas\" with no file extension. Installation of this module will go quicker and easier from within Stata by typing \"ssc install savasas\" and \"net get usesas\" which also downloads the SAS macro savastata and then downloading savas.csh and the man file savas.1 separately."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "doubmass",
+  "abtract": "doubmass plots the cumulative sum of yvar against the average of the cumulated sums of each variable in xvarlist. If xvarlist contains just one variable xvar, doubmass reduces to a plot of the cumulative sum of yvar against the cumulative sum of xvar. (In hydrology double mass plots are a standard method of checking the consistency of time series.)"
+}

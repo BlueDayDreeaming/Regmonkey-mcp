@@ -1,0 +1,4 @@
+{
+  "command": "prolist",
+  "abtract": "prolist lists all built-in, base and added program codes. Also it will display clickable links to help and dialog boxes, if available."
+}

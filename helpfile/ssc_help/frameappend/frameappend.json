@@ -1,0 +1,4 @@
+{
+  "command": "frameappend",
+  "abtract": "frameappend appends the contents of framename to current frame. The new observations will be at the bottom of the current frame. Also see Roger Newson's xframeappend, available on SSC."
+}

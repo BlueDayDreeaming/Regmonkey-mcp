@@ -1,0 +1,4 @@
+{
+  "command": "mrobust",
+  "abtract": "mrobust tests the robustness of a model across all possible combinations of specified model ingredients (such as control variables, estimation commands, etc) and reports on the resulting distribution of estimates. Also reports which model ingredients are most influential for the results."
+}

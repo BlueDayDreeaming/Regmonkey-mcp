@@ -1,0 +1,4 @@
+{
+  "command": "xtregtwo",
+  "abtract": "xtregtwo executes estimation of linear panel regression models with standard errors robust to two-way clustering and untruncated serial correlation in common time effects. The method is based on Chiang, Hansen, and Sasaki (2022). The command reports the ordinary least squares estimates, robust standard errors, z values, p values, and confidence intervals. The command runs the fixed-effect estimation by within-transformation if the fe option is used."
+}

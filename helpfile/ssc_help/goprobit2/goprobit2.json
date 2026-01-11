@@ -1,0 +1,4 @@
+{
+  "command": "goprobit2",
+  "abtract": "goprobit2 is a community-contributed module which fits ordered response regression models of ordinal variable depvar on the independent variables indepvars. It extends oprobit by offering a variety of link functions based on the SGT(skewed generalized t) family of statistical distributions."
+}

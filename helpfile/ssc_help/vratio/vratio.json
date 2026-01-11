@@ -1,0 +1,4 @@
+{
+  "command": "vratio",
+  "abtract": "vratio calculates dispersion for categorical variables at the nominal/ordinal level of measurement. Quantities calculated include the variation ratio (VR), maximum variation ratio (VRmax), and proportion of maximum heterogeneity (VR/VRmax). VR is the proportion of observations not in the modal category. VRmax is the maximum heterogeneity or, in other words, the maximum value VR could take if all categories had the same number of observations. VR/VRmax is the proportion of maximum possible heterogeneity. Higher VR and VR/VRmax values indicate greater dispersion. k is also reported, which is simply the number of categories for categorical variables. Please note that k itself (but not VR, VRmax, and VR/VRmax) might be useful in some applications with interval/ratio variables as it would indicate the number of unique scores in a distribution."
+}

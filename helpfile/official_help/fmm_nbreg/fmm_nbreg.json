@@ -1,0 +1,4 @@
+{
+  "command": "fmm_nbreg",
+  "abtract": "The `fmm: nbreg` command in Stata is used to fit finite mixtures of negative binomial regression models, allowing for modeling of overdispersed count data with unobserved heterogeneity. It extends the standard negative binomial regression by incorporating multiple components to account for different subpopulations within the data."
+}

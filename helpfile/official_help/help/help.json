@@ -1,0 +1,4 @@
+{
+  "command": "help",
+  "abtract": "The `help` command in Stata provides documentation for specified commands or topics, either by launching a Viewer or displaying information on the console. If no command or topic is specified, it offers general guidance on using the help system and documentation."
+}

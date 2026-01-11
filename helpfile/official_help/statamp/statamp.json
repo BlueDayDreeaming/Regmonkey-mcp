@@ -1,0 +1,4 @@
+{
+  "command": "statamp",
+  "abtract": "Stata/MP is an advanced edition of Stata that combines the capabilities of Stata/SE with parallel processing, enabling faster data analysis on large datasets by utilizing multiple processors or cores. It offers enhanced performance compared to Stata/BE and Stata/SE, and users can start Stata/MP similarly to other editions but with additional settings to optimize processor usage and memory limits."
+}

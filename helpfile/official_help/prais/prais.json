@@ -1,0 +1,4 @@
+{
+  "command": "prais",
+  "abtract": "The `prais` command estimates parameters in a linear regression model using generalized least squares, accounting for serial correlation in the errors, which are assumed to follow a first-order autoregressive process."
+}

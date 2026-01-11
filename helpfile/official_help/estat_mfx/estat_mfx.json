@@ -1,0 +1,4 @@
+{
+  "command": "estat_mfx",
+  "abtract": "The `estat mfx` command in Stata is used to calculate and display marginal effects after estimation commands, providing insights into how changes in independent variables affect the dependent variable, particularly useful for nonlinear models."
+}

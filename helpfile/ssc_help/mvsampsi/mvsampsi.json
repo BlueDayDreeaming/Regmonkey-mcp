@@ -1,0 +1,4 @@
+{
+  "command": "mvsampsi",
+  "abtract": "mvsamp1i estimates required sample size or power of tests for multivariate F tests derived from Wilks' lambda. If n() is specified, mvsamp1i computes power; otherwise, it computes sample size. mvsamp1i is an immediate command; all of its arguments are numbers; see help immed. At a given value of Wilks' lambda, mvsamp1i computes power for alpha and n, or sample size for alpha and power."
+}

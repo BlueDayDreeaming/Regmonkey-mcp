@@ -1,0 +1,4 @@
+{
+  "command": "waffle_plot",
+  "abtract": "'waffle_plot' is a command that can be used to create waffle plots. It is a wrapper for scatter plots. These plots are an alternative to pie graphs, and can be used to represent structure of data."
+}

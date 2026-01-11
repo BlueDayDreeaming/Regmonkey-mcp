@@ -1,0 +1,4 @@
+{
+  "command": "getfilename2",
+  "abtract": "getfilename2 returns in macro variables the filename, the path, the root, and the extension of a given filename."
+}

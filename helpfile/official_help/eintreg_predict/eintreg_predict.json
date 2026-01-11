@@ -1,0 +1,4 @@
+{
+  "command": "eintreg_predict",
+  "abtract": "This command demonstrates how to generate new variables that store observation-specific predictions following the estimation of a model using the `eintreg` or `xteintreg` commands in Stata."
+}

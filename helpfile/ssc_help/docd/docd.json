@@ -1,0 +1,4 @@
+{
+  "command": "docd",
+  "abtract": "docd and runcd are similar and do four things. They will remember the current directory, change the working directory to the path of the do-file, do respectively run the do-file and then change the working directory back again. The programs can be used in do-files that are themselves executed by docd or runcd."
+}

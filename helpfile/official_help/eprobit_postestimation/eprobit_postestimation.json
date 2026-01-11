@@ -1,0 +1,4 @@
+{
+  "command": "eprobit_postestimation",
+  "abtract": "The `eprobit_postestimation` command provides postestimation tools for models estimated using `eprobit` and `xteprobit`, including commands for treatment effects, potential-outcome means, and standard postestimation statistics. It supports survey data adjustments, marginal effects, and predictive margins, with specific limitations for seemingly unrelated estimation and certain commands like `forecast`, `hausman`, and `lrtest` when used with survey data. Predictions for various outcomes, including treatment effects and advanced features, are also detailed."
+}

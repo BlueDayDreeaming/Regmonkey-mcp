@@ -1,0 +1,4 @@
+{
+  "command": "summclust",
+  "abtract": "summclust is a stand alone command that summarizes cluster variability and calculates a cluster jackknife variance estimator. MacKinnon, Nielsen, and Webb (2022) documents it more fully than this help file. The command will calculate measures of cluster level influence and leverage. It will optionally calculate the effective number of clusters. By default it estimates CV_1 and CV_3 standard errors, it will optionally estimate a CV_3J standard error. Finally, it will optionally calculate additional measures of cluster level heterogeneity."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "rangestat",
+  "abtract": "rangestat calculates statistics for each observation using all observations where a numeric key variable is within the low and high bounds defined for the current observation. For panel data and time-series, rangestat can generate statistics over a rolling window of time. In addition to its built-in statistics, rangestat can apply user-supplied Mata functions."
+}

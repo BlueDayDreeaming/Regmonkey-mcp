@@ -1,0 +1,4 @@
+{
+  "command": "joy_plot",
+  "abtract": "joy_plot is a command that can be used to create joyplots, also known as ridgeplots. These are plots for a single variable across different categories. It also allows you to easily use or change colors with colorpalette options (if installed)."
+}

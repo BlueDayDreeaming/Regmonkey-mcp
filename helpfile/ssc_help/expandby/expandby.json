@@ -1,0 +1,4 @@
+{
+  "command": "expandby",
+  "abtract": "expandby replaces one observation in each group of the current dataset with # copies of the observation. # should be an integer which is 2 or more. Groups are defined by the variable specified in by( )."
+}

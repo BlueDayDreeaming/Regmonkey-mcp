@@ -1,0 +1,4 @@
+{
+  "command": "line",
+  "abtract": "The `line` command in Stata is used to create line plots and can be employed as both a standalone command and a plottype within `graph twoway`. It allows for the visualization of data trends and can be combined with other plot types, such as scatter plots or fitted lines, to create more complex visualizations."
+}

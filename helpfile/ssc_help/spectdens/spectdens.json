@@ -1,0 +1,4 @@
+{
+  "command": "spectdens",
+  "abtract": "spectdens computes and graphs sample spectral density (or the smoothed periodogram) of a single time series using nonparametric methods. Users may supply their weights as an option or choose one of the weighting schemes. Smoothing is directly applied to the periodogram ordinates and endpoints are adjusted cyclically. spectdens also allows users to create a data set indexed by the frequency containing computed periodogram and sample spectral density."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_dsge",
+  "abtract": "The `contents_stat_dsge` command provides a listing of help files related to dynamic stochastic general equilibrium (DSGE) models in Stata's statistics section. It is useful for users seeking documentation on DSGE-related commands and functionalities within Stata."
+}

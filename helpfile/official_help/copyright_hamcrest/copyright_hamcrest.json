@@ -1,0 +1,4 @@
+{
+  "command": "copyright_hamcrest",
+  "abtract": "The `copyright_hamcrest` command in Stata acknowledges the use of Hamcrest components under specific copyright terms, which allow redistribution and modification with certain conditions, including retaining the copyright notice and disclaimer. It also clarifies that Hamcrest's name cannot be used for endorsement without permission and disclaims any warranties or liability related to the software's use."
+}

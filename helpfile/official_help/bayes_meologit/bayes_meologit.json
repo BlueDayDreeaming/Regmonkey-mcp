@@ -1,0 +1,4 @@
+{
+  "command": "bayes_meologit",
+  "abtract": "The `bayes: meologit` command fits a Bayesian multilevel ordered logistic regression model to an ordinal outcome, enabling the analysis of hierarchical or clustered data with ordered categorical responses."
+}

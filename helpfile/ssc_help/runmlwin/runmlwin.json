@@ -1,0 +1,4 @@
+{
+  "command": "runmlwin",
+  "abtract": "This module fits multilevel models in MLwiN from within Stata. There are three steps to using runmlwin: The researcher specifies the desired model using the runmlwin command syntax; The model is sent to and fitted in MLwiN; and The results are returned to and displayed in Stata where they can be accessed for further analyses."
+}

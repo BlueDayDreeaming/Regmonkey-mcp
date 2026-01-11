@@ -1,0 +1,4 @@
+{
+  "command": "matchit",
+  "abtract": "matchit is a tool to join observations from two datasets based on string variables which do not necessarily need to be exactly the same. It performs many different string-based matching techniques, allowing for a fuzzy similarity between the two different text variables."
+}

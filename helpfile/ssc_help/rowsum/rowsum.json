@@ -1,0 +1,4 @@
+{
+  "command": "rowsum",
+  "abtract": "rowsum sums the values of multiple observations. It then generates a new observation and assigns the summed value to it."
+}

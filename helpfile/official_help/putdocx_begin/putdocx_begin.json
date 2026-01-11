@@ -1,0 +1,4 @@
+{
+  "command": "putdocx_begin",
+  "abtract": "The `putdocx_begin` command initiates the creation of an Office Open XML (.docx) file, which serves as the active document that subsequent `putdocx` commands can modify. Additional commands such as `putdocx describe`, `putdocx save`, `putdocx clear`, and `putdocx append` allow for describing, saving, closing, and appending content to the .docx file, respectively."
+}

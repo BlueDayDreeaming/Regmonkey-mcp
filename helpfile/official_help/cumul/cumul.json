@@ -1,0 +1,4 @@
+{
+  "command": "cumul",
+  "abtract": "The `cumul` command in Stata calculates the empirical cumulative distribution function (ECDF) of a variable, which represents the proportion of observations that are less than or equal to each value in the dataset. This is useful for visualizing the distribution of data and identifying patterns or outliers."
+}

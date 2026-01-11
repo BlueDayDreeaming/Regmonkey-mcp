@@ -1,0 +1,4 @@
+{
+  "command": "sem_estat_summarize",
+  "abtract": "`estat summarize` is a postestimation command in Stata that reports summary statistics for observed variables in the estimation sample after running `sem` or `gsem`. It is notable because it cannot be used when `sem` is applied to summary statistics data and includes an additional `group` option when used with `sem` or `gsem`."
+}

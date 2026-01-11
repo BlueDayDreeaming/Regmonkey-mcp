@@ -1,0 +1,4 @@
+{
+  "command": "avplots4",
+  "abtract": "avplots4 is a variant on official Stata's avplots. It allows a list of variables to be specified."
+}

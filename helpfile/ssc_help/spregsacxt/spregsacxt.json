@@ -1,0 +1,4 @@
+{
+  "command": "spregsacxt",
+  "abtract": "spregsacxt estimates Maximum Likelihood Estimation Spatial AutoCorrelation (SAC) Panel Regression spregsar calculates Spatial Autocorrelation, Non Normality, Heteroscedasticity, and Total, Direct, and InDirect Marginal Effects and Elasticities, spregsar can fit continuous and truncated dependent variables models"
+}

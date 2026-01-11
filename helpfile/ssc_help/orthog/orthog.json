@@ -1,0 +1,4 @@
+{
+  "command": "orthog",
+  "abtract": "orthog orthogonalizes varlist and creates a new set of orthogonal variables newvarlist using a modified Gram-Schmidt procedure (Golub and Van Loan 1989). The order of the variables in varlist determines the orthogonalization."
+}

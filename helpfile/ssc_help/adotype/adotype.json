@@ -1,0 +1,4 @@
+{
+  "command": "adotype",
+  "abtract": "adotype types whichever ado file named cmdname.ado is first on the current adopath. If none exists, which cmdname is invoked. This is version 1.2.3 of the software."
+}

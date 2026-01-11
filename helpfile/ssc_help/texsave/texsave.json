@@ -1,0 +1,4 @@
+{
+  "command": "texsave",
+  "abtract": "texsave saves the dataset currently in memory to a file in LaTeX format. It includes macro code that can be read by Scientific Word (SW) so that SW-specific features are available for your table."
+}

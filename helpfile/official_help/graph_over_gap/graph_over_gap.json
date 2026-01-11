@@ -1,0 +1,4 @@
+{
+  "command": "graph_over_gap",
+  "abtract": "The `graph_over_gap` command in Stata allows users to specify the gap between categories in over groups for various graph types, such as bar, box, and dot plots. The gap can be defined as a percentage of the category width using `gap(#)`, or as a multiplier relative to the default gap using `gap(*#)`. This option is particularly useful for adjusting the spacing between categories within over groups but is less commonly used with dot plots."
+}

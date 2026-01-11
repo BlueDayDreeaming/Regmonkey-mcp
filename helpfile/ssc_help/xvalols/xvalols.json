@@ -1,0 +1,4 @@
+{
+  "command": "xvalols",
+  "abtract": "xvalols crossvalidates an OLS regression over a pre-specified number of crossfolds and generates crossvalidated predicted values."
+}

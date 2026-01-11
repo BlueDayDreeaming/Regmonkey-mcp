@@ -1,0 +1,4 @@
+{
+  "command": "asmixlogit",
+  "abtract": "The `asmixlogit` command fits an alternative-specific mixed logit model, which uses random coefficients to account for correlation in choices across alternatives, thereby relaxing the independence of irrelevant alternatives (IIA) assumption of traditional multinomial logit models. This approach incorporates alternative-specific variables that vary across both cases and alternatives, providing a more flexible framework for modeling choice behavior."
+}

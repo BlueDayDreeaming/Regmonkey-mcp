@@ -1,0 +1,4 @@
+{
+  "command": "mvplot",
+  "abtract": "mvplot visualizes results from multiverse analysis. The command produces a plot with two panels: an upper panel displaying the multiverse distribution of the target coefficient as a density function, and a lower panel showing the multiverse's analytical composition alongside results from an influence regression quantifying the impact of each researcher decision on the target coefficient. Note that mvplot itself does not conduct multiverse analyses. Instead, it requires users to provide a results dataset from an already completed multiverse analysis. Hence, the command is best used in conjunction with the multivrs command (Young & Holsteen, 2021)."
+}

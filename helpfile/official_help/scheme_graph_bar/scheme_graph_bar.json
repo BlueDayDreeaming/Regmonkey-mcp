@@ -1,0 +1,4 @@
+{
+  "command": "scheme_graph_bar",
+  "abtract": "The `scheme_graph_bar` command in Stata provides settings to customize the appearance of bar graphs created using `graph bar` and `graph hbar`. It allows users to control various aspects such as plot regions, bar labels, gaps between bars, and the overall look of bar sets, offering detailed customization options for both `graph bar` and `graph hbar` plots. Additional settings for bar appearance are shared with other graph types and can be adjusted using related commands."
+}

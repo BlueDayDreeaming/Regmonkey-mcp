@@ -1,0 +1,4 @@
+{
+  "command": "rreg",
+  "abtract": "The `rreg` command in Stata performs robust regression, which is a method for fitting regression models that are less sensitive to outliers compared to standard least squares regression. It is particularly useful when dealing with datasets that may contain influential observations that could distort the results of traditional regression analysis."
+}

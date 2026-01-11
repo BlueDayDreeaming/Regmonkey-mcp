@@ -1,0 +1,4 @@
+{
+  "command": "nodraw_option",
+  "abtract": "The `nodraw` option in Stata prevents a graph from being displayed on the screen. While graphs created with this option cannot be printed or exported, they can still be saved for future use."
+}

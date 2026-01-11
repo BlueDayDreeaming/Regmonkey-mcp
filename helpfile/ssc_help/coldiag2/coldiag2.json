@@ -1,0 +1,4 @@
+{
+  "command": "coldiag2",
+  "abtract": "coldiag2 is an implementation of the regression collinearity diagnostic procedures found in Belsley, Kuh, and Welsch (1980). These procedures examine the \"conditioning\" of the matrix of independent variables. This routine is an extension of Joseph Harkness' coldiag (q.v.)"
+}

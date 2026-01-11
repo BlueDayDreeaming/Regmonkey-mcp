@@ -1,0 +1,4 @@
+{
+  "command": "xtnondynthreshsfa",
+  "abtract": "xtnondynthreshsfa performs estimations of threshold effects in non-dynamic panel data stochastic frontier models. This command estimates fixed-effects non-dynamic panel data stochastic frontier models with threshold effects. It allows to obtain both single and multiple thresholds estimates alongside the slope coefficients. It also tests for the existence of threshold effects. After estimation, the command permits to calculate both the time-invariant technical inefficiency and the individual-specific efficiency scores. xtnondynthreshsfa is an extension of Wang (The Stata Journal, 2015) xthreg command to the world of panel data stochastic frontier models in the presence of threshold effects. The theory behind the command xtnondynthreshsfa is provided by Yelou, Larue and Tran (Economic Modelling, 2010)."
+}

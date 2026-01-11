@@ -1,0 +1,4 @@
+{
+  "command": "pkcross",
+  "abtract": "The `pkcross` command in Stata is used to analyze data from crossover design experiments, particularly in pharmaceutical trials. It calculates an omnibus test to assess the separability of treatment and carryover effects when the treatment, carryover, and sequence variables are known."
+}

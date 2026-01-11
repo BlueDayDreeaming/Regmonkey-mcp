@@ -1,0 +1,4 @@
+{
+  "command": "j_bayes_grubin_rc",
+  "abtract": "The `j_bayes_grubin_rc` command reports the maximum Gelman-Rubin Rc statistic across all model parameters (excluding random effects in multilevel models) when simulating multiple chains. This statistic helps assess convergence of Markov chains, with a maximum Rc value above 1.2 indicating potential nonconvergence that requires further investigation."
+}

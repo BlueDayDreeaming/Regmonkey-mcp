@@ -1,0 +1,4 @@
+{
+  "command": "nnls",
+  "abtract": "nnls is a command implementing non-negative least squares (NNLS) in Stata on top of Python using the Python function \"nnls()\". NNLS is a type of constrained least squares problem where the coefficients are not allowed to become negative. Generally, NNLS provides regularized (or sparse) solution, meaning that only a few parameters of the least squares regression are allowed to be positive and non-zero."
+}

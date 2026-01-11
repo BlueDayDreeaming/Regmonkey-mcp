@@ -1,0 +1,4 @@
+{
+  "command": "bayes_mlogit",
+  "abtract": "The `bayes: mlogit` command in Stata fits a Bayesian multinomial logistic regression model to a categorical outcome variable, allowing for the estimation of posterior distributions of model parameters using Bayesian methods. This command extends the standard multinomial logistic regression (`mlogit`) by incorporating Bayesian inference, providing a flexible approach to modeling categorical outcomes with uncertainty quantification."
+}

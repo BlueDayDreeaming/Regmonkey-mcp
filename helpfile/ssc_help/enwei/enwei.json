@@ -1,0 +1,4 @@
+{
+  "command": "enwei",
+  "abtract": "This command implements the entropy method to calculate indicator weights and comprehensive scores based on multi-dimensional data."
+}

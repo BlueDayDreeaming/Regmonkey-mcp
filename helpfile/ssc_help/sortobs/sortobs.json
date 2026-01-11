@@ -1,0 +1,4 @@
+{
+  "command": "sortobs",
+  "abtract": "sortobs allows the user to sort observations by either (1) a variable's specific values or (2) observation numbers. Observations that are not specified in the command retain their original, respective sort orders."
+}

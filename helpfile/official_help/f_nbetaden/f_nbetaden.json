@@ -1,0 +1,4 @@
+{
+  "command": "f_nbetaden",
+  "abtract": "The `f_nbetaden` function computes the density of the beta distribution, a continuous probability distribution defined on the interval [0, 1], which is commonly used in Bayesian statistics and modeling proportions or probabilities. It is based on the mathematical formulation described in \"Continuous Univariate Distributions, Vol. 2\" by Johnson, Kotz, and Balakrishnan (1995)."
+}

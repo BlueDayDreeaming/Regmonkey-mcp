@@ -1,0 +1,4 @@
+{
+  "command": "stackdid",
+  "abtract": "stackdid performs a stacked difference-in-differences regression for staggered treatment settings, as described in Gormley and Matsa (2011). It offers three primary advantages compared to a standard difference-in-differences approach in such settings: (1) is not subject to earlier bias from dynamic effects (2) can easily isolate a particular window if interest around each event (3) can easily be extended into a triple-difference specification This method generally requires restructuring the data in memory into \"stacks\" of \"cohorts\" centered on treatment events. stackdid will create these stacks and perform the specified regression."
+}

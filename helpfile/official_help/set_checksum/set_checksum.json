@@ -1,0 +1,4 @@
+{
+  "command": "set_checksum",
+  "abtract": "The `set_checksum` command in Stata enables or disables file verification for downloads over a network, ensuring files are received without errors. By default, verification is enabled, but it can be bypassed if needed."
+}

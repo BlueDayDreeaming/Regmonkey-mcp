@@ -1,0 +1,4 @@
+{
+  "command": "txttool",
+  "abtract": "txttool provides a set of tools for managing and analyzing free-form text. The program integrates several built-in Stata functions with new text capabilities, including a utility to create a bag-of-words representation of text and an implementation of Porter's word stemming algorithm."
+}

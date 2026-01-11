@@ -1,0 +1,4 @@
+{
+  "command": "scheme_scatter_plots",
+  "abtract": "The `scheme_scatter_plots` command provides a set of graphics scheme entries that control the appearance and marker styles used in scatter plots and connected plots in Stata. These entries are categorized into primary, secondary, and composite entries, allowing users to customize marker symbols, sizes, colors, labels, and other visual attributes. Primary entries are the most commonly used to modify the look of scatter plots and markers, while secondary and composite entries offer additional customization options."
+}

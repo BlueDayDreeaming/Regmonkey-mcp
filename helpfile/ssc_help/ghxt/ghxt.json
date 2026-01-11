@@ -1,0 +1,4 @@
+{
+  "command": "ghxt",
+  "abtract": "ghxt computes Panel Groupwise Heteroscedasticity Tests"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "nlsur",
+  "abtract": "The `nlsur` command in Stata fits a system of nonlinear equations using feasible generalized nonlinear least squares (FGNLS). It supports interactive entry of equations, reusable substitutable expression programs, and flexible function evaluator programs, with the latter offering the most customization but requiring more complexity."
+}

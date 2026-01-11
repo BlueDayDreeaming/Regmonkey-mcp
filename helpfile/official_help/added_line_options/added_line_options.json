@@ -1,0 +1,4 @@
+{
+  "command": "added_line_options",
+  "abtract": "The `added_line_options` include `yline()`, `xline()`, and `tline()`, which are used with `twoway` plots to add horizontal, vertical, and time-based lines to the plot region, respectively. `tline()` is an extension of `xline()` and is specifically designed for adding lines based on time variables."
+}

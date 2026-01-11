@@ -1,0 +1,4 @@
+{
+  "command": "edit",
+  "abtract": "The `edit` command opens a spreadsheet-style data editor in Stata, allowing users to enter new data and modify existing data. It is a more versatile alternative to the `input` command and differs from `browse`, which only allows viewing data without editing capabilities."
+}

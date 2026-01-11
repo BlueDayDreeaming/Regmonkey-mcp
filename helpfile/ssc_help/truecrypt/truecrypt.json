@@ -1,0 +1,4 @@
+{
+  "command": "truecrypt",
+  "abtract": "truecrypt mounts or dismounts a TrueCrypt volume from within Stata."
+}

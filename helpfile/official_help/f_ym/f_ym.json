@@ -1,0 +1,4 @@
+{
+  "command": "f_ym",
+  "abtract": "The `f_ym` command is a function designed to manipulate or analyze data related to year and month variables, typically used for date handling or time series operations in Stata. It may extract, format, or calculate values based on year-month combinations, facilitating data management and analysis tasks."
+}

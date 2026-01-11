@@ -1,0 +1,4 @@
+{
+  "command": "bayes_ologit",
+  "abtract": "The `bayes: ologit` command in Stata fits a Bayesian ordered logistic regression model to an ordinal outcome variable, allowing for the estimation of model parameters using Bayesian methods. This command combines the functionality of `ologit` for ordinal logistic regression with Bayesian inference capabilities provided by the `bayes` prefix."
+}

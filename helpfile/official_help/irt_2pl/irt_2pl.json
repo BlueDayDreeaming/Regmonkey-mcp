@@ -1,0 +1,4 @@
+{
+  "command": "irt_2pl",
+  "abtract": "The `irt 2pl` command in Stata fits two-parameter logistic (2PL) models to binary items, allowing for variation in item difficulty and discrimination. This model estimates parameters that reflect how challenging items are and how well they differentiate between respondents of different ability levels."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "set_emptycells",
+  "abtract": "The `set emptycells` command in Stata allows users to specify how interaction terms with empty cells are handled, offering the option to either keep or drop these cells, with the default setting being to keep them."
+}

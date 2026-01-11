@@ -1,0 +1,4 @@
+{
+  "command": "f_round",
+  "abtract": "The `f_round` function in Stata is used to round a numeric value to a specified number of decimal places, providing a straightforward way to manage precision in numerical data."
+}

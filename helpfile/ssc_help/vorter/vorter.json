@@ -1,0 +1,4 @@
+{
+  "command": "vorter",
+  "abtract": "vorter reorders variables in the dataset based on their sorted values in the # observation. If no observation is specified using the in qualifier, the first observation is used. Values are sorted in ascending order if + or nothing is typed in front of varlist, and in descending order if - is typed."
+}

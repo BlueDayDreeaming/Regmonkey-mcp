@@ -1,0 +1,4 @@
+{
+  "command": "autotabgraphs",
+  "abtract": "The `autotabgraphs` command in Stata for Windows controls whether multiple named graphs open as tabs within a single window or as separate windows. Setting it to `on` allows graphs to open as tabs, while `off` (the default) opens them in separate windows."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "capass",
+  "abtract": "capass is a simple wrapper for Stata's built-in assert command that allows to throw error messages if the assertion evaluates to false. This is especially useful if the assertion is hidden in quietly executed parts of the code or in preserved mode."
+}

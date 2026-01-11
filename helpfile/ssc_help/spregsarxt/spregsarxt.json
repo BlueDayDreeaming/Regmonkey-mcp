@@ -1,0 +1,4 @@
+{
+  "command": "spregsarxt",
+  "abtract": "spregsarxt estimates Maximum Likelihood Estimation Spatial Lag Panel Regression spregsar calculates Spatial Autocorrelation, Non Normality, Heteroscedasticity, and Total, Direct, and InDirect Marginal Effects and Elasticities, spregsar can fit continuous and truncated dependent variables models."
+}

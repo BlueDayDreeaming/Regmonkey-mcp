@@ -1,0 +1,4 @@
+{
+  "command": "xtitsa",
+  "abtract": "xtitsa performs an interrupted time series analysis (ITSA) when individual-level data are available for analysis (panel data). xtitsa estimates the effect of an intervention when the outcome variable is ordered as an evenly-spaced time series and a number of observations are available in both preintervention and postintervention periods. The study design is referred to as an interrupted time-series analysis because the intervention is expected to interrupt the level or trend subsequent to its introduction. xtitsa estimates treatment effects for either a single-group (i.e., the treatment group with preintervention and postintervention observations) or a multiple-group comparison (that is, the treatment group is compared with a control group). Additionally, xtitsa can estimate treatment effects for multiple treatment periods. xtitsa is a wrapper for xtgee so all available options are allowed."
+}

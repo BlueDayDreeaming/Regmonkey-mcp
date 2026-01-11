@@ -1,0 +1,4 @@
+{
+  "command": "spwmatfill",
+  "abtract": "spwmatfill takes a contiguity-based spatial weights matrix -created in GeoDa- whose some rows consisting of only zero elements represent observations with no contiguous neighbors, assigns to those observations their nearest neighbors as their sole neighbors, and replaces the zero elements corresponding to the nearest neighbors with ones. In order to calculate the first nearest neighbors spwmatfill relies on nearstat (q.v.) which must be installed."
+}

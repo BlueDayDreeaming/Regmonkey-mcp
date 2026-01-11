@@ -1,0 +1,4 @@
+{
+  "command": "arimasoc",
+  "abtract": "The `arimasoc` command calculates Akaike's AIC, Schwarz's BIC, and Hannan-Quinn HQIC for a range of ARMA models, aiding in the selection of optimal AR and MA lag orders for time series analysis."
+}

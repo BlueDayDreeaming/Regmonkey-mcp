@@ -1,0 +1,4 @@
+{
+  "command": "efolder",
+  "abtract": "efolder provides an easy way to create folders and/or subfolders in any given directory path(with the current working directory as default)."
+}

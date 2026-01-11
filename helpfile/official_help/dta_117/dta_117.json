@@ -1,0 +1,4 @@
+{
+  "command": "dta_117",
+  "abtract": "This abstract describes the technical format of Stata .dta datasets introduced in Stata 13, intended for developers writing programs in C or other languages to read and write these files. It provides detailed specifications for those needing to work with the latest dataset format."
+}

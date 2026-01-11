@@ -1,0 +1,4 @@
+{
+  "command": "mergeall",
+  "abtract": "mergeall merges all of the files in a folder without loss of data due to variable storage types or duplicate unique identifiers."
+}

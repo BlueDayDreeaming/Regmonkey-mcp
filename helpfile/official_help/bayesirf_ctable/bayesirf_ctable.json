@@ -1,0 +1,4 @@
+{
+  "command": "bayesirf_ctable",
+  "abtract": "Creates a table or combined table of Bayesian impulse-response function (IRF) results for specified combinations of IRF results, impulse variables, response variables, and statistics, operating on the active IRF file."
+}

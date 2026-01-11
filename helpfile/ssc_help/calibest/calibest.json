@@ -1,0 +1,4 @@
+{
+  "command": "calibest",
+  "abtract": "calibest} estimates means or proportions of survey data after selection weights have been calibrated to population totals. It can be regarded as a generalisation of Stata's post-stratification estimation commands."
+}

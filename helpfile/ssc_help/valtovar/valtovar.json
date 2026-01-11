@@ -1,0 +1,4 @@
+{
+  "command": "valtovar",
+  "abtract": "For each variable a new value label becomes generated which matches the corresponding variable's name. Whilst this behaviour needs more memory, it can sometimes be needed or be helpful for, e.g., merging data sets generated with the help of StatTransfer."
+}

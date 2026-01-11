@@ -1,0 +1,4 @@
+{
+  "command": "fastscroll",
+  "abtract": "The `fastscroll` command in Stata determines the scrolling method for output in the Results window, affecting display speed and smoothness. It is applicable only in Stata for Windows or X-Windows in Unix, with Mac versions always using fastscroll. Setting `fastscroll` to `on` accelerates output display by rendering multiple lines at once but may cause jumpy output, while setting it to `off` provides smoother, line-by-line output at a slower pace. Fastscroll significantly enhances performance, making output display up to 10 times faster."
+}

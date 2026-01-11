@@ -1,0 +1,4 @@
+{
+  "command": "bmastats_lps",
+  "abtract": "The `bmastats_lps` command calculates the log predictive-score (LPS) for observations following a Bayesian model averaging (BMA) analysis, optionally storing the results in a new variable. LPS is a metric used to evaluate the predictive accuracy of BMA models."
+}

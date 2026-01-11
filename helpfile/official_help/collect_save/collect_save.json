@@ -1,0 +1,4 @@
+{
+  "command": "collect_save",
+  "abtract": "The `collect_save` command saves a collection of data or results to a file, allowing for organized storage and retrieval of information in Stata."
+}

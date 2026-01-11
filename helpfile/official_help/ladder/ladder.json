@@ -1,0 +1,4 @@
+{
+  "command": "ladder",
+  "abtract": "The `ladder` command in Stata searches for a power transformation from Tukey's ladder of powers that normalizes a variable. `gladder` and `qladder` provide graphical tools: `gladder` shows histograms of transformed variables, while `qladder` plots their quantiles against a normal distribution."
+}

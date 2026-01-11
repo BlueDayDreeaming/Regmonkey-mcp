@@ -1,0 +1,4 @@
+{
+  "command": "f_invweibullphtail",
+  "abtract": "The `f_invweibullphtail` function computes the inverse of the Weibull distribution's cumulative hazard function, which is useful for survival analysis and modeling time-to-event data. It calculates the value of the random variable for a given cumulative hazard probability, based on specified shape and scale parameters."
+}

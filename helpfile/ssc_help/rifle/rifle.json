@@ -1,0 +1,4 @@
+{
+  "command": "rifle",
+  "abtract": "rifle implements randomization inference for leader effects as developed by Berry and Fowler (2017). It returns a table of results comparing the R-squared from the true data with the distribution of R-squareds from permuted data. It also generates a graph displaying the distribution of R-squareds under the null of no leader effects."
+}

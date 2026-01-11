@@ -1,0 +1,4 @@
+{
+  "command": "pause",
+  "abtract": "The `pause` command in Stata temporarily halts program execution and displays a specified message, allowing users to interact with the keyboard until they resume execution by typing `end`, `q`, or `BREAK`. When `pause` is turned off (the default), the command has no effect."
+}

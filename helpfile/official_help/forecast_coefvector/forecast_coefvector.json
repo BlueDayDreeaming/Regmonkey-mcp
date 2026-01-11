@@ -1,0 +1,4 @@
+{
+  "command": "forecast_coefvector",
+  "abtract": "The `forecast coefvector` command in Stata allows users to add equations stored as coefficient vectors to a forecast model, typically used in scenarios where parameters represent a linear equation. This command is less common compared to other methods like `forecast estimates` or `forecast identity` and is primarily intended for advanced users familiar with the broader `forecast` command features."
+}

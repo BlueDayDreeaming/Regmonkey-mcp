@@ -1,0 +1,4 @@
+{
+  "command": "distinct",
+  "abtract": "distinct displays the number of distinct values for each variable in a varlist. The varlist may include both numeric and string variables."
+}

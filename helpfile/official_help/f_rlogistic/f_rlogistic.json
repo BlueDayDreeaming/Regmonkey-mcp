@@ -1,0 +1,4 @@
+{
+  "command": "f_rlogistic",
+  "abtract": "The `f_rlogistic` command is a function designed to compute the probability density function (PDF) of the logistic distribution. It is used to evaluate the likelihood of a given value under the logistic distribution, which is commonly applied in statistical modeling and analysis."
+}

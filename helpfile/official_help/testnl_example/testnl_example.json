@@ -1,0 +1,4 @@
+{
+  "command": "testnl_example",
+  "abtract": "The `testnl_example` command provides examples of nonlinear expressions for testing hypotheses in Stata using the `testnl` command. It demonstrates how to specify single and multiple nonlinear constraints for both single-equation and multiple-equation models, with coefficients referenced as `_b[varname]` for single equations and `[equation]_b[varname]` for multiple equations. Parentheses are required for multiple specifications, while they are optional for a single specification in single-equation models."
+}

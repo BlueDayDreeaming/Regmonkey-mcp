@@ -1,0 +1,4 @@
+{
+  "command": "biprobit_dlg",
+  "abtract": "Biprobit_dlg performs bivariate probit regression, estimating two binary outcomes simultaneously while accounting for potential correlation between the error terms, using a seemingly unrelated regression framework."
+}

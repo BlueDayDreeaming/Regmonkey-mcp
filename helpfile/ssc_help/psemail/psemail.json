@@ -1,0 +1,4 @@
+{
+  "command": "psemail",
+  "abtract": "psemail allows you to send mail from Stata for Windows, either from the command line or as part of a do-file."
+}

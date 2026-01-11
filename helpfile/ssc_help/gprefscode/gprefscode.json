@@ -1,0 +1,4 @@
+{
+  "command": "gprefscode",
+  "abtract": "gprefscode generates code to set the graphics preferences. It takes the settings already in place for one of the schemes, and outputs Stata code which sets the scheme to those values."
+}

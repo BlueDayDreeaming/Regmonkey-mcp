@@ -1,0 +1,4 @@
+{
+  "command": "eurostatuse",
+  "abtract": "eurostatuse imports data from the Eurostat repository into Stata. The Eurostat repository at http://ec.europa.eu/eurostat/data/database contains a large number of EU policy data sets, generally time series. The module also provides information on the data set, downloads labels, separates flags and values, implements the reshape to long format, and fixes time formats."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "copyright_icd10",
+  "abtract": "The `copyright_icd10` command in Stata provides information about the use of ICD-10 codes, which are included with permission from the World Health Organization (WHO). It outlines the terms of use, including restrictions on modification, reproduction, and distribution, and emphasizes that ICD-10 is for internal use only and is provided without warranty."
+}

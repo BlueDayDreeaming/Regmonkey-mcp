@@ -1,0 +1,4 @@
+{
+  "command": "nl_postestimation",
+  "abtract": "The `nl_postestimation` command provides tools for analyzing results after fitting a nonlinear regression model using the `nl` command in Stata. It includes options for generating predictions such as fitted values, residuals, probabilities, and expected values, as well as calculating marginal effects and average marginal effects. Additional commands like `margins` can be used to compute marginal means and predictive margins, though certain commands like `forecast`, `hausman`, and `lrtest` are not suitable for survey estimation results."
+}

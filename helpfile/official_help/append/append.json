@@ -1,0 +1,4 @@
+{
+  "command": "append",
+  "abtract": "The `append` command in Stata appends datasets stored on disk to the current dataset in memory, extending the dataset by adding new observations. If no file extension is specified, `.dta` is assumed. This command is useful for combining datasets with the same variable structure but should not be confused with `merge` or `joinby`, which serve different purposes."
+}

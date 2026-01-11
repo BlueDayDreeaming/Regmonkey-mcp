@@ -1,0 +1,4 @@
+{
+  "command": "regpar",
+  "abtract": "regpar calculates confidence intervals for population attributable risks, and also for scenario proportions. regpar can be used after an estimation command whose predicted values are interpreted as conditional proportions, such as logit, logistic, probit, or glm. It estimates two scenario proportions, a baseline scenario (\"Scenario 0\") and a fantasy scenario (\"Scenario 1\"), in which one or more exposure variables are assumed to be set to particular values (typically zero), and any other predictor variables in the model are assumed to remain the same. It also estimates the difference between the Scenario 0 proportion and the Scenario 1 proportion. This difference is known as the population attributable risk (PAR), and represents the amount of risk attributable to living in Scenario 0 instead of Scenario 1."
+}

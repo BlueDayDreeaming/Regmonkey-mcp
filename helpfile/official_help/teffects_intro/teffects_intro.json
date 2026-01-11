@@ -1,0 +1,4 @@
+{
+  "command": "teffects_intro",
+  "abtract": "The teffects command in Stata provides a comprehensive approach to estimating treatment effects using observational data, offering methods such as regression adjustment, inverse-probability weighting, and matching techniques. It supports various outcome types and treatment structures, enabling users to calculate average treatment effects, effects among treated subjects, and potential-outcome means."
+}

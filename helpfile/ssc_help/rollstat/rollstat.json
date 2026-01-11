@@ -1,0 +1,4 @@
+{
+  "command": "rollstat",
+  "abtract": "rollstat generates a variable named _`statistic´`w´_varname (i.e. _sd3_gdp for the 3 period standard deviation of GDP) containing the rolling calculation of the specified statistic with window size defined in option w."
+}

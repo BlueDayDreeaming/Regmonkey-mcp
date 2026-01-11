@@ -1,0 +1,4 @@
+{
+  "command": "collect_set",
+  "abtract": "The `collect_set` command designates a specified collection as the current (active) collection, allowing subsequent operations to be performed on that collection."
+}

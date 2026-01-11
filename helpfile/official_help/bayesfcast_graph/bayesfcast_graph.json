@@ -1,0 +1,4 @@
+{
+  "command": "bayesfcast_graph",
+  "abtract": "The `bayesfcast_graph` command in Stata is used to visualize Bayesian dynamic forecasts of endogenous variables from a VAR(p) model that has been previously computed using the `bayesfcast compute` command. It generates graphical representations of these forecasts, aiding in the analysis and interpretation of Bayesian time series predictions."
+}

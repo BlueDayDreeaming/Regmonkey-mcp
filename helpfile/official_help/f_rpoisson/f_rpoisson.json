@@ -1,0 +1,4 @@
+{
+  "command": "f_rpoisson",
+  "abtract": "The `f_rpoisson` command generates random variates from a Poisson distribution using efficient algorithms referenced from academic literature, including methods by Kachitvichyanukul (1982) and Kemp and Kemp (1990, 1991). These algorithms are designed to handle both low and high parameter values effectively, ensuring accurate and computationally efficient random number generation."
+}

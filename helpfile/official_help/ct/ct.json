@@ -1,0 +1,4 @@
+{
+  "command": "ct",
+  "abtract": "The `ct` commands in Stata are designed for analyzing count-time data, which involves observations of populations with records of subjects alive and those that failed or were censored over time. These commands include tools to declare data as count-time, convert it to survival-time format, and then use survival analysis techniques for further analysis. The primary command, `cttost`, facilitates the conversion from count-time to survival-time data, enabling the use of Stata's survival analysis (`st`) commands for comprehensive analysis."
+}

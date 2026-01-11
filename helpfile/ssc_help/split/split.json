@@ -1,0 +1,4 @@
+{
+  "command": "split",
+  "abtract": "split splits a string variable into one or more string variables based on one or more parse strings, by default blank space(s). It is thus useful for separating `words' or parts of a string variable."
+}

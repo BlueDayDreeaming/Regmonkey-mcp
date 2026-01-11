@@ -1,0 +1,4 @@
+{
+  "command": "npregress",
+  "abtract": "The `npregress` command in Stata provides methods for nonparametric regression, including kernel regression and series regression, allowing users to estimate relationships between variables without assuming a specific functional form."
+}

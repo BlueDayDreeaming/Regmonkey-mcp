@@ -1,0 +1,4 @@
+{
+  "command": "ratio",
+  "abtract": "The `ratio` command in Stata calculates estimates of ratios and provides their standard errors, facilitating statistical analysis of proportional relationships between variables."
+}

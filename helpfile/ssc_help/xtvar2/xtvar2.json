@@ -1,0 +1,4 @@
+{
+  "command": "xtvar2",
+  "abtract": "xtvar2 is a copy of our xtvar command, designed for compatibility with Stata 18.5 (or higher). Our original xtvar command is no longer usable due to a conflict with a newly introduced command in Stata 18.5. xtvar2 estimates a panel vector autoregression, using a least squares dummy variable estimator. The estimator fits a multivariate panel regression of each dependent variable on lags of itself and on lags of all the other dependent variables. The program also produces Forecast Error Variance Decompositions and Impulse Response Functions. For inference, bootstrap and Monte-Carlo methods are implemented."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "wdiscrim",
+  "abtract": "wdiscrim calculates 'distributionally-sensitive' summary measures of earnings discrimination from a sample of actual and counterfactual wage predictions."
+}

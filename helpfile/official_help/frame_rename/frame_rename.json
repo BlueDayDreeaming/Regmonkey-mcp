@@ -1,0 +1,4 @@
+{
+  "command": "frame_rename",
+  "abtract": "The `frame rename` command in Stata allows you to change the name of an existing frame, including the current frame, providing flexibility in managing and organizing data frames within your workspace."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_weibullph",
+  "abtract": "The `f_weibullph` command is a function designed to estimate parameters for the Weibull proportional hazards model, commonly used in survival analysis to assess the relationship between covariates and the hazard rate of an event. It provides a flexible approach to modeling time-to-event data, accommodating both the shape and scale parameters of the Weibull distribution."
+}

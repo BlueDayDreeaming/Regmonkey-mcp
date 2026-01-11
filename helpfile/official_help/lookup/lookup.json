@@ -1,0 +1,4 @@
+{
+  "command": "lookup",
+  "abtract": "The `lookup` command is an outdated feature in Stata that has been replaced by the `search` command since Stata 6.0. It was used for searching and retrieving information but is no longer supported in current versions."
+}

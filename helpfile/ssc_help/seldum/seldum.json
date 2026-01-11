@@ -1,0 +1,4 @@
+{
+  "command": "seldum",
+  "abtract": "seldum is a post-estimation command to be used after the estimation of a linear regression model with a logarithmic dependent variable. It eases the correct interpretation of dummy variables in semilogarithmic models. seldum transforms the coefficients estimated by the model so that they can be interpreted as percentage effects on the dependent variable."
+}

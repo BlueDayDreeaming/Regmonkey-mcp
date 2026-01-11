@@ -1,0 +1,4 @@
+{
+  "command": "postrcspline",
+  "abtract": "The postrcspline package consists of programs that can help with the interpretation of a model that uses a restricted cubic spline as one of the explanatory variables by displaying a graph of the predicted values against the spline variable adjusted for the other covariates, or the marginal effects of the spline variable."
+}

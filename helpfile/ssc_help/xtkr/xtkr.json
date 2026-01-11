@@ -1,0 +1,4 @@
+{
+  "command": "xtkr",
+  "abtract": "xtkr implemenets the Keane & Runkle (JBES, 1992) estimator for dynamic panel estimation. This estimator is for panel data (large N small T) models where the instruments are not strictly exogenous and the errors contain some form of serial correlation. There are situations where the Keane & Runkle (1992) estimator will be preferable to the Arellano-Bond or Blundell-Bond DPD estimators."
+}

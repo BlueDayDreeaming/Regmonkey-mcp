@@ -1,0 +1,4 @@
+{
+  "command": "f_maxint",
+  "abtract": "The `f_maxint` function in Stata is used to determine the maximum integer value that can be represented within the system's numeric limits, providing a useful reference for understanding the range of integer values that can be safely stored or manipulated in Stata."
+}

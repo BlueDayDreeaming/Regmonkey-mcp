@@ -1,0 +1,4 @@
+{
+  "command": "qexp",
+  "abtract": "qexp plots the quantiles of varname against the quantiles of a one-parameter exponential distribution, with distribution function 1 - exp(-varname / mean). The values of varname should be zero or positive."
+}

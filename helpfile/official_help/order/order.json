@@ -1,0 +1,4 @@
+{
+  "command": "order",
+  "abtract": "The `order` command in Stata reorganizes variables within a dataset to a specified position. If no option is provided, it moves the listed variables to the beginning of the dataset in the order they are specified."
+}

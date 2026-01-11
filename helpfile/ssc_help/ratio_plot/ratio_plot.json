@@ -1,0 +1,4 @@
+{
+  "command": "ratio_plot",
+  "abtract": "ratio_plot is designed to plot ratios and confidence intervals of specified variables with an option for disaggregation. Essentially, ratio_plot mirrors the output of Stata's in-built ratio command in a graphical format. It also offers the flexibility to adapt to a wide range of graphical preferences."
+}

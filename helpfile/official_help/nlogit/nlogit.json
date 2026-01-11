@@ -1,0 +1,4 @@
+{
+  "command": "nlogit",
+  "abtract": "The `nlogit` command in Stata performs full information maximum-likelihood estimation for nested logit models, which relax the independence of irrelevant alternatives assumption by grouping similar alternatives into nests. It uses a parameterization consistent with a random utility model by default, though a nonnormalized version can be requested. Before running `nlogit`, a categorical variable must be generated using `nlogitgen` to specify the nested logit tree structure."
+}

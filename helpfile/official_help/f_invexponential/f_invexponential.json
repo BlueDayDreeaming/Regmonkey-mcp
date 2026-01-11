@@ -1,0 +1,4 @@
+{
+  "command": "f_invexponential",
+  "abtract": "The `f_invexponential` command computes the inverse of the exponential function, which is the natural logarithm. It is used to transform exponential values back to their original scale, often applied in statistical modeling or data analysis where exponential transformations are involved."
+}

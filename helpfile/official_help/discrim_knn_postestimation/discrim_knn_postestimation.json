@@ -1,0 +1,4 @@
+{
+  "command": "discrim_knn_postestimation",
+  "abtract": "The `discrim_knn_postestimation` command provides postestimation tools for the `discrim knn` command, offering specialized commands such as classification tables, error-rate estimation, group summaries, and classification listings. It also supports standard postestimation features like cataloging results and various `predict` options for group membership classification, probability estimation, and leave-one-out predictions."
+}

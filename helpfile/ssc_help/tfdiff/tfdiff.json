@@ -1,0 +1,4 @@
+{
+  "command": "tfdiff",
+  "abtract": "tfdiff estimates Average Treatment Effects (ATEs) when the treatment is binary and fixed to a specific point in time. It assumes the availability of a panel dataset where the same treated and untreated units are observed over time. Using tfdiff, the user can estimate the pre- and post-intervention effects by selecting the intervention time t. The results are plotted in an easy-to-read graphical representation. In order to assess the reliability of the causal results achieved by the user's specified model, tfdiff allows to test the \"parallel trend\" assumption via a joint significance test on the pre-treatment effects. The model estimated by tfdiff is a generalization of the Difference-In-Differences (DID) approach to more than one pre- and post-treatment periods and fixed treatment time."
+}

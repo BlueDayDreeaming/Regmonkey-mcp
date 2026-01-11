@@ -1,0 +1,4 @@
+{
+  "command": "tteir",
+  "abtract": "The command tteir is a wrapper for the use of stset, stsplit, and collapse as described in sections 4.3 to 4.5 in Royston and Lambert (2011) to prepare time-to-event datasets for poisson regressions with piecewise constant incidence rates. A piecewise constant incidence rate for an interval can be interpreted as the average hazard rate for that same interval. The main idea is to get a minimal but sufficient dataset for analysis."
+}

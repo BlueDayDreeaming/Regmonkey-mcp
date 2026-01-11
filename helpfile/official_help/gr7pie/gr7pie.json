@@ -1,0 +1,4 @@
+{
+  "command": "gr7pie",
+  "abtract": "The `gr7pie` command in Stata is used to create pie charts, where the area of each slice is determined by the sums of specified variables. Users can define up to 16 variables and generate up to 64 pie charts in a single image. For more information on `graph7`, refer to the introductory documentation."
+}

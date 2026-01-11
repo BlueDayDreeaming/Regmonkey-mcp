@@ -1,0 +1,4 @@
+{
+  "command": "range",
+  "abtract": "The `range` command in Stata generates a numerical range, facilitating the evaluation and graphing of mathematical functions."
+}

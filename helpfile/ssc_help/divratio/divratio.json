@@ -1,0 +1,4 @@
+{
+  "command": "divratio",
+  "abtract": "divratio estimates diversion ratios and willingness-to-pay metrics using the semiparametric choice model presented in Raval, Rosenbuam, and Tenn (2017)."
+}

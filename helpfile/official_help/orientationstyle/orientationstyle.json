@@ -1,0 +1,4 @@
+{
+  "command": "orientationstyle",
+  "abtract": "The `orientationstyle` option determines whether a textbox in a Stata graph is displayed horizontally or vertically. It is specified within the `orientation()` option, which is nested inside another option like `title()`, allowing users to control the orientation of text elements in their graphs."
+}

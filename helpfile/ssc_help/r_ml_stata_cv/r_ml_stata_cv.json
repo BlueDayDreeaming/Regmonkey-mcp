@@ -1,0 +1,4 @@
+{
+  "command": "r_ml_stata_cv",
+  "abtract": "r_ml_stata_cv is a command for implementing machine learning regression algorithms in Stata 16. It uses the Stata/Python integration (sfi) capability of Stata 16 and allows to implement the following regression algorithms: ordinary least squares, elastic net, tree, boosting, random forest, neural network, nearest neighbor, support vector machine. It provides hyper-parameters' optimal tuning via K-fold cross-validation using greedy search. This command makes use of the Python Scikit-learn API to carry out both cross-validation and prediction."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sendtoslack",
+  "abtract": "sendtoslack allows you to send messages from Stata to your smartphone, passing through Slack. Setup is very fast and for The module is made available under terms of the GPL v3 (https://www.gnu.org/licenses/gpl-3.0.txt). Windows users requires no additional programs. Particularly useful to get updated once your long regressions have finished. You can even ask people in your team to add a snippet of code to their dofiles to get live updates on their progress."
+}

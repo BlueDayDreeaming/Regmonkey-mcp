@@ -1,0 +1,4 @@
+{
+  "command": "heckman",
+  "abtract": "The `heckman` command in Stata fits regression models with selection bias, using either Heckman's two-step consistent estimator or full maximum likelihood estimation to account for non-random sample selection."
+}

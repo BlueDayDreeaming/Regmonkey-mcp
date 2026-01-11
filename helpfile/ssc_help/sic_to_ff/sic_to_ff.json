@@ -1,0 +1,4 @@
+{
+  "command": "sic_to_ff",
+  "abtract": "sic_to_ff converts Standard Industrial Classification (SIC) codes to Fama-French industry classifications. The command supports all major Fama-French industry classification schemes: FF5, FF10, FF12, FF17, FF30, FF38, FF48, and FF49. The command accepts both numeric and string SIC codes. String SIC codes are automatically converted to numeric values. Non-numeric strings (e.g., \"XXXX\") are treated as missing. The Fama-French industry classifications are widely used in empirical accounting and finance research to group firms by industry. These classifications are based on four-digit SIC codes and are maintained by Kenneth R. French on his data library website."
+}

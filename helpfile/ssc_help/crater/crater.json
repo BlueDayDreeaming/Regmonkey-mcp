@@ -1,0 +1,4 @@
+{
+  "command": "crater",
+  "abtract": "crater calculates the number of computer scores produced for each human score, % missing, agreement raters, correlation, Kappa (unweighted, weighted, and quadratic weighted), mean difference, and standardized mean difference. Detailed describtions of the kappa statistic can be found in Fleiss, 1981. SMD is calculated as the mean difference between the computer and human rater divided by the average variance."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "j_cluster_multiway_pd",
+  "abtract": "The command `j_cluster_multiway_pd` addresses the issue of a multiway-cluster variance-covariance matrix that is not positive semidefinite by replacing negative eigenvalues with zeros to ensure positive semidefiniteness. This adjustment may affect the reliability of inference, as noted in Cameron, Gelbach, and Miller (2011)."
+}

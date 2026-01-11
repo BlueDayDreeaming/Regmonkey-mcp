@@ -1,0 +1,4 @@
+{
+  "command": "pvfix",
+  "abtract": "pvfix returns the present value of a series of equal payments (based on a constant interest rate). pvfix generates a three column matrix (rows = nper) containing the entire schedule of (end of period) discounted cash flows distinguishing between: period number, discount factor and cash flows' present value."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "crosswalk",
+  "abtract": "crosswalk applies fast table-based recoding. Pre-defined crosswalk tables are provided for common recoding tasks related to occupational classifications."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "did_multiplegt",
+  "abtract": "did_multipleGT can be used in DID designs with multiple groups and periods, and where all units in the same group and period have the same treatment (sharp designs), as is for instance the case when the treatment is a county- or state-level variable. It computes the Wald-TC estimator of the instantaneous treatment effect among switchers introduced in Section 3.3 of Chaisemartin and D'Haultfoeuille (2018). It also computes placebo estimators that can be used to assess the plausibility of the common trends assumption underlying the Wald-TC estimator (see Section 3.3 of Chaisemartin and D'Haultfoeuille, 2018). Finally, in staggered adoption designs where treatment is binary and where groups' treatment is weakly increasing with time, it computes Wald-TC estimators of the dynamic treatement effects among switchers (see Section 5.2 of Chaisemartin and D'Haultfoeuille, 2018)."
+}

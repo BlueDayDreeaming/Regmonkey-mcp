@@ -1,0 +1,4 @@
+{
+  "command": "gs",
+  "abtract": "The `gs` suite of commands in Stata is designed for planning group sequential trials, enabling the computation of stopping boundaries and sample sizes for multiple interim analyses. It supports various boundary-calculation methods and hypothesis tests, including means, proportions, and survival analyses, and allows for user-defined sample-size calculations, facilitating comprehensive trial design and analysis."
+}

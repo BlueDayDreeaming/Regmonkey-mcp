@@ -1,0 +1,4 @@
+{
+  "command": "f_float",
+  "abtract": "The `f_float` function in Stata is used to convert a numeric value to a floating-point number, ensuring compatibility and precision for floating-point operations. It is particularly useful when working with numerical data that requires floating-point representation for accurate calculations or comparisons."
+}

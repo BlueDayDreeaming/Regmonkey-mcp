@@ -1,0 +1,4 @@
+{
+  "command": "bayesmh",
+  "abtract": "Bayesmh is a versatile Stata command that fits Bayesian models using an adaptive Metropolis-Hastings algorithm, offering a wide range of likelihood models (e.g., linear and nonlinear regressions, generalized linear models, multilevel models) and prior distributions (e.g., uniform, normal, gamma, Bernoulli). Users can select from predefined models or create custom Bayesian models, with additional convenience options available for specific regression models using the bayes prefix."
+}

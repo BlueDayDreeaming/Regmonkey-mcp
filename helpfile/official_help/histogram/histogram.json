@@ -1,0 +1,4 @@
+{
+  "command": "histogram",
+  "abtract": "The `histogram` command in Stata creates a histogram for a continuous variable, visually representing the distribution of its values. It allows for customization through various options and can be used interchangeably with the `hist` command."
+}

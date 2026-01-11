@@ -1,0 +1,4 @@
+{
+  "command": "corrtex2",
+  "abtract": "corrtex2 generates publication-quality correlation matrices in LaTeX format. The command automatically calculates Pearson correlation coefficients, formats them with specified decimal places, and adds significance stars when requested."
+}

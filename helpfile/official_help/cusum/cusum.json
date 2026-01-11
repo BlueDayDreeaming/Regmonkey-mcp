@@ -1,0 +1,4 @@
+{
+  "command": "cusum",
+  "abtract": "The `cusum` command generates a graph of the cumulative sum of a binary variable (`yvar`) plotted against a continuous variable (`xvar`), typically used to visualize trends or changes in the cumulative proportion of the binary variable over the range of the continuous variable."
+}

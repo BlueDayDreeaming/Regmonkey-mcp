@@ -1,0 +1,4 @@
+{
+  "command": "qregsel",
+  "abtract": "qregsel estimates a copula-based sample selection model for quantile regression, as proposed by Arellano and Bonhomme, Econometrica, 2017."
+}

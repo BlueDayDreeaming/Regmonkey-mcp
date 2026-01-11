@@ -1,0 +1,4 @@
+{
+  "command": "f_invigaussian",
+  "abtract": "The `f_invigaussian` function calculates the inverse of the cumulative distribution function (CDF) for the inverse Gaussian distribution, returning the value of the random variable corresponding to a given probability. This function is useful for statistical modeling and analysis involving inverse Gaussian distributions."
+}

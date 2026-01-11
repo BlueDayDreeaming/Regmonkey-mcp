@@ -1,0 +1,4 @@
+{
+  "command": "cnssc",
+  "abtract": "Chinese users who may experience timeouts in using the ssc command with large packages can use the cnssc command, which periodically mirrors the contents accessible from the ssc command from a domestic server."
+}

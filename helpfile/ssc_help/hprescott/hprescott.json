@@ -1,0 +1,4 @@
+{
+  "command": "hprescott",
+  "abtract": "hprescott implements the filter proposed by Hodrick and Prescott (1997) for the transformation of timeseries data to focus on business cycle frequencies. hprescott makes use of Mata and requires Stata 9.2. An older, slower version of this routine compatible with Stata 8.2 has been provided as hprescott8."
+}

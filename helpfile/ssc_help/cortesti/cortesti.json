@@ -1,0 +1,4 @@
+{
+  "command": "cortesti",
+  "abtract": "In standard tests for correlation, a correlation coefficient is tested tested against the hypothesis of no correlation, i.e. R=0. However it is possible to test whether the correlation coefficient is equal to or different from another fixed value. There are situations where you would like to know whether a certain correlation strength really is different from another one. This test is only an approximation, and should be used when both samples are larger than 10. This is version 1.1 of the software."
+}

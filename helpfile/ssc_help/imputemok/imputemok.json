@@ -1,0 +1,4 @@
+{
+  "command": "imputemok",
+  "abtract": "imputemok imputes missing item responses with the Mokken scaling as defined in Huisman and Molenaar (2001) [Huisman M. and Molenaar I. W., Imputation of missing scale data with item response models. In A. Boomsma, M.A.J. van Duijn, & T.A.B. Snijders (Eds.), Essays on item response theory (pp. 221-244). New York: Springer-Verlag, 2001.]. This module runs only with dichotomous items."
+}

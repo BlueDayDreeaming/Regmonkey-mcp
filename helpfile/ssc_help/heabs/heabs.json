@@ -1,0 +1,4 @@
+{
+  "command": "heabs",
+  "abtract": "heabs returns a range of estimates including ICER, Net Benefit. If two datasets are presented, Lin's CCC is also calculated. Designed to be used for bootstrapping, to allow the calculation of the probability of miscoverage and probability of cost effectiveness."
+}

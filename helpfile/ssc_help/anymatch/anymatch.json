@@ -1,0 +1,4 @@
+{
+  "command": "anymatch",
+  "abtract": "anymatch provides a fast and easy way to perform distance matching based on any metric of choice. It matches identifiers or attributes from one to another based on the metric distance. It also counts the number of nearest observations that lay within a certain metric distance. anymatch is also capable of sibling matching, extracting id and attributes of siblings within a family."
+}

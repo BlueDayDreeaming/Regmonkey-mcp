@@ -1,0 +1,4 @@
+{
+  "command": "xtcointreg",
+  "abtract": "xtcointreg generalizes Qunyong Wang and Na Wu's cointreg command to panel data. It does Panel Dynamic OLS (PDOLS) and Panel Fully Modified OLS (FMOLS). The main option est and a new option full is included in this documentation. For other questions consult the original cointreg's documentation."
+}

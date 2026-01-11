@@ -1,0 +1,4 @@
+{
+  "command": "undocumented",
+  "abtract": "Undocumented commands in Stata are specialized tools primarily intended for internal use by StataCorp during software development, offering limited utility to general users but valuable insights for programmers. These commands are documented in the system help but are not included in official manuals, reflecting Stata's openness. However, their syntax or behavior may change in future releases, so they should be used with caution."
+}

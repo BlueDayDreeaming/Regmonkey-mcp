@@ -1,0 +1,4 @@
+{
+  "command": "char",
+  "abtract": "The `char` command in Stata allows users to manage characteristics, which are named text attributes associated with datasets or variables. These characteristics are stored within Stata-format `.dta` files and can be used to store additional metadata, such as descriptions or annotations, for variables or the dataset itself."
+}

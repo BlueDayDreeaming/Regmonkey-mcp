@@ -1,0 +1,4 @@
+{
+  "command": "ineq",
+  "abtract": "ineq treats its input as an additive variable (that is, it is assumed that totals make sense and that no negative values are present in the data specified) and calculates three measures of inequality. Given n values of y, scale to proportions p = y / SUM y. Then Simpson's index is SUM p^2. Shannon entropy is -SUM p ln p = SUM p ln 1/p. The dissimilarity index is (1 / 2) SUM | p - 1 / n |. These measures are known under a variety of names, and a variety of related guises, in different fields."
+}

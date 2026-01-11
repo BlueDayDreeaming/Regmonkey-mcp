@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_irt",
+  "abtract": "The `contents_stat_irt` command provides a listing of help files related to item response theory (IRT) statistics, offering an organized overview of available documentation for IRT-related commands and features in Stata."
+}

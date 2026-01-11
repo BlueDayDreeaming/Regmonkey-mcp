@@ -1,0 +1,4 @@
+{
+  "command": "niceloglabels",
+  "abtract": "niceloglabels suggests axis labels that would look nice on a graph using a logarithmic scale. It can help when you choose yscale(log) and/or xscale(log) and wish to show nicer labels than the default. Results are put in a local macro for later use."
+}

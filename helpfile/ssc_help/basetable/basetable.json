@@ -1,0 +1,4 @@
+{
+  "command": "basetable",
+  "abtract": "A single command for building most tables like eg baseline tables used in medical and epidemiological literature."
+}

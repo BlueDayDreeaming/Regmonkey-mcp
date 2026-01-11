@@ -1,0 +1,4 @@
+{
+  "command": "gsbounds",
+  "abtract": "The `gsbounds` command in Stata calculates stopping boundaries for group sequential designs (GSDs), a method used in clinical trials to plan interim analyses and determine early stopping criteria based on test statistic values. GSDs allow trials to be halted for efficacy, futility, or both, enhancing flexibility and efficiency in experimental design."
+}

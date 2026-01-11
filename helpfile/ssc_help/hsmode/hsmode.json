@@ -1,0 +1,4 @@
+{
+  "command": "hsmode",
+  "abtract": "hsmode calculates half-sample modes based on recursive selection of the half-sample with the shortest length. The help file gives a full discussion including references."
+}

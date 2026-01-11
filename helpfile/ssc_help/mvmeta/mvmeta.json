@@ -1,0 +1,4 @@
+{
+  "command": "mvmeta",
+  "abtract": "mvmeta performs multivariate random-effects meta-analysis and multivariate random-effects meta-regression on a data-set of point estimates, variances and (optionally) covariances. It is an essential part of performing network meta-analysis using the network suite. mvmeta_make is a utility to facilitate the preparation of summary datasets from more detailed data. Earlier versions appeared in Stata Journal 15-4."
+}

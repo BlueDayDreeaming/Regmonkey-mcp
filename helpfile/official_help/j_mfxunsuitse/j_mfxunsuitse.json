@@ -1,0 +1,4 @@
+{
+  "command": "j_mfxunsuitse",
+  "abtract": "The `j_mfxunsuitse` command in Stata is designed to compute marginal effects without calculating standard errors, addressing situations where the predict expression is unsuitable for standard error computation. This typically occurs when the predict function depends on random quantities or coefficients in a way that cannot be accurately differentiated. The command includes diagnostics to identify such issues and offers an option to force standard error calculation, though this is generally discouraged."
+}

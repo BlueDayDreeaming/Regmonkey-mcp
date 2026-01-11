@@ -1,0 +1,4 @@
+{
+  "command": "poi2hdfe",
+  "abtract": "This command allows for the estimation of a Poisson regression model with two high dimensional fixed effects. Estimation is implemented by an iterative process using the algorithm of Iteratively Reweighted Least Squares (IRLS) that avoids creating the dummy variables for the fixed effects. It supports robust and cluster robust standard errors. It also allows the inclusion of an exposure variable."
+}

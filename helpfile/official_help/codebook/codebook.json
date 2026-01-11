@@ -1,0 +1,4 @@
+{
+  "command": "codebook",
+  "abtract": "The `codebook` command in Stata analyzes variable names, labels, and data content to generate a comprehensive summary, or codebook, that describes the dataset's structure and characteristics."
+}

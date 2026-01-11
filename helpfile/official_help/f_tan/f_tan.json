@@ -1,0 +1,4 @@
+{
+  "command": "f_tan",
+  "abtract": "The `f_tan` function computes the tangent of a specified angle, typically in radians, and is used for trigonometric calculations in Stata. It is part of Stata's mathematical function suite, enabling users to perform precise trigonometric operations within their data analysis workflows."
+}

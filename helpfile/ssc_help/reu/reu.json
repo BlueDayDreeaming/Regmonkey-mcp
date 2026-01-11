@@ -1,0 +1,4 @@
+{
+  "command": "reu",
+  "abtract": "reu is a post-estimation command that displays the number of random error units (REU) for continuous and binary predictors of the previously fitted model (regress, glm, logit, logistic, binreg, poisson, stcox, streg)."
+}

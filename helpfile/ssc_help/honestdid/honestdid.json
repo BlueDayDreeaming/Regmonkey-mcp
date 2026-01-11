@@ -1,0 +1,4 @@
+{
+  "command": "honestdid",
+  "abtract": "Stata version of the HonestDiD R package, which implements robust inference for difference-in-differences and event study design methods developed in Rambachan and Roth (2021). See the examples section below for an illustration of how users can use this package to conduct sensitivity analysis on the parallel trends assumption in difference-in-differences and event study designs."
+}

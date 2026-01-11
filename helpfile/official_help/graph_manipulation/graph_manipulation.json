@@ -1,0 +1,4 @@
+{
+  "command": "graph_manipulation",
+  "abtract": "The graph manipulation commands allow users to modify and customize graphs that are either stored in memory or saved on disk, providing flexibility for refining visualizations after initial creation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "datetime_functions",
+  "abtract": "The `datetime_functions` command provides tools for creating and manipulating date variables in Stata, particularly useful for converting date strings into proper date formats. It includes a video example demonstrating how to generate a date variable from a string representation of a date."
+}

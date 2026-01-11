@@ -1,0 +1,4 @@
+{
+  "command": "simsum",
+  "abtract": "simsum analyses data from simulation studies. The data may comprise point estimates and standard errors from several analysis methods, possibly resulting from several different simulation settings. -simsum- can report bias, empirical standard error, relative precision, average model-based standard error and its relative error, coverage and power. Monte Carlo errors are available in all cases."
+}

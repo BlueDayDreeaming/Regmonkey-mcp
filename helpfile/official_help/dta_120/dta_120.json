@@ -1,0 +1,4 @@
+{
+  "command": "dta_120",
+  "abtract": "The `dta_120` format is a technical specification for Stata .dta datasets introduced in Stata 18, designed for datasets with alias variables and up to 32,767 variables. It is intended for developers writing programs in C or other languages to read and write these datasets, highlighting changes from the previous format 118."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "collect_clear",
+  "abtract": "The `collect clear` command removes all collection information from memory, effectively resetting the collection environment. It is equivalent to using `clear collect`."
+}

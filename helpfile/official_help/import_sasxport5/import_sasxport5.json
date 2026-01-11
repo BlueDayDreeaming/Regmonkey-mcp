@@ -1,0 +1,4 @@
+{
+  "command": "import_sasxport5",
+  "abtract": "The `import_sasxport5` and `export_sasxport5` commands in Stata facilitate the conversion of data to and from the SAS XPORT Version 5 Transport format, commonly used by the U.S. Food and Drug Administration for datasets submitted with new drug and device applications. The `export_sasxport5` command saves Stata data as a SAS XPORT file, optionally creating a separate file for value-label definitions, while `import_sasxport5` reads SAS XPORT files into Stata, including any available label definitions, and can also describe the file's contents."
+}

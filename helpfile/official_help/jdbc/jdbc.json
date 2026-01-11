@@ -1,0 +1,4 @@
+{
+  "command": "jdbc",
+  "abtract": "The `jdbc` command in Stata facilitates database interactions using Java Database Connectivity (JDBC), enabling data loading, SQL execution, and data insertion into relational databases. It supports various operations such as connecting to databases, executing SQL queries, retrieving table and column information, and managing database connections for a Stata session."
+}

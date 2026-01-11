@@ -1,0 +1,4 @@
+{
+  "command": "listtex",
+  "abtract": "listtex outputs a list of variables to the Stata log or to a file as TeX, HTML or word processor table rows, which can then be inserted into a TeX, HTML or word processor table by cutting and pasting and/or file linking and/or embedding (eg using the TeX \\input command). listtex produces the table rows, but may also produce a set of header lines before the table rows and/or footer lines after the table rows, containing preambles and/or table definitions and/or table headers and/or table footers, as specified by the user."
+}

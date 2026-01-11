@@ -1,0 +1,4 @@
+{
+  "command": "prefix",
+  "abtract": "Prefix commands in Stata are used to modify or enhance the behavior of other commands by altering their input, output, or execution, such as adding fractional polynomial terms, accounting for complex survey data, or applying commands to subgroups of the data."
+}

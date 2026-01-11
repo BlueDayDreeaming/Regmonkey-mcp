@@ -1,0 +1,4 @@
+{
+  "command": "hausman",
+  "abtract": "hausman computes a Hausman test-statistic H for a hypothesis Ho. The test is based on the difference between two estimates b1 and b2. Under Ho, b1 is assumed to be consistent and efficient estimate with asymptotic covariance matrix V1. The alternative estimator b2, with asymptotic covariance matrix V2, is consistent --but usually inefficient--both under Ho and the alternative hypothesis Ha. This module is obsolete in Stata version 6.0, which contains a built-in hausman command."
+}

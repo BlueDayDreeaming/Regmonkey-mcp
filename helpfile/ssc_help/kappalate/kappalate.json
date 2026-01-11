@@ -1,0 +1,4 @@
+{
+  "command": "kappalate",
+  "abtract": "kappalate estimates the local average treatment effect (LATE) using methods based on inverse probability weighting, including (but not limited to) Abadie's (2003) kappa approach. The estimators implemented by kappalate are described in a paper by Słoczyński, Uysal, and Wooldridge (2023) cited in the help file. The program computes analytic standard errors for each estimator. kappalate supports estimating the instrument propensity score using maximum likelihood or the covariate balancing approach of Imai and Ratkovic (2014)."
+}

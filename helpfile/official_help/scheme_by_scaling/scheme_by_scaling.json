@@ -1,0 +1,4 @@
+{
+  "command": "scheme_by_scaling",
+  "abtract": "The `scheme_by_scaling` command in Stata controls the scaling of text, markers, and line widths in `by` graphs, `graph combine`, and `graph matrix` commands as the number of graphs increases. It uses advanced scheme file entries to define scaling rates before and after a specified \"knot\" point, where the scaling rate changes from one slope to another, ensuring proportional adjustments based on the number of graphs. Scaling is calculated using a spline formula that adjusts sizes dynamically, with parameters allowing fine-tuning of the scaling behavior."
+}

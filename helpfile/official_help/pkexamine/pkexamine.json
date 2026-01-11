@@ -1,0 +1,4 @@
+{
+  "command": "pkexamine",
+  "abtract": "`pkexamine` is a Stata command that calculates key pharmacokinetic measures from subject-level concentration-and-time data, including maximum concentration, time to maximum, last measurement time, elimination time, half-life, and the area under the concentration-time curve (AUC). It also provides three estimates of the AUC from 0 to infinity, making it a comprehensive tool for pharmacokinetic analysis."
+}

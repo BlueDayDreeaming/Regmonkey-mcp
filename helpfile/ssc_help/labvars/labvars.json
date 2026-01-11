@@ -1,0 +1,4 @@
+{
+  "command": "labvars",
+  "abtract": "labvars attaches a list of labels to varlist. If no labels are specified, existing variable labels are removed. If fewer labels than variables are specified, the last label will be used as variable label for each additional variable."
+}

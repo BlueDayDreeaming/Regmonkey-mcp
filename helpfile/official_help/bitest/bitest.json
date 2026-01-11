@@ -1,0 +1,4 @@
+{
+  "command": "bitest",
+  "abtract": "The `bitest` command performs exact hypothesis tests for binomial random variables, testing whether the probability of success on a trial equals a specified value (#p). It evaluates the number of successes (1s) in a binary variable or a specified count (#succ) against the total number of trials, which is determined by nonmissing values or a specified total (#N)."
+}

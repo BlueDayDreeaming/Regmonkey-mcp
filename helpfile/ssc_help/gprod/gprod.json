@@ -1,0 +1,4 @@
+{
+  "command": "gprod",
+  "abtract": "prod provides a multiplicative function for egen analogous to the additive sum function. The product of all non-missing observations of meeting optional in and if conditions is returned in for each observation meeting the conditions. would most commonly be an existing variable in the data set. This is version 1.3.4 of the software."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "j_table_format_results",
+  "abtract": "The `j_table_format_results` command allows users to specify which results should be formatted in a table, either applying formatting to all reported values or selectively targeting specific statistics stored in `r()` or `e()` by a command. Users can choose from a list of available results, including coefficients, standard errors, test statistics, degrees of freedom, p-values, confidence intervals, and credible intervals for Bayesian estimates, ensuring precise control over table presentation."
+}

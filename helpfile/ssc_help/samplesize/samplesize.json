@@ -1,0 +1,4 @@
+{
+  "command": "samplesize",
+  "abtract": "samplesize does everything that sampsi does but in addition allows multiple values for every numeric parameter e.g. the number of follow-up measurements. The resulting values for either power or sample size are plotted in a twoway graph."
+}

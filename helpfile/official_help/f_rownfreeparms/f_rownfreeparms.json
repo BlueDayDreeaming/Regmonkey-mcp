@@ -1,0 +1,4 @@
+{
+  "command": "f_rownfreeparms",
+  "abtract": "The `f_rownfreeparms` function in Stata is designed to calculate and return the number of free parameters in a specified model or estimation. It is particularly useful for determining the degrees of freedom or assessing model complexity in statistical analyses."
+}

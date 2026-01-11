@@ -1,0 +1,4 @@
+{
+  "command": "labone",
+  "abtract": "labone labels the variables (If not specified, varlist defaults to _all) using the contents from the specified rows in the data."
+}

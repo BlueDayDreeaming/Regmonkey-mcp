@@ -1,0 +1,4 @@
+{
+  "command": "areastyle",
+  "abtract": "The `areastyle` command in Stata specifies how an area is displayed, including whether it is outlined and filled, and defines the style and color for these elements."
+}

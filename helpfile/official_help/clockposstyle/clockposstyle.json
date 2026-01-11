@@ -1,0 +1,4 @@
+{
+  "command": "clockposstyle",
+  "abtract": "The `clockposstyle` option specifies a location or direction, typically used within options like `position()` for titles or `mlabposition()` for marker labels in Stata graphs. It allows for precise placement of elements, with support for shorthand notations and sequences when multiple positions are permitted."
+}

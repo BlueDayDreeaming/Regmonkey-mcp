@@ -1,0 +1,4 @@
+{
+  "command": "lbsvmat",
+  "abtract": "lbsvmat is a command that is similarly to svmat. It can be used to create variables from a matrix A, using a variable format of your choice, The default is float. In contrast with svmat, the default option is for the newly created variables to be labeled using the matrix column names and column equations names."
+}

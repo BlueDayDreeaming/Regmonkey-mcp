@@ -1,0 +1,4 @@
+{
+  "command": "bayes_xtlogit",
+  "abtract": "The `bayes_xtlogit` command fits a Bayesian panel-data random-effects logit model to binary outcomes, leveraging Bayesian methods for parameter estimation in longitudinal data analysis."
+}

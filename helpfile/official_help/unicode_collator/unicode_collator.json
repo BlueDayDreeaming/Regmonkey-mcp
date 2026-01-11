@@ -1,0 +1,4 @@
+{
+  "command": "unicode_collator",
+  "abtract": "The `unicode_collator list` command displays a subset of locales that support language-specific collators for Unicode string comparison functions, including `ustrcompare()`, `ustrcompareex()`, `ustrsortkey()`, and `ustrsortkeyex()`."
+}

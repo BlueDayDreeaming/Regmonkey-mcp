@@ -1,0 +1,4 @@
+{
+  "command": "sknor",
+  "abtract": "The program generates random numbers from a skewed normal distribution (right- skew being the default)."
+}

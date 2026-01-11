@@ -1,0 +1,4 @@
+{
+  "command": "qog",
+  "abtract": "qoguse loads the most recent release of the \"Quality of Government (QoG)\" data from the internet into memory. Also included in this package is qogmerge which merges the latest release of QoG-data to the data stored in the memory."
+}

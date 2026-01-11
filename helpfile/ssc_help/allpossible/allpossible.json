@@ -1,0 +1,4 @@
+{
+  "command": "allpossible",
+  "abtract": "allpossible by default (1) computes all possible models fitted by a model command to a response and subsets of up to 6 predictors and (2) tabulates a list of statistics for each model fitted. Alternatively, (1') the maximum number of predictors fitted may be specified as a number less than 6. The model command must be a command fitting a model to a single response variable. Naturally, this command does not purport to replace the detailed scrutiny of individual models or to offer an unproblematic way of finding \"best\" models. Its main use may lie in demonstrating that several models exist within many projects possessing roughly equal merit as measured by omnibus statistics."
+}

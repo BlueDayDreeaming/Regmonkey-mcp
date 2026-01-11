@@ -1,0 +1,4 @@
+{
+  "command": "fvset",
+  "abtract": "The `fvset` command in Stata is used to manage factor-variable settings, including declaring base levels, specifying accumulation methods for statistics, clearing settings for specific or all variables, and reporting current settings. It allows users to customize how factor variables are handled in statistical analyses, with options to set base levels, define accumulation designs, and reset or view settings as needed."
+}

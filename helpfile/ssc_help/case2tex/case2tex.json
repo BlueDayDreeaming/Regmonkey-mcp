@@ -1,0 +1,4 @@
+{
+  "command": "case2tex",
+  "abtract": "case2tex creates a LaTeX template for case study papers that conforms to international journal publication standards. The template includes flexible abstract formatting, configurable keyword separators, support for figures and tables, mathematical equations, and options for both .tex and .bib reference formats. The template supports both Chinese and English languages."
+}

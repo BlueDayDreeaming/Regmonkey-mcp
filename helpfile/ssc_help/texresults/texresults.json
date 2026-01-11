@@ -1,0 +1,4 @@
+{
+  "command": "texresults",
+  "abtract": "texresults is a convenience command to easily store any computed result to a LaTeX macro. After running an estimation command in Stata, texresults can be used to create a new LaTeX macro, which is stored in an external text file. This file may be called from a LaTeX document in order to use those results."
+}

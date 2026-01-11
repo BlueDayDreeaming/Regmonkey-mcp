@@ -1,0 +1,4 @@
+{
+  "command": "title",
+  "abtract": "title prints some lines with blank lines, stars and then the title text. This is useful in organising logs. The \"size\" of the title can be specified."
+}

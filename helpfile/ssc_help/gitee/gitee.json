@@ -1,0 +1,4 @@
+{
+  "command": "gitee",
+  "abtract": "gitee installs and uninstalls Stata packages from Gitee website"
+}

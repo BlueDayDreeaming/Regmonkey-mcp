@@ -1,0 +1,4 @@
+{
+  "command": "estat_lcmean",
+  "abtract": "The `estat lcmean` command is used after estimation commands to calculate and display the least constrained mean of a variable, typically in the context of linear regression models. It provides a way to estimate the mean of a dependent variable while accounting for the constraints imposed by the model."
+}

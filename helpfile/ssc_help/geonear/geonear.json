@@ -1,0 +1,4 @@
+{
+  "command": "geonear",
+  "abtract": "geonear finds the nearest neighbors using geodetic distances, i.e. the length of the shortest curve between two points along the surface of a mathematical model of the earth. Both great-circle and ellipsoid distances are available. geonear returns a specific count of nearest neighbors and/or all neighbors within a specified distance. geonear uses a divide and conquer strategy to significantly reduce the number of distances that must be computed. The approach involves splitting the initial set of locations into progressively smaller geographic regions while at the same time safely reducing the set of potential neighbors for each region. Generally, geonear will predictably find the nearest neighbors in a linear time even though the size of the overall problem increases exponentially. In other words doubling the size of both location sets simply doubles the number of regions and thus doubles the run time."
+}

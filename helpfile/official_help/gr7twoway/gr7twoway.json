@@ -1,0 +1,4 @@
+{
+  "command": "gr7twoway",
+  "abtract": "The `gr7twoway` command in Stata specifies a two-way scatterplot, which is the default graph type when multiple variables are provided. It can be combined with other graph types like `oneway` or `box`, but these require explicit specification when used together. For more information on `graph7`, refer to the relevant documentation."
+}

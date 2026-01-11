@@ -1,0 +1,4 @@
+{
+  "command": "mlogpred",
+  "abtract": "mlogpred computes predicted probabilities, standard errors of predicted probabilities, and confidence intervals for predicted probabilities after mlogit and svymlog."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "minap",
+  "abtract": "Velicer (1976) proposed that, when conducting principal components analysis as a version of factor analysis, the number of components one should extract is that at which the average partial correlation of the variables, after partialling out m principal components, would be a minimum. minap calculates this minimum average partial correlation. It can take as input either a variable list or a correlation matrix."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "gamet",
+  "abtract": "gamet represents the extensive form [game tree] and the strategic form [payoff matrix] of a non-cooperative game and identifies the solution of a non-zero and zero-sum game through dominant and dominated strategies, iterated elimination of strongly dominated strategies, and Nash equilibrium in pure and mixed strategies. Further, gamet is able to identify the solution of zero-sum game through maximin criterion and the solution of extensive form through backward induction."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "notes",
+  "abtract": "The `notes` command in Stata allows users to attach notes to either the entire dataset or specific variables within it. These notes are permanently stored with the dataset and are preserved when the dataset is saved and loaded, providing a way to document or annotate data for future reference."
+}

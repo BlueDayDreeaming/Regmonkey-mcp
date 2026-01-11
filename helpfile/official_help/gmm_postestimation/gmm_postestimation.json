@@ -1,0 +1,4 @@
+{
+  "command": "gmm_postestimation",
+  "abtract": "The `gmm_postestimation` command provides tools for analyzing models estimated using the `gmm` command in Stata. It includes postestimation features such as testing overidentifying restrictions, calculating marginal effects, and generating predictions like linear predictions, residuals, and scores. Predictions can be tailored using options like `xb` for linear predictions and `residuals` for moment equation predictions, with residuals available both in and out of sample."
+}

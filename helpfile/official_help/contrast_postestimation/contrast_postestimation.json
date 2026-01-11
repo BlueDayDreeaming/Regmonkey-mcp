@@ -1,0 +1,4 @@
+{
+  "command": "contrast_postestimation",
+  "abtract": "The `contrast_postestimation` command provides postestimation tools for analyzing contrasts after fitting a model with the `contrast` command. It allows users to test specific hypotheses, such as joint significance of polynomial effects, and includes commands for conducting tests and accessing detailed documentation."
+}

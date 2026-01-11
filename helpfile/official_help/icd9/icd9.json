@@ -1,0 +1,4 @@
+{
+  "command": "icd9",
+  "abtract": "The `icd9` suite of commands in Stata facilitates working with ICD-9-CM diagnosis codes, offering tools for data management, code validation, formatting, and generation of related variables. It also includes interactive utilities for code lookup and keyword-based searches, enabling efficient handling and analysis of ICD-9-CM data across versions 16th to 32nd."
+}

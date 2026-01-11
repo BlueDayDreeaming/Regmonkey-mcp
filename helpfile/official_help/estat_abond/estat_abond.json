@@ -1,0 +1,4 @@
+{
+  "command": "estat_abond",
+  "abtract": "The `estat abond` command is used to perform the Arellano-Bond test for autocorrelation in the residuals of dynamic panel data models estimated using the `xtabond` or `xtabond2` commands. It helps assess the validity of the instruments used in the estimation by testing for second-order autocorrelation in the residuals."
+}

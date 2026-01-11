@@ -1,0 +1,4 @@
+{
+  "command": "power_twoprop_dlg",
+  "abtract": "The `power_twoprop_dlg` command performs power analysis for comparing two proportions using Pearson's chi-squared test, the likelihood-ratio test, and Fisher's exact test, allowing users to evaluate statistical power in two-sample proportion studies."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "skewreg",
+  "abtract": "skewreg performs skewness regression for cross-sectional or time-series data as defined in Chen and Xiao (2020), which quantifies the effects of covariates on quantile-based measure of skewness of the conditional distribution. skewreg calls sqreg for simultaneous quantile regression, which reports bootstrap standard errors. skewreg then use margins to computes average marginal effects (AME), which are parameters of interest. kurtosisreg performs kurtosis regression for cross-sectional or time-series data as defined in Chen and Xiao (2020), which quantifies the effects of covariates on quantile-based measure of kurtosis of the conditional distribution. kurtosisreg calls sqreg for simultaneous quantile regression, which reports bootstrap standard errors. kurtosisreg then use margins to computes average marginal effects (AME), which are parameters of interest."
+}

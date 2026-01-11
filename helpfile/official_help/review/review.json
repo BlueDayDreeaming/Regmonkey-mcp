@@ -1,0 +1,4 @@
+{
+  "command": "review",
+  "abtract": "The `review` command in Stata displays the most recent lines of commands entered in the terminal, allowing users to review their previous inputs."
+}

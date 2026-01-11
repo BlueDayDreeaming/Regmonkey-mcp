@@ -1,0 +1,4 @@
+{
+  "command": "fraclogit",
+  "abtract": "fraclogit carries out a quasi-likelihood estimation of a fractional logit model as described Wedderburn (Biometrika, 1974) and generalized by McCullagh (Annals of Statistics, 1983). The dependent variable for fraclogit is assumed to a proportion in the (0,1) interval. This model was rediscovered two decades later by Papke and Wooldridge (J. Applied Econometrics, 1996)."
+}

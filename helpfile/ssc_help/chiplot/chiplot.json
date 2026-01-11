@@ -1,0 +1,4 @@
+{
+  "command": "chiplot",
+  "abtract": "chiplot is a program implementing the graphical assessment plot for dependence described by N. I. Fisher and P. Switzer (see: Graphical assessment of dependence: is a picture worth 100 tests? The American Statistician 55(3):233-9, 2001). This is an experimental program only -- therefore no details about interpretation of the plots are given; please see the original article for guidance. This is version 0.0.2 of the software."
+}

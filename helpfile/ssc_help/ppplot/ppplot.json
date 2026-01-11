@@ -1,0 +1,4 @@
+{
+  "command": "ppplot",
+  "abtract": "ppplot produces a P-P (probability-probability) plot of the cumulative distribution functions of one or more groups or variables against that of a reference group or variable, for the same sets of observed values. By default the reference group is the last variable named, or, with a single variable, that defined by the highest value of the grouping variable."
+}

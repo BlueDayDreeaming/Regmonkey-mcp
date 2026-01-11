@@ -1,0 +1,4 @@
+{
+  "command": "forecast_adjust",
+  "abtract": "The `forecast adjust` command in Stata allows users to specify adjustments to endogenous variables in a model, enabling the creation of alternative forecast scenarios or the incorporation of external information. This is useful for simulating hypothetical situations, such as modeling the impact of an unexpected event like a sudden increase in oil prices."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "twoway_dot",
+  "abtract": "The `twoway_dot` command in Stata is used to display numeric (y,x) data as dot plots, offering a visual representation of continuous data points. It is particularly useful in programming contexts and complements the `graph dot` command, which is designed for categorical variables."
+}

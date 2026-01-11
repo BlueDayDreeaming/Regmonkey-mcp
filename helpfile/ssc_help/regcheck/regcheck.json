@@ -1,0 +1,4 @@
+{
+  "command": "regcheck",
+  "abtract": "This routine examines several underlying assumptions after regression. It invokes the Breusch-Pagan test, computes Variance Inflation Factors, the Shapiro-Wilk test, the linktest, the RESET test and Cook's distance."
+}

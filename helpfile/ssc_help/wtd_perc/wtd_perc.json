@@ -1,0 +1,4 @@
+{
+  "command": "wtd_perc",
+  "abtract": "wtd_perc estimates a parametric Waiting Time Distribution (WTD) to varname and then computes an estimate of the specified percentile together with an estimate of the proportion of prevalent users in the sample. Users should also consider wtdttt, a more comprehensive package for WTDs."
+}

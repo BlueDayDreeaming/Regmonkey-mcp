@@ -1,0 +1,4 @@
+{
+  "command": "sem_estat_residuals",
+  "abtract": "The `estat residuals` command in Stata is used after fitting a structural equation model (SEM) with the `sem` command to display mean and covariance residuals. It provides options for normalized and standardized residuals, but mean residuals are not reported if the SEM was fit with certain options. The command is not compatible with models fitted using the `mlmv` method or when there are missing values."
+}

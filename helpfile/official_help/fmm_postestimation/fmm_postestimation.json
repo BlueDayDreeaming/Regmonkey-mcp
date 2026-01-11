@@ -1,0 +1,4 @@
+{
+  "command": "fmm_postestimation",
+  "abtract": "The `fmm_postestimation` command provides tools for analyzing models estimated using the `fmm` command, offering specialized postestimation features such as displaying exponentiated parameters, calculating latent class marginal means and probabilities, and accessing standard postestimation functionalities like contrasts, linear hypothesis tests, and marginal effects. These commands allow for detailed exploration of model results, including predictions and latent class probabilities, while referencing estimated parameter values through `_b[name]`."
+}

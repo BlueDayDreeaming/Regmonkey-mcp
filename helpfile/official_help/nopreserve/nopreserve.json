@@ -1,0 +1,4 @@
+{
+  "command": "nopreserve",
+  "abtract": "The `nopreserve` option is available for certain Stata commands and is intended for use by programmers when a command is invoked as a subroutine within another command, allowing for more controlled execution without preserving the dataset state."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "esize",
+  "abtract": "The `esize` command in Stata calculates effect sizes for comparing mean differences between two groups. It supports both paired and unpaired data, allowing users to compute effect sizes for group comparisons or F tests following an ANOVA."
+}

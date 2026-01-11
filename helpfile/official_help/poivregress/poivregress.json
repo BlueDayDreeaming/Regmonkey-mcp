@@ -1,0 +1,4 @@
+{
+  "command": "poivregress",
+  "abtract": "The `poivregress` command fits a lasso instrumental-variables linear regression model, estimating coefficients with standard errors, test statistics, and confidence intervals for specified covariates of interest, which can be endogenous or exogenous. It employs the partialing-out method to estimate effects and select control variables and instruments for inclusion in the model."
+}

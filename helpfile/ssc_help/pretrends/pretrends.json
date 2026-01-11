@@ -1,0 +1,4 @@
+{
+  "command": "pretrends",
+  "abtract": "The pretrends package provides tools for power calculations for pre-trends tests, and visualization of possible violations of parallel trends. Calculations are based on Roth (2022). This is the Stata version of the R package of the same name."
+}

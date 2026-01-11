@@ -1,0 +1,4 @@
+{
+  "command": "f_uisdigit",
+  "abtract": "The `f_uisdigit` function checks if a given Unicode character is a digit, returning 1 if true and 0 otherwise. It is useful for validating or processing Unicode strings where digit identification is required."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "fmm_ivregress",
+  "abtract": "The `fmm_ivregress` command in Stata fits finite mixture models of linear regression with endogenous covariates, allowing for the estimation of models where the dependent variable is influenced by unobserved heterogeneity and potential endogeneity in the explanatory variables."
+}

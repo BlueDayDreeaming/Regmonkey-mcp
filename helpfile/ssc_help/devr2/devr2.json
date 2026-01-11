@@ -1,0 +1,4 @@
+{
+  "command": "devr2",
+  "abtract": "Calculates a deviance based R-squared measure for models estimated using the -glm- command. The measure is based on Cameron and Windmeijer (Journal of Econometrics, 1997)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "q_dsge",
+  "abtract": "The `q_dsge` command provides datasets for Stata's Dynamic Stochastic General Equilibrium (DSGE) models, as documented in the Stata Reference Manual, Release 18. These datasets are designed to illustrate various features of DSGE modeling in Stata, including different model types such as New Keynesian, New Classical, and models incorporating financial frictions. The datasets are not intended for actual analysis but serve as examples for learning and demonstration purposes."
+}

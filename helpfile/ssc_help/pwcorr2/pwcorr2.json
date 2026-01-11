@@ -1,0 +1,4 @@
+{
+  "command": "pwcorr2",
+  "abtract": "pwcorr2 is official pwcorr, with the added feature of returning matrices containing pairwise correlations, sample sizes and pvalues. They should be interpreted with care."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "scatterfit",
+  "abtract": "scatterfit produces x-y scatterplots for linear fits (optionally with CIs), quadratic fits, local polynomial fits and lowess fits"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_invnf",
+  "abtract": "The `f_invnf` function computes the inverse of the cumulative distribution function (CDF) for the F-distribution, returning the value of the F-statistic corresponding to a given probability level. It is used to determine critical values for hypothesis testing or confidence intervals in statistical analyses involving F-distributions."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "cb2html",
+  "abtract": "This command writes a codebook to a file in html format for the variables specified or, if no variables are specified, all the variables in the data in memory. It writes the dataset label, the variable name, label, and the data type of each variable, and the frequency, percent, value, and label of each value. Optionally, it writes other information that has been stored in variable and dataset notes. The codebook is intended to be an end-user product suitable for publishing or printing."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "fmm_logit",
+  "abtract": "The `fmm: logit` command in Stata is used to fit finite mixtures of logistic regression models, allowing for the modeling of data that may come from multiple underlying populations or subgroups. This approach is particularly useful when the data exhibit heterogeneity that cannot be adequately captured by a single logistic regression model."
+}

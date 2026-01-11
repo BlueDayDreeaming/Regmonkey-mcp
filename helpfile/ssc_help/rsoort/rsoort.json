@@ -1,0 +1,4 @@
+{
+  "command": "rsoort",
+  "abtract": "rsoort provides the Oort's procedure based on Structural Equation Modeling (SEM) in order to detect Response-Shift in a set of variables."
+}

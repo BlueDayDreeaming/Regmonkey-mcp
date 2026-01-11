@@ -1,0 +1,4 @@
+{
+  "command": "linealignmentstyle",
+  "abtract": "The `linealignmentstyle` command in Stata specifies the alignment of borders or outlines for graphical elements such as markers, fill areas, bars, and boxes, which are defined by their pattern, thickness, alignment, and color. This alignment is set using options like `<object><l or li or line>align()` or `<l or li or line>align()`, allowing precise control over the visual presentation of graph elements."
+}

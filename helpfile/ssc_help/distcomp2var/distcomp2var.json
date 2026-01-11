@@ -1,0 +1,4 @@
+{
+  "command": "distcomp2var",
+  "abtract": "distcomp2var compares the distributions of two variables. distcomp2var is similar to comparing the means of two variables with ttest varname1 == varname2, except distcomp2var will compare their distributions."
+}

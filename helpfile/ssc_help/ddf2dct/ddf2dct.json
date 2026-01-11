@@ -1,0 +1,4 @@
+{
+  "command": "ddf2dct",
+  "abtract": "This program facilitates infiling US Government data distributed with a machine-readable Data Definition File (DDF) by producing Stata dictionary and do files."
+}

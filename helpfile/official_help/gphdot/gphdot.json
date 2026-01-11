@@ -1,0 +1,4 @@
+{
+  "command": "gphdot",
+  "abtract": "The `gphdot` command is an outdated Unix stand-alone executable that was used in Stata versions prior to 7.0. As of Stata 7.0, it is no longer supported, and users should refer to updated documentation or alternative commands for similar functionality."
+}

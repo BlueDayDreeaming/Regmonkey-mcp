@@ -1,0 +1,4 @@
+{
+  "command": "cluster",
+  "abtract": "Cluster performs nonhierarchical k-means (or k-medoids) cluster analysis of your data. Centroid cluster analysis is a simple method that groups cases based on their proximity to a multidimensional centroid or medoid. Cluster.do provides an example of usage."
+}

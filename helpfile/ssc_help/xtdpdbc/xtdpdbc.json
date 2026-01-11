@@ -1,0 +1,4 @@
+{
+  "command": "xtdpdbc",
+  "abtract": "xtdpdbc implements a bias-corrected method-of-moments estimator for linear dynamic panel data models with fixed or random effects. Higher-order autoregressive models and unbalanced panel data sets are supported. Postestimation commands are available to test for serial correlation and the validity of overidentifying restrictions."
+}

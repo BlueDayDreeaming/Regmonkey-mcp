@@ -1,0 +1,4 @@
+{
+  "command": "reswords",
+  "abtract": "In Stata, names for variables and other objects must be 1-32 characters long, consisting of letters, digits, and underscores, with the first character being a letter or underscore. Stata reserves specific names (e.g., `_n`, `_N`, `_b`, `_se`) for built-in variables and functions, which users cannot use for their own variables. Names are case-sensitive, and while underscores are allowed, it is recommended to avoid starting variable names with them to prevent conflicts with built-in names."
+}

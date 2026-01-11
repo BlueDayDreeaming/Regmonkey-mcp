@@ -1,0 +1,4 @@
+{
+  "command": "c_ml_stata_cv",
+  "abtract": "c_ml_stata_cv is a command for implementing machine learning classification algorithms in Stata 16. It uses the Stata/Python integration (sfi) capability of Stata 16 and allows to implement the following classification algorithms: tree, boosting, random forest, regularized multinomial, neural network, naive Bayes, nearest neighbor, support vector machine. It provides hyper-parameters' optimal tuning via K-fold cross-validation using greed search. For each observation (or instance), this command generates both predicted class probabilities and predicted labels using the Bayes classification rule. This command makes use of the Python Scikit-learn API to carry out both cross-validation and prediction."
+}

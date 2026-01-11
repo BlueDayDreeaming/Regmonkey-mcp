@@ -1,0 +1,4 @@
+{
+  "command": "odbc_dlg",
+  "abtract": "The `odbc_dlg` command facilitates importing data from an ODBC data source and exporting data to an ODBC data source, providing a user-friendly interface for connecting to external databases."
+}

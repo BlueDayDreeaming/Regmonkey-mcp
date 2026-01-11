@@ -1,0 +1,4 @@
+{
+  "command": "spmstard",
+  "abtract": "spmstard estimates Multiparametric Spatio Temporal AutoRegressive Regression Spatial Durbin Cross Sections Models"
+}

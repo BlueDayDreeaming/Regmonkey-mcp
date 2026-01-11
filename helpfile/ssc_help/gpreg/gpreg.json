@@ -1,0 +1,4 @@
+{
+  "command": "gpreg",
+  "abtract": "Estimation of regressions with two dimensions of fixed effects, e.g. worker and firm fixed effects, student and teacher, or patient and doctor fixed effects. This program uses the Guimaraes & Portugal algorithm which has the advantage of being very memory efficient. It also calculates the correct standard errors under the assumption that the error term is homoskedastic and independently distributed."
+}

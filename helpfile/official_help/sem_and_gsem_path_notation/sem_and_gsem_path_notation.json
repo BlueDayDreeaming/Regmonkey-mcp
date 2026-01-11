@@ -1,0 +1,4 @@
+{
+  "command": "sem_and_gsem_path_notation",
+  "abtract": "The `sem_and_gsem_path_notation` command allows users to specify structural equation models (SEMs) using path notation, providing a flexible syntax for defining relationships between variables. For `sem`, additional options like `group()` enable comparisons across different data groups, while `gsem` supports extensions such as family-and-link specifications for generalized response variables, multilevel latent variables, categorical latent variables, and multiple-group models. Both commands modify their syntax based on the specified options."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "twoway_pccapsym",
+  "abtract": "A paired-coordinate capped-symbol plot in Stata creates a visual representation where each observation is depicted as a spike or line connecting two coordinates, (y1var, x1var) and (y2var, x2var), with marker symbols at both ends. This type of plot is useful for illustrating paired data points or changes between two variables for each observation."
+}

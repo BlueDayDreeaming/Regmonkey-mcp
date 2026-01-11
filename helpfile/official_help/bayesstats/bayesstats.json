@@ -1,0 +1,4 @@
+{
+  "command": "bayesstats",
+  "abtract": "The `bayesstats` command provides various Bayesian statistics and diagnostics for models estimated using `bayesmh` or the `bayes` prefix, including effective sample sizes, summary statistics, Bayesian information criteria, Bayes factors, Gelman-Rubin convergence diagnostics, and Bayesian predictive p-values."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sae",
+  "abtract": "sae is a Stata family of functions for small area estimation, using the methodology from Elbers, Lanjouw, and Lanjouw (2003). The package introduces new mata functions and a plugin used to circumvent memory limitations that inevitably arise when working with larger datasets."
+}

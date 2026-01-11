@@ -1,0 +1,4 @@
+{
+  "command": "mkdensity",
+  "abtract": "mkdensity produces kernel density estimates of several variables and graphs the result. As a default, it plots the densities of the given variables in one graph plot. It is also possible to handle panel data type structures using the over() and/or the by() options. mkdensity uses the kdensity command to calculate the underlying densities."
+}

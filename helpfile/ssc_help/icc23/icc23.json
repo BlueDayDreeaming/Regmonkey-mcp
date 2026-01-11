@@ -1,0 +1,4 @@
+{
+  "command": "icc23",
+  "abtract": "ICC23 computes the intra-class correlation for random effects models 2 and 3, as described by Shrout and Fleiss, 1979. (-loneway- computes model 1). The module uses Stata's repeated measures ANOVA command to retrieve the appropriate estimates and degrees of freedom. Keywords: intra-class correlation, random effects model, mixed effects model"
+}

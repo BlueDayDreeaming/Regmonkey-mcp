@@ -1,0 +1,4 @@
+{
+  "command": "stphcoxrcs",
+  "abtract": "stphcoxrcs checks the proportional-hazards assumption for one covariate of interest (binary or continuous) after fitting a model with stcox. In particular, stphcoxrcs models the natural logarithm of analysis time using restricted cubic splines transformations, which are interacted with the covariate specified in varname. A joint Wald (default) or likelihood ratio test of all the interaction terms is carried out to test the proportional-hazards assumption. Lastly, stphcoxrcs produces a graph of the time-varying Hazard Ratio."
+}

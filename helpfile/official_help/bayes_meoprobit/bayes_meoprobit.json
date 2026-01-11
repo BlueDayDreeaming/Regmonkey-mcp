@@ -1,0 +1,4 @@
+{
+  "command": "bayes_meoprobit",
+  "abtract": "The `bayes_meoprobit` command fits a Bayesian multilevel ordered probit regression model to an ordinal outcome, allowing for the analysis of hierarchical or clustered data with ordered categorical responses."
+}

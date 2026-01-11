@@ -1,0 +1,4 @@
+{
+  "command": "lstack",
+  "abtract": "lstack is a wrapper for stack, applicable only if many variables are being stacked into one. The new variable _stack has value labels indicating the original variables. Syntax is otherwise identical to that of stack."
+}

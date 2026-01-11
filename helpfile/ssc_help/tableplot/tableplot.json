@@ -1,0 +1,4 @@
+{
+  "command": "tableplot",
+  "abtract": "tableplot plots the values of a variable in a two-way table format specified by two other variables, which define rows from top to bottom and columns from left to right. The value for each combination of row and column is shown according to a specified plottype, one of rbar, rcap, rcapsym or rspike, with default alignment vertical. The value must be unique for each such combination."
+}

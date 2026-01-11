@@ -1,0 +1,4 @@
+{
+  "command": "cprdhesaeutil",
+  "abtract": "The cprdhesaeutil package is designed for use with the cprdutil package, which creates Stata datasets from text data files produced by the Clinical Practice Research Datalink (CPRD). cprdhesaeutil is a suite of utility programs for inputting linkage text data files produced by CPRD to contain data on the same patients from the Hospital Episode System Accident and Emergency (HES A&E) data warehouse, and creating equivalent Stata datasets in the memory."
+}

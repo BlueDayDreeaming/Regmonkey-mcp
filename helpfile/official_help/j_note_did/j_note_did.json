@@ -1,0 +1,4 @@
+{
+  "command": "j_note_did",
+  "abtract": "The `j_note_did` command is designed to analyze group and time combinations for difference-in-differences (DiD) models. It supports a standard DiD model with one group and one time variable or two group variables, and it can also accommodate a more complex difference-in-difference-in-differences (DiDiD) model with additional group variables."
+}

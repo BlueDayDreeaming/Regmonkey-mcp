@@ -1,0 +1,4 @@
+{
+  "command": "threshold",
+  "abtract": "The `threshold` command extends linear regression by allowing coefficients to vary across different regions defined by a threshold variable being above or below specified values. It supports multiple thresholds, which can be predefined or automatically determined using criteria like BIC, AIC, or HQIC."
+}

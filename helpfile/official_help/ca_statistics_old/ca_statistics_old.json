@@ -1,0 +1,4 @@
+{
+  "command": "ca_statistics_old",
+  "abtract": "The `ca_statistics_old` command in Stata provides detailed statistics for correspondence analysis, including decomposition of inertia, singular values, and various measures for row and column points. It reports metrics such as mass, quality, inertia, and coordinates, offering insights into the relationships and contributions of categories within a correspondence table. The normalization of coordinates is specified in the table title, and summary statistics help assess the fit and explained variance of the analysis."
+}

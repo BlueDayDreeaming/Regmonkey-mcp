@@ -1,0 +1,4 @@
+{
+  "command": "bayes_biprobit_dlg",
+  "abtract": "The `bayes_biprobit_dlg` command facilitates Bayesian bivariate probit regression, enabling the estimation of two binary outcomes with correlated errors, often referred to as Bayesian seemingly unrelated bivariate probit regression. This approach is particularly useful for modeling situations where the binary dependent variables are influenced by shared latent factors."
+}

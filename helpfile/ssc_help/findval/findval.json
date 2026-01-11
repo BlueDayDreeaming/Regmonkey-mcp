@@ -1,0 +1,4 @@
+{
+  "command": "findval",
+  "abtract": "findval finds, lists and stores in r(vars) the variables that take the specified value in the given range or condition. It also optionally marks observations where one of the variables matches the value specifed. If no varlist specified, all variables are included into search. findval can also deal with string values. This is version 1.1 of the software."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "wgtdistrim",
+  "abtract": "wgtdistrim trims extreme sampling weights using the weight distribution approach suggested by Potter (1990)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_binomialp",
+  "abtract": "The `f_binomialp` function calculates the probability mass function (PMF) of a binomial distribution, returning the probability of observing a specific number of successes in a given number of trials, given the probability of success in each trial."
+}

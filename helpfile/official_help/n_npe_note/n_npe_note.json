@@ -1,0 +1,4 @@
+{
+  "command": "n_npe_note",
+  "abtract": "The `n_npe_note` command calculates the expected number of kernel observations used in nonparametric kernel regression, which is the product of the bandwidth values and the total observations. This value reflects the average number of observations each regression uses and is related to the convergence rate of the nonparametric method, which is slower than parametric regression due to the bandwidth's impact on the effective sample size. When the underlying function is linear, the expected kernel observations equal the total observations, and both methods converge at the same rate."
+}

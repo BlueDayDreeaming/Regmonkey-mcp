@@ -1,0 +1,4 @@
+{
+  "command": "f_lnwishartden",
+  "abtract": "The `f_lnwishartden` function calculates the natural logarithm of the density of a Wishart distribution, which is commonly used in multivariate statistical analysis, particularly for modeling covariance matrices. It is a utility function often employed in advanced statistical modeling and simulation tasks."
+}

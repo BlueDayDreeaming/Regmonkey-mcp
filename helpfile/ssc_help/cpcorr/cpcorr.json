@@ -1,0 +1,4 @@
+{
+  "command": "cpcorr",
+  "abtract": "cpcorr produces a matrix of correlations for rowvarlist versus colvarlist. cpspear does the same for Spearman correlations. This matrix may thus be oblong, and need not be square. Both also allow a single varlist."
+}

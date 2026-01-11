@@ -1,0 +1,4 @@
+{
+  "command": "cipolate",
+  "abtract": "cipolate creates newvar = yvar where yvar is not missing and fills in newvar with cubicly interpolated values of yvar where yvar is missing. Interpolated values are based on exact fitting of a cubic curve to two data points before and two data points after each observation for which yvar is missing. cipolate will thus produce missing values whenever fewer than two data points are present on either side. Note that this is not a spline method. Extrapolation is not provided, mainly because of reservations about the general (and even particular) wisdom of extrapolating cubics into the unknown. Some users may wish to extrapolate any remaining missing values linearly using ipolate."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "weibullfit",
+  "abtract": "weibullfit fits a two-parameter Weibull distribution with a scale parameter and a shape parameter, optionally as dependent on covariates. The parameterisation and models supported differ from those in official Stata command streg."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sem_lincom",
+  "abtract": "The `lincom` command is a postestimation tool used after `sem`, `gsem`, and most Stata estimation commands to calculate point estimates, standard errors, z statistics, p-values, and confidence intervals for linear combinations of estimated parameters. It requires the use of the `_b[]` coefficient notation after `sem` and `gsem`, as variable shortcuts for coefficients are not supported in these contexts."
+}

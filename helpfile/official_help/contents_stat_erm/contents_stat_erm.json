@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_erm",
+  "abtract": "The `contents_stat_erm` command provides a listing of help files related to statistical estimation and modeling in Stata, offering a structured overview of available resources for users."
+}

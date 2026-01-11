@@ -1,0 +1,4 @@
+{
+  "command": "anketest",
+  "abtract": "anketest calculates Moran's I and Lagrange Multiplier test statistics and p-values to test for spatial autocorrelation in the residuals of Ordinary Least Squares (OLS), spatial autoregressive (SAR), and instrumental variable models with or without spatially lagged variables (IV or IV-SAR). anketest requires a spatial weights matrix which may exist as a Stata matrix or a Mata file."
+}

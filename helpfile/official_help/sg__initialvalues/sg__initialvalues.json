@@ -1,0 +1,4 @@
+{
+  "command": "sg__initialvalues",
+  "abtract": "The `sg__initialvalues` command allows users to specify initial values for parameters in structural equation modeling (SEM) to improve the iterative fitting process. These starting values can help overcome issues where the software's default choices may not lead to convergence, ensuring more reliable model estimation."
+}

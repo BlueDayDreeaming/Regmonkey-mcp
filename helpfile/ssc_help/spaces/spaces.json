@@ -1,0 +1,4 @@
+{
+  "command": "spaces",
+  "abtract": "spaces parses a string for certain delimiters that are commonly used in Stata output. The string is returned in r(s). The delimiters are replaced by chr(). Default is \";\", which is useful when importing into Excel."
+}

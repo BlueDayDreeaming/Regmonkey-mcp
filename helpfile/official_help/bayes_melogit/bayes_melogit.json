@@ -1,0 +1,4 @@
+{
+  "command": "bayes_melogit",
+  "abtract": "The `bayes_melogit` command fits a Bayesian multilevel logistic regression model to binary outcome data, enabling the analysis of hierarchical or clustered data structures with a focus on Bayesian inference."
+}

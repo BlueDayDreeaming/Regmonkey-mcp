@@ -1,0 +1,4 @@
+{
+  "command": "mvsktest",
+  "abtract": "mvsktest performs an (asymptotic) test for multivariate skewness and kurtosis using the results in Mardia (1970). Separate p-values are given for the multivariate skewness and multivariate kurtosis."
+}

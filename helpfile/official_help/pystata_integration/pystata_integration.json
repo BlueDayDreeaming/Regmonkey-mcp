@@ -1,0 +1,4 @@
+{
+  "command": "pystata_integration",
+  "abtract": "The `pystata_integration` command in Stata provides utilities for embedding Python code, allowing users to execute Python interactively or in scripts within Stata environments. It supports various operations such as creating Python environments, executing statements or scripts, managing Python versions and module paths, and querying system information related to Python integration."
+}

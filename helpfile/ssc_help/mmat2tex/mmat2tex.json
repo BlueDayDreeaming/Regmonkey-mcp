@@ -1,0 +1,4 @@
+{
+  "command": "mmat2tex",
+  "abtract": "mmat2tex exports a Mata matrix into LaTeX table format and saves it. Only the body of the table (i.e. rows and columns) is created, but further LaTeX commands at the beginning and end of the table can be included. The mata matrix can be string, real or complex."
+}

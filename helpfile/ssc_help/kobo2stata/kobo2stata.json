@@ -1,0 +1,4 @@
+{
+  "command": "kobo2stata",
+  "abtract": "kobo2stata combines the information contained in the raw data file and the XLSForm, and creates labelled Stata datasets. The main focus is on applying the variable labels and value labels in the XLSForm to the data. There are also some secondary functions, e.g. the removal of HTML tags from labels. Please read the important remarks below on generating the input files in KoboToolbox."
+}

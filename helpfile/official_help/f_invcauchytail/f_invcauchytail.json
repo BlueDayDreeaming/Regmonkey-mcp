@@ -1,0 +1,4 @@
+{
+  "command": "f_invcauchytail",
+  "abtract": "The `f_invcauchytail` function computes the inverse of the Cauchy cumulative distribution function (CDF) for the upper tail, returning the value of the random variable corresponding to a specified upper-tail probability. It is useful for statistical analyses involving Cauchy distributions, particularly when working with extreme values or tail probabilities."
+}

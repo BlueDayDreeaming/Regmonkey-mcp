@@ -1,0 +1,4 @@
+{
+  "command": "multibar",
+  "abtract": "multibar creates bar and dot graph for overlapping over() categories. multibar is a wrapper for Stata's graph bar and graph dot. When entered correctly, multibar treats overlapping catgories as if they are not overlapping and, therefore, allows use of over()."
+}

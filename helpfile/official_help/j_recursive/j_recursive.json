@@ -1,0 +1,4 @@
+{
+  "command": "j_recursive",
+  "abtract": "The `j_recursive` command is used to triangularize a system, simplifying it into a form where each equation depends only on the variables that come before it in the sequence. This process is useful for solving systems of equations in a structured and efficient manner. For more details, refer to the specified documentation."
+}

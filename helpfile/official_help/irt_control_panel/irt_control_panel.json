@@ -1,0 +1,4 @@
+{
+  "command": "irt_control_panel",
+  "abtract": "The IRT Control Panel is a comprehensive tool for conducting Item Response Theory (IRT) analysis, enabling users to fit IRT models, generate customized reports, and produce various diagnostic graphs, including item and category characteristic curves, test characteristic curves, and information functions."
+}

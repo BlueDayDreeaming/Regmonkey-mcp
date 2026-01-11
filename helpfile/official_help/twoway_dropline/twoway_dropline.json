@@ -1,0 +1,4 @@
+{
+  "command": "twoway_dropline",
+  "abtract": "The `twoway dropline` command in Stata displays numeric (y,x) data as vertical lines that drop from the data points to the x-axis, capped with markers. It is particularly useful for visualizing data that fluctuates around zero, providing a clear representation of deviations from a baseline."
+}

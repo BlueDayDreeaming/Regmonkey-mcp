@@ -1,0 +1,4 @@
+{
+  "command": "bayes_hetregress",
+  "abtract": "The `bayes: hetregress` command in Stata fits a Bayesian heteroskedastic linear regression model to a continuous outcome, allowing for varying error variances across observations. This approach combines Bayesian inference with the modeling of heteroskedasticity, providing a flexible framework for analyzing data with non-constant variance."
+}

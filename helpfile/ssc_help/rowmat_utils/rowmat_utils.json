@@ -1,0 +1,4 @@
+{
+  "command": "rowmat_utils",
+  "abtract": "rowmat_utils allows matrix multiplication and inversion on many matrices simultaneously. Matrices are written as rows of one large matrix upon which computations are carried out. Matrix inversion is via newton iteration."
+}

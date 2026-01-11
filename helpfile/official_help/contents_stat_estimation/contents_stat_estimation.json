@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_estimation",
+  "abtract": "The `contents_stat_estimation` command provides a structured listing of help files related to statistical estimation commands in Stata, offering a comprehensive overview of available estimation techniques and their documentation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sem_test",
+  "abtract": "The `test` command is a postestimation tool used after `sem`, `gsem`, and other Stata estimation commands to perform Wald tests on specified hypotheses. For `sem` and `gsem`, coefficients must be referenced using the `_b[]` notation. Unlike `testparm`, which cannot be used after `sem` or `gsem`, `test` provides a flexible way to test hypotheses by directly specifying coefficient constraints."
+}

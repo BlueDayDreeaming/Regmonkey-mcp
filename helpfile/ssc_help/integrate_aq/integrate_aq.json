@@ -1,0 +1,4 @@
+{
+  "command": "integrate_aq",
+  "abtract": "integrate_aq is an implementation of Gaussian adaptive quadrature, indefinite integrals are handled by using transformations onto a definite integral. Infinity limits are represented by a full stop. The adaptive quadrature splits any single integral, into two integrals, at the mid point. If the two integrals is not close to the overall integral then the sub integrals are split further. By doing the sub-integrals there is some measurement of the error in the integral. Occasionally some integrands can require many sub-integrals and this can take a long time to get an answer and will likely result in a large error."
+}

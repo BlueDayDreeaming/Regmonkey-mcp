@@ -1,0 +1,4 @@
+{
+  "command": "bayes_dsge",
+  "abtract": "The `bayes: dsge` command in Stata fits a Bayesian linear dynamic stochastic general equilibrium (DSGE) model to continuous multivariate time series data, leveraging Bayesian estimation techniques for parameter inference."
+}

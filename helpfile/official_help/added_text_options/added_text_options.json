@@ -1,0 +1,4 @@
+{
+  "command": "added_text_options",
+  "abtract": "The `text()` option adds specified text to a designated location in the plot region, while `ttext()` extends this functionality by allowing the use of a date instead of a numeric x-coordinate when the time axis is formatted as a time variable."
+}

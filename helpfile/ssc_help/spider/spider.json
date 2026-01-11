@@ -1,0 +1,4 @@
+{
+  "command": "spider",
+  "abtract": "This is a Stata package for plotting spider plots. The command is based on the following guide on Medium: Spider plots."
+}

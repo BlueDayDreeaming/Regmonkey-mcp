@@ -1,0 +1,4 @@
+{
+  "command": "logistic_postestimation",
+  "abtract": "The `logistic_postestimation` command provides a suite of tools for analyzing and interpreting results after logistic regression in Stata. It includes commands for generating summary statistics, performing goodness-of-fit tests, calculating and visualizing ROC curves, and graphing sensitivity and specificity. Additionally, it offers standard postestimation features like marginal effects and predictions, though some commands are not compatible with survey or multiple imputation estimation results."
+}

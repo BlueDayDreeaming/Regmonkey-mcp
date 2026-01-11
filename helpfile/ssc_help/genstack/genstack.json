@@ -1,0 +1,4 @@
+{
+  "command": "genstack",
+  "abtract": "Stata can only produce oneway stacked charts. These however, do not allow you to layer other charts. Indeed, Stata is notoriously unfriendly in producing a twoway stacked chart where you have the freedom of layering different chart styles. genstack helps you prepare the data for such charts."
+}

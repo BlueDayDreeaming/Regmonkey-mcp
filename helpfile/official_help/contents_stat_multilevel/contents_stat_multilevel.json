@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_multilevel",
+  "abtract": "The `contents_stat_multilevel` command provides a listing of help files related to multilevel statistical analysis in Stata, offering a comprehensive guide to resources for conducting and understanding multilevel modeling techniques."
+}

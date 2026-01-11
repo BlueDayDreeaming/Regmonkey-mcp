@@ -1,0 +1,4 @@
+{
+  "command": "sicff",
+  "abtract": "sicff takes a 4-digit numeric SIC code (varname) and creates a new variable that contains one of the Fama and French industries. See Ken French's website for more details on the industry classifications."
+}

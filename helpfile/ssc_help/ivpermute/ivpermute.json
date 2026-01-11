@@ -1,0 +1,4 @@
+{
+  "command": "ivpermute",
+  "abtract": "ivpermute estimates 2SLS coefficients using formulas based upon the partitioned regression. Estimates using the partitioned regression are more robust to near collinearity among the instruments than the procedures used by Stata's command ivregress."
+}

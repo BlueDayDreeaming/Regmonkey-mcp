@@ -1,0 +1,4 @@
+{
+  "command": "lognfit",
+  "abtract": "lognfit fits by ML the 2 parameter lognormal distribution to sample observations on a random variable. lognpred calculates statistics summarizing a lognormal distribution which has been fitted using lognfit. Unit record data are assumed (rather than grouped data)."
+}

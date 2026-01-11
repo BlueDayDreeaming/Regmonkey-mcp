@@ -1,0 +1,4 @@
+{
+  "command": "colelms",
+  "abtract": "colelms calculates LMS values, smoothed LMS, and growth reference centiles based in smoothed LMS values. I set df=4 when calculating smoothed LMS values. You are responsible for setting an appropriate df for your data. This is version 0.2 of the software."
+}

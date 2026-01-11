@@ -1,0 +1,4 @@
+{
+  "command": "stpm2cif",
+  "abtract": "stpm2cif can be used after stpm2 (q.v.) to obtain cumulative incidence functions for up to 10 causes of death."
+}

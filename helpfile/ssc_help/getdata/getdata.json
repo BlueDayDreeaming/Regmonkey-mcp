@@ -1,0 +1,4 @@
+{
+  "command": "getdata",
+  "abtract": "getdata imports data from several SDMX Data providers (OECD, EUROSTAT, ECB, IMF, ILO, ...) in raw, cross-sectional, time series or panel data structure using SDMX rest codes."
+}

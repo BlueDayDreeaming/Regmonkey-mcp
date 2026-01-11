@@ -1,0 +1,4 @@
+{
+  "command": "irtgraph_icc",
+  "abtract": "The `irtgraph_icc` command generates item characteristic curves (ICCs) for binary items and category characteristic curves (CCCs) for categorical items based on the currently fitted item response theory (IRT) model. It provides visual representations of how item responses vary with latent trait levels."
+}

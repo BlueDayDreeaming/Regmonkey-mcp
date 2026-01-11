@@ -1,0 +1,4 @@
+{
+  "command": "slogit",
+  "abtract": "The `slogit` command fits Anderson's (1984) maximum-likelihood stereotype logistic regression model, which is suitable for categorical dependent variables when the ordering of categories is ambiguous. Unlike proportional-odds models, stereotype logistic models do not assume proportional odds, offering greater flexibility in modeling relationships."
+}

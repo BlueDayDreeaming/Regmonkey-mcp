@@ -1,0 +1,4 @@
+{
+  "command": "pre",
+  "abtract": "pre is a post-estimation command that calculates the proportional reduction in errors achieved by the model. pre is a measure of the predictive power of a model. This routine is simpler and is applicable to more models than lstat. Stata 7 users should use pre7."
+}

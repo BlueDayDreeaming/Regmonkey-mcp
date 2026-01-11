@@ -1,0 +1,4 @@
+{
+  "command": "eq",
+  "abtract": "The `eq` command is outdated and no longer documented as of Stata version 6.0, though it still functions. Modern multiple-equation estimators now support either an in-line equation syntax or an option-based approach for specifying equations, while the old syntax remains compatible only when setting the version to 5.0."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_lncauchyden",
+  "abtract": "The `f_lncauchyden` function computes the natural logarithm of the probability density function (PDF) for the Cauchy distribution. It is useful for statistical modeling and analysis where the Cauchy distribution is applied, particularly in scenarios requiring log-likelihood calculations."
+}

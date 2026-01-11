@@ -1,0 +1,4 @@
+{
+  "command": "rename_group",
+  "abtract": "The `rename_group` command in Stata allows users to rename multiple variables simultaneously by specifying groups of variables, providing an advanced syntax for batch renaming beyond the basic `rename` command."
+}

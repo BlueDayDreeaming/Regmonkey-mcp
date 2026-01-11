@@ -1,0 +1,4 @@
+{
+  "command": "f_rowsof",
+  "abtract": "The `f_rowsof` function in Stata is used to count the number of rows in a specified matrix or dataset. It provides a convenient way to determine the size of a matrix or the number of observations in a dataset, which can be useful for programming and data manipulation tasks."
+}

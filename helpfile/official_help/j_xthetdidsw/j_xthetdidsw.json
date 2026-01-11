@@ -1,0 +1,4 @@
+{
+  "command": "j_xthetdidsw",
+  "abtract": "The `j_xthetdidsw` command addresses heterogeneous treatment timing effects, allowing for the estimation of varying treatment impacts across groups treated at different times, unlike `xtdidregress`, which assumes a uniform treatment effect regardless of timing."
+}

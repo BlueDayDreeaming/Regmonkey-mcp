@@ -1,0 +1,4 @@
+{
+  "command": "gtsheckman",
+  "abtract": "gtsheckman fits regression models with selection by using Heckman's two-step consistent estimator. It is similar to the two step consistent heckman estimator, but allows for heteroskedasticity in the first step and a more general specification of the control function. Moreover it provides both heteroskedastic robust inference as well as cluster robust inference. Therefore this command encompasses the two step consistent heckman estimator as a special case. The methodology was proposed and studied by Carlson and Joshi (2022)."
+}

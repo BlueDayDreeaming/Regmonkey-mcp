@@ -1,0 +1,4 @@
+{
+  "command": "biplotvlab",
+  "abtract": "biplotvlab allows displaying on a biplot graph the labels of the variables instead of the names of the variables. If no label is defined for one or several variables, the names of these variables are displayed instead. biplotvlab replaces the official biplot command."
+}

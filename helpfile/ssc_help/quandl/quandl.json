@@ -1,0 +1,4 @@
+{
+  "command": "quandl",
+  "abtract": "Quandl is a collaboratively-curated portal to millions of time-series datasets. The command quandl pulls any dataset specified by the user from Quandl using the Quandl API."
+}

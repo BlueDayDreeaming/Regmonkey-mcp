@@ -1,0 +1,4 @@
+{
+  "command": "limits",
+  "abtract": "The `limits` command in Stata provides details on the maximum size limits for various components across different Stata versions, including Stata/MP and Stata/SE. These limits cover aspects such as the number of observations, variables, right-hand side variables, command length, options, expressions, and other programming elements, with Stata/MP generally offering significantly higher limits compared to Stata/SE."
+}

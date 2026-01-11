@@ -1,0 +1,4 @@
+{
+  "command": "rename",
+  "abtract": "The `rename` command in Stata changes the name of an existing variable to a new name while keeping the variable's contents unchanged. It is useful for renaming individual variables or groups of variables as needed."
+}

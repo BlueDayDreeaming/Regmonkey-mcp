@@ -1,0 +1,4 @@
+{
+  "command": "f_lnmvnormalden",
+  "abtract": "The `f_lnmvnormalden` function calculates the natural logarithm of the multivariate normal density for a given set of variables, mean vector, and covariance matrix. It is useful for statistical modeling and likelihood calculations in multivariate normal distributions."
+}

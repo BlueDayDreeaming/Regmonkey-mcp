@@ -1,0 +1,4 @@
+{
+  "command": "checkdlgfiles",
+  "abtract": "The `checkdlgfiles` command is a utility designed by StataCorp to ensure that `.dlg` files are free of linkage errors, helping to maintain the integrity and functionality of dialog files within Stata."
+}

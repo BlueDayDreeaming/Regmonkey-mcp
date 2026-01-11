@@ -1,0 +1,4 @@
+{
+  "command": "des2",
+  "abtract": "des2 describes the data in memory. The program is very similar to describe, but with clickable output. A click on varname tabulates varname, a click on the value label evokes label list."
+}

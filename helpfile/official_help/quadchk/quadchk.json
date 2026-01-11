@@ -1,0 +1,4 @@
+{
+  "command": "quadchk",
+  "abtract": "quadchk evaluates the quadrature approximation used in random-effects estimators by refitting models with varying numbers of quadrature points and comparing the results, while respecting most options from the original model."
+}

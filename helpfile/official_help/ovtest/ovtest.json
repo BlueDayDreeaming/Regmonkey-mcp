@@ -1,0 +1,4 @@
+{
+  "command": "ovtest",
+  "abtract": "The `ovtest` command is an outdated Stata command used for detecting omitted variable bias in regression models. As of Stata 9, it has been replaced by the `estat ovtest` command, which offers improved functionality and integration with modern Stata features. Other related outdated commands have also been updated with newer alternatives."
+}

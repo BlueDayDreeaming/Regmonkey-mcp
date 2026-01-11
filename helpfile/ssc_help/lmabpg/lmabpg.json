@@ -1,0 +1,4 @@
+{
+  "command": "lmabpg",
+  "abtract": "lmabpg computes OLS Autocorrelation Breusch-Pagan-Godfrey Test at Higher Order AR(p)"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "grtext",
+  "abtract": "grtext helps creating graph texts with nonstandard characters, i.e., characters not available on the keyboard. grtext uses Unicode and requires Stata version 14 or higher."
+}

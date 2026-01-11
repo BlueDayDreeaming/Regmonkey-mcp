@@ -1,0 +1,4 @@
+{
+  "command": "f_invweibull",
+  "abtract": "The `f_invweibull` function computes the inverse of the Weibull cumulative distribution function (CDF), returning the value of the random variable corresponding to a given probability. It is commonly used in survival analysis and reliability engineering to model time-to-failure data."
+}

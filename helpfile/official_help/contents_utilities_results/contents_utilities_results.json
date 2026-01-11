@@ -1,0 +1,4 @@
+{
+  "command": "contents_utilities_results",
+  "abtract": "The `contents_utilities_results` command provides a listing of help files related to utilities, specifically focusing on results utilities within the Stata environment. It helps users navigate and access documentation for various utility commands that manage and display results."
+}

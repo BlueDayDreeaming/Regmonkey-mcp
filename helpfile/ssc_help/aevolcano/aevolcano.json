@@ -1,0 +1,4 @@
+{
+  "command": "aevolcano",
+  "abtract": "aevolcano creates a volcano plot for adverse event data from a two-arm clinical trial, as proposed by Zink, Wolfinger, and Mann (2013). The volcano plot is a means of displaying the incidence of multiple adverse events simultaneously. Each bubble represents an event, the size of which indicates total frequency of that event, colour is used to indicate direction of treatment effect and colour saturation corresponds to the statistical significance of the treatment effect. The volcano plot can help to identify potential differences in the adverse event profile between treatment arms. aevolcs creates a volcano plot for summary level adverse event data from a two-arm clinical trial."
+}

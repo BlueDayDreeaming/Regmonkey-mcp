@@ -1,0 +1,4 @@
+{
+  "command": "datetime_display_formats",
+  "abtract": "Stata stores dates and times as numerical values in various units, which can be formatted for display in different styles, such as %td for dates or %tc for combined date and time, allowing users to customize the appearance of these values to suit their needs."
+}

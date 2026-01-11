@@ -1,0 +1,4 @@
+{
+  "command": "scheme_graph_dot",
+  "abtract": "The `scheme_graph_dot` command in Stata provides settings to control the appearance of graphs created using the `graph dot` command. It allows customization of plot regions, gaps between dot lines, and the overall look of dot plots, offering detailed control over the visual presentation of categorical data. Additional settings for marker appearance and shared graph characteristics can be adjusted separately."
+}

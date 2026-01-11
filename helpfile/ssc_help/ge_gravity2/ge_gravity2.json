@@ -1,0 +1,4 @@
+{
+  "command": "ge_gravity2",
+  "abtract": "ge_gravity2 Solves and simulates a gravity model with a positive supply elasticity as described in the article by Campos, Reggio, and Timini (2024)."
+}

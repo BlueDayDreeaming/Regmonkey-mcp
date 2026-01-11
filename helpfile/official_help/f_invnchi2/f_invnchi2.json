@@ -1,0 +1,4 @@
+{
+  "command": "f_invnchi2",
+  "abtract": "The `f_invnchi2` function in Stata calculates the inverse cumulative distribution function (CDF) of the noncentral chi-squared distribution, returning the value of the random variable corresponding to a specified cumulative probability. This function is useful for statistical analyses involving noncentral chi-squared distributions, such as power calculations or hypothesis testing."
+}

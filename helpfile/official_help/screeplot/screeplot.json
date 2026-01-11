@@ -1,0 +1,4 @@
+{
+  "command": "screeplot",
+  "abtract": "The `screeplot` command generates a scree plot of eigenvalues from a covariance or correlation matrix, automatically retrieving eigenvalues after various factor analysis and principal component analysis commands. It can also plot singular values after specific regression commands, canonical correlations, or eigenvalues from other analyses, and allows manual specification of eigenvalues for custom plots."
+}

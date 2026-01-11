@@ -1,0 +1,4 @@
+{
+  "command": "mfpmi",
+  "abtract": "mfpmi provides the programs mfpmi and mfpmi_wald (and related) to build multivariable fractional polynomial models in multiply imputed data using likelihood ratio-type or Wald-type tests."
+}

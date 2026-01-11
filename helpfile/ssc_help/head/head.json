@@ -1,0 +1,4 @@
+{
+  "command": "head",
+  "abtract": "Prints the head observations (first observations in data set); mimics the head() function in R and head command in Linux."
+}

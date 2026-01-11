@@ -1,0 +1,4 @@
+{
+  "command": "textstyle",
+  "abtract": "The `textstyle` option in Stata defines the overall appearance of single lines of text, typically used within options like `mltextstyle()` in commands such as `twoway scatter`. It allows for specifying a list of text styles, separated by spaces, with shorthand options available for easier specification."
+}

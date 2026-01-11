@@ -1,0 +1,4 @@
+{
+  "command": "synlight",
+  "abtract": "synlight is a HTML-based syntax highlighter for Stata. It translates SMCL to an HTML and highlights the syntax through pre and post processing. The current version provides several styles including Stata, imbi, daring, midnight, sunset, desert, and blackforest."
+}

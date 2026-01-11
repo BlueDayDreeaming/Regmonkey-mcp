@@ -1,0 +1,4 @@
+{
+  "command": "import_spss",
+  "abtract": "The `import_spss` command in Stata allows users to read IBM SPSS Statistics (.sav) files (version 16 or higher) or compressed (.zsav) files (version 21 or higher) into Stata, supporting up to 32,766 variables (or 2,048 in Stata/BE). If the SPSS file contains more variables than the limit, it can be split into multiple Stata datasets. The related `export_spss` command writes Stata data to an SPSS (.sav) file."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "tabulate_twoway",
+  "abtract": "The `tabulate_twoway` command in Stata generates a two-way frequency table and calculates various measures of association, such as Pearson's chi-squared, Cramér's V, and Goodman and Kruskal's gamma. It respects the line size of the Results window for better readability and offers options for customizing the output, including immediate commands for specific table formats."
+}

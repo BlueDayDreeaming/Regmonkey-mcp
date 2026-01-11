@@ -1,0 +1,4 @@
+{
+  "command": "gcode",
+  "abtract": "Gcode module downloads geocode data from google server (API V3) for location/address typed in stata command window. The module displays search results in stata output window and allows user to check availability of geocode data for a given address and search format. The module requires json file reader module `insheetjson' written by Erik Lindsley."
+}

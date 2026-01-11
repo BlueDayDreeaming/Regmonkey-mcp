@@ -1,0 +1,4 @@
+{
+  "command": "f_invlogistictail",
+  "abtract": "The `f_invlogistictail` function computes the inverse of the logistic cumulative distribution function (CDF) for a given probability value, returning the corresponding quantile. It is used to determine the value at which the logistic CDF equals the specified probability."
+}

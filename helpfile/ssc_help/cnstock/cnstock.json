@@ -1,0 +1,4 @@
+{
+  "command": "cnstock",
+  "abtract": "Downloads stock names and stock codes for China's listed companies from China Finance Information Network(www.cfi.cn)."
+}

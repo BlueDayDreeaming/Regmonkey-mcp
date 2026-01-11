@@ -1,0 +1,4 @@
+{
+  "command": "lmfreg2",
+  "abtract": "lmadw2 computes 2SLS-IV Linear vs Log-Linear Functional Form Tests"
+}

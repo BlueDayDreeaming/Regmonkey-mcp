@@ -1,0 +1,4 @@
+{
+  "command": "lmoments",
+  "abtract": "lmoments generates L-moments and derived statistics. L-moments offer a systematic, satisfying and indeed elegant approach to the summarization of theoretical distributions and data samples and have applications in the estimation of parameters and of quantiles, and in hypothesis tests for probability distributions. See Hosking, J.R.M. 1992. Moments or L moments? An example comparing two measures of distributional shape. American Statistician 46, 186-189. This is version 6.0.0 of the software. Stata 10 is required for lmoments and for an ancillary command lmose. (Previous versions are also included as lmoments9, lmoments8 and lmoments6, for which the minimum requirements are Stata 9, 8 and 6 respectively.)"
+}

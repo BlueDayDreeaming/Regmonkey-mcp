@@ -1,0 +1,4 @@
+{
+  "command": "rc2",
+  "abtract": "rc2 estimates Goodman's Row and Columns model 2. This is also available as an option in mclest in the mcl package. The difference is that mclest estimates the model as a multinomial logit and requires restructuring of the data, whereas rc2 estimates the model using poisson."
+}

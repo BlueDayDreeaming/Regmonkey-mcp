@@ -1,0 +1,4 @@
+{
+  "command": "datetime_relative_dates",
+  "abtract": "This command provides functions to calculate relative dates, such as birthdays in different years or dates in subsequent years, as well as functions to retrieve the current date and datetime."
+}

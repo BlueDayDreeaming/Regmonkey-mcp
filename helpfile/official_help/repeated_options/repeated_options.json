@@ -1,0 +1,4 @@
+{
+  "command": "repeated_options",
+  "abtract": "The `repeated_options` command in Stata categorizes options allowed with the `graph` command into specific groups: unique, rightmost, merged-implicit, and merged-explicit. Each category defines how options are processed and applied in graph commands, as detailed further in the documentation."
+}

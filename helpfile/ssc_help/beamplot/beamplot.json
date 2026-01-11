@@ -1,0 +1,4 @@
+{
+  "command": "beamplot",
+  "abtract": "beamplot produces horizontal dotplots using beams. The dots represent individual data points, possibly rounded slightly within bins. The beams extend from minimum to maximum for each group or variable plotted. Each beam rests on a fulcrum, by default at the mean of its data."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "labelutil",
+  "abtract": "Mata functions Labels_v2() and Labelvar() create multiple value labels."
+}

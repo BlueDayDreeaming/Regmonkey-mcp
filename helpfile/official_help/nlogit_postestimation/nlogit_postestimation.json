@@ -1,0 +1,4 @@
+{
+  "command": "nlogit_postestimation",
+  "abtract": "The `nlogit_postestimation` command provides tools for analyzing results after fitting a nested logit model using the `nlogit` command in Stata. It includes specialized commands for generating alternative summary statistics and standard postestimation features, such as predicting probabilities, linear predictors, conditional probabilities, and inclusive values at various levels of the hierarchy. The `predict` command is particularly useful for creating new variables containing these predictions, with options to specify the level of the hierarchy and handle missing values based on the estimation method used."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "tabstat2excel",
+  "abtract": "tabstat2excel exports summary statistics (n, mean, median, min, and max) for a numeric variable or several numeric variables with variable labels to an Excel file."
+}

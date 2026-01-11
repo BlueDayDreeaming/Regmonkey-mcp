@@ -1,0 +1,4 @@
+{
+  "command": "copyright_jsoup",
+  "abtract": "The `copyright_jsoup` command in Stata acknowledges the use of portions of the jsoup library under the permission granted by its authors, including the copyright notice and license terms. It highlights the software's permissive license, which allows for unrestricted use, modification, and distribution, while emphasizing that the software is provided without warranties or liability."
+}

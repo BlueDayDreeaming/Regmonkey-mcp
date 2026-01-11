@@ -1,0 +1,4 @@
+{
+  "command": "loneway",
+  "abtract": "The `loneway` command in Stata performs one-way analysis of variance (ANOVA) without the restriction of having fewer than 376 levels for factors. It provides additional outputs such as the intraclass correlation, its standard error and confidence interval, the reliability of group-averaged means, and the standard deviations of group and within-group effects."
+}

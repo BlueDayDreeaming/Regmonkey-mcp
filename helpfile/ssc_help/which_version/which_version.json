@@ -1,0 +1,4 @@
+{
+  "command": "which_version",
+  "abtract": "which_version is a variation of the which command and returns its results in s(). which_version returns the full path and filename and, if found, the programmer's version number."
+}

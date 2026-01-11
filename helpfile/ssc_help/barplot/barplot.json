@@ -1,0 +1,4 @@
+{
+  "command": "barplot",
+  "abtract": "barplot produces a plot of the variables in yvarlist against xvar. Each variable in yvarlist is plotted as a series of unshaded bars rising above or falling below one or more base lines. The height of each bar is given by the y variable, the width via the width option, the base via the base option and the horizontal centre of each bar by xvar. This is version 1.4.0 of the software."
+}

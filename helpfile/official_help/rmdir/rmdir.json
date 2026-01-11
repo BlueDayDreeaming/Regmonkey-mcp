@@ -1,0 +1,4 @@
+{
+  "command": "rmdir",
+  "abtract": "The `rmdir` command is used to delete an empty directory (folder) in Stata. It ensures that the specified directory is empty before removal to prevent accidental deletion of non-empty directories."
+}

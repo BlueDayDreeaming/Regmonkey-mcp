@@ -1,0 +1,4 @@
+{
+  "command": "collect_style_table",
+  "abtract": "The `collect_style_table` command in Stata specifies the styling properties for table headers. It is used when multiple tables are created via the `collect layout` command, allowing control over how the headers of each table are displayed."
+}

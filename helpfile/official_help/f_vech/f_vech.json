@@ -1,0 +1,4 @@
+{
+  "command": "f_vech",
+  "abtract": "The `f_vech` function extracts the lower triangular elements of a symmetric matrix, typically used in econometric models to represent the variance-covariance matrix in a compact form. It is particularly useful for handling symmetric matrices efficiently by storing only the necessary elements."
+}

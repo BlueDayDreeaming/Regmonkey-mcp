@@ -1,0 +1,4 @@
+{
+  "command": "power_twoproportions_cluster",
+  "abtract": "The `power_twoproportions_cluster` command in Stata is used to calculate group-specific numbers of clusters, cluster sizes, power, or the experimental-group proportion for a two-sample proportions test in a cluster randomized design (CRD). It allows users to determine these parameters based on various inputs, such as cluster sizes, power, and proportions for both the control and experimental groups, facilitating power and sample-size analysis tailored to CRD studies."
+}

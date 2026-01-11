@@ -1,0 +1,4 @@
+{
+  "command": "fmm_estat_eform",
+  "abtract": "The `fmm_estat_eform` command in Stata is used to report exponentiated coefficients and their standard errors after estimation, providing a convenient way to redisplay results in a transformed format."
+}

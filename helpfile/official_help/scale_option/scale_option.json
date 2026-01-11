@@ -1,0 +1,4 @@
+{
+  "command": "scale_option",
+  "abtract": "The `scale()` option adjusts the size of all text, markers, and line widths on a graph, allowing for larger or smaller visual elements as needed."
+}

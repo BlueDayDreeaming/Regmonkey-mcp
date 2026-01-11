@@ -1,0 +1,4 @@
+{
+  "command": "est_table_equations",
+  "abtract": "The `est_table_equations` command in Stata allows users to specify how equations from multiple models should be matched and displayed in an estimates table. It supports various matching patterns, including matching equations by number across models, assigning custom names to matched equations, and specifying equation numbers for each model individually. This flexibility enables users to create customized tables that align equations meaningfully across different models."
+}

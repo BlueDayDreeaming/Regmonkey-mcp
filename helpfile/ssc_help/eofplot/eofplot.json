@@ -1,0 +1,4 @@
+{
+  "command": "eofplot",
+  "abtract": "eofplot plots coefficients or loadings of principal components or factors after pca or factor in sequence in relation to all the variables used in the analysis. It is thus a profile or parallel coordinates plot of the matrix e(L) (or e(r_L) when that exists)."
+}

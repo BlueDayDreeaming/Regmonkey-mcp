@@ -1,0 +1,4 @@
+{
+  "command": "f_dow",
+  "abtract": "The `f_dow` command is a function designed to calculate the day of the week for a given date, returning a numerical value representing the day (e.g., 1 for Monday, 7 for Sunday). It is useful for date manipulation and analysis tasks in Stata."
+}

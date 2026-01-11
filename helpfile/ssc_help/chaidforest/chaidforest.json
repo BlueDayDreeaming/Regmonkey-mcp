@@ -1,0 +1,4 @@
+{
+  "command": "chaidforest",
+  "abtract": "Implements random forest ensemble classifier (Breiman, 2001; Machine Learning) using the CHAID (Chi-square automated interaction detection; Kass, 1980; Applied Statistics) algorithm as the base learner. Includes a module to obtain predicted values from the random forest."
+}

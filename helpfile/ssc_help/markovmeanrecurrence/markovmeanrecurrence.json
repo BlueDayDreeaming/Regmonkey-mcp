@@ -1,0 +1,4 @@
+{
+  "command": "markovmeanrecurrence",
+  "abtract": "markovmeanrecurrence computes the mean recurrence time for an ergodic Markov chain, which is the average time it takes for a process, starting from a specific state, to return to that same state (Grinstead and Snell, 2012)."
+}

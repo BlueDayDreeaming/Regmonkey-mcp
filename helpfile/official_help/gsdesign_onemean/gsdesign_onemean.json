@@ -1,0 +1,4 @@
+{
+  "command": "gsdesign_onemean",
+  "abtract": "The `gsdesign onemean` command calculates stopping boundaries and sample sizes for interim analyses in clinical trials using a one-sample mean test with a group sequential design, allowing for stopping decisions based on efficacy, futility, or both. It is useful for adaptive trial designs where early stopping criteria are necessary. For fixed-sample size calculations or stopping boundaries without sample sizes, alternative commands are available."
+}

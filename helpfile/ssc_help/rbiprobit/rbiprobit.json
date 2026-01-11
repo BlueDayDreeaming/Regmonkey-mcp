@@ -1,0 +1,4 @@
+{
+  "command": "rbiprobit",
+  "abtract": "rbiprobit is a user-written command that fits a recursive bivariate probit regression using maximum likelihood estimation. The model involves an outcome equation and a treatment equation, whereas the treatment variable is an endogenous explanatory variable of the outcome equation. Both dependent variables have to be binary. Postestimation commands allow to compute various treatment effects and a decomposition of marginal effects."
+}

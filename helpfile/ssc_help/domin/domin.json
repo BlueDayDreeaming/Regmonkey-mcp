@@ -1,0 +1,4 @@
+{
+  "command": "domin",
+  "abtract": "domin conducts dominance analysis (Budescu, 1993; Psychological Bulletin) which computes general, conditional statistics, as well as complete dominance designations for a user supplied regression model. All dominance analysis statistics are to evaluate a variable's relative importance in reducing prediction error in the prediction of some (set of) dependent variable(s). Includes 4 wrapper modules to conduct multivariate and linear mixed effect regression dominance analysis, to accommodate official and user-contributed postestimation commands that compute fit statistics, and to accommodate multiply imputed data."
+}

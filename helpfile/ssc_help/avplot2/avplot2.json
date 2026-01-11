@@ -1,0 +1,4 @@
+{
+  "command": "avplot2",
+  "abtract": "These modules offer variants on official Stata's avplot and avplots. The differences are cosmetic. With avplots2 the text size may be set temporarily. The numeric results shown for b, se and t are by default shown to 3 decimal places. The result for t is shown on the t2title, not the t1title. The axis titles are more verbal and less symbolic. Labelling of axes defaults to xla yla. gap(4) is the default. A title may be more placed on the avplots2 image more easily."
+}

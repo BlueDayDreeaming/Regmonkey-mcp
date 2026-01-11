@@ -1,0 +1,4 @@
+{
+  "command": "dprobit",
+  "abtract": "The `dprobit` command in Stata fits maximum-likelihood probit models and provides marginal effects, showing the change in probability for continuous variables and discrete changes for dummy variables. It serves as an alternative to the `probit` command, which reports coefficients, and can be used for grouped data with additional post-estimation options available."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "tobit_postestimation",
+  "abtract": "The `tobit_postestimation` command provides tools for analyzing and predicting outcomes after fitting a Tobit model in Stata. It includes commands for generating marginal means, predictive margins, and various types of predictions such as linear predictions, standard errors, probabilities, and expected values, with specific options for customizing these outputs."
+}

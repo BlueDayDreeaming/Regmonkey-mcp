@@ -1,0 +1,4 @@
+{
+  "command": "recode",
+  "abtract": "The `recode` command in Stata modifies the values of numeric variables based on specified rules, leaving values unchanged unless they meet a rule or an `otherwise` rule is defined. It supports value ranges, minimum and maximum values, and transformations for missing values, and allows for defining value labels during the recoding process to ensure consistency."
+}

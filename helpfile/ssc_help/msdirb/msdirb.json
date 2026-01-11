@@ -1,0 +1,4 @@
+{
+  "command": "msdirb",
+  "abtract": "msdirb inputs a directory specification and a file list specification recognised by MS-DOS, and generates in the memory a new Stata dataset, with 1 observation per file in the list, and data on the directory and/or the name of the file. It works by using the MS-DOS dir command, with the switch /b to specify display of filenames only and an output file, and using insheet to input the filenames from this output file into a Stata dataset in memory. This new Stata dataset can then be used for mass-processing of the specified files. This is frequently done by reading the values of the file variables into Stata macros with numbered macro names, and then by looping over these numbered macro names to process the files one at a time. msdirb is designed to work only under a Microsoft Windows operating environment."
+}

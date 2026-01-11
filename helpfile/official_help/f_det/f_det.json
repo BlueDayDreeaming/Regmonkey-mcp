@@ -1,0 +1,4 @@
+{
+  "command": "f_det",
+  "abtract": "The `f_det` command calculates the determinant of a square matrix, which is a scalar value that provides important information about the matrix's properties, such as invertibility and the volume scaling factor in linear transformations."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "plugin",
+  "abtract": "The `plugin` command in Stata enables users to dynamically link compiled C-language libraries, allowing them to extend Stata's functionality by adding new commands. This approach complements ado-files and Mata, offering an alternative method for integrating custom code into Stata's environment. For those interested in Java-based plugins, additional resources are available."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "options",
+  "abtract": "Options in Stata are added to commands by appending a comma followed by a list of options separated by spaces, such as `chi2`, `row`, and `col` in the example `tabulate region agecat, chi2 row col`. These options can be toggles that enable or disable certain features, or they may require arguments like numbers, strings, or variables, depending on the specific option."
+}

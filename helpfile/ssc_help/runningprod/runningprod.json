@@ -1,0 +1,4 @@
+{
+  "command": "runningprod",
+  "abtract": "runningprod() returns a vector of the same dimension as x containing the running product of the argument vector x. By default, missing values turn the product to missing. The user may optionally specify how missing values in x are treated. After installing, issue commands 'net get runningprod' and 'do runningprod.mata.do' to compile the function."
+}

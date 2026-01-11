@@ -1,0 +1,4 @@
+{
+  "command": "singleb",
+  "abtract": "This command uses maximum likelihood (under the assumption of normality) to estimate the single-bounded dichotomous choice model for contingent valuation (Cameron and James, 1987). This command provides an alternative to the estimation via probit. The main advantage of this procedure is that we directly obtain point estimates (and standard errors) for the marginal effects of a change in the explanatory variable on the WTP."
+}

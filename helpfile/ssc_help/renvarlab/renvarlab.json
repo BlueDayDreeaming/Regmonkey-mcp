@@ -1,0 +1,4 @@
+{
+  "command": "renvarlab",
+  "abtract": "This command is an extension of renvars (also available from SSC), which renames a list of variables by applying the given transformation to all of the variables. It has all of the options as its predecessor, but with the additional ability to use variable labels to construct new names for variables. If the label is to be used, but no transformation option is provided, the variable label is converted to a valid Stata variable name. The command will not rename any variable unless all of the resulting new names specified are acceptable as new variable names. Transformations that result in a name that is the same as the old name are ignored. Variable labels, value labels, formats, and characteristics are maintained."
+}

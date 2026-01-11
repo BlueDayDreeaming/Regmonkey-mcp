@@ -1,0 +1,4 @@
+{
+  "command": "gs2slsar",
+  "abtract": "gs2sls estimates Generalized Spatial Autoregressive Two Stage Least Squares Regression"
+}

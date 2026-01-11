@@ -1,0 +1,4 @@
+{
+  "command": "f_nbinomialtail",
+  "abtract": "The `f_nbinomialtail` function calculates the upper tail probability of a negative binomial distribution, which is useful for statistical analyses involving count data with overdispersion. It computes the probability of observing a value greater than or equal to a specified number of successes, given the number of failures and the probability of success."
+}

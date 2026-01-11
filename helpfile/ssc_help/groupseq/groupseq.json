@@ -1,0 +1,4 @@
+{
+  "command": "groupseq",
+  "abtract": "A selection of functions to determine the boundaries and sample size required by several common group sequential designs, for two-arm trials with continuous outcome variables."
+}

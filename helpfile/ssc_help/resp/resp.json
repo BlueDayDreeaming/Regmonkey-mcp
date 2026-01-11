@@ -1,0 +1,4 @@
+{
+  "command": "resp",
+  "abtract": "This package includes an extension for the egen function to generate the Activity Index (AI) as well as the Activity Index (AI), the Relative Patent Activity (RPA) and the Relative Specialization Index (RSI)."
+}

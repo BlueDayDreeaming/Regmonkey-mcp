@@ -1,0 +1,4 @@
+{
+  "command": "gph",
+  "abtract": "The `gph` command offers programmers access to Stata's low-level graphic routines, enabling the creation of virtually any graph programmatically. Additionally, the high-level `graph` command includes the `bbox()` option, allowing graphical output to be placed in a specified screen area, making it usable as a subroutine within programs."
+}

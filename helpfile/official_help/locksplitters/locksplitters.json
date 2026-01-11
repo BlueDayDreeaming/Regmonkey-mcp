@@ -1,0 +1,4 @@
+{
+  "command": "locksplitters",
+  "abtract": "The `locksplitters` command in Stata controls whether splitters (the edges between docked windows) can resize adjacent windows on Windows computers. Setting it to `on` locks splitters, preventing them from resizing dockable windows, while `off` allows splitters to resize windows. The default setting is `off`, enabling resizing functionality."
+}

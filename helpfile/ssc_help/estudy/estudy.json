@@ -1,0 +1,4 @@
+{
+  "command": "estudy",
+  "abtract": "estudy performs an event study, permitting to specify multiple varlists and event windows (up to six), allowing both parametric and non-parametric diagnostics. Several options allow the user to customize the analytical set-up."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "orthog",
+  "abtract": "The `orthog` command orthogonalizes a set of variables using a modified Gram-Schmidt procedure, generating a new set of orthogonal variables. The order of input variables influences the orthogonalization process, so important variables should be listed first. The command is computationally intensive, with execution time increasing quadratically with the number of variables, making it slower for large datasets."
+}

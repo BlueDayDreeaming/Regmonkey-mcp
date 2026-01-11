@@ -1,0 +1,4 @@
+{
+  "command": "edfreg",
+  "abtract": "edfreg computes bias adjusted standard errors and effective degrees of freedom corrections for robust and clustered covariance matrices. These covariance estimates may place weight on a subset of residuals. edfreg calculates the bias and variance of the covariance estimate in the case of iid normal errors and uses these to adjust the standard error and degrees of freedom for each estimated coefficient, which has been found to improve the accuracy of statistical inference for both iid normal and non-iid non-normal errors."
+}

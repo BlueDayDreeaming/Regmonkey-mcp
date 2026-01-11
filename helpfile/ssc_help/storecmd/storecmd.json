@@ -1,0 +1,4 @@
+{
+  "command": "storecmd",
+  "abtract": "storecmd executes a command line. If successful, meaning that there were no errors, that command line is stored as a named characteristic. stowcmd stows away a command line in a characteristic for future use. repcmd executes the command stored in a named characteristic. These routines require Stata 7 or better. Users of Stata 6 may use the commands storecmd6, repcmd6, stowcmd6."
+}

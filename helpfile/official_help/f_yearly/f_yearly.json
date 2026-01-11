@@ -1,0 +1,4 @@
+{
+  "command": "f_yearly",
+  "abtract": "The `f_yearly` command is a function designed to process or analyze data on an annual basis, likely aggregating or summarizing information over yearly intervals. It is typically used for time-series data manipulation or analysis where yearly trends or summaries are required."
+}

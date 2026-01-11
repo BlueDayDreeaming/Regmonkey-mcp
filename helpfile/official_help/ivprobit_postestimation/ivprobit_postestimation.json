@@ -1,0 +1,4 @@
+{
+  "command": "ivprobit_postestimation",
+  "abtract": "The `ivprobit_postestimation` command provides a suite of tools for analyzing results after running an instrumental variables probit model (`ivprobit`). It includes commands for reporting summary statistics, error correlations and covariances, ROC analysis, and sensitivity/specificity graphs, but is not compatible with the two-step estimator or survey (`svy`) prefix. Standard postestimation commands like marginal effects and seemingly unrelated estimation are also available, with some restrictions."
+}

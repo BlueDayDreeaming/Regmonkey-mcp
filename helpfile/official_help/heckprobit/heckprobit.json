@@ -1,0 +1,4 @@
+{
+  "command": "heckprobit",
+  "abtract": "The `heckprobit` command in Stata fits maximum-likelihood probit models that account for sample selection bias, allowing for the estimation of outcomes where the selection process and the outcome process are correlated."
+}

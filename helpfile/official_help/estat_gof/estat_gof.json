@@ -1,0 +1,4 @@
+{
+  "command": "estat_gof",
+  "abtract": "The `estat gof` command is used to perform goodness-of-fit tests after estimation commands in Stata, allowing users to assess how well a model fits the data by evaluating the distribution of residuals or other relevant statistics."
+}

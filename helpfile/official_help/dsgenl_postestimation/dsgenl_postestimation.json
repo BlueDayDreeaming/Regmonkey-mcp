@@ -1,0 +1,4 @@
+{
+  "command": "dsgenl_postestimation",
+  "abtract": "The `dsgenl_postestimation` command provides a suite of tools for analyzing models estimated using the `dsgenl` command in Stata. These tools include commands for displaying model-implied covariance matrices, policy matrices, stability assessments, steady-state values, transition matrices, and impulse response functions (IRFs) and forecast error variance decompositions (FEVDs). Additionally, the `predict` command allows users to generate predictions for observed and latent variables, with options for static and dynamic forecasting, as well as controlling the timing of dynamic predictions."
+}

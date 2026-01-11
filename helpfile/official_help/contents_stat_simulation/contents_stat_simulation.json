@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_simulation",
+  "abtract": "The `contents_stat_simulation` command provides a listing of help files related to statistical simulation in Stata, offering a comprehensive overview of available resources for conducting and understanding simulation-based statistical analyses."
+}

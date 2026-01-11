@@ -1,0 +1,4 @@
+{
+  "command": "fmmlc",
+  "abtract": "fmmlc is a postestimation command for fmm that provides a convenient overview of latent class posterior probabilities, classification of subjects based on most-likely latent class membership, average posterior probabilities by latent class, the quality of a classification (entropy), and several information criteria."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "insheetjson",
+  "abtract": "There are many data sources now out on the Internet \"web\" that operate by a URL query, and then respond with data formatted in JavaScript Object Notation (JSON). This command is designed to support querying those sources in a user-configurable way to get just the data you want from the source."
+}

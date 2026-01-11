@@ -1,0 +1,4 @@
+{
+  "command": "pr_options",
+  "abtract": "The `pr_options` are used in conjunction with the `graph print` command in Stata to customize the printing of graphs, as detailed in the `graph print` help file."
+}

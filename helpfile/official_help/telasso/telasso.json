@@ -1,0 +1,4 @@
+{
+  "command": "telasso",
+  "abtract": "telasso estimates treatment effects (ATE, ATET, and POMs) using augmented inverse-probability weighting (AIPW) and lasso methods for variable selection from observational data, accommodating various outcome types and leveraging the double-robust property of AIPW estimators."
+}

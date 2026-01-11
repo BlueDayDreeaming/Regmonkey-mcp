@@ -1,0 +1,4 @@
+{
+  "command": "twitter2stata",
+  "abtract": "twitter2stata imports data from Twitter using Twitter's REST API. Before using these commands, you must first grant twitter2stata access to your account."
+}

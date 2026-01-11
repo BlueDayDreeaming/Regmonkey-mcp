@@ -1,0 +1,4 @@
+{
+  "command": "reventries",
+  "abtract": "The `reventries` command in Stata allows users to set the maximum number of commands stored in the History window, ensuring that the window retains the last specified number of interactive commands during a Stata session."
+}

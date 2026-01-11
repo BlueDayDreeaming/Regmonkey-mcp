@@ -1,0 +1,4 @@
+{
+  "command": "bayes_binreg",
+  "abtract": "The `bayes_binreg` command fits a Bayesian binomial regression model to binary outcomes, allowing for various link functions to model the relationship between predictors and the probability of the outcome. It leverages Bayesian estimation methods to provide posterior distributions for model parameters."
+}

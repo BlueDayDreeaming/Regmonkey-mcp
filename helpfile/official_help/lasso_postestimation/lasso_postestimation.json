@@ -1,0 +1,4 @@
+{
+  "command": "lasso_postestimation",
+  "abtract": "The `lasso_postestimation` command provides a suite of tools for analyzing and interpreting models estimated using lasso, sqrtlasso, or elasticnet methods. These tools include plotting functions for Bayesian information criteria, coefficient paths, and cross-validation, as well as commands for displaying selected coefficients, assessing goodness of fit, and examining estimation results. Additionally, standard postestimation commands for predictions and model diagnostics are available, tailored to the specific model type used."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "axisstyle",
+  "abtract": "Axis styles in Stata are used within scheme files to define the appearance of axes, including tick marks, labels, lines, grid rules, and spacing, but they are not directly accessible through commands and are typically not modified."
+}

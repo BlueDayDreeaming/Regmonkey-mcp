@@ -1,0 +1,4 @@
+{
+  "command": "conddens",
+  "abtract": "conddens estimates flexible parametric densities of a true variable conditional on its observed value (which can be missing) and other predictors. The command can be used on a validation dataset and the resulting parameter estimates can be passed to a program like cddens in order to obtain consistent estimates if the true values are not available, such as in public use data."
+}

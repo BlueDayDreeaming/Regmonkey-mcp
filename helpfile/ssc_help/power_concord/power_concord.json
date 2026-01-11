@@ -1,0 +1,4 @@
+{
+  "command": "power_concord",
+  "abtract": "power concord computes power and sample size for Lin's concordance coefficient using the \"simplified method\" described in Lin et al. (2012). For the case of two raters with a single reading per rater, the computations of the power and sample size are simplified by using the upper bound of the variance of each estimate of the agreement indices (see page 72 of Lin et al. [2012] for details)."
+}

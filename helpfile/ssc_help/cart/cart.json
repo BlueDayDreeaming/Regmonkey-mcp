@@ -1,0 +1,4 @@
+{
+  "command": "cart",
+  "abtract": "This program performs a CART analysis for failure time data. It uses the martingale residuals of a Cox model to calculate (approximate) chisquare values for all possible cutpoints on all the CART covariates."
+}

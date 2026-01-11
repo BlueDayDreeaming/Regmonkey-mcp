@@ -1,0 +1,4 @@
+{
+  "command": "lassoknots",
+  "abtract": "The `lassoknots` command in Stata displays a table of knots, which are the lambda values where variables enter or leave the model during lasso regression. It shows variable additions or removals across successive lambda values, along with measures of fit and, when applicable, cross-validation (CV) or BIC functions for model selection. This command is particularly useful for evaluating different lambda values and selecting an alternative lambda* based on fit measures."
+}

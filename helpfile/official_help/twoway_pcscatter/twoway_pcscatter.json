@@ -1,0 +1,4 @@
+{
+  "command": "twoway_pcscatter",
+  "abtract": "The `twoway pcscatter` command in Stata creates a scatter plot with markers for each point defined by the coordinates `(y1var, x1var)` and `(y2var, x2var)`. It is used to visualize the relationship between two sets of variables in a two-dimensional space."
+}

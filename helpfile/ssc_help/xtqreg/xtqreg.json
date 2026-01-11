@@ -1,0 +1,4 @@
+{
+  "command": "xtqreg",
+  "abtract": "xtqreg estimates quantile regressions with fixed effects using the method of Machado and Santos Silva (J. Econometrics, 2018)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "graph_display",
+  "abtract": "The `graph display` command in Stata is used to redisplay a graph that has been previously created and stored in memory, allowing users to view or manipulate the graph without recreating it."
+}

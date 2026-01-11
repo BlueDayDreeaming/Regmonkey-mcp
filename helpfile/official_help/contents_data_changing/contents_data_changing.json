@@ -1,0 +1,4 @@
+{
+  "command": "contents_data_changing",
+  "abtract": "The `contents_data_changing` command provides a structured overview of Stata commands and features related to data manipulation and management, specifically focusing on help file listings that detail how to modify and transform datasets. It serves as a reference guide for users seeking to understand and utilize various data-changing functionalities within Stata."
+}

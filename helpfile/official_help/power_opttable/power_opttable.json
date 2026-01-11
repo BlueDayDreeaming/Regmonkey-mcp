@@ -1,0 +1,4 @@
+{
+  "command": "power_opttable",
+  "abtract": "The `power, table` command in Stata displays power analysis results in a tabular format, automatically invoked when multiple elements are specified in the command's arguments or options. It is particularly useful for viewing tabular results alongside graphs or when generating results iteratively in loops, while the `notable` option can suppress table output, especially when graphical output is preferred."
+}

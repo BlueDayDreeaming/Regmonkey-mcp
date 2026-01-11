@@ -1,0 +1,4 @@
+{
+  "command": "getref",
+  "abtract": "The getref.ado program simulates retrieval of academic references from CNKI and Google Scholar by generating placeholder reference data. This is a demonstration version that shows the program structure and output formats without connecting to actual academic databases."
+}

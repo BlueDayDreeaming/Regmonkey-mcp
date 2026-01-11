@@ -1,0 +1,4 @@
+{
+  "command": "stkap",
+  "abtract": "stkap graphs the Kaplan-Meier survivor function by categories of one or more nominal X variables adjusted for covariates. The only difference between this and sts graph is the covariates are centered by default based on the observations used in the analysis, or can be set to specified values. If the adjust option is not specified, stkap reduces to unadjusted KM plots; You must have stset your data before using this command."
+}

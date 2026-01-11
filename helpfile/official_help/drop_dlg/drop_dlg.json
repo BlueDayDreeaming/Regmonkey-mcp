@@ -1,0 +1,4 @@
+{
+  "command": "drop_dlg",
+  "abtract": "The `drop_dlg` command provides a graphical interface for managing observations in Stata, allowing users to drop or keep specific observations based on defined criteria. This tool simplifies the process of data filtering and manipulation through an intuitive dialog box."
+}

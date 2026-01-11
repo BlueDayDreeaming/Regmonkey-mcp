@@ -1,0 +1,4 @@
+{
+  "command": "elix22",
+  "abtract": "elix22 computes Elixhauser comorbidities based on ICD-10-CM codes valid from October 2015 through September 2022. This updated Elixhauser version (2022.1) was developed as part of the Healthcare Cost and Utilization Project (HCUP), a Federal-State-Industry partnership sponsored by the Agency for Healthcare Research and Quality. The number of comorbidity measures increases from 29, in the original Elixhauser specifications (Elixhauser et al. 1998), to 38 starting in v2021.1, with three measures added, five measures modified to create 12 more specific measures, and one measure discontinued."
+}

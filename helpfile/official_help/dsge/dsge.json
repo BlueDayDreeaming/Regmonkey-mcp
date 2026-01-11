@@ -1,0 +1,4 @@
+{
+  "command": "dsge",
+  "abtract": "The `dsge` command in Stata fits linear dynamic stochastic general equilibrium (DSGE) models to multiple time series, enabling the analysis of economic systems where expectations of future variable values influence current behavior. These models, grounded in economic theory, allow for parameter interpretations that align with theoretical constructs."
+}

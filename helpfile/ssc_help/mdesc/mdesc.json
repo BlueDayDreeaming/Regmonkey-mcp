@@ -1,0 +1,4 @@
+{
+  "command": "mdesc",
+  "abtract": "Produces a table with the number of missing values, total number of cases, and percent missing for each variable in varlist. mdesc works with both numeric and character variables."
+}

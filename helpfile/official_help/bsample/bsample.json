@@ -1,0 +1,4 @@
+{
+  "command": "bsample",
+  "abtract": "The `bsample` command in Stata generates a bootstrap sample by randomly selecting observations with replacement from the current dataset. It allows for sampling clusters instead of individual observations and can also perform stratified sampling to ensure representation across specific groups."
+}

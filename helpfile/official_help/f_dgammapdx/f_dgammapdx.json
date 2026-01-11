@@ -1,0 +1,4 @@
+{
+  "command": "f_dgammapdx",
+  "abtract": "The `f_dgammapdx` function computes the derivative of the gamma probability density function (PDF) with respect to its shape parameter, providing a tool for analyzing the sensitivity of gamma distributions to changes in their shape parameters."
+}

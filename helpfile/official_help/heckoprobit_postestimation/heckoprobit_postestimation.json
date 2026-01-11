@@ -1,0 +1,4 @@
+{
+  "command": "heckoprobit_postestimation",
+  "abtract": "The `heckoprobit_postestimation` command provides postestimation tools for models estimated using the `heckoprobit` command, offering options to calculate marginal means, predictive margins, marginal effects, and average marginal effects. It also includes a `predict` command for generating various predictions such as probabilities, linear predictions, and standard errors, with specific options for handling selection effects and outcomes."
+}

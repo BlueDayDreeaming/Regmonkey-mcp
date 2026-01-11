@@ -1,0 +1,4 @@
+{
+  "command": "f_atan2",
+  "abtract": "The `f_atan2` function in Stata calculates the arctangent of the ratio of two numbers, returning the angle in radians between the positive x-axis and the point (x, y) on the Cartesian plane. It is useful for determining the angle in a two-dimensional Cartesian coordinate system, handling cases where x is zero and ensuring the correct quadrant is identified."
+}

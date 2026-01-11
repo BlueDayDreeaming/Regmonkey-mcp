@@ -1,0 +1,4 @@
+{
+  "command": "bayes_cloglog",
+  "abtract": "The `bayes_cloglog` command fits a Bayesian complementary log-log regression model to binary outcome data, allowing for Bayesian inference on the parameters of the model. It extends the standard complementary log-log regression by incorporating Bayesian methods for estimation and inference."
+}

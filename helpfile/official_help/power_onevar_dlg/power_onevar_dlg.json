@@ -1,0 +1,4 @@
+{
+  "command": "power_onevar_dlg",
+  "abtract": "The `power_onevar_dlg` command performs power analysis for one-sample variance and standard deviation tests, allowing users to evaluate the statistical power of their tests based on specified parameters."
+}

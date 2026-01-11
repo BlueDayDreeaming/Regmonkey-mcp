@@ -1,0 +1,4 @@
+{
+  "command": "f_binormal",
+  "abtract": "The `f_binormal` function in Stata calculates the probability density function (PDF) of the bivariate normal distribution, which is useful for modeling the joint distribution of two normally distributed random variables. It takes into account the means, variances, and correlation between the two variables to compute the PDF at specified points."
+}

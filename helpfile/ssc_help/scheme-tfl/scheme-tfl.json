@@ -1,0 +1,4 @@
+{
+  "command": "scheme-tfl",
+  "abtract": "The tfl scheme uses Transport for London's corporate colour pallette applied to Stata graphs. It is an easily recognised, vibrant colour scheme. The scheme was written for those who wish to use something other than the standard schemes and colours in Stata."
+}

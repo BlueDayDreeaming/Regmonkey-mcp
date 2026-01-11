@@ -1,0 +1,4 @@
+{
+  "command": "f_weekly",
+  "abtract": "The `f_weekly` command is a function designed to process or analyze data on a weekly basis, likely facilitating tasks such as time-series analysis, data aggregation, or date manipulation specific to weekly intervals. It may be particularly useful for handling datasets with temporal components where weekly granularity is required."
+}

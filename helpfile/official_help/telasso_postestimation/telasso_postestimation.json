@@ -1,0 +1,4 @@
+{
+  "command": "telasso_postestimation",
+  "abtract": "The `telasso_postestimation` command provides a suite of tools for analyzing and visualizing results after performing lasso estimation with the `telasso` command. These tools include balance checks, diagnostic plots for Bayesian information criterion and cross-validation, coefficient path visualization, and selection of alternative lambda values. Additionally, standard postestimation commands like `predict` are available for generating predictions such as treatment effects, conditional means, and propensity scores."
+}

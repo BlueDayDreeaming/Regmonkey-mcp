@@ -1,0 +1,4 @@
+{
+  "command": "irf",
+  "abtract": "The `irf` command in Stata is used to create and manage IRF (Impulse-Response Function) files, which store estimates of IRFs, dynamic-multiplier functions, and forecast-error variance decompositions (FEVDs) generated after estimation using various models. These files facilitate the analysis and interpretation of dynamic relationships and forecast uncertainty in time series data. For detailed guidance on interpreting IRFs and FEVDs, refer to the related documentation."
+}

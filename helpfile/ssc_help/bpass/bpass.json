@@ -1,0 +1,4 @@
+{
+  "command": "bpass",
+  "abtract": "bpass filters time series data using an approximation to the band pass filter as discussed in the paper \"The Band Pass Filter\" by Lawrence J. Christiano and Terry J. Fitzgerald (1999)."
+}

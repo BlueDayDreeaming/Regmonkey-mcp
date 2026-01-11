@@ -1,0 +1,4 @@
+{
+  "command": "spivregress_postestimation",
+  "abtract": "The `spivregress_postestimation` command provides tools for analyzing spatial instrumental variable regression models estimated using `spivregress`. It includes specialized commands for calculating direct, indirect, and total impacts, as well as standard postestimation features like marginal means, predictive margins, and residuals. The `predict` command allows users to generate various predictions, including reduced-form means, direct and indirect effects, and residuals, based on the estimated model."
+}

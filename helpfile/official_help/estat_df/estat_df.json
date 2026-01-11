@@ -1,0 +1,4 @@
+{
+  "command": "estat_df",
+  "abtract": "`estat df` is a post-estimation command used after running a mixed-effects model in Stata. It calculates and displays the degrees of freedom for each fixed effect using various methods, enabling comparison of different DF approaches, and allows for continuing post-estimation analyses with a different DF method without re-running the model."
+}

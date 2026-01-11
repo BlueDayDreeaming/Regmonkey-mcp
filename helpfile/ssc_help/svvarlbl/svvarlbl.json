@@ -1,0 +1,4 @@
+{
+  "command": "svvarlbl",
+  "abtract": "This program works like label save, but it stores the variable labels instead of the value labels. The resulting file can be used as a do file to label other variables in another dataset with the same labels."
+}

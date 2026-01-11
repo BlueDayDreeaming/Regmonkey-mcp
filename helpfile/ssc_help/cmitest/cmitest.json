@@ -1,0 +1,4 @@
+{
+  "command": "cmitest",
+  "abtract": "This package includes two commands -- cmi_test and cmi_interval -- to implement the testing and inference methods for conditional moment inequalities/equalities models proposed in Andrews and Shi (2013). The command cmi_test tests the validity of a finite number of conditional moment equalities and/or inequalities. The command cmi_interval returns the confidence interval for a one-dimensional parameter defined by intersection bounds."
+}

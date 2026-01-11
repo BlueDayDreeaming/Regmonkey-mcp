@@ -1,0 +1,4 @@
+{
+  "command": "ellip6",
+  "abtract": "This is a major update of ellip (STB-46: gr32). ellip6 is version 1.2 of ellip for Stata 6 for graphing confidence ellipses. ellip6 has been more tested than previous versions. ellip6 also has three new boundary constants, a replace option and other new and improved options. The pool() option requires the gphdt and gphsave files, which are installed as part of this package. Stata 7 users should use ellip7, which is version 1.3."
+}

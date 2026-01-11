@@ -1,0 +1,4 @@
+{
+  "command": "power_exponential",
+  "abtract": "The `power_exponential` command calculates sample size or power for survival analysis comparing two exponential survivor functions using parametric tests for hazard differences. It supports unequal group allocation, flexible subject accrual patterns, and group-specific follow-up losses, with options for uniform or truncated exponential accrual distributions and exponential loss distributions. The computations can be performed using either a conditional or unconditional approach."
+}

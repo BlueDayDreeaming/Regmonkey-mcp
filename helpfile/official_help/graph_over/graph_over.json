@@ -1,0 +1,4 @@
+{
+  "command": "graph_over",
+  "abtract": "The `graph_over` command provides options for creating grouped or stacked visualizations in bar charts, box plots, and dot charts by using the `over()` option to categorize data based on specified variables. This allows for the comparison of data across different groups within a single graph."
+}

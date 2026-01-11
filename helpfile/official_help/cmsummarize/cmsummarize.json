@@ -1,0 +1,4 @@
+{
+  "command": "cmsummarize",
+  "abtract": "`cmsummarize` computes summary statistics for one or more variables, grouped by chosen alternatives, and optionally by time for panel choice data. It is particularly useful for analyzing grouped data where summary statistics are needed for different alternatives or time periods."
+}

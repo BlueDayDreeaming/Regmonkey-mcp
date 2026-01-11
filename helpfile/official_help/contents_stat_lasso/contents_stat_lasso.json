@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_lasso",
+  "abtract": "The `contents_stat_lasso` command provides a listing of help files related to statistical methods and tools in Stata, specifically focusing on LASSO (Least Absolute Shrinkage and Selection Operator) techniques. It helps users navigate and access detailed documentation for various LASSO-related commands and features within the statistical analysis suite."
+}

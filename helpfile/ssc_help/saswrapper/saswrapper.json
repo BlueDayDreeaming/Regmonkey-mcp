@@ -1,0 +1,4 @@
+{
+  "command": "saswrapper",
+  "abtract": "saswrapper runs a SAS program in batch and prints the output in the Stata results window/log file. This usually occurs by specifying a SAS program file after using, but saswrapper can also run SAS code specified by the pre_sas_prog() and/or post_sas_prog() options. By default, saswrapper will save the current data in memory using savasas and make it available in SAS's WORK library. If that is not desired, use the nodata option. The usesas option tells saswrapper to load the last SAS dataset created in the WORK library by the submitted SAS program into Stata using the SAVASTATA SAS macro."
+}

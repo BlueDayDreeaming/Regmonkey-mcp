@@ -1,0 +1,4 @@
+{
+  "command": "rca",
+  "abtract": "RCA calculates revealed comparative advantage (RCA) indices including Balassa revealed comparative advantage index (Balassa, 1965), symmetric revealed comparative advantage index (Laursen, 1998), weighted revealed comparative advantage index (Proudman, 2000) & additive revealed comparative advantage index (Hoen, 2006)."
+}

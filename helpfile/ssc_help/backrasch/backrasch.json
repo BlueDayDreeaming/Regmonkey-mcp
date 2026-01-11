@@ -1,0 +1,4 @@
+{
+  "command": "backrasch",
+  "abtract": "backrasch realizes a Backward procedure on a Rasch model: the items are removed one per one if they have a bad fit to the Rasch model. The fit of the items is evaluated by a first-order statistics (test R1c, R1m or Q1) It is possible to build several sub-scales of items, the second sub-scale is build with the items unselected in the first sub-scales, the third one with the items unselected in the two first sub-scales, and so on... By default, the parameters of the Rasch model are estimated by conditional maximum likelihood (CML), but it is possible to estimate them by marginal maximum likelihood (MML) or generalized estimating equations (GEE). The raschtestv7 package (q.v.) must be installed to use backrasch."
+}

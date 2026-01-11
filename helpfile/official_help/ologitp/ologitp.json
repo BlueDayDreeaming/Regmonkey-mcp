@@ -1,0 +1,4 @@
+{
+  "command": "ologitp",
+  "abtract": "The command `ologitp` is outdated as of Stata 6.0 and has been replaced by newer functionality. Users should refer to the postestimation help file for the specific estimation command to understand how to use the updated `predict` command after estimation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "teffects_ra",
+  "abtract": "The `teffects ra` command in Stata estimates treatment effects, including average treatment effects, effects on the treated, and potential outcome means, using regression adjustment. It works with various outcome types (continuous, binary, count, fractional, or nonnegative) and supports multivalued treatments, leveraging contrasts of treatment-specific predicted outcomes to account for observational data."
+}

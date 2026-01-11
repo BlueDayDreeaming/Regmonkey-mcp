@@ -1,0 +1,4 @@
+{
+  "command": "flavors",
+  "abtract": "This help file describes the different \"flavors\" of Stata available prior to Stata 17, including Stata/MP, Stata/SE, and Stata/IC, highlighting their features, size limits, and performance differences. It also explains that Stata is platform-independent, allowing seamless file sharing across systems, though hardware specifications like memory and speed can impact performance."
+}

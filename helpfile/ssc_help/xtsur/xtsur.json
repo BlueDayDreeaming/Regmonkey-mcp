@@ -1,0 +1,4 @@
+{
+  "command": "xtsur",
+  "abtract": "xtsur fits a many-equation seemingly-unrelated regression (SUR) model of the y1 variable on the x1 variables and the y2 variable on the x1 or x2 variables and etc..., using random effect estimators in the context of unbalanced panel data. The approach for this command is based on constructing a stepwise algorithm using Generalized Least Squares (GLS) and the Maximum Likelihood (ML) procedures. The method is originally developed by Erik Biorn (Journal of Econometrics, 2004)."
+}

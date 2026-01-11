@@ -1,0 +1,4 @@
+{
+  "command": "pwmc",
+  "abtract": "pwmc performs pairwise comparisons of means. Confidence intervals are derived using procedures allowing for unequal variances across groups. Dunnett's C, GH and T2 procedures are implemented."
+}

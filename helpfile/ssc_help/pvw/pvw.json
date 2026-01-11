@@ -1,0 +1,4 @@
+{
+  "command": "pvw",
+  "abtract": "pvw implements the predictive value weighting approach for adjustment for misclassification in a binary covariate in a logistic regression model, as proposed by Lyles and Lin (2010). At present the command allows the user to specify fixed values for the sensitivity and specificity, and these are allowed to vary between cases and controls. In addition, the user must specify the covariates which are to be included in a model for the misclassified version of the variable given the outcome and other variables (Z|Y,C in the notation of Lyles and Lin (2010)). From this the command calculates predictive values, which are used to perform a weighted logistic regression model. Standard errors, p-values and confidence intervals are calculated using the bootstrap. The default behavior is to resample stratified on outcome, consistent with a case-control design. Specification of the cohort option performs unstratified bootstrap resampling."
+}

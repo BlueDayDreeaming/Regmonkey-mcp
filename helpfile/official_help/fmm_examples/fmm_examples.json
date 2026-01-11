@@ -1,0 +1,4 @@
+{
+  "command": "fmm_examples",
+  "abtract": "The `fmm_examples` command provides a collection of examples demonstrating the use of finite mixture models in Stata, including mixture of linear regression models, covariates for class membership, testing coefficients across class models, component-specific covariates, mixture of Poisson regression models, zero-inflated models, and mixture cure models for survival data. These examples illustrate various applications and techniques for analyzing data with latent class structures."
+}

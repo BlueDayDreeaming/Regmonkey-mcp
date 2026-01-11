@@ -1,0 +1,4 @@
+{
+  "command": "cluster_kmeans",
+  "abtract": "The `cluster_kmeans` command performs k-means partition cluster analysis, grouping observations into clusters based on their similarity. It is part of a suite of cluster analysis commands in Stata, offering a method for unsupervised learning and data segmentation."
+}

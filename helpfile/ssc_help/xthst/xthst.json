@@ -1,0 +1,4 @@
+{
+  "command": "xthst",
+  "abtract": "xthst performs a test of slope homogeneity in panels with a large number observations of the cross-sectional (N) and time (T) dimension. The test is based on Pesaran, Yamagata (2008, Journal of Econometrics) and Blomquist, Westerlund (2013, Economic Letters). The null hypothesis of the test is of homogenous slopes, implying that all slope coefficients are identical across cross-sectional units. xthst can be used for both balanced and unbalanced panels, supports strictly and weakly exogenous regressors, cross-sectional dependence and serial correlated errors."
+}

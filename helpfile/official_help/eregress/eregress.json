@@ -1,0 +1,4 @@
+{
+  "command": "eregress",
+  "abtract": "`eregress` fits a linear regression model that handles endogenous covariates, nonrandom treatment assignment, and endogenous sample selection, accommodating continuous, binary, or ordinal endogenous variables, while `xteregress` extends this functionality to include random effects and account for within-panel or group correlation."
+}

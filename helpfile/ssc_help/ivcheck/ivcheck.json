@@ -1,0 +1,4 @@
+{
+  "command": "ivcheck",
+  "abtract": "ivcheck produces a phase diagram that can be used to assess the question whether the mean squared estimation error with IVs will be larger than that from OLS given the data at hand. Specifically, given a reasonable lower bound for the OLS bias, one can confirm whether the IV at hand can produce a better estimate (i.e. with lower bias) of the true effect parameter than the OLS, without knowing the true level of contamination in the IV."
+}

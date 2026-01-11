@@ -1,0 +1,4 @@
+{
+  "command": "scheme_graph_twoway",
+  "abtract": "The `scheme_graph_twoway` command manages settings that control the overall appearance of graphs created using the `twoway` command in Stata. It includes entries for customizing plot regions and styles, with specific options for scatter, line, area, bar, sunflower, and histogram plots, while also sharing some appearance settings with other graph types."
+}

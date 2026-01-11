@@ -1,0 +1,4 @@
+{
+  "command": "testnl",
+  "abtract": "`testnl` performs Wald-type tests for both linear and nonlinear hypotheses about the parameters of the most recently estimated model. It uses the delta method to approximate p-values, suitable for large samples, and can handle simultaneous-equality hypotheses. It is versatile for testing both types of hypotheses, though `test` may be faster for linear hypotheses alone."
+}

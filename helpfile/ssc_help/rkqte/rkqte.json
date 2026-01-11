@@ -1,0 +1,4 @@
+{
+  "command": "rkqte",
+  "abtract": "rkqte executes estimation and robust inference for quantile treatment effects (QTE) in regression kink designs (RKD) based on Chen, Chiang, and Sasaki (Econometric Theory, 2020). The command takes an outcome variable y, a binary treatment variable d, and a running variable or forcing variable x. The primary results consist of estimates and a uniform 95% confidence band of QTEs across multiple quantiles. In addition to these primary results, the command also conducts tests of: 1. the null hypothesis that the QTEs are zero for all the quantiles (i.e., uniformly null treatment effects); and 2. the null hypothesis that the QTEs are constant across all the quantiles (i.e., homogeneous treatment effects) against the alternative of heterogeneous treatment effects."
+}

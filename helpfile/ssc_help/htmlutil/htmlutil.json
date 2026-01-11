@@ -1,0 +1,4 @@
+{
+  "command": "htmlutil",
+  "abtract": "The htmlutil package is a suite of file handling utilities for producing Hypertext Markup Language (HTML) files in Stata. The user can open the file for input using htmlopen, and close the file using htmlclose. In between these statements, the user can insert linked images from files using htmlimg, insert hypertext links using htmllink, insert HTML tables using the listtab package, and insert more HTML using the tfinsert package. The packages tfinsert and listtab are downloadable from SSC."
+}

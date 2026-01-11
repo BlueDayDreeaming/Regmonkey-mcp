@@ -1,0 +1,4 @@
+{
+  "command": "eivreg_postestimation",
+  "abtract": "The `eivreg_postestimation` command provides postestimation tools for models estimated using `eivreg`, including commands for calculating marginal means, predictive margins, and linear predictions. The `predict` command generates linear predictions assuming no measurement error in covariates, while `margins` estimates margins of response for these predictions. Both commands support in-sample and out-of-sample calculations, with options to restrict analysis to the estimation sample."
+}

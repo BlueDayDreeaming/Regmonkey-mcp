@@ -1,0 +1,4 @@
+{
+  "command": "anova_postestimation",
+  "abtract": "The `anova_postestimation` command provides a suite of tools for analyzing and diagnosing models estimated using ANOVA, including influence statistics, tests for heteroskedasticity, specification tests, effect sizes, and various diagnostic plots. It also supports standard postestimation features like marginal means, predictive margins, and hypothesis testing, with syntax similar to that of `regress postestimation`."
+}

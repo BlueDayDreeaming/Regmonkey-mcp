@@ -1,0 +1,4 @@
+{
+  "command": "programming_functions",
+  "abtract": "The `programming_functions` command provides a collection of programming functions in Stata, enabling users to perform various operations such as string manipulation, mathematical computations, and data transformations within their scripts or programs. These functions are essential for automating tasks, customizing workflows, and enhancing the functionality of Stata programs."
+}

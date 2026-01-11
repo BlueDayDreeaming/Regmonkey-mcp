@@ -1,0 +1,4 @@
+{
+  "command": "post",
+  "abtract": "The `post` command suite in Stata provides utilities for programmers to conduct Monte Carlo experiments by saving results to a file on disk. It includes commands to declare a new dataset (`postfile`), add observations (`post`), finalize the dataset (`postclose`), and manage open postfiles (`postutil dir` and `postutil clear`), all while keeping the in-memory data intact."
+}

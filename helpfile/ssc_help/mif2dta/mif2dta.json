@@ -1,0 +1,4 @@
+{
+  "command": "mif2dta",
+  "abtract": "This is a program that converts MapInfo Interchange Format boundary files into Stata boundary files to be used with the latest release of the -tmap- package."
+}

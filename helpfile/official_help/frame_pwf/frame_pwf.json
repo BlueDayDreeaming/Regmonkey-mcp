@@ -1,0 +1,4 @@
+{
+  "command": "frame_pwf",
+  "abtract": "The `frame_pwf` command displays the name of the current frame, also referred to as the working frame. It is equivalent to simply typing `frame` or `pwf` alone."
+}

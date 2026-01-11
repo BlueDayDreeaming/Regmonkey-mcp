@@ -1,0 +1,4 @@
+{
+  "command": "sort",
+  "abtract": "The `sort` command in Stata arranges observations in ascending order based on the values of specified variables, handling missing numeric values as largest and sorting string variables with null strings first and uppercase letters before lowercase. Observations outside the specified range remain unchanged, and the dataset is marked as sorted unless explicitly prevented."
+}

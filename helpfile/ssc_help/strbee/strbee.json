@@ -1,0 +1,4 @@
+{
+  "command": "strbee",
+  "abtract": "strbee analyzes a two-arm clinical trial with a survival outcome, in which some subjects may \"crossover\" or \"switch\" to receive the treatment of the other arm. The model is the Rank-Preserving Structural Nested Failure Time Model (RPSFTM) of Robins and Tsiatis (1991) with many newer features."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "xtivreg28",
+  "abtract": "xtivreg28 implements IV/GMM estimation of the fixed-effects and first-differences panel data models with possibly endogenous regressors. It is essentially a wrapper for ivreg28, which must be installed for xtivreg28 to run. Users of Stata versions 9+ should use xtivreg2. xtivreg28 supports all the estimation and reporting options of ivreg28; see help ivreg28 for full descriptions and examples. In particular, all the statistics available with ivreg28 (heteroskedastic, cluster- and autocorrelation-robust covariance matrix and standard errors, overidentification and orthogonality tests, first-stage and weak/underidentification statistics, etc.) are also supported by xtivreg2 and will be reported with any degrees-of-freedom adjustments required for a panel data estimation."
+}

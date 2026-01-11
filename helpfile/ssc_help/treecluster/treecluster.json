@@ -1,0 +1,4 @@
+{
+  "command": "treecluster",
+  "abtract": "The command plots hierarchical data in a tree cluster layout. The last layer determines the placement of higher tier \"parent\" layers. The tree layout can be switched between horizontal Cartesian and circular Polar coodinates."
+}

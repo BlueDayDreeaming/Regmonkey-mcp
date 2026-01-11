@@ -1,0 +1,4 @@
+{
+  "command": "f_invcloglog",
+  "abtract": "The `f_invcloglog` function computes the inverse complementary log-log (cloglog) transformation, which is commonly used in survival analysis and generalized linear models to link probabilities to linear predictors. It is particularly useful for modeling rare events or when the response variable is binary, transforming probabilities to the real number line."
+}

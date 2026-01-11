@@ -1,0 +1,4 @@
+{
+  "command": "kdmany",
+  "abtract": "This command performs kernel density estimation for several variables and combines those estimates on a single graph. Optionally it can operate on the logs of the variables specified."
+}

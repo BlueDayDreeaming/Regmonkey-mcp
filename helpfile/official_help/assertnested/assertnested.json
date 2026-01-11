@@ -1,0 +1,4 @@
+{
+  "command": "assertnested",
+  "abtract": "The `assertnested` command checks whether the values of specified variables are nested within the values of other variables. If the variables are nested, the command runs silently; otherwise, it reports an error and returns a code of 459."
+}

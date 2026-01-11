@@ -1,0 +1,4 @@
+{
+  "command": "save",
+  "abtract": "The `save` command in Stata stores the current dataset in memory to a file on disk, using the specified filename or the last known filename if none is provided. It supports saving datasets in various `.dta` formats compatible with different Stata versions, accommodating datasets with up to 32,767 variables or more for Stata/MP versions 15 and later. For datasets containing alias variables introduced in Stata 18, additional steps may be required to ensure compatibility with older versions."
+}

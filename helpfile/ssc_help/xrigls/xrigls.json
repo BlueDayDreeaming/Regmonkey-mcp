@@ -1,0 +1,4 @@
+{
+  "command": "xrigls",
+  "abtract": "xrigls calculates reference intervals for yvar based on the xvar- (e.g. age-) specific mean and standard deviation of yvar. yvar is assumed to be Normally distributed. This is an update of a program published in STB-38. This is version 3.0.0 of the software."
+}

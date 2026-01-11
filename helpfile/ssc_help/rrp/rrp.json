@@ -1,0 +1,4 @@
+{
+  "command": "rrp",
+  "abtract": "rrp implements a Rescaled Regression Prediction (RRP) using two samples in two steps. First it creates a new variable, by imputing the dependent variable in the current sample, using the stored first-stage regression, fitted in the sample that contains the dependent variable and the proxies. The samples can be in different datasets or can be appended, indexed by a sample identifier. The command requires the proxy variables in the two samples (first-stage regression and in proxies()) to have the same name (order does not matter). The user needs to correctly input the partial R-squared (see example). The command returns the results of the second-stage regression and creates the new imputed variable."
+}

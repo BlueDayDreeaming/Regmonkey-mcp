@@ -1,0 +1,4 @@
+{
+  "command": "regress_postestimation",
+  "abtract": "The `regress_postestimation` command provides a suite of tools for analyzing regression models in Stata, including diagnostics for influence, heteroskedasticity, specification errors, and multicollinearity, as well as measures of effect size and residual correlation. It also supports goodness-of-fit predictions and various postestimation statistics like residuals, leverage, and DFBETAs, though it is not compatible with `svy` or `mi` estimation results."
+}

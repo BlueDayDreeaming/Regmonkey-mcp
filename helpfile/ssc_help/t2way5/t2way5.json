@@ -1,0 +1,4 @@
+{
+  "command": "t2way5",
+  "abtract": "t2way5 uses Tukey's low-median polish technique to fit a two-way table by medians. t2way5 can produce both a tabular report and a graph. Without options, it produces only the tabular report. t2way5 is a translation to Stata 5.0 syntax and conventions of t2way, issued on a Stata Support Disk in November 1990."
+}

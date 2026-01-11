@@ -1,0 +1,4 @@
+{
+  "command": "tihtest",
+  "abtract": "tihtest performs the Bartolucci et al. (J. Econometrics, 2015) test for time invariant unobserved heterogeneity in Generalized Linear Models (GLMs) for panel data. To this aim, this version fits full and pairwise Conditional Maximum Likelihood (CML) estimators for the logit, ordered logit, Poisson and Gaussian linear models."
+}

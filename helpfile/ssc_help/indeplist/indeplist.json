@@ -1,0 +1,4 @@
+{
+  "command": "indeplist",
+  "abtract": "Indeplist displays the names of the independent variables of the active estimation command. Separate list will be displayed if the estimation command contains multiple equations, unless the equation option is specified. In that case only lists of independent variables from the equations specified in the equation option will be displayed."
+}

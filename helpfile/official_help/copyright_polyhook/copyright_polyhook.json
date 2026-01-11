@@ -1,0 +1,4 @@
+{
+  "command": "copyright_polyhook",
+  "abtract": "The `copyright_polyhook` command in Stata acknowledges the use of the PolyHook library under the MIT License, which grants unrestricted rights to use, modify, and distribute the software while requiring the inclusion of the original copyright and permission notices. The software is provided without warranties or liabilities."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sortseed",
+  "abtract": "The `sortseed` command in Stata sets the seed for the random-number generator used to resolve ties in key values during sorting, ensuring consistent sorting behavior across runs. This setting impacts commands that rely on sorting, including `sort` and `gsort`, as well as other computations that involve sorting."
+}

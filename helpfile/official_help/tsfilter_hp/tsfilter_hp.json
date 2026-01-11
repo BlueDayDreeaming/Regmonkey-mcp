@@ -1,0 +1,4 @@
+{
+  "command": "tsfilter_hp",
+  "abtract": "The `tsfilter_hp` command applies the Hodrick-Prescott filter to decompose a time series into trend and cyclical components, allowing for either deterministic or stochastic trends. The smoothing parameter controls the periods of the stochastic cycles in the cyclical component, facilitating the analysis of stationary fluctuations."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "subset",
+  "abtract": "subset is a Stata wrapper for the R function \"regsubsets()\", providing \"best\", \"backward\", and \"forward\" stepwise subset covariates selection, a Machine Learning approach to select the optimal number of features (covariates) in a supervised linear learning approach (i.e. a linear regression model) with many covariates. The \"forward\" model can be also used when p (the number of covariates) is larger than N (the sample size). This method provides both the optimal subset of covariates for each specific size of the model (i.e., size=1 covariates, size=2 covariates, etc.), and the overall optimal size. The latter one is found using three criteria as validation approaches: Adjusted R2, CP, and BIC."
+}

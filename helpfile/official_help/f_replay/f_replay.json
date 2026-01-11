@@ -1,0 +1,4 @@
+{
+  "command": "f_replay",
+  "abtract": "The `f_replay` command is a function designed to replay or re-execute a previously run function in Stata, allowing users to repeat complex operations or analyses without re-typing the entire command. It is particularly useful for automating repetitive tasks or debugging by re-running specific functions with ease."
+}

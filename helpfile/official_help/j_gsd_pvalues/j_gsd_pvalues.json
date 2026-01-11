@@ -1,0 +1,4 @@
+{
+  "command": "j_gsd_pvalues",
+  "abtract": "The `j_gsd_pvalues` command addresses the assumption of normality in group sequential designs, where test statistics are expected to follow a multivariate normal distribution. It highlights the importance of considering the normality assumption for hypothesis tests, especially when comparing boundary critical values with test statistics, and suggests using p-value comparisons as an alternative when normality assumptions might be violated."
+}

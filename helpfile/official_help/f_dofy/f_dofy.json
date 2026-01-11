@@ -1,0 +1,4 @@
+{
+  "command": "f_dofy",
+  "abtract": "The `f_dofy` function in Stata is used to convert a date variable into a year and day-of-year format, which can be useful for time-series analysis or when working with calendar-based data. It extracts the year and the day of the year from a given date, facilitating easier manipulation and aggregation of temporal data."
+}

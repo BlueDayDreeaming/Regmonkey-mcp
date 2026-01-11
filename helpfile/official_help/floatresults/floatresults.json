@@ -1,0 +1,4 @@
+{
+  "command": "floatresults",
+  "abtract": "The `floatresults` command in Stata determines whether the Results window should float above the main Stata window, ensuring it remains visible and cannot be obscured by the main window. Setting `floatresults` to `on` enables this floating behavior, while `off` (the default) disables it, allowing the Results window to behave like a standard window."
+}

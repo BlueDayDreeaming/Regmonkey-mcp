@@ -1,0 +1,4 @@
+{
+  "command": "fbar",
+  "abtract": "fbar produces a bar chart showing the frequencies (counts or percents) of the categories of a variable as vertical bars. The default is to show counts, as modified by any weights. Optionally each category of varname may be subdivided by the categories of a second variable."
+}

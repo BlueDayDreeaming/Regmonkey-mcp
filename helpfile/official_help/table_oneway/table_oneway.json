@@ -1,0 +1,4 @@
+{
+  "command": "table_oneway",
+  "abtract": "This entry explains how to use the `table` command in Stata to generate a one-way tabulation, providing frequencies, percentages, and proportions for categorical data."
+}

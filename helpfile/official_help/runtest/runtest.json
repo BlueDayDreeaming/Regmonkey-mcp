@@ -1,0 +1,4 @@
+{
+  "command": "runtest",
+  "abtract": "The `runtest` command assesses the serial independence of observations by counting runs above and below a specified threshold, defaulting to the median. It determines whether the data exhibits positive or negative serial correlation based on the number of runs observed."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "psr",
+  "abtract": "psr implements OLS with propensity score residual and IV regression with instrument score residual. The first syntax fits OLS and the second the IV regression. The covariates should be exogenous always."
+}

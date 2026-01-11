@@ -1,0 +1,4 @@
+{
+  "command": "f_rchi2",
+  "abtract": "The `f_rchi2` function in Stata calculates the F distribution's right-tail probability, which is equivalent to the chi-squared distribution's right-tail probability divided by its degrees of freedom. It is used to compute critical values or probabilities for hypothesis testing involving F or chi-squared distributions."
+}

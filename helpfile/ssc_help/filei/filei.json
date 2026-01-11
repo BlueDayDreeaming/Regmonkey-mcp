@@ -1,0 +1,4 @@
+{
+  "command": "filei",
+  "abtract": "filei is an immediate command for adding extra lines to text files. It is deliberately minimal and designed only to fill a very small gap."
+}

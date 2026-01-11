@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_longitudinal",
+  "abtract": "The `contents_stat_longitudinal` command provides a listing of help files related to longitudinal statistics in Stata, offering a structured overview of available statistical tools and resources for analyzing longitudinal data."
+}

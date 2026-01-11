@@ -1,0 +1,4 @@
+{
+  "command": "tssmooth_shwinters",
+  "abtract": "`tssmooth shwinters` applies the seasonal Holt-Winters method to a specified expression, typically a variable, and creates a new variable containing the forecasted values of the time series."
+}

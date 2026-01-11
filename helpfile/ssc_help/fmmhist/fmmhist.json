@@ -1,0 +1,4 @@
+{
+  "command": "fmmhist",
+  "abtract": "Generates a multi-class histogram after estimating a fmm model."
+}

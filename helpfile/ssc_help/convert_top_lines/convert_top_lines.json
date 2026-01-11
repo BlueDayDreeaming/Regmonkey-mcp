@@ -1,0 +1,4 @@
+{
+  "command": "convert_top_lines",
+  "abtract": "This can be used after insheet, to neaten the variable names and to assign variable labels, when the second line of the raw data file contains descriptive information suitable for labels, and these values interfered with the functioning of insheet."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "estat_structure",
+  "abtract": "The `estat structure` command in Stata provides information about the structure of the current estimation results, including details about the model's variables, constraints, and other relevant aspects of the estimation process. It is typically used after an estimation command to review and understand the configuration of the model that was fit."
+}

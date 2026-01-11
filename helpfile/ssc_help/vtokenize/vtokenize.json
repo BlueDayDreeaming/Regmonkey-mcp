@@ -1,0 +1,4 @@
+{
+  "command": "vtokenize",
+  "abtract": "vtokenize and vgettoken do for variables what tokenize and gettoken do for strings in Stata. The main use of this is for dealing with nasty datasets. vtokenize splits every observation into its tokens, creating as many variables as needed to hold the tokens. vgettoken pulls the first token off every observation of a variable, placing the result in a variable of the user's choice, optionally placing the remainder into yet another variable. Both commands allow user-specified delimiter lists and both allow either treating the delimiters as tokens or ignoring them completely."
+}

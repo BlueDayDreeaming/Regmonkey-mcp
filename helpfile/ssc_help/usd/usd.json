@@ -1,0 +1,4 @@
+{
+  "command": "usd",
+  "abtract": "usd queries the website of the Board of Governorns of the Federal Reserve System at federalreserve.gov and returns daily (business day) US dollar exchange rates. You just need to specify the currency."
+}

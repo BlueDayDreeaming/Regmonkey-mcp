@@ -1,0 +1,4 @@
+{
+  "command": "f_ceil",
+  "abtract": "The `f_ceil` function in Stata rounds up a number to the nearest integer that is greater than or equal to the specified value. It is useful for performing ceiling operations on numeric values, ensuring that the result is always at least as large as the input."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "scheme_grids",
+  "abtract": "The `scheme_grids` command in Stata provides settings to control the appearance and visibility of grid lines in graphs. It allows users to customize grid line thickness, color, pattern, and style, as well as determine whether grid lines are drawn for specific axis ticks or labels. Additional entries are available for advanced customization, particularly for compound axes in bar, box, and dot graphs."
+}

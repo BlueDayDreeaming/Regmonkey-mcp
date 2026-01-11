@@ -1,0 +1,4 @@
+{
+  "command": "explorelabs",
+  "abtract": "explorelabs explores the value labels of every variable named in varlist and gives an overview of their use by reporting specific labels, their frequency and values being attached to those labels. Explorelabs offers three explore modes that either look only at the last # number of values of a scale, only at negative values or at all values available."
+}

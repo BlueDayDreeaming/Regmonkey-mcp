@@ -1,0 +1,4 @@
+{
+  "command": "tabcusum",
+  "abtract": "tabcusum plots the observed minus expected (O-E or variable life adjusted display [VLAD]) type CUSUM, vertically aligned with tabular (sequential probability ratio) CUSUM over sequential observations. Exceeding the decision threshold on the tabular CUSUM places a corresponding marker on the O-E CUSUM."
+}

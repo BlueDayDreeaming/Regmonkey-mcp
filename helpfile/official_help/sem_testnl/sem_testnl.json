@@ -1,0 +1,4 @@
+{
+  "command": "sem_testnl",
+  "abtract": "The `testnl` command is a postestimation tool used after `sem`, `gsem`, and other Stata estimation commands to perform the Wald test for nonlinear hypotheses. It allows users to test complex constraints on model parameters, requiring the use of `_b[]` coefficient notation specifically for `sem` and `gsem` models."
+}

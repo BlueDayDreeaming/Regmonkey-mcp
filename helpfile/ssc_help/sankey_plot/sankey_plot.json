@@ -1,0 +1,4 @@
+{
+  "command": "sankey_plot",
+  "abtract": "'sankey_plot' is a command that can be used to create Sankey type plots. Colors and pstyle's can be defined using external variables, but can also be controlled using colorpalette by Ben Jann. the package comes with some dataexamples to try."
+}

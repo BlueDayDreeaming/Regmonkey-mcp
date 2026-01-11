@@ -1,0 +1,4 @@
+{
+  "command": "fvvar",
+  "abtract": "fvvar returns the future value of a series of payments (based on a compounded interest rate). The cash flows must occur at regular intervals and match the corresponding periodic capitalization rate. fvvar generates a new variable containing the entire schedule of capitalized cash flows."
+}

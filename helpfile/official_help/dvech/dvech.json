@@ -1,0 +1,4 @@
+{
+  "command": "dvech",
+  "abtract": "The `dvech` command estimates parameters for diagonal vech GARCH models, a class of multivariate GARCH models where each element of the conditional covariance matrix depends only on its past values and past shocks, enabling flexible modeling of dynamic covariance structures."
+}

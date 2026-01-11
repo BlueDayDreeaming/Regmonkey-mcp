@@ -1,0 +1,4 @@
+{
+  "command": "bayes_oprobit",
+  "abtract": "The `bayes_oprobit` command fits a Bayesian ordered probit regression model to an ordinal outcome variable, allowing for Bayesian inference in the analysis of ordered categorical data. It combines the ordered probit framework with Bayesian estimation methods to provide posterior distributions for model parameters."
+}

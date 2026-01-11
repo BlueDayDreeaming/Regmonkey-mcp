@@ -1,0 +1,4 @@
+{
+  "command": "labellist",
+  "abtract": "labellist lists contents of value labels attached to variables in varlist. Value label names, values and corresponding labels are displayed and returned in r(). If varlist is not specified, it defaults to _all. Any variable in varlist that does not have a value label attached is ignored."
+}

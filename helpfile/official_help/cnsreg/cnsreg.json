@@ -1,0 +1,4 @@
+{
+  "command": "cnsreg",
+  "abtract": "The `cnsreg` command in Stata is used to fit linear regression models with constraints applied to the coefficients, allowing users to specify restrictions on the parameters to be estimated."
+}

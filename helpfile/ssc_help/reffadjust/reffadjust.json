@@ -1,0 +1,4 @@
+{
+  "command": "reffadjust",
+  "abtract": "reffadjust provides two postestimation commands, reffadjustsim and reffadjust4nlcom, to estimate adjusted regression coefficients for the association between two random effects variables and their confidence intervals after random effect models. The commands work with models fit via the -runmlwin- Stata package which fits models in MLwiN, and after Stata’s -mixed-/-xtmixed-, -meqrlogit-/-xtmelogit-, and -meqrpoisson-/-xtmepoisson- commands."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "exp",
+  "abtract": "The `exp` command in Stata allows users to specify algebraic and string expressions using standard mathematical rules and parentheses for order of operations. Expressions are widely used in various contexts, such as generating new variables, filtering data with conditional statements, and performing calculations, enabling flexible data manipulation and analysis."
+}

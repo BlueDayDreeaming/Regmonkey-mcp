@@ -1,0 +1,4 @@
+{
+  "command": "lmharch2",
+  "abtract": "lmharch2 computes 2SLS-IV Heteroscedasticity Engle (ARCH) Test"
+}

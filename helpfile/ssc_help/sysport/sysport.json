@@ -1,0 +1,4 @@
+{
+  "command": "sysport",
+  "abtract": "sysport inputs a list of one or more sysdir code words for system directories and saves the corresponding directories to a zip file, in which the system directories can be ported to another machine. This is very useful if a user wants to port the user's add-on packages to another machine, which may have no internet access or restricted internet access, so the user may not be able to install add-on packages using net or ssc."
+}

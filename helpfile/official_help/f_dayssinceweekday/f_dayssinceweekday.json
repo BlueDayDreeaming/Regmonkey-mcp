@@ -1,0 +1,4 @@
+{
+  "command": "f_dayssinceweekday",
+  "abtract": "The `f_dayssinceweekday` function calculates the number of days since the last occurrence of a specified weekday, providing a way to measure time intervals relative to weekly cycles. This is useful for tasks such as analyzing periodic events or scheduling based on weekdays."
+}

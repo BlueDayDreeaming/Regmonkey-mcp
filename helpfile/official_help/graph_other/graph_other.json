@@ -1,0 +1,4 @@
+{
+  "command": "graph_other",
+  "abtract": "Stata offers various commands beyond the `graph` command for creating different types of graphs, as detailed in the documentation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "xtbalance",
+  "abtract": "Transform the unbalanced Panel Data into balanced Panel Data with sample range specified by option range."
+}

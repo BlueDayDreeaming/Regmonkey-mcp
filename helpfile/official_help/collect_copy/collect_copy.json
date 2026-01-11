@@ -1,0 +1,4 @@
+{
+  "command": "collect_copy",
+  "abtract": "The `collect copy` command creates a new collection in memory by duplicating an existing collection. This allows users to preserve the original collection while working with a separate copy."
+}

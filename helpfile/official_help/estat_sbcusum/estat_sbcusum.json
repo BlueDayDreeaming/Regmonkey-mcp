@@ -1,0 +1,4 @@
+{
+  "command": "estat_sbcusum",
+  "abtract": "The `estat sbcusum` command performs a test to assess the stability of coefficients in a time-series regression over time. It constructs a test statistic using the cumulative sum of either recursive residuals or ordinary least-squares (OLS) residuals, helping to identify potential structural breaks in the model."
+}

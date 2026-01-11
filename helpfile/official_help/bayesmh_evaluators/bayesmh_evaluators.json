@@ -1,0 +1,4 @@
+{
+  "command": "bayesmh_evaluators",
+  "abtract": "The `bayesmh` command in Stata offers two options, `evaluator()` and `llevaluator()`, to enable users to define custom evaluators for fitting general Bayesian regression models. The `evaluator()` option is used for log-posterior evaluators, while the `llevaluator()` option is designed for log-likelihood evaluators, which are combined with built-in prior distributions to construct the posterior density. For a list of available likelihood models and prior distributions, refer to the documentation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_colnumb",
+  "abtract": "The `f_colnumb` function in Stata is used to return the column number of a specified variable within a dataset. It is particularly useful for identifying the position of variables in wide-format datasets or when working with matrix operations where column indices are required."
+}

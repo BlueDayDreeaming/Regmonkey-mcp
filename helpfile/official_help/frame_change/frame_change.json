@@ -1,0 +1,4 @@
+{
+  "command": "frame_change",
+  "abtract": "The `frame_change` command sets the specified frame as the current working frame, ensuring that subsequent commands operate on the data within that frame. It is synonymous with the `cwf` command."
+}

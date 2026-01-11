@@ -1,0 +1,4 @@
+{
+  "command": "nwdisparity",
+  "abtract": "nwdisparity calculates the disparity of a network nodes and saves the result as a Stata variable _disparity. The disparity measures the distribution of a node's strength over its various edges."
+}

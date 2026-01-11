@@ -1,0 +1,4 @@
+{
+  "command": "markovsteadystate",
+  "abtract": "markovsteadystate computes the steady-state probabilities of the Markov chain (also referred to as equilibrium distribution or stationary distribution), indicating the long-term behavior of the system regardless of the initial state. In other words, it is the state the chain settles into after many transitions."
+}

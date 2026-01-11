@@ -1,0 +1,4 @@
+{
+  "command": "pwcompare_postestimation",
+  "abtract": "The `pwcompare_postestimation` command provides postestimation tools for the `pwcompare` command in Stata, allowing users to perform additional analyses and comparisons after conducting pairwise comparisons. It supports commands like `post` for saving results, enabling further calculations such as computing the percent improvement in mean yield between different fertilizer types, as demonstrated in the example provided."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "contents_program",
+  "abtract": "The `contents_program` command provides a structured listing of categories and their contents, typically used for organizing and navigating through program-related information or documentation in Stata. It helps users understand the organization and hierarchy of different categories within a program or package."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "q_fmm",
+  "abtract": "The `q_fmm` command provides datasets used in the Stata Finite Mixture Models Reference Manual, Release 18, designed to illustrate various finite mixture modeling techniques. These datasets include examples for mixture models of linear regression, Poisson regression, zero-inflated models, and mixture cure models for survival data, with some datasets modified to highlight specific features. These datasets are intended for educational purposes and should not be used for actual analysis."
+}

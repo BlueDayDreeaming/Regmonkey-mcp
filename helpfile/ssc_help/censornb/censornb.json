@@ -1,0 +1,4 @@
+{
+  "command": "censornb",
+  "abtract": "censornb fits a maximum likelihood censored negative binomial regression of depvar on indepvars, where depvar is a non-negative count variable. The censor option is required. If no observations are censored, a censor variable with all 1's must be specified. Interpret parameter estimates as one would nbreg. censornb is parameterized as a survival model, not as the econometric parameterization found in Greene, Cameron & Trivedi, and elsewhere, although results are similar."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "regwls",
+  "abtract": "This command incorporates support for factor variables, extending the command wls0 (Ender, UCLA). It also allows for the absorption of one fixed effects using the algorithm of the command areg. This is particularly useful when in the need of running a Weighted-Least Squares (WLS) model that requires a large number of dummy variables."
+}

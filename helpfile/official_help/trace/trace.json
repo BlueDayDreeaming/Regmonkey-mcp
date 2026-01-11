@@ -1,0 +1,4 @@
+{
+  "command": "trace",
+  "abtract": "The `trace` command in Stata enables detailed tracing of program execution for debugging purposes. It allows users to control various aspects of tracing, such as depth, indentation, line numbering, and highlighting, with default settings designed to provide comprehensive visibility into nested program calls and macro expansions."
+}

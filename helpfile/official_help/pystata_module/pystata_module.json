@@ -1,0 +1,4 @@
+{
+  "command": "pystata_module",
+  "abtract": "The `pystata` Python package enables seamless integration of Stata within Python environments, offering both IPython magic commands for interactive use in environments like Jupyter Notebook and API functions for broader Python applications. It facilitates calling Stata and Mata from Python, supporting both interactive and command-line workflows, and can be used alongside the Stata Function Interface module for enhanced interoperability."
+}

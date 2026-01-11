@@ -1,0 +1,4 @@
+{
+  "command": "agrm",
+  "abtract": "agrm calculates van der Eijk's (2001) measure of agreement \"A\". This measure is a weighted average of the degree of agreement among respondents that exists in the simple component parts - layers - into which any frequency distribution can be disaggregated. It is especially useful when measuring agreement in ordered rating scales."
+}

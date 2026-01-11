@@ -1,0 +1,4 @@
+{
+  "command": "ttab",
+  "abtract": "-ttab- is a wrapper for -ttest- and -estout-. It makes use of -ttest- to perform the two-groups mean-comparison test. It makes use of -estout- to produce a publication quality table of means for one or more variables together with a t-test for two-groups mean-comparison. Of special note is that the table can be simply displayed or exported as a separate file in different formats."
+}

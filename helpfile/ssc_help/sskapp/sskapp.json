@@ -1,0 +1,4 @@
+{
+  "command": "sskapp",
+  "abtract": "sskapp computes the sample size for the kappa-statistic measure of interrater agreement. It is a modification of M. E. Reichenheim's sskdlg, published in STB-58 (q.v.)"
+}

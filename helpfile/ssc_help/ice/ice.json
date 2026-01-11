@@ -1,0 +1,4 @@
+{
+  "command": "ice",
+  "abtract": "This is a version, for Stata 9.2 up, of the package originally publicised in Stata Journal 4(3):227-241 (2004), implementing the MICE (multivariate imputation by chained equations) method of multiple multivariate data imputation. The most recent published update is in the Stata Journal 7(4): 445-464 (2007). Report problems to the author (who is _not_ on Statalist). This package was originally circulated as mice."
+}

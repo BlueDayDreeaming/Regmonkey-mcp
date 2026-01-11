@@ -1,0 +1,4 @@
+{
+  "command": "stpm",
+  "abtract": "stpm fits spline-based distributional models to right-, left- or interval-censored survival data. Three different link functions are supported. This version is updated from that published in SJ 1-1 (1-28). See also Royston P, Parmar M (2002) Stat Med 21: 2175-97."
+}

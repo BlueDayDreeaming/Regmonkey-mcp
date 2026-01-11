@@ -1,0 +1,4 @@
+{
+  "command": "f_regexreplace",
+  "abtract": "The `f_regexreplace` command in Stata allows users to perform string replacements using regular expressions, enabling powerful pattern-based text manipulation. It can be used to identify and modify specific parts of strings based on defined patterns, such as validating email addresses or making case-insensitive replacements."
+}

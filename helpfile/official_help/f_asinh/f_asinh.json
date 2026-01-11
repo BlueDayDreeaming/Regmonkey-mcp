@@ -1,0 +1,4 @@
+{
+  "command": "f_asinh",
+  "abtract": "The `f_asinh` command in Stata computes the inverse hyperbolic sine (asinh) of a specified value or variable. It is useful for transforming data to stabilize variance or handle skewed distributions, particularly when dealing with values that include zeros or negative numbers."
+}

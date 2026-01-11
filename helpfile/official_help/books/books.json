@@ -1,0 +1,4 @@
+{
+  "command": "books",
+  "abtract": "The `books` command provides information about books published about Stata, including those available in the Stata bookstore, which offers detailed descriptions and staff commentary. It also outlines support programs for authors and editors writing Stata-related books, including code reviews, formatting assistance, and content accuracy checks, available through Stata's Author and Editor Support Programs."
+}

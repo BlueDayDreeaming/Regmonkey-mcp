@@ -1,0 +1,4 @@
+{
+  "command": "hkprlink",
+  "abtract": "This routine Obtains and downloads disclosure reports from 1999-04-01 onward on the official website of the Hong Kong Stock Exchange."
+}

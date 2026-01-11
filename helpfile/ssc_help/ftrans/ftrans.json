@@ -1,0 +1,4 @@
+{
+  "command": "ftrans",
+  "abtract": "This package provides a batch process to exchange data of current directory between different spreadsheet and statistics programs. Stat/Transfer is required."
+}

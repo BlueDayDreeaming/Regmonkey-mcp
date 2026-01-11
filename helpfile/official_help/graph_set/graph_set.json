@@ -1,0 +1,4 @@
+{
+  "command": "graph_set",
+  "abtract": "The `graph_set` command in Stata is used to view and modify settings related to graphics fonts, printing, and exporting. It allows users to list current settings for all export types, adjust print settings, customize export settings for specific file types, and change the font settings for the Graph window or exported graphics."
+}

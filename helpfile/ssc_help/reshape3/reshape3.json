@@ -1,0 +1,4 @@
+{
+  "command": "reshape3",
+  "abtract": "reshape3 converts data from wide to long and vice-versa. It can be use to manipulate the data that contains more than 2 levels."
+}

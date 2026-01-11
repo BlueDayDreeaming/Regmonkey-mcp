@@ -1,0 +1,4 @@
+{
+  "command": "tabulate_summarize",
+  "abtract": "The `tabulate_summarize` command in Stata generates one- and two-way tables that display means and standard deviations, offering a quick way to summarize data across categories. It is faster than more flexible alternatives but less versatile for producing complex n-way tables or a wide range of summary statistics."
+}

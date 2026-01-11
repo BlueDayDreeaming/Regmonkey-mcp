@@ -1,0 +1,4 @@
+{
+  "command": "contents_data_combining",
+  "abtract": "The `contents_data_combining` command provides a summary of help files related to data manipulation and management in Stata, focusing on techniques for combining datasets. It lists resources that guide users through merging, appending, and other methods for integrating data from multiple sources."
+}

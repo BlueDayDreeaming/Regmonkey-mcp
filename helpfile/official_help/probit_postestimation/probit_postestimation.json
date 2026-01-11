@@ -1,0 +1,4 @@
+{
+  "command": "probit_postestimation",
+  "abtract": "The `probit_postestimation` command provides a suite of tools for analyzing and evaluating probit regression models, including summary statistics, goodness-of-fit tests, ROC curve analysis, sensitivity and specificity plots, and predictions. These commands are designed to assess model performance and interpret results, though they are not compatible with survey (svy) or multiple imputation (mi) estimation results. Additionally, standard postestimation commands for marginal effects and predictions are available, offering further insights into model outcomes."
+}

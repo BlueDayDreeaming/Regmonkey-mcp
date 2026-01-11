@@ -1,0 +1,4 @@
+{
+  "command": "regsave",
+  "abtract": "regsave fetches output from Stata's e() macros, scalars, and matrices and stores them in a Stata-formatted dataset. This command provides a user-friendly way to manipulate a large number of regression results by allowing the user to apply Stata's data manipulation commands to those results. When combined with the table option and the outsheet command, it also provides an easy way to create tables that can be opened by, or copy and pasted into, other programs such as MS Excel."
+}

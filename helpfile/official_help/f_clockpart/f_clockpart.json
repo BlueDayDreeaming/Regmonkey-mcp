@@ -1,0 +1,4 @@
+{
+  "command": "f_clockpart",
+  "abtract": "The `f_clockpart` function is designed to extract and manipulate clock time components, such as hours, minutes, or seconds, from a given time variable. It is useful for parsing or reformatting time data in Stata."
+}

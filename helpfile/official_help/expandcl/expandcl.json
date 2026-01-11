@@ -1,0 +1,4 @@
+{
+  "command": "expandcl",
+  "abtract": "The `expandcl` command duplicates clusters of observations in a dataset, replacing each cluster with `n` copies, where `n` is determined by a specified expression rounded to the nearest integer. The new variable generated uniquely identifies each cluster, and the expression must be constant within each cluster, with values less than 1 or missing treated as 1 to retain the cluster without duplication."
+}

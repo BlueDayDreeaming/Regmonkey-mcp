@@ -1,0 +1,4 @@
+{
+  "command": "f_ttail",
+  "abtract": "The `f_ttail` function in Stata calculates the probability that a t-distributed random variable with specified degrees of freedom exceeds a given value. It is useful for statistical inference, particularly in hypothesis testing and confidence interval calculations involving t-distributions."
+}

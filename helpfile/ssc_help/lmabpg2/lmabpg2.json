@@ -1,0 +1,4 @@
+{
+  "command": "lmabpg2",
+  "abtract": "lmabpg2 computes 2SLS-IV Autocorrelation Breusch-Pagan-Godfrey Test at Higher Order AR(p)"
+}

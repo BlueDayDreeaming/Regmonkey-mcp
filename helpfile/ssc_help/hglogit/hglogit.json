@@ -1,0 +1,4 @@
+{
+  "command": "hglogit",
+  "abtract": "hglogit fits a geometric-logit maximum-likelihood hurdle model of depvar on indepvars, where depvar is a non-negative count variable."
+}

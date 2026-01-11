@@ -1,0 +1,4 @@
+{
+  "command": "clean_name",
+  "abtract": "This program removes blanks, accents, full stops, hyphens and apostrophes within a string variable. It also returns the uppercased version of the variable. clean_name is particularly useful for name matching procedures."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "irf_describe",
+  "abtract": "The `irf describe` command provides details about the estimation command and the impulse response function (IRF) specifications used to generate the results stored in an IRF file. It helps users understand the parameters and settings applied during the estimation process."
+}

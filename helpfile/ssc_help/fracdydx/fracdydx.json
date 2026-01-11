@@ -1,0 +1,4 @@
+{
+  "command": "fracdydx",
+  "abtract": "fracdydx evaluates derivative(s) of a fractional polynomial function at varname (if specified) or at the xvar most recently used by fracpoly."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_mle",
+  "abtract": "The `contents_stat_mle` command provides a listing of help files related to maximum likelihood estimation (MLE) methods in Stata, offering a structured overview of statistical tools and commands for MLE applications."
+}

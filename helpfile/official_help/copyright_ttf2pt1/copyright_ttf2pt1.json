@@ -1,0 +1,4 @@
+{
+  "command": "copyright_ttf2pt1",
+  "abtract": "The `copyright_ttf2pt1` command in Stata acknowledges the use of ttf2pt1 software, which converts TrueType fonts to PostScript fonts, under the permission of its authors. The command includes the copyright notice and redistribution conditions for ttf2pt1, ensuring compliance with the software's licensing terms."
+}

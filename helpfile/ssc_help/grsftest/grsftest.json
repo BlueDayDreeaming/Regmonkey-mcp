@@ -1,0 +1,4 @@
+{
+  "command": "grsftest",
+  "abtract": "grsftest calculates the Gibbons, Ross, Shanken (Econometrica, 1989) F-test statistic for the test assets and the factor portfolios. grsftest does not adjust for the degrees of freedom, when calculating estimator of the sample covariance matrix of the factor portfolios. This approach avoids a common misrepresentation of the GRS paper."
+}

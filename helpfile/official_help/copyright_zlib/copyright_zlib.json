@@ -1,0 +1,4 @@
+{
+  "command": "copyright_zlib",
+  "abtract": "The `copyright_zlib` command acknowledges the use of zlib in Stata, crediting its authors, Jean-loup Gailly and Mark Adler, and providing details about zlib's licensing terms, which allow free use, modification, and redistribution under specific conditions."
+}

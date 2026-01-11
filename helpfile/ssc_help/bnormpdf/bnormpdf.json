@@ -1,0 +1,4 @@
+{
+  "command": "bnormpdf",
+  "abtract": "bnormpdf generates a new variable with the bivariate normal density for two supplied variables and their specified joint bivariate normal distribution."
+}

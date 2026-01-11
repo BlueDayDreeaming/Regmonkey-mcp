@@ -1,0 +1,4 @@
+{
+  "command": "twoway_rscatter",
+  "abtract": "The `twoway rscatter` command in Stata is used to create a range plot that displays two y-variables, such as high and low values (e.g., stock prices or confidence limits), by plotting the upper and lower ranges as scatter points. This visualization helps in comparing the spread or variability between the two variables across different categories or time points."
+}

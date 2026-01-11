@@ -1,0 +1,4 @@
+{
+  "command": "copyright_readstat",
+  "abtract": "The `copyright_readstat` command in Stata acknowledges the use of portions of the ReadStat library, which is copyrighted by Evan Miller from 2013 to 2016. It outlines the permission granted for free use, modification, and distribution of the software under the MIT License, with the condition that the original copyright notice and permission notice are included in all copies or substantial portions of the software."
+}

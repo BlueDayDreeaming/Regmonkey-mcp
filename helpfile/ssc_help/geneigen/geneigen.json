@@ -1,0 +1,4 @@
+{
+  "command": "geneigen",
+  "abtract": "geneigen calculates the eigenvalues of a square matrix. The eigenvalues of a square symmetric matrix may be calculated by mat symeigen, but official Stata cannot calculate the eigenvalues of a nonsymmetric matrix. geneigen executes EISPACK code to calculate the eigenvalues' real part, imaginary part, and modulus via the QR algorithm for real Hessenberg matrices, as described in Press et al. (1992, Chapter 11)."
+}

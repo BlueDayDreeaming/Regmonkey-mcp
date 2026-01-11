@@ -1,0 +1,4 @@
+{
+  "command": "mfpi",
+  "abtract": "Package for modelling and displaying interactions between categorical and continuous predictors. Includes STEPP (Subpopulation Treatment-Effect Pattern Plot)."
+}

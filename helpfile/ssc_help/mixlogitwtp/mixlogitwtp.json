@@ -1,0 +1,4 @@
+{
+  "command": "mixlogitwtp",
+  "abtract": "mixlogitwtp fits mixed logit models in willingness to pay (WTP) space by using maximum simulated likelihood (Train and Weeks, 2005; Scarpa et al., 2008; Hole and Kolstad, 2012). The command is based on mixlogit (Hole, 2007)."
+}

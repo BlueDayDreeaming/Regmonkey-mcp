@@ -1,0 +1,4 @@
+{
+  "command": "hnbreg1",
+  "abtract": "hnbreg1 fits a maximum-likelihood linear negative binomial regression model (NB-1), with a heterogeneous (Stata: -generalized-) parameterization of depvar on indepvars, where depvar is a non-negative count variable."
+}

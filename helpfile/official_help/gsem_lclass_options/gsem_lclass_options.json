@@ -1,0 +1,4 @@
+{
+  "command": "gsem_lclass_options",
+  "abtract": "The `gsem_lclass_options` allows the `gsem` command to fit models with categorical latent variables, specifying the number of latent classes. It enables parameters to vary across classes or be constrained to be equal, depending on the options provided. This option determines which parameters are constrained to remain consistent across latent classes."
+}

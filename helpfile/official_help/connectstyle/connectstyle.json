@@ -1,0 +1,4 @@
+{
+  "command": "connectstyle",
+  "abtract": "The `connectstyle` option in Stata specifies the method for connecting points in a scatter plot, such as using straight lines or stairsteps. It is used within the `connect()` option, which is available in commands like `scatter`, allowing users to define a list of connection styles separated by spaces for more complex visualizations."
+}

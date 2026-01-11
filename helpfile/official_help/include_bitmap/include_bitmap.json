@@ -1,0 +1,4 @@
+{
+  "command": "include_bitmap",
+  "abtract": "The `include_bitmap` command in Stata controls how images are copied to the Clipboard, allowing for both PDF and TIFF bitmap formats to ensure compatibility with modern and legacy applications. When enabled, it provides PDF images for modern apps and TIFF bitmaps for legacy apps like Microsoft Office 2004, but can be disabled to copy only PDF images, addressing issues with certain modern apps like PowerPoint that may incorrectly paste bitmap images."
+}

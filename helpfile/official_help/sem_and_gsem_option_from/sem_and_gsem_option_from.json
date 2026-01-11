@@ -1,0 +1,4 @@
+{
+  "command": "sem_and_gsem_option_from",
+  "abtract": "The `from` option allows users to specify starting values for parameters in SEM and GSEM models, which can be particularly useful when convergence issues arise. Starting values can be defined using suboptions as described in the SEM path notation or directly through the `from` option, which is especially helpful when using the solution of one model as starting values for another."
+}

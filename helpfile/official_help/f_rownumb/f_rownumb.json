@@ -1,0 +1,4 @@
+{
+  "command": "f_rownumb",
+  "abtract": "The `f_rownumb` function generates a row number for each observation in a dataset, typically used for sequential numbering within groups or for overall row indexing. It is useful for tasks such as ranking, ordering, or identifying unique rows in a dataset."
+}

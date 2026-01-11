@@ -1,0 +1,4 @@
+{
+  "command": "nlcorr",
+  "abtract": "nlcorr calculates (partial) correlations between the latent y of a nonlinear probability model and the x. Arguably these correlations could be better used for group comparisions than the coefficients and/or odds-ratios."
+}

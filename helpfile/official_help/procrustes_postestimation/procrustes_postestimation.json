@@ -1,0 +1,4 @@
+{
+  "command": "procrustes_postestimation",
+  "abtract": "The `procrustes_postestimation` command provides tools for analyzing and visualizing results after performing Procrustes analysis in Stata. It includes specialized postestimation commands for computing fit statistics, displaying multivariate regression-like outputs, summarizing estimation sample statistics, and creating Procrustes overlay graphs, along with standard postestimation commands for cataloging results. Additionally, the `predict` command allows users to generate new variables containing fitted values, residuals, and residual sums of squares based on the Procrustes model."
+}

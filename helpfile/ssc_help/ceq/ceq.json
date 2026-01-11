@@ -1,0 +1,4 @@
+{
+  "command": "ceq",
+  "abtract": "Estimates fiscal incidence and exports results directly to the CEQ Master Workbook. Includes the following commands: ceqconc, ceqdes, ceqlorenz, ceqextend, ceqfiscal, ceqpop, and ceqrace."
+}

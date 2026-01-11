@@ -1,0 +1,4 @@
+{
+  "command": "randcmdci",
+  "abtract": "randcmdci computes randomization confidence intervals and p-values that are asymptotically robust to deviations from the sharp null in favour of average treatment effects for OLS regression models. Randomization inference of all forms is exact in finite samples when the sharp null is true (i.e. the treatment effect is the same for each and every observation). When the sharp null is not true and coefficients estimate the average of heterogeneous treatment effects, randomization inference in OLS regression based upon studentized test statistics, the randomization-t, has the same asymptotic validity as the clustered/robust covariance estimate provided the regressors have sufficiently high moments."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "gsort",
+  "abtract": "The `gsort` command in Stata arranges observations in ascending or descending order based on specified variables, offering more flexibility than the standard `sort` command by allowing both numeric and string variables and supporting both ascending and descending sorting options."
+}

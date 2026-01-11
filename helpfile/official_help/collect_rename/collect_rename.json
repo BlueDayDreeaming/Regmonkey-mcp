@@ -1,0 +1,4 @@
+{
+  "command": "collect_rename",
+  "abtract": "The `collect_rename` command in Stata is used to change the name of a collection, allowing users to update or modify the identifier associated with a specific collection of data or objects."
+}

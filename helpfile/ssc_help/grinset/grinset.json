@@ -1,0 +1,4 @@
+{
+  "command": "grinset",
+  "abtract": "grinset can be used to add graph as an inset to another graph. The command has been inspired by a note on inset plots by Tibbles and Melse (Stata Journal 23:265-275, 2023, DOI:10.1177/1536867X231162022)."
+}

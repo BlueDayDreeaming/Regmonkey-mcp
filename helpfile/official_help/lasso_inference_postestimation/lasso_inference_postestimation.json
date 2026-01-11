@@ -1,0 +1,4 @@
+{
+  "command": "lasso_inference_postestimation",
+  "abtract": "The `lasso_inference_postestimation` command provides a suite of tools for analyzing and visualizing results from lasso inferential models, including plotting Bayesian information criterion (BIC) and cross-validation functions, displaying selected coefficients, and selecting alternative regularization parameters. These tools are specifically designed for use after commands like `ds`, `po`, and `xpo`, with additional standard postestimation features such as generalized predictions available through the `predict` command."
+}

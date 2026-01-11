@@ -1,0 +1,4 @@
+{
+  "command": "estimates_stats",
+  "abtract": "The `estimates stats` command in Stata reports model selection statistics, such as AIC, CAIC, AICc, and BIC, which are suitable for maximum likelihood models. For non-likelihood-based models like `qreg`, it reports missing values."
+}

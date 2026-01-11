@@ -1,0 +1,4 @@
+{
+  "command": "split",
+  "abtract": "The `split` command in Stata divides the contents of a string variable into multiple parts based on specified parse strings (defaulting to blank spaces) and generates new string variables for each part, useful for separating words or other components of a string without altering the original variable."
+}

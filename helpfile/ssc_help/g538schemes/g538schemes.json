@@ -1,0 +1,4 @@
+{
+  "command": "g538schemes",
+  "abtract": "While stata's computational capabilities have intensively increased over the last decade, the quality of its default figure schemes is still a matter of debate amongst users. Clearly some of the arguments speaking against stata figures are subject to individual taste, but others are not, such as for instance: horizontal labelling, unnecessary background tinting, missing gridlines, oversized markers. The schemes provided here replicate the design of http://fivethirtyeight.com. This package provides users with three graphic schemes: 1) 538 (replicates the figure design by http://fivethirtyeight.com) 2) 538w (replicates the figure design by http://fivethirtyeight.com but with a white background) 3) 538bw (replicates the figure design by http://fivethirtyeight.com but in black and white) Please consult the relevant help files to retrieve more information on the specific schemes."
+}

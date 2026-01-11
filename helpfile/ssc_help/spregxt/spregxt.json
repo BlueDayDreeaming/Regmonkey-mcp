@@ -1,0 +1,4 @@
+{
+  "command": "spregxt",
+  "abtract": "spregxt is a Stata Toolkit to estimate Spatial Panel Regression Models: (SAR-SEM-SDM-SAC-GWR-mSTAR-SPGMM-GS2SLS-Tobit) for panel data with be, fe, pa, re Effects, and calculate Panel Autocorrelation, Panel Non Normality, Panel Heteroscedasticity, Panel Error Component Tests, Panel Unit Roots Tests, Identification Restrictions, Hausman Fixed Effects, Specification Error Tests and Model Selection Diagnostic Criteria Total, Direct, and InDirect Marginal Effects and Elasticities, spregxt can fit continuous and truncated dependent variables models."
+}

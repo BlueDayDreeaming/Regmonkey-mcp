@@ -1,0 +1,4 @@
+{
+  "command": "cmsample",
+  "abtract": "The `cmsample` command in Stata generates a table detailing the reasons for excluding observations from a choice model estimation sample and identifies data errors related to alternatives, dependent variables, or case-specific variables. It can also use the `generate()` option to mark observations that were dropped or flagged for errors."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "lines",
+  "abtract": "The `lines` command in Stata is used to define and customize the appearance of lines in various graphical contexts, such as borders, axes, ticks, symbol outlines, and connecting points in plots. It allows users to specify line style, alignment, pattern, width, and color to control the visual characteristics of lines in their visualizations."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "lmhharv",
+  "abtract": "lmhharv Computes Harvey Lagrange Multiplier Heteroscedasticity Test for Residuals after OLS Regression"
+}

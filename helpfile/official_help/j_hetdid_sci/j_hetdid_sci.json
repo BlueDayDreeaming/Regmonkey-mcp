@@ -1,0 +1,4 @@
+{
+  "command": "j_hetdid_sci",
+  "abtract": "The `j_hetdid_sci` command computes simultaneous confidence intervals for average treatment effects on the treated (ATET) across multiple cohorts and time periods, ensuring coverage with a probability of at least 1 - α. It uses a multiplier bootstrap algorithm based on the methodology outlined in Callaway and Sant'Anna (2021) to account for heterogeneity in treatment effects."
+}

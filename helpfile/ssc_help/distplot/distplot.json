@@ -1,0 +1,4 @@
+{
+  "command": "distplot",
+  "abtract": "distplot produces a plot of cumulative distribution function(s). This shows the proportion (or if desired the frequency) of values less than or equal to each value. With the reverse option, distplot produces a plot of the complementary function. This version is for Stata 8 or later. Also included in this package are distplot7 files, a clone of the last version of this program written for Stata 7."
+}

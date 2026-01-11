@@ -1,0 +1,4 @@
+{
+  "command": "mmodes",
+  "abtract": "Finds the mode for a varlist."
+}

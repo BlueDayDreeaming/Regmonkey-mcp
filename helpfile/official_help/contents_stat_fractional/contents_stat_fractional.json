@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_fractional",
+  "abtract": "The `contents_stat_fractional` command provides a listing of help files related to fractional statistics in Stata, offering a structured overview of available resources for working with fractional outcomes or models."
+}

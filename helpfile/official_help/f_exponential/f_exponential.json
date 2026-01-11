@@ -1,0 +1,4 @@
+{
+  "command": "f_exponential",
+  "abtract": "The `f_exponential` command in Stata is a function that calculates the exponential of a given value or expression, typically used in mathematical and statistical computations. It is useful for transformations, modeling, or generating exponential growth patterns in data analysis."
+}

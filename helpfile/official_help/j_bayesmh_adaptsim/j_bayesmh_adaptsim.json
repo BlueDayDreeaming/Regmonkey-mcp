@@ -1,0 +1,4 @@
+{
+  "command": "j_bayesmh_adaptsim",
+  "abtract": "The `j_bayesmh_adaptsim` command indicates that adaptation continues during the simulation phase, which is typical when using Metropolis-Hastings sampling for parameter updates. This occurs if the number of adaptive iterations is increased without extending the burn-in period, and it signifies that the proposal distribution is still adapting, often due to continuous adaptation settings like diminishing adaptation. By default, `bayesmh` aims to stop adaptation after burn-in, but this note alerts users when adaptation persists during simulation."
+}

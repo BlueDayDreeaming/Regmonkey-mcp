@@ -1,0 +1,4 @@
+{
+  "command": "qhapipf",
+  "abtract": "This command models the relationship between a normally distributed continuous variable in a population-based random sample and individuals' haplotype. This command uses an EM algorithm to resolve haplotype phase. Covariates are constructed from the haplotype and used in a regression model. Additionally the EM algorithm also handles missing typings assuming MCAR."
+}

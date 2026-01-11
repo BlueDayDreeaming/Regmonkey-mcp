@@ -1,0 +1,4 @@
+{
+  "command": "bibrep",
+  "abtract": "bibrep produces a bibliometric report (saved as Word file in the .docx format) on the performance of a single researcher."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "parse",
+  "abtract": "The `parse` command in Stata offers low-level parsing capabilities and provides full access to Stata's internal parser, enabling users to manipulate and analyze command syntax and arguments programmatically."
+}

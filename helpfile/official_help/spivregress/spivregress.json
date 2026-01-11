@@ -1,0 +1,4 @@
+{
+  "command": "spivregress",
+  "abtract": "spivregress is a command for fitting spatial autoregressive (SAR) models, which account for spatial dependence in the outcome variable and unobserved errors. It supports models with both exogenous and endogenous variables, requiring spatial weighting matrices to specify spatial lags, and is designed for use with spatial data."
+}

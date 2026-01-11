@@ -1,0 +1,4 @@
+{
+  "command": "contents_utilities_error",
+  "abtract": "The `contents_utilities_error` command provides a listing of help files related to utilities, specifically focusing on error-related utilities within the Stata environment. It helps users navigate and access detailed documentation for various utility commands that deal with error handling and management."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "estimates_describe",
+  "abtract": "The `estimates describe` command in Stata provides details about the current active estimates, including the command used to generate them, any associated title, and added notes. It can also display information for stored estimates using the `name` option or for saved estimates in a file, including the number of estimate sets if multiple are present in the file."
+}

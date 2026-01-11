@@ -1,0 +1,4 @@
+{
+  "command": "f_regexs",
+  "abtract": "The `f_regexs` command in Stata provides functionality for working with regular expressions, enabling users to perform complex pattern matching and text manipulation tasks. It allows for filtering, replacing, and extracting text based on specified patterns, making it useful for tasks such as data cleaning, text analysis, and conditional operations on string variables."
+}

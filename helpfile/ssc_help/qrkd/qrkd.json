@@ -1,0 +1,4 @@
+{
+  "command": "qrkd",
+  "abtract": "qrkd executes estimation and robust inference for heterogeneous causal effects of a continuous treatment in the quantile regression kink designs (QRKD) based on Chiang and Sasaki (J. Econometrics, 2019)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "bayes_dsgenl",
+  "abtract": "The `bayes_dsgenl` command fits a Bayesian nonlinear dynamic stochastic general equilibrium (DSGE) model to continuous multivariate time series data, leveraging the capabilities of the `bayes` prefix and the `dsgenl` command for detailed model specification and estimation."
+}

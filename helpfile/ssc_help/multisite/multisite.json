@@ -1,0 +1,4 @@
+{
+  "command": "multisite",
+  "abtract": "This command installs the four components of the multisite poackage."
+}

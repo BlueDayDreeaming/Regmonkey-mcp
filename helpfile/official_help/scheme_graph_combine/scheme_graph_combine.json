@@ -1,0 +1,4 @@
+{
+  "command": "scheme_graph_combine",
+  "abtract": "The `scheme_graph_combine` command in Stata provides settings to control the overall appearance of graphs created using the `graph combine` command. It includes options for customizing the graph and plot regions, as well as composite entries for constructing combined graphs, allowing users to tailor the visual presentation of combined graphical outputs."
+}

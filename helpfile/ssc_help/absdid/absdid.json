@@ -1,0 +1,4 @@
+{
+  "command": "absdid",
+  "abtract": "absdid estimates a treatment effect using the semiparametric difference in difference estimator presented by Alberto Abadie in his seminal paper Abadie, A. (2005), \"Semiparametric Difference-in-Differences Estimators\", Review of Economic Studies 72, 1-19."
+}

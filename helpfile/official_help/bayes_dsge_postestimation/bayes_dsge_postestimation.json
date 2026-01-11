@@ -1,0 +1,4 @@
+{
+  "command": "bayes_dsge_postestimation",
+  "abtract": "Bayes: dsge and bayes: dsgenl are Stata commands for Bayesian estimation of dynamic stochastic general equilibrium (DSGE) models, offering specialized postestimation tools such as Bayesian impulse-response functions and standard Bayesian diagnostics like Gelman-Rubin convergence statistics and effective sample sizes. These commands also provide summary statistics, information criteria, and hypothesis testing capabilities, enabling comprehensive analysis of model parameters and their functions."
+}

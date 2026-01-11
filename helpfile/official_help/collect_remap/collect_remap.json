@@ -1,0 +1,4 @@
+{
+  "command": "collect_remap",
+  "abtract": "The `collect remap` command in Stata allows users to remap tags associated with values in a collection, enabling flexible reorganization of data for table layouts. This is particularly useful when combining values from different commands with varying tags, as it supports remapping tags to new dimensions or levels, ensuring values can be placed in desired rows, columns, or tables."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "hhi",
+  "abtract": "hhi computes Herfindahl-Hirschman index also commonly known as concentration measure in economics and finance and Simpson index in ecology. It allows user to generate new 'hhi' variables for large data panels and export output in table format."
+}

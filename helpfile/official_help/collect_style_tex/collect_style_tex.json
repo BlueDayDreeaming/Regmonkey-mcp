@@ -1,0 +1,4 @@
+{
+  "command": "collect_style_tex",
+  "abtract": "The `collect_style_tex` command in Stata is used to specify LaTeX appearance styles for exporting tables from a collection to a LaTeX file. When invoked without options, it clears the existing styles for the current collection."
+}

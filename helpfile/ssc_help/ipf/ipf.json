@@ -1,0 +1,4 @@
+{
+  "command": "ipf",
+  "abtract": "This routine updates the version published in STB-55 to correct a flaw in the handling of more than 10 variables."
+}

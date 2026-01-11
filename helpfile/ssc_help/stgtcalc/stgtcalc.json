@@ -1,0 +1,4 @@
+{
+  "command": "stgtcalc",
+  "abtract": "stgtcalc calculates local estimates of the regression coefficients in the Cox model most recently fitted for using stcox. stgtplot plots the estimates and confidence intervals against the failure times. varlist is (a subset of) the independent variables in model fitted by stcox. stgtcalc implements a suggestion of Grambsch and Therneau (1994)."
+}

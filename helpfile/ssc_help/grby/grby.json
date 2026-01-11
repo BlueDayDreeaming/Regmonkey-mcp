@@ -1,0 +1,4 @@
+{
+  "command": "grby",
+  "abtract": "grby draws bar charts according to different values of categorical variables. Several graphic options such as confidence interval, connect, scale and variable/value label are available."
+}

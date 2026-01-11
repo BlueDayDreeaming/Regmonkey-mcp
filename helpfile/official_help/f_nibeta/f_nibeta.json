@@ -1,0 +1,4 @@
+{
+  "command": "f_nibeta",
+  "abtract": "The `f_nibeta` function computes the cumulative distribution function (CDF) of the noncentral beta distribution, which is a generalization of the standard beta distribution. It is based on the work by Johnson, Kotz, and Balakrishnan (1995) and is useful for statistical analyses involving noncentral beta distributions."
+}

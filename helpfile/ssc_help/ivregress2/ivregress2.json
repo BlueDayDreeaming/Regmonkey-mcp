@@ -1,0 +1,4 @@
+{
+  "command": "ivregress2",
+  "abtract": "ivregress2 provides a fast and easy way to export both the first-stage and the second-stage results similar to ivregress, on which it is based."
+}

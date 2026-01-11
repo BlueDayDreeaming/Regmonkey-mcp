@@ -1,0 +1,4 @@
+{
+  "command": "cnar",
+  "abtract": "cnar downloads historical financial data for a list of Chinese public firms from the Internet."
+}

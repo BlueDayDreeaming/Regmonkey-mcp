@@ -1,0 +1,4 @@
+{
+  "command": "shapley",
+  "abtract": "This program performs (exact additive) decomposition of a sample statistic by effects specified in factor list. To perform the Shapley decomposition, the effects are eliminated one by one, and marginal effects from each exclusion are weighted in such a way that all exclusion trajectories have equal weights."
+}

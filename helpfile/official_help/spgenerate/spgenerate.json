@@ -1,0 +1,4 @@
+{
+  "command": "spgenerate",
+  "abtract": "The `spgenerate` command in Stata creates new variables representing spatial lags (Wx), which are essential for incorporating spatial dependence into models estimated using spatial econometric commands. These variables are typically used as predictors in spatial regression analyses."
+}

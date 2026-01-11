@@ -1,0 +1,4 @@
+{
+  "command": "q_bayes",
+  "abtract": "The `q_bayes` command provides datasets used in the Stata Bayesian Analysis Reference Manual, Release 18, designed to illustrate various Bayesian analysis techniques. These datasets are tailored for educational purposes and demonstrate specific features of Stata's Bayesian capabilities, though they should not be used for actual research analysis."
+}

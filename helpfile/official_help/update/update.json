@@ -1,0 +1,4 @@
+{
+  "command": "update",
+  "abtract": "The `update` command in Stata reports on the current update level and installs official updates to the software as originally shipped from StataCorp. It allows users to specify an update source, check for available updates, and install necessary files. Additionally, it supports configuring automatic updates on Mac and Windows platforms, including setting update intervals and enabling dialog prompts for user confirmation."
+}

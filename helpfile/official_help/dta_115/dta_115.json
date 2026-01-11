@@ -1,0 +1,4 @@
+{
+  "command": "dta_115",
+  "abtract": "This abstract describes the structure and format of Stata's .dta file version 115, detailing its technical specifications for those developing programs to read and write these datasets in languages like C. It covers aspects such as string and number representation, dataset format definitions, and compatibility across different computer systems, ensuring that Stata datasets can be used universally without translation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "fastgini",
+  "abtract": "fastgini calculates the Gini coefficient as well as its jackknife standard error. Mata is used to speed-up the process for exact calculations, and plus there's an option to aggregate data first and estimate Gini on the grouped data."
+}

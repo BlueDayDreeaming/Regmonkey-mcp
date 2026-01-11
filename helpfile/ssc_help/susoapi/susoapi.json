@@ -1,0 +1,4 @@
+{
+  "command": "susoapi",
+  "abtract": "Survey Solutions is a survey management and data entry software developed by The World Bank for conducting surveys and censuses. The software is freely available for users from its homepage: https://mysurvey.solutions/ The API client is implemented as a class, from which the user may instantiate one or more objects."
+}

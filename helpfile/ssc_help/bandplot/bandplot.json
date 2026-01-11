@@ -1,0 +1,4 @@
+{
+  "command": "bandplot",
+  "abtract": "bandplot produces plots showing summary statistics of one or more response variables for bands of one or more predictor variables. By default, it is a wrapper for graph dot. Optionally, bandplot can be specified to be a wrapper for graph hbar or graph bar. By default numeric variables are divided into quantile-based bands. Alternatively, variables can be declared explicitly or implicitly as categorical, in which case the distinct values of each such variable are used as bands. Any string variables specified as predictors are treated as categorical, regardless of any other specifications."
+}

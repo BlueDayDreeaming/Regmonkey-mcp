@@ -1,0 +1,4 @@
+{
+  "command": "copyright_lapack",
+  "abtract": "Stata incorporates parts of LAPACK, a linear algebra package, under a license that requires preserving copyright notices and disclaiming warranties, while prohibiting the use of contributors' names for endorsement without permission."
+}

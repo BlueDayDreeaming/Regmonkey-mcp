@@ -1,0 +1,4 @@
+{
+  "command": "scheme_plotregion_def",
+  "abtract": "The `scheme_plotregion_def` command defines the areastyle for the common plotregion used in most Stata graph schemes. It specifies attributes such as fill color, intensity, outline thickness, pattern, and color, as well as the shadestyle and line style for plot regions. If a scheme uses a different composite style, the associated entries for that style must be used to modify the appearance of plot regions."
+}

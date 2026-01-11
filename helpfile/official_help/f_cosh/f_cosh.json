@@ -1,0 +1,4 @@
+{
+  "command": "f_cosh",
+  "abtract": "The `f_cosh` command computes the hyperbolic cosine of a specified value or expression. It is a mathematical function that returns the hyperbolic cosine of the input, which is useful in various statistical and mathematical computations."
+}

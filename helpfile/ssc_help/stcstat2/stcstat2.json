@@ -1,0 +1,4 @@
+{
+  "command": "stcstat2",
+  "abtract": "stcstat2 calculates and reports Harrell's c-index after fitting a model with stpm2."
+}

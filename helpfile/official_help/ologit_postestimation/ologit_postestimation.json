@@ -1,0 +1,4 @@
+{
+  "command": "ologit_postestimation",
+  "abtract": "The `ologit_postestimation` command provides postestimation tools for ordered logistic regression models, enabling users to calculate various predictions such as probabilities, linear predictions, and standard errors using the `predict` command. These tools allow for detailed analysis and interpretation of model results, with options to specify different statistics and outcomes, while also accommodating survey and multiple imputation data limitations."
+}

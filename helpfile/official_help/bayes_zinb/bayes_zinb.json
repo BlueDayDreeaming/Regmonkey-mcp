@@ -1,0 +1,4 @@
+{
+  "command": "bayes_zinb",
+  "abtract": "The `bayes_zinb` command fits a Bayesian zero-inflated negative binomial regression model to analyze nonnegative count data with a high proportion of zeros, combining Bayesian inference with the zero-inflated negative binomial framework."
+}

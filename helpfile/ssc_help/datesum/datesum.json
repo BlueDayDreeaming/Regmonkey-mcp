@@ -1,0 +1,4 @@
+{
+  "command": "datesum",
+  "abtract": "datesum displays summary distribution statistics for date variable(s) in date display format."
+}

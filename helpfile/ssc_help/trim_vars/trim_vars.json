@@ -1,0 +1,4 @@
+{
+  "command": "trim_vars",
+  "abtract": "The trim_vars command removes leading and trailing Unicode whitespace characters and blanks, as well as multiple, consecutive internal blanks, from the list of variable[s] the user inputs. trim_vars finds all of the string variables in the current dataset and performs trimming on them if _all or * are specified in varlist."
+}

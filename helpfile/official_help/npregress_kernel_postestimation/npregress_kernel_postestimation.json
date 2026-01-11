@@ -1,0 +1,4 @@
+{
+  "command": "npregress_kernel_postestimation",
+  "abtract": "The `npregress_kernel_postestimation` command provides postestimation tools for nonparametric kernel regression models estimated using `npregress kernel`. It includes commands for visualizing conditional means, calculating marginal effects, and generating predictions such as conditional means, residuals, and derivatives of the mean function. Additional options allow for customizing predictions and estimating standard errors."
+}

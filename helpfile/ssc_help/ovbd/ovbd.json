@@ -1,0 +1,4 @@
+{
+  "command": "ovbd",
+  "abtract": "ovbd generates correlated random binomial data, which might be useful in Monte Carlo simulations and for similar purposes."
+}

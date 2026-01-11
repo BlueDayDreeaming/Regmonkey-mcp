@@ -1,0 +1,4 @@
+{
+  "command": "dkobs",
+  "abtract": "dkobs is a Stata program that about drops or keeps a range (irregular ranges are allowed) of observations."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "stockquote",
+  "abtract": "stockquote currently queries Yahoo's Finance API for ticker symbol historical values. fm, fd, fy stand for first month, first day, first year respectively, are numeric and tell stockquote the start date of the time series you want. Similarly lm, ld, ly are numeric and stand for last month, last day, last year respectively and tell stockquote the end date of the time series. frequency may be one of: d, w, m meaning: daily, weekly, monthly."
+}

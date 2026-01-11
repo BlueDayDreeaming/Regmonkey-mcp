@@ -1,0 +1,4 @@
+{
+  "command": "gzsave",
+  "abtract": "these routines to save and use datasets compressed by gzip in order to save disk space and network load. They share syntax with Stata's save, saveold and use commands."
+}

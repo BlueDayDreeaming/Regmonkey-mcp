@@ -1,0 +1,4 @@
+{
+  "command": "linegap",
+  "abtract": "The `linegap` command in Stata adjusts the spacing between lines in the Results window, measured in pixels, to improve readability based on the font used. This setting can be customized through the command or via the Stata preferences menu, with the default value varying by operating system."
+}

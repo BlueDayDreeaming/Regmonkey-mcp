@@ -1,0 +1,4 @@
+{
+  "command": "gciget",
+  "abtract": "gciget facilitates the retrieval of country level data of the Global Competitiveness Index (World Economic Forum, 2018) from http://reports.weforum.org/ using stata. Please note that gciget does not provide autonomous access to the GCI data, but only facilitates data retrieval under exactly those terms and conditions under which the owner of the data grants access. gciget is designed for being used with version 2018-02-26 of the Global Competitiveness Index Dataset (World Economic Forum, 2018) and might not work with later published versions of the GCI."
+}

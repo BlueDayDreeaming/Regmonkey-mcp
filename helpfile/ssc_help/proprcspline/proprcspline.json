@@ -1,0 +1,4 @@
+{
+  "command": "proprcspline",
+  "abtract": "proprcspline computes a restricted cubic spline smooth of proportions of observations in each category of a dependent/response/explained variable given an independent/predictor/explanatory variable, and graphs these smoothed proportions as a stacked area plot."
+}

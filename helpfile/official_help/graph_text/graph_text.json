@@ -1,0 +1,4 @@
+{
+  "command": "graph_text",
+  "abtract": "Stata graphs support Unicode characters and utilize SMCL markup directives to format text elements, enabling features like italics in titles. This documentation focuses on SMCL features specific to graph text, assuming familiarity with SMCL basics."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "putdocx_collect",
+  "abtract": "The `putdocx collect` command in Stata is used to export a customized table from a collection of results to an active .docx file. It is designed to work with tables that have been previously styled and formatted using the `collect` suite of commands, allowing users to include tables created by `table` and `etable` commands in their reports. This command is particularly useful for integrating customized tables into documents while maintaining their formatting and layout."
+}

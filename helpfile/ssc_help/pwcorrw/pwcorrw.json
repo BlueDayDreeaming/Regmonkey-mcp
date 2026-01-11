@@ -1,0 +1,4 @@
+{
+  "command": "pwcorrw",
+  "abtract": "pwcorrw displays a 'wide' format with significance indicators. You need to set log linesize # and then run pwcorrw , width(#) The extra option -width- (default 6) is the number of columns displayed. Choices of 7 or more will typically result in a mess"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_causal",
+  "abtract": "The `contents_stat_causal` command provides a listing of help files related to causal inference methods in Stata, offering a comprehensive overview of statistical tools and techniques used for causal analysis."
+}

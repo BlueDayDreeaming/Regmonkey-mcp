@@ -1,0 +1,4 @@
+{
+  "command": "artcat",
+  "abtract": "artcat calculates sample size given power, or power given sample size, for a 2-group randomised controlled trial with an ordered categorical outcome. Superiority, non-inferiority and substantial-superiority (also called super-superiority) trial types are all supported."
+}

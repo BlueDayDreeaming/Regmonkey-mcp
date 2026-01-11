@@ -1,0 +1,4 @@
+{
+  "command": "xriml",
+  "abtract": "xriml calculates cross-sectional reference intervals for yvar, which is assumed to follow one of 6 possible distributions. The parameters are estimated by maximum likelihood. If xvar is specified, reference intervals for yvar conditional on xvar are estimated. Typically, xvar is age. The parameters of the distribution are modelled as functions of xvar using fractional polynomials (see help fracpoly)."
+}

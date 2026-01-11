@@ -1,0 +1,4 @@
+{
+  "command": "estat_facweights",
+  "abtract": "The `estat facweights` command provides information about factor weights used in the estimation process, typically after running a regression or similar command. It helps users understand how factor variables were handled during estimation, including details about the base levels and contrasts used."
+}

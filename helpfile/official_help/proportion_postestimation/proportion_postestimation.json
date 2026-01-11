@@ -1,0 +1,4 @@
+{
+  "command": "proportion_postestimation",
+  "abtract": "Postestimation tools for the `proportion` command in Stata include commands for graphing results and testing hypotheses about proportions, such as comparing proportions across groups. These tools allow users to analyze and visualize the outcomes of proportion analyses, as demonstrated by testing whether repair records differ between domestic and foreign cars."
+}

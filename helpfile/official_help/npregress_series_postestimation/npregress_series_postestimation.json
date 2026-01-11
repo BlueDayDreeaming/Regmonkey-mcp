@@ -1,0 +1,4 @@
+{
+  "command": "npregress_series_postestimation",
+  "abtract": "The `npregress_series_postestimation` command provides postestimation tools for nonparametric series regression models estimated using `npregress series`. It includes commands for calculating marginal means, predictive margins, and residuals, as well as options for restricting predictions to the range of observed data or specifying tolerance levels for extrapolation."
+}

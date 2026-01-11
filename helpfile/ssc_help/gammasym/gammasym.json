@@ -1,0 +1,4 @@
+{
+  "command": "gammasym",
+  "abtract": "The Stata module \"gammasym\" computes, for each possible level, the value of the symmetrical gamma function with given values of parameters."
+}

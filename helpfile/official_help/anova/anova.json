@@ -1,0 +1,4 @@
+{
+  "command": "anova",
+  "abtract": "The `anova` command in Stata fits analysis-of-variance (ANOVA) and analysis-of-covariance (ANCOVA) models for a variety of designs, including balanced and unbalanced data, repeated-measures, factorial, nested, and mixed designs, even when missing cells are present."
+}

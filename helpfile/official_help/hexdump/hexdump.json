@@ -1,0 +1,4 @@
+{
+  "command": "hexdump",
+  "abtract": "The `hexdump` command in Stata displays a hexadecimal representation of a file, optionally providing an analysis report of the dump."
+}

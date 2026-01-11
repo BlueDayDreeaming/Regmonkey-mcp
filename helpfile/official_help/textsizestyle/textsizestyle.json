@@ -1,0 +1,4 @@
+{
+  "command": "textsizestyle",
+  "abtract": "The `textsizestyle` option in Stata specifies the size of text elements, typically used within options like the `size()` suboption of `title()`. It allows users to adjust the text size for graph titles and other text elements, providing control over the visual presentation of output."
+}

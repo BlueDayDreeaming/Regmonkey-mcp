@@ -1,0 +1,4 @@
+{
+  "command": "dyads",
+  "abtract": "dyads takes a set of N observations and returns a set of (N(N-1))/2 dyads. Observations are identified by idvar, which must be specified. The user can also specify via dyadvars() any variables whose values should be added in for the second half of the created dyads; the default is to copy only the value of idvar for the other half of the dyad."
+}

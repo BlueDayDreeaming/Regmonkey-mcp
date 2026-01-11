@@ -1,0 +1,4 @@
+{
+  "command": "sum2docx",
+  "abtract": "sum2docx can report all the statistics which can be reported by command summarize in detail model. You can specify those statistics as options."
+}

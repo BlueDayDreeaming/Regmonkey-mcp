@@ -1,0 +1,4 @@
+{
+  "command": "makeddi",
+  "abtract": "makeddi aims to improve the quality and efficiency of the meta-data documentation production. The idea behind this tool is to extract from the do-file and locate into the DDI file the code lines that derivate the variables of the micro data to be documented. -makeddi- identifies specific lines of code that create and modify each variable of the data. These lines of code are stored and located in the particular fields of the \"variable derivation\" section of the Data Documentation Initiative (DDI) XML file. -makeddi- generates a XML file that will be ready to be loaded by the Metadata Editor (IHSN). Whenever you generate a DDI, -makeddi- will allow you open the file .xml just clicking the 'Open' link."
+}

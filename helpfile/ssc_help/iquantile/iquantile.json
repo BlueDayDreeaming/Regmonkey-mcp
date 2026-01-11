@@ -1,0 +1,4 @@
+{
+  "command": "iquantile",
+  "abtract": "iquantile calculates and displays quantiles estimated by linear interpolation in the mid-distribution function. The user may specify one or more numeric variables, one or more grouping variables and one or more quantiles."
+}

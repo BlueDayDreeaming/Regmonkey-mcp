@@ -1,0 +1,4 @@
+{
+  "command": "f_invexponentialtail",
+  "abtract": "The `f_invexponentialtail` function computes the inverse of the exponential tail distribution, which is useful for statistical modeling and analysis involving extreme value theory or heavy-tailed distributions. It is particularly relevant for calculating quantiles or critical values in scenarios where data exhibit exponential decay in the tails."
+}

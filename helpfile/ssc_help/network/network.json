@@ -1,0 +1,4 @@
+{
+  "command": "network",
+  "abtract": "network is a suite of programs for network meta-analysis: it can import data, run a contrast-based network meta-analysis using mvmeta or metareg, assess inconsistency, and graph the data and results. Earlier versions appeared in Stata Journal 15-4."
+}

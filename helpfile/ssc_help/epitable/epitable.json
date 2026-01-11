@@ -1,0 +1,4 @@
+{
+  "command": "epitable",
+  "abtract": "epitable2 creates a composite table using Stata’s collect commands. The composite table contains regression coefficients, 95% confidence intervals, and trend p-values after running a set of multivariable models. It is commonly referred to as Table 2 in epidemiological studies. epitable3 creates a table of association using Stata’s collect commands. The association between an exposure variable and an outcome variable is shown, with coefficients, confidence intervals, and p-values broken down by various stratification (factor) variables. A p-value for trend is shown for each within-variable category, and a p-value for interaction is shown for each overall stratified (factor) variable. It is commonly referred to as Table 3 in epidemiological studies."
+}

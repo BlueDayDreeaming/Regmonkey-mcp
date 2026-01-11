@@ -1,0 +1,4 @@
+{
+  "command": "samplepps",
+  "abtract": "samplepps draws a random sample from the current data set, with probabilities proportional to size (`pps'). The default is to select cases without replacement; optionally cases may be selected with replacement."
+}

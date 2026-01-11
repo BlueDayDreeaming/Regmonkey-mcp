@@ -1,0 +1,4 @@
+{
+  "command": "linktest",
+  "abtract": "The `linktest` command in Stata performs a link test to evaluate the specification of a regression model, helping to identify potential issues such as omitted variables or incorrect functional forms."
+}

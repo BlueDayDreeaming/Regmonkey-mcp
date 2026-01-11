@@ -1,0 +1,4 @@
+{
+  "command": "grc1leg2",
+  "abtract": "grc1leg2 is an enhanced version of Vince Wiggins' grc1leg. Like grc1leg, grc1leg2 is a wrapper for Stata's graph combine, invoking its ability to array separate, previously drawn graphs as panels in a single combined graph. By default, the characteristics of the common legend are inherited from the original version of the legend in the first component graph, or in the graph specified by the option legendfrom(name). With grc1leg2's legend options, the user can precisely control the placement of the common legend within the combined graph. Other legend options allow the user to override some of the characteristics of the legend inherited from its original creation as part of one of the component graphs."
+}

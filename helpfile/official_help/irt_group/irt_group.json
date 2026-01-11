@@ -1,0 +1,4 @@
+{
+  "command": "irt_group",
+  "abtract": "The `irt_group` command in Stata fits multiple-group Item Response Theory (IRT) models, enabling some parameters to vary across predefined groups (e.g., males and females, age categories) while constraining others to be equal. This approach allows for the analysis of group-specific differences in item responses while maintaining consistency where appropriate."
+}

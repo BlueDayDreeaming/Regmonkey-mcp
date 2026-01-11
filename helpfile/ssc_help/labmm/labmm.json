@@ -1,0 +1,4 @@
+{
+  "command": "labmm",
+  "abtract": "labmm modifies (multiple) value labels. The user is to define a value label in the same way this would be done using label define (except no labelname is specified). labmm will modify as many value labels as the user likes, according to the defined value label. The default is to modify all value labels stored in memory."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "unicode_convertfile",
+  "abtract": "`unicode convertfile` is a low-level utility in Stata that converts text files from one encoding to another, similar to Unix's `iconv` or ICU's `uconv`. It is designed for converting plain text files and is particularly useful for users familiar with these tools, but for Stata-specific files like `.dta`, do-files, or CSVs, the `unicode translate` command is recommended."
+}

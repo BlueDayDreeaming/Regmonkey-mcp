@@ -1,0 +1,4 @@
+{
+  "command": "ivreg2hdfe",
+  "abtract": "This command builds on the command reg2hdfe and ivreg2 for estimation of a linear instrumental variables regression model with two high dimensional fixed effects. The command is particulary useful when an instrumental variable approach is required in particularly large datasets, because it removes the high dimensional fixed effects from the data in the first step. Then it runs the IV model with the transformed variables after the proper demeaning."
+}

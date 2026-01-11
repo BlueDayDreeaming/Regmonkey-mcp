@@ -1,0 +1,4 @@
+{
+  "command": "cmxtmixlogit",
+  "abtract": "The `cmxtmixlogit` command fits a mixed logit model to panel data where decision makers make repeated choices across time periods. It incorporates random coefficients to account for correlation in choices across alternatives, relaxing the independence of irrelevant alternatives (IIA) assumption. This approach is particularly suited for panel data, as it models the probability of selecting each alternative for each time period, offering a more flexible framework compared to traditional logit models."
+}

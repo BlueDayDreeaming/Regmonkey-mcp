@@ -1,0 +1,4 @@
+{
+  "command": "ethiodate",
+  "abtract": "The ethiodate package offers a fast, reliable, and user-friendly solution for converting dates between the Gregorian and Ethiopian calendar systems directly within Stata."
+}

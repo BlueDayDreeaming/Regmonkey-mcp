@@ -1,0 +1,4 @@
+{
+  "command": "cospectdens",
+  "abtract": "cospectdens estimates several quantities commonly used in bivariate spectral analysis such as cospectrum, coherency-squared, phase spectrum and gain spectrum. varlist accepts two time series: the first variable is treated as the output variable (y), and the second variable is treated as the input variable (x). Smoothing is directly applied to individual periodogram and cross-periodogram obtained from the FFT of variables. Endpoints are adjusted cyclically in the central moving average smoothing. Users may supply their weights as an option or choose one of the weighting schemes. Current version does not apply tapering. This command only graphs the coherency-squared which may be interpreted as the frequency-domain counterpart of the correlation coefficient. To graph other measures users may request them to be saved in an output file."
+}

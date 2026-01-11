@@ -1,0 +1,4 @@
+{
+  "command": "fgtest",
+  "abtract": "fgtest Computes Farrar-Glauber Multicollinearity Chi2, F, t Tests"
+}

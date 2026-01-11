@@ -1,0 +1,4 @@
+{
+  "command": "qby",
+  "abtract": "The `qby` and `qbys` commands in Stata are convenience wrappers for executing `quietly by` and `quietly bysort` operations, respectively, allowing users to suppress output while sorting and processing data by specified variables."
+}

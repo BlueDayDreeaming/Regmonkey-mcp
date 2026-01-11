@@ -1,0 +1,4 @@
+{
+  "command": "time",
+  "abtract": "The `time` entry serves as an index for Stata commands designed for time-series analysis, highlighting the need to declare data as time series using the `tsset` command before applying time-series operators or commands. Additional resources are available for understanding time-series operators, varlists, and analyzing panel datasets."
+}

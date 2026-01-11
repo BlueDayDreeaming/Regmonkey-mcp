@@ -1,0 +1,4 @@
+{
+  "command": "suregr",
+  "abtract": "Stata's sureg fits seemingly unrelated regressions by generalised least squares. However sureg cannot estimate robust or cluster-robust variance matrix and standard errors for the parameter estimates. The suregr routine computes robust or cluster-robust covariance matrix estimates after sureg."
+}

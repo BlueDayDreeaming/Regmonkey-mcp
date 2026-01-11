@@ -1,0 +1,4 @@
+{
+  "command": "frames_use",
+  "abtract": "The `frames use` command loads a set of frames from a Stata frameset (.dtas) file into memory, allowing users to work with multiple datasets simultaneously. This command is typically used after saving frames with the `frames save` command, enabling efficient management and manipulation of multiple datasets within a single Stata session."
+}

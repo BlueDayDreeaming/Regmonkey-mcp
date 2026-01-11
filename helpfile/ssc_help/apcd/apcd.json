@@ -1,0 +1,4 @@
+{
+  "command": "apcd",
+  "abtract": "apcd} estimates age-period-cohort APC-D (detrended) models and provides detrended (0 sum and 0 slope) parameters of age, period and cohort effects; appropriate constraints offer a unique solution & solve the traditional APC identification problem. This package is based on the Stata's glm command."
+}

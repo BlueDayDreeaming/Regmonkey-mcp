@@ -1,0 +1,4 @@
+{
+  "command": "bmastats_dlg",
+  "abtract": "The `bmastats_dlg` command provides a suite of summary statistics following Bayesian Model Averaging (BMA) regression, including model size summaries, posterior inclusion probabilities for predictors, jointness measures, and log predictive scores. It facilitates comprehensive post-estimation analysis by offering insights into variable importance and model structure."
+}

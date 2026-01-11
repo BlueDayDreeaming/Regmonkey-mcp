@@ -1,0 +1,4 @@
+{
+  "command": "profhap",
+  "abtract": "This command fits a series of haplotype association models for various values of the odds ratio. Given the significance level and the chi-squared distribution the confidence upper and lower bounds are estimated. This procedure does not assume that the estimated weights from the EM algorithm to resolve phase are the \"true\" weights and will give the correct confidence interval."
+}

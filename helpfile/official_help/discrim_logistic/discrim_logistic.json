@@ -1,0 +1,4 @@
+{
+  "command": "discrim_logistic",
+  "abtract": "The `discrim_logistic` command in Stata performs logistic discriminant analysis, a statistical method used for classification and prediction based on categorical outcomes. It is part of a suite of discrimination commands available in Stata for various classification tasks."
+}

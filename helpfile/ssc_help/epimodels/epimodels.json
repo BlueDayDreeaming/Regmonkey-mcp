@@ -1,0 +1,4 @@
+{
+  "command": "epimodels",
+  "abtract": "The epimodels module for Stata adds allows calculation of SIR and SEIR models. The details are discussed for each model individually in the corresponding help files."
+}

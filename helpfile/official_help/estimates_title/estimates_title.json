@@ -1,0 +1,4 @@
+{
+  "command": "estimates_title",
+  "abtract": "The `estimates_title` command sets or clears the title for the current estimation results in Stata, which is used by various post-estimation commands. Without the colon, it displays the current title."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sdr_mse",
+  "abtract": "The \"SDR *\" notation in estimation results indicates that standard errors were computed using successive difference replication (SDR) with the mean squared error (MSE) formula for variance estimation, as specified by the `vce(sdr)` and `mse` options. This method calculates standard errors by analyzing deviations of replicates from their mean, providing a robust approach to variance estimation in complex survey data."
+}

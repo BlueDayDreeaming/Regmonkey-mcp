@@ -1,0 +1,4 @@
+{
+  "command": "varlag",
+  "abtract": "varlag reports various statistics that are meant to help select the proper lag structure to use in the estimation of Vector autoregressions (VARs) and Error Correction Models (ECMs). For each lag length, varlag reports the Multivariate portmanteau (Ljung-Box) statistic for white noise residuals, p-values from Omnibus tests of multivariate normality of the residuals, as well as the Breusch-Pagan statistic for the independence of residuals between equations. varlag also performs likelihood ratio tests to test successive null hypotheses of smaller lag length. This package contains bpagan, bgtest, vecar, and vececm, all of which are required by varlag."
+}

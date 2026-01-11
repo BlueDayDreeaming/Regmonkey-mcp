@@ -1,0 +1,4 @@
+{
+  "command": "grmeanby",
+  "abtract": "The `grmeanby` command in Stata creates a graph of the (optionally weighted) means or medians of a specified variable, grouped by the values of one or more variables in a varlist. The varlist can include both string and numeric variables, with numeric variables optionally having value labels."
+}

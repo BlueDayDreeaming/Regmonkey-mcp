@@ -1,0 +1,4 @@
+{
+  "command": "mvfilter",
+  "abtract": "mvfilter uses the sspace high-pass filter to separate a time series into trend and cyclical components. The trend component may contain a deterministic or a stochastic trend. The smoothing parameter determines the periods of the stochastic cycles that drive the stationary cyclical component. It allows for and AR(p) process in the cyclical component and for exogenous variables in the observed equation of the sspace representation."
+}

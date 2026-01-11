@@ -1,0 +1,4 @@
+{
+  "command": "disjoint",
+  "abtract": "disjoint calculates an end variable demarcating disjoint spells based on information in start and end variables containing integer dates (and optionally an identifier variable). See also spellutil (Edwin Leuven) on SSC."
+}

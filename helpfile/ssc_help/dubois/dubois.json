@@ -1,0 +1,4 @@
+{
+  "command": "dubois",
+  "abtract": "The dubois scheme automates some parts of graphing in Stata to use the same style as the 1900 data portraits of Black America by W.E.B. Du Bois and his collaborators (Battle-Baptiste & Russert 2018; Stark 2019). The dubois scheme was written using the 538 scheme file as a template (Bischof 2017)."
+}

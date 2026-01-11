@@ -1,0 +1,4 @@
+{
+  "command": "hue",
+  "abtract": "hue graphically displays a list of Stata's pre-named colors, arranged by hue, as perceived by the author."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_mofd",
+  "abtract": "The `f_mofd` command is a function designed to convert a date variable into a month-of-the-year format, typically returning a value from 1 to 12 representing the month. It is useful for extracting the month component from date variables for further analysis or data manipulation."
+}

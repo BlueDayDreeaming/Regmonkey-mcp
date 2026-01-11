@@ -1,0 +1,4 @@
+{
+  "command": "descgen",
+  "abtract": "descgen is intended for use in output datasets (or resultssets) produced by the xdir package, which have one observation for each of a list of files, and data on directory names and file names. It inputs the file name variable and (optionally) the directory name variable, and generates a list of new variables, containing, in each observation, Stata dataset attributes describing the Stata dataset stored in the corresponding file. These attributes include numbers of variables and observations and sizes of an observation or of the dataset, and (optionally) lists of variables in the dataset. If the corresponding file is not a Stata dataset, then these dataset attribute variables will have missing values."
+}

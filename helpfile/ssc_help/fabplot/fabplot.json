@@ -1,0 +1,4 @@
+{
+  "command": "fabplot",
+  "abtract": "fabplot produces an array of scatter or other twoway plots for yvar versus xvar according to a further variable byvar. There is one plot for observations for each distinct subset of byvar in which data for that subset are highlighted and the rest of the data shown as backdrop."
+}

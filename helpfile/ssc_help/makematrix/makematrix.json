@@ -1,0 +1,4 @@
+{
+  "command": "makematrix",
+  "abtract": "makematrix runs a command repeatedly for a specified variable list (optionally, two variable lists) to produce a matrix of results. The matrix will be listed using matrix list, unless the list option is specified, in which case it will be listed using the list command."
+}

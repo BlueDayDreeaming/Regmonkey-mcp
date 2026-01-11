@@ -1,0 +1,4 @@
+{
+  "command": "f_strlen",
+  "abtract": "The `f_strlen` function calculates the length of a string, returning the number of characters in the string. It is useful for string manipulation tasks where the length of a string needs to be determined programmatically."
+}

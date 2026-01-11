@@ -1,0 +1,4 @@
+{
+  "command": "f_ustrcompare",
+  "abtract": "The `f_ustrcompare` command is a function designed to compare Unicode strings in Stata, providing a way to handle string comparisons that account for Unicode characters. It is particularly useful for applications requiring accurate string matching or sorting in languages with complex character sets."
+}

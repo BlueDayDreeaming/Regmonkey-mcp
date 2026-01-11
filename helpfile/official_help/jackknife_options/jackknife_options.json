@@ -1,0 +1,4 @@
+{
+  "command": "jackknife_options",
+  "abtract": "The `jackknife_options` command in Stata allows for additional options when conducting jackknife variance estimation, enhancing the flexibility and control over the estimation process within survey data analysis."
+}

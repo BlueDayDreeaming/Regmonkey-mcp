@@ -1,0 +1,4 @@
+{
+  "command": "spmatrix_fromdata",
+  "abtract": "The `spmatrix fromdata` command in Stata allows users to create custom spatial weighting matrices from Sp data, offering flexibility for advanced spatial analysis. While alternative methods exist that may require less effort, they necessitate familiarity with Mata programming."
+}

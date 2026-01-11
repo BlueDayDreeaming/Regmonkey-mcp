@@ -1,0 +1,4 @@
+{
+  "command": "jpg_options",
+  "abtract": "The `jpg_options` are utilized with the `graph export` command in Stata to customize the export settings when generating JPEG graph files. These options allow users to specify various parameters for exporting graphs in JPEG format."
+}

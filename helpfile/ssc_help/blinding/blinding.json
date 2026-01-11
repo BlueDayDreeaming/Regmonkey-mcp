@@ -1,0 +1,4 @@
+{
+  "command": "blinding",
+  "abtract": "blinding computes Bang's and James' indexes to asses the success of blinding in clinical trials."
+}

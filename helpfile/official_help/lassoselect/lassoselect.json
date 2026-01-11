@@ -1,0 +1,4 @@
+{
+  "command": "lassoselect",
+  "abtract": "The `lassoselect` command in Stata enables users to choose a different lambda* value after fitting models with selection methods such as cross-validation (cv), adaptive selection, Bayesian Information Criterion (bic), or no selection. It also allows users to select a different (alpha*, lambda*) pair, providing flexibility in model selection for lasso-based commands like `telasso`, `ds`, `po`, and `xpo`."
+}

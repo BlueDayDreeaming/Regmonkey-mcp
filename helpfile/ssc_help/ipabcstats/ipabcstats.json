@@ -1,0 +1,4 @@
+{
+  "command": "ipabcstats",
+  "abtract": "ipabcstats compares back check data and survey data, producing a data set of comparisons. It completes enumerator checks for type 1 and type 2 variables and stability checks for type 2 and type 3 variables."
+}

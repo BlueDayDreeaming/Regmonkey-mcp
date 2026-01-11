@@ -1,0 +1,4 @@
+{
+  "command": "frame_drop",
+  "abtract": "The `frame drop` command removes specified frames from memory, along with any data contained within them."
+}

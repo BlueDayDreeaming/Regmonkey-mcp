@@ -1,0 +1,4 @@
+{
+  "command": "groups",
+  "abtract": "groups lists the distinct groups of varlist occurring in the dataset and their frequencies. groups is a wrapper for list and offers several handles for controlling the kinds of frequencies shown and their appearance."
+}

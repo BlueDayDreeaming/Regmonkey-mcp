@@ -1,0 +1,4 @@
+{
+  "command": "contents_interface",
+  "abtract": "The `contents_interface` command provides a structured listing of help files, offering an organized overview of available documentation and resources within Stata. This command is particularly useful for navigating and accessing detailed help information for various commands and features."
+}

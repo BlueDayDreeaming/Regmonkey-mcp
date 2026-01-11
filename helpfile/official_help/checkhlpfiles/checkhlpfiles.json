@@ -1,0 +1,4 @@
+{
+  "command": "checkhlpfiles",
+  "abtract": "The `checkhlpfiles` command is a tool used by StataCorp to ensure that Stata help files (*.sthlp) are free of linkage errors, helping to maintain the integrity and functionality of the documentation system."
+}

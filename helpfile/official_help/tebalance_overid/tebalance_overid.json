@@ -1,0 +1,4 @@
+{
+  "command": "tebalance_overid",
+  "abtract": "`tebalance overid` performs a test for covariate balance following estimation using an inverse-probability-weighted estimator, assessing whether the weighted covariates are balanced across treatment groups."
+}

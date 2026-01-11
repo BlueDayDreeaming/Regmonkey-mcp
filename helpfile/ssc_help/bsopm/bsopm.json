@@ -1,0 +1,4 @@
+{
+  "command": "bsopm",
+  "abtract": "bsopm Computes Black-Scholes European Option Pricing Model"
+}

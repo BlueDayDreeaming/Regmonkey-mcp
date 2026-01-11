@@ -1,0 +1,4 @@
+{
+  "command": "spcs2xt",
+  "abtract": "spcs2xt Converts Squared Cross Section to Panel Spatial Weight Matrix"
+}

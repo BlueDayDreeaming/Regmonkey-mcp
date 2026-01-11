@@ -1,0 +1,4 @@
+{
+  "command": "graph_rename",
+  "abtract": "The `graph rename` command in Stata allows users to change the name of a graph that is currently stored in memory, enabling better organization and management of multiple graphs within a session."
+}

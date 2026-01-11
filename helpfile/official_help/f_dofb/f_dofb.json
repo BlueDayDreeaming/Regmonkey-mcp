@@ -1,0 +1,4 @@
+{
+  "command": "f_dofb",
+  "abtract": "The `f_dofb` command is a function designed to calculate the degrees of freedom for a given statistical test or model, typically used in regression analysis or hypothesis testing within Stata. It helps determine the appropriate degrees of freedom based on the specified model structure and data configuration."
+}

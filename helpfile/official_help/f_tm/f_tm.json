@@ -1,0 +1,4 @@
+{
+  "command": "f_tm",
+  "abtract": "The `f_tm` command is a function designed to manipulate or extract components of time variables in Stata, typically used for formatting, parsing, or converting time-related data into specific formats or extracting parts of time stamps. It is particularly useful for handling time series data or when working with date and time variables that require detailed manipulation or analysis."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "scobit_postestimation",
+  "abtract": "The `scobit_postestimation` command provides postestimation tools for models estimated using the `scobit` command, including options for calculating marginal means, predictive margins, marginal effects, and average marginal effects. It also supports the `predict` command for generating predictions such as probabilities, linear predictions, and standard errors, with specific options for customizing these calculations. Additionally, the `margins` command can be used to estimate margins of response for probabilities and linear predictions."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "schemepack",
+  "abtract": "schemepack releases a suite of graph schemes as part of The Stata Guide (https://medium.com/the-stata-guide) series. See the help file (help schemepack) for details after installation."
+}

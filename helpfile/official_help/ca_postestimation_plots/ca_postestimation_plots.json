@@ -1,0 +1,4 @@
+{
+  "command": "ca_postestimation_plots",
+  "abtract": "The `ca_postestimation_plots` command provides postestimation tools for correspondence analysis (`ca`) and multiple correspondence analysis (`camat`), focusing on generating biplots and dimension projection plots. The `cabiplot` subcommand specifically creates a biplot of row and column points, where the Euclidean distances between points approximate chi-squared distances, offering options to customize the display of dimensions, labels, and marker aesthetics."
+}

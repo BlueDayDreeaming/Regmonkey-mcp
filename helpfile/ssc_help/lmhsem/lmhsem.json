@@ -1,0 +1,4 @@
+{
+  "command": "lmhsem",
+  "abtract": "lmhsem Computes Overall System Heteroscedasticity Tests, after Structural Equation Modeling (SEM) Regressions"
+}

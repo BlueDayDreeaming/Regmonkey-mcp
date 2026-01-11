@@ -1,0 +1,4 @@
+{
+  "command": "bayes_mecloglog",
+  "abtract": "The `bayes_mecloglog` command fits a Bayesian multilevel complementary log-log regression model to binary outcome data, enabling the analysis of hierarchical or clustered data structures with a focus on Bayesian inference."
+}

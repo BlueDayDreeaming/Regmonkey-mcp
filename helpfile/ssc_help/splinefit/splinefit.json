@@ -1,0 +1,4 @@
+{
+  "command": "splinefit",
+  "abtract": "This is a Stata package for smooth connected line plots. The routine is based on the Catmull-Rom spline function."
+}

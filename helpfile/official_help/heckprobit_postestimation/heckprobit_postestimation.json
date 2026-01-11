@@ -1,0 +1,4 @@
+{
+  "command": "heckprobit_postestimation",
+  "abtract": "The `heckprobit_postestimation` command provides tools for analyzing results from a Heckman probit model, including commands for calculating marginal means, predictive margins, and average marginal effects. It also offers various prediction options through the `predict` command, allowing users to generate probabilities, linear predictions, and standard errors for both the outcome and selection equations."
+}

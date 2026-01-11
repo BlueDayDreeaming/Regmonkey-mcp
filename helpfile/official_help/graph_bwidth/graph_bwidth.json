@@ -1,0 +1,4 @@
+{
+  "command": "graph_bwidth",
+  "abtract": "The `graph_bwidth()` option is used to specify the bandwidth in various smoothing and density plotting techniques, including kernel density plots, local linear smooths, kernel-weighted local polynomial smoothing, and local polynomial smooths with confidence intervals. It controls the degree of smoothing applied to the data, affecting the shape and detail of the resulting plots."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "artbin",
+  "abtract": "artbin is part of the ART suite: Assessment of Resources for Trials. artbin calculates the power or total sample size for various tests comparing K anticipated probabilities. Power is calculated if n() is specified, otherwise total sample size is estimated. artbin can be used in designing superiority, non-inferiority and substantial-superiority trials."
+}

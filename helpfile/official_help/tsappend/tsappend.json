@@ -1,0 +1,4 @@
+{
+  "command": "tsappend",
+  "abtract": "The `tsappend` command in Stata appends observations to time-series or panel datasets, ensuring that the dataset is consistent with the structure defined by `tsset` or `xtset`. It also removes any gaps in the dataset, maintaining a complete and continuous time series or panel structure."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "addtex",
+  "abtract": "addtex will put stored texts in preassigned positions on an existing graph. The texts to be displayed must be stored in global macros. The program obeys desired magnification (also stored, default 100) and saves the resulting plot when a (new) filename is provided."
+}

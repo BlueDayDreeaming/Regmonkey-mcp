@@ -1,0 +1,4 @@
+{
+  "command": "fmm_pointmass",
+  "abtract": "The `fmm: pointmass` command in Stata represents a degenerate distribution that assigns probability one to a single integer value. It is not used independently but is combined with other finite mixture models (FMM) distributions, typically to model zero-inflated data."
+}

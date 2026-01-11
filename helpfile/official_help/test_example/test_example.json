@@ -1,0 +1,4 @@
+{
+  "command": "test_example",
+  "abtract": "The `test_example` command provides examples of linear expressions used for testing equality constraints among variables and expressions. These examples include comparisons between categorical regions, arithmetic operations involving variables, and complex linear combinations equated to constants or other expressions."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_rlaplace",
+  "abtract": "The `f_rlaplace` command is a function in Stata that generates random numbers from a Laplace distribution. It is useful for simulations and statistical modeling where Laplace-distributed random variables are required."
+}

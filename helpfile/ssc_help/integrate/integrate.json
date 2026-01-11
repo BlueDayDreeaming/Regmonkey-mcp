@@ -1,0 +1,4 @@
+{
+  "command": "integrate",
+  "abtract": "A command that implements numerical integration for one dimensional functions. It uses three quadrature algorithms: Gauss-Legendre quadrature for definite integrals; Gauss-Laguerre quadrature when the upper limit is infinite; and Gauss Hermite quadrature when the limits are both infinite. The implementation allows any function to be specified as an argument although it is much faster if the function can allow vector calculations but this is not a necessary condition. The command is written in a combination of Stata and Mata for speed."
+}

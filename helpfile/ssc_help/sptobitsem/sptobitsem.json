@@ -1,0 +1,4 @@
+{
+  "command": "sptobitsem",
+  "abtract": "sptobitsem estimates Tobit MLE Spatial Error Cross Sections Regression and calculates Spatial Autocorrelation, Non Normality, Heteroscedasticity, and Total, Direct, and InDirect Marginal Effects and Elasticities."
+}

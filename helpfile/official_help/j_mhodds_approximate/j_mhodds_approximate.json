@@ -1,0 +1,4 @@
+{
+  "command": "j_mhodds_approximate",
+  "abtract": "The `j_mhodds_approximate` command calculates an approximate odds ratio for a one-unit increase in exposure when the exposure variable has multiple levels. It uses a one-step Newton–Raphson approximation to estimate the odds ratio based on the ratio of the score statistic to its variance, combining within-stratum estimates using Mantel–Haenszel weights."
+}

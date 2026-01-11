@@ -1,0 +1,4 @@
+{
+  "command": "desma",
+  "abtract": "A set of commands that allow for the design of single-stage, and a variety of multi-stage, multi-arm clinical trials. Support is available to determine the rejection rules and required sample size of single-stage designs when utilising a variety of multiple comparison procedures. In addition, available commands support the determination of group-sequential multi-arm multi-stage designs and multi-stage drop-the-losers designs. Each design command (prefixed des_) is also supplemented by a corresponding simulation command (prefixed by sim_) to help validate results."
+}

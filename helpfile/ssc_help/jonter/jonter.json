@@ -1,0 +1,4 @@
+{
+  "command": "jonter",
+  "abtract": "jonter performs a nonparametric test for trend between an ordinal grouping variable and another variable that is also distributed on at least an ordinal scale. jonter requires Version 7 or later."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "qcount",
+  "abtract": "qcount estimates quantile regression models for count data using the jittering method suggested by Machando and Santos Silva (2005)."
+}

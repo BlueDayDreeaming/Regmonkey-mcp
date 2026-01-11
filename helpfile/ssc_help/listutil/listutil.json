@@ -1,0 +1,4 @@
+{
+  "command": "listutil",
+  "abtract": "These functions manipulate lists of words. For details, see the help file."
+}

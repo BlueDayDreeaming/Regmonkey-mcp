@@ -1,0 +1,4 @@
+{
+  "command": "frontierhtail",
+  "abtract": "frontierhtail implements stochastic production frontier regression for heavy tail data. As pointed out by Nguyen (2010), economic and financial data frequently evidence fat tails. frontierhtail is for use in this case where data evidence heavy tail distribution when estimating stochastic production frontier. The theory behind the command frontierhtail is based on the work of Nguyen (2010). frontierhtail estimates a linear model (both dependent and independent variables must be in logarithmic form) where the disturbance is supposed to be a mixture of two components: the first, the random shock, is assumed to follow a normal distribution and the, second, the technical inefficiency, is uniformly distributed."
+}

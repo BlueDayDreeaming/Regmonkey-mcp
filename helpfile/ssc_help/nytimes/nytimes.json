@@ -1,0 +1,4 @@
+{
+  "command": "nytimes",
+  "abtract": "nytimes displays items from New York Times RSS feeds. It requires a connection to the internet."
+}

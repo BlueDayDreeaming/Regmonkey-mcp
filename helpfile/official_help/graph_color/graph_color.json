@@ -1,0 +1,4 @@
+{
+  "command": "graph_color",
+  "abtract": "The `graph_color` command provides options for customizing the appearance of bars in graphs by setting their colors, offering various choices for color selection."
+}

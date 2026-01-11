@@ -1,0 +1,4 @@
+{
+  "command": "power_repeated",
+  "abtract": "The `power_repeated` command in Stata calculates sample size, power, or effect size for one-way or two-way repeated-measures ANOVA. It defaults to computing sample size based on specified power and effect size but can also determine power or effect size given other parameters."
+}

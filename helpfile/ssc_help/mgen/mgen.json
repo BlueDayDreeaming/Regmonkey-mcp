@@ -1,0 +1,4 @@
+{
+  "command": "mgen",
+  "abtract": "mgen interprets the columns of a matrix as variables, generates new columns (or replaces old columns) according to a specified list of expressions, and then returns the generated (and the replaced) columns as a new matrix."
+}

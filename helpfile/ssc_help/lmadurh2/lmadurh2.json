@@ -1,0 +1,4 @@
+{
+  "command": "lmadurh2",
+  "abtract": "lmadurh2 computes 2SLS-IV Autocorrelation Dynamic Durbin h, Harvey LM, and Wald Tests"
+}

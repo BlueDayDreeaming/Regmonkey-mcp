@@ -1,0 +1,4 @@
+{
+  "command": "outfix",
+  "abtract": "The syntax is outfix col varname [col varname] [col varname] .... where col specifies the column of the output (actually the display and the logfile) where the following variable varname is to start. The code only checks to see whether the col elements of the argument are integer numbers and whether the variables do exist. To use this code for anything useful you have to start a logfile immediately before you use the command (or edit the resulting file afterwards). You should also make sure, that the linesize of the logfile is wide enough for your output. This can be set by issuing: set log linesize xxx"
+}

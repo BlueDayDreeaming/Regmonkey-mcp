@@ -1,0 +1,4 @@
+{
+  "command": "genfreq",
+  "abtract": "genfreq produces a frequency distribution for varname in which the range of varname is divided into bins or classes of width given by width( ) and the frequency of values falling into each class is computed. The limits of each class are multiples of the width. This is version 1.2.0 of the software."
+}

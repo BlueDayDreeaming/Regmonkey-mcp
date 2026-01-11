@@ -1,0 +1,4 @@
+{
+  "command": "frunalias",
+  "abtract": "The `frunalias` command in Stata changes the storage type of alias variables in `varlist` to match the storage type of the variables they reference in another frame. If no `varlist` is specified, it applies the change to all alias variables. Variables that are not alias types are ignored."
+}

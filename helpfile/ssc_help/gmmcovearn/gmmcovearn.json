@@ -1,0 +1,4 @@
+{
+  "command": "gmmcovearn",
+  "abtract": "This command estimates the covariance structure of earnings for a variety of models using the GMM estimator. The program estimates models that incorporate time factor loadings and cohort factor loadings on both the transitory and permanent component, allows the transitory component to follow either an AR(1) or an ARMA(1,1) process and allows for a random growth and/or random walk process on the permanent component."
+}

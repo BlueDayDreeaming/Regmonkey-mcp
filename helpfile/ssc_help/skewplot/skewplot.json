@@ -1,0 +1,4 @@
+{
+  "command": "skewplot",
+  "abtract": "skewplot produces by default a plot of the midsummary versus the spread for the variables in varlist, also known as the mid versus spread plot. With the skew option, it produces a plot of the skewness function versus the spread function. This is version 3.0.0 of the software, updated for Stata 8. (Version 2.0.0, renamed skewplot6, is also included in this package for users of Stata 6 or Stata 7, who should ignore skewplot.)"
+}

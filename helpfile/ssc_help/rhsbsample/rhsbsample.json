@@ -1,0 +1,4 @@
+{
+  "command": "rhsbsample",
+  "abtract": "rhsbsample is a variant of the official bsample command. rhsbsample draws bootstrap samples from the data in memory using the repeated half-sample bootstrap algorithm proposed in Saigo, Shao and Sitter (Survey Methodology, 2001). This bootstrap resampling scheme is suitable for bootstrapping complex survey data."
+}

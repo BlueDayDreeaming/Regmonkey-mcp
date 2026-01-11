@@ -1,0 +1,4 @@
+{
+  "command": "dolog",
+  "abtract": "dolog (like do) causes Stata to execute the commands stored in filename just as if they were entered from the keyboard, and echos the commands as it executes them, creating a log file filename.log. If filename is specified without an extension, filename.do is assumed. If filename is specified with an extension, then the log file will have .log as an additional extension (so dolog will not overwrite the original do-file). Arguments are allowed (as with do)."
+}

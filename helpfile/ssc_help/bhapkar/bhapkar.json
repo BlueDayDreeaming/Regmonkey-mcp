@@ -1,0 +1,4 @@
+{
+  "command": "bhapkar",
+  "abtract": "bhapkar computes Bhapkar's chi-squared statistic to assess the marginal homogeneity (agreement) between two raters on categorical data (Bhapkar 1966). If the associated p-value is significant (e.g."
+}

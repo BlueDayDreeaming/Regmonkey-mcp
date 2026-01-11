@@ -1,0 +1,4 @@
+{
+  "command": "gr7hist",
+  "abtract": "The `gr7hist` command in Stata is used to create a histogram, which is the default graph type when only one variable is specified in the `graph7` command. This option is typically not explicitly typed since it is automatically applied in such cases. For more information on `graph7`, refer to the relevant documentation."
+}

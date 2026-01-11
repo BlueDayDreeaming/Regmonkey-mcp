@@ -1,0 +1,4 @@
+{
+  "command": "estout1",
+  "abtract": "-estout1- is a wrapper for -estimates table- and produces a table of regression results for use with spreadsheets, TeX, HTML, or a word-processor table. In addition, -estout1- overcomes some of the limitations of -estimates table-. A newer, more capable version of this routine is available as -estout-."
+}

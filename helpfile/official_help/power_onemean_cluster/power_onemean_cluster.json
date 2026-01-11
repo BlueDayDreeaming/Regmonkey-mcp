@@ -1,0 +1,4 @@
+{
+  "command": "power_onemean_cluster",
+  "abtract": "The `power_onemean_cluster` command in Stata is used for power and sample-size analysis in cluster randomized designs (CRD) for one-sample mean tests. It calculates the number of clusters, cluster size, power, or target mean based on specified parameters such as cluster size, power, and the values of null and alternative means. This command is particularly useful for planning studies where data are collected in clusters."
+}

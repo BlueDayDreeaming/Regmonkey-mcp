@@ -1,0 +1,4 @@
+{
+  "command": "regintfe",
+  "abtract": "This command estimates a linear regression model with one high-dimensional interacted fixed effect. The command makes use of the Frisch-Waugh-Lovell result to avoid computing the dummy variables and the interactions for the fixed effects. Because of this it can be used with a very large number of groups for the fixed effect."
+}

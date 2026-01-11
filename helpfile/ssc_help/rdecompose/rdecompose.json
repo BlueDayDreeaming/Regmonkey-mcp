@@ -1,0 +1,4 @@
+{
+  "command": "rdecompose",
+  "abtract": "The command reports the contribution of each specified variable to the aggregate value. The command is rdecompose, and it should be immediately followed by the variable names of the factors contributing to the aggregate rates. The group indicator must also be included in the group option."
+}

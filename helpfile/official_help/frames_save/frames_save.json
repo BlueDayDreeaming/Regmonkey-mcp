@@ -1,0 +1,4 @@
+{
+  "command": "frames_save",
+  "abtract": "The `frames_save` command in Stata saves a collection of frames into a Stata frameset file with the `.dtas` extension, allowing for the storage and later retrieval of multiple datasets within a single file."
+}

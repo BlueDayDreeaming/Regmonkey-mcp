@@ -1,0 +1,4 @@
+{
+  "command": "icdpic",
+  "abtract": "The intention of the ICD Programs for Injury Categorization (ICDPIC) is to provide inexpensive methods for translating International Classification of Diseases (Ninth Revision) diagnosis codes into standard injury categories and/or scores. Programs contained in this module can provide Abbreviated Injury Scale score (AIS), ISS body region, Barell matrix category, Injury Severity Score (ISS), New Injury Severity Score (NISS), CDC categorization for E-Code mechanism and intent, Survival Rate Ratio (SRR), Independent Survival Rate Ratio (SRRi), ICISS, modified Anatomic Profile Score (APS), Revised Trauma Score (RTS), TRISS, ASCOT, Trauma Mortality Prediction Model (TMPM), an alternate version of the Charlson Score and Elixhauser categories. Version 3.0 works in Stata 11."
+}

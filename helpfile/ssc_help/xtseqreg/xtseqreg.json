@@ -1,0 +1,4 @@
+{
+  "command": "xtseqreg",
+  "abtract": "xtseqreg implements sequential estimators for linear panel data models with the analytical second-stage standard error correction of Kripfganz and Schwarz (2019, Journal of Applied Econometrics). The command can be used to fit both stages of a sequential regression or either stage separately. One-step and two-step GMM estimation is possible at both stages including system-GMM estimation based on linear moment functions for the first-differenced and the levels model. Available postestimation statistics include the Arellano-Bond test for autocorrelation of the residuals and Hansen's J-test for the validity of the overidentifying restrictions."
+}

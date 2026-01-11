@@ -1,0 +1,4 @@
+{
+  "command": "spregcs",
+  "abtract": "spregcs is a Stata Econometric Toolkit to Estimate Spatial Cross Sections Regression Models: (SAR-SEM-SDM-SAC-MSTAR-SPGMM-GS2SLS-GS2SLSAR-GS3SLS-GS3SLSAR GWR-IVTOBIT-SARARML-SARARGS-SARARIV-OLS-LAG-DURBIN)\". spregcs can fit continuous and truncated dependent variables models. spregcs calculates: Spatial Aautocorrelation Tests, Model Selection Diagnostic Criteria, Heteroscedasticity Tests, Non Normality Tests, Hausman Specification Test OLS/IV-2SLS Tests, Identification Restrictions LM Tests, REgression Specification Error Tests (RESET), Linear vs Log-Linear Functional Form Tests, Multicollinearity Diagnostic Tests, Total Marginal Effects and Elasticities, Direct Marginal Effects and Elasticities, InDirect Marginal Effects and Elasticities."
+}

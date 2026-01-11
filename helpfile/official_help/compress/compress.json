@@ -1,0 +1,4 @@
+{
+  "command": "compress",
+  "abtract": "The `compress` command in Stata attempts to reduce the memory usage of your dataset by optimizing the storage of variables, potentially improving performance and efficiency."
+}

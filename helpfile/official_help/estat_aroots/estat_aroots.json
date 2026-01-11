@@ -1,0 +1,4 @@
+{
+  "command": "estat_aroots",
+  "abtract": "`estat_aroots` checks the eigenvalue stability condition for an ARIMA model estimated using `arima` and produces a graph of the eigenvalues of the companion matrices for the AR and MA polynomials."
+}

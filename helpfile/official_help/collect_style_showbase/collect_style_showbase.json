@@ -1,0 +1,4 @@
+{
+  "command": "collect_style_showbase",
+  "abtract": "The `collect_style_showbase` command in Stata manages the display of coefficients and related statistics for base levels of factor variables and interactions in estimation results. It allows users to customize whether base levels are shown in main effects, interactions, or both when collecting results for factor variables."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "stratarand",
+  "abtract": "stratarand performs stratified random assignment for equal and unequally sized treatment groups. This function randomly assigns observations to experimental groups in user-specified strata. Within each stratum, this function first randomly selects which experimental group to start the random assignment. Then, if the treatment groups are specified as equally-sized, the random assignment alternates through all possible treatment groups. If the treatments groups are not equally sized, the function assigns blocks of observations to a given treatment condition based on user-specified proportions."
+}

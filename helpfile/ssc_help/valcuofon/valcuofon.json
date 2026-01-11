@@ -1,0 +1,4 @@
+{
+  "command": "valcuofon",
+  "abtract": "valcuofon_afc and valcuofon_afp directly connects to the Chilean Pension Supervisor's Statistics Centre and, depending on the query parameters, downloads daily share values and assets balances of Chile's unemployment insurance funds and pension system"
+}

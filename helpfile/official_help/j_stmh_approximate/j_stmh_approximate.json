@@ -1,0 +1,4 @@
+{
+  "command": "j_stmh_approximate",
+  "abtract": "The `j_stmh_approximate` command provides an approximate estimate of the rate ratio for a one-unit change in an explanatory variable, using a one-step Newton approximation to the maximum likelihood estimate. While not consistent, this estimate offers a useful indication of the effect size."
+}

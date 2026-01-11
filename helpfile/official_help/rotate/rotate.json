@@ -1,0 +1,4 @@
+{
+  "command": "rotate",
+  "abtract": "The `rotate` command in Stata is used to perform rotations of the loading matrix following factor analysis or principal component analysis, offering various rotation criteria such as varimax and oblimin for orthogonal and oblique rotations. It allows users to refine factor loadings to achieve a more interpretable structure, and it can also remove rotation results from the estimation output when needed."
+}

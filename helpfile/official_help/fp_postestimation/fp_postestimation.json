@@ -1,0 +1,4 @@
+{
+  "command": "fp_postestimation",
+  "abtract": "The `fp_postestimation` command provides tools for analyzing fractional polynomial models fitted using the `fp` command. It includes specialized postestimation features such as generating component-plus-residual plots and creating variables for predictions or standard errors, as well as standard postestimation commands like `predict` and `margins`, which are determined by the underlying estimation command (`est_cmd`). Additional options allow for customizing plots and specifying residuals for graphical display."
+}

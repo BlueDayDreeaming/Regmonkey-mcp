@@ -1,0 +1,4 @@
+{
+  "command": "codebookout",
+  "abtract": "codebookout saves name, label, storage type of all the variables in the existing dataset with their corresponding values and value labels in memory to MS excel filename file."
+}

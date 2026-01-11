@@ -1,0 +1,4 @@
+{
+  "command": "f_logisticden",
+  "abtract": "The `f_logisticden` function calculates the probability density function (PDF) of the logistic distribution, which is commonly used in statistics for modeling continuous data with a symmetric, bell-shaped distribution. It provides the density value at a given point for a specified location and scale parameter."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "twexp",
+  "abtract": "twexp computes the method-of-moment estimators from Jochmans (2017) for estimating exponential-regression models with two-way fixed effects from balanced panel data."
+}

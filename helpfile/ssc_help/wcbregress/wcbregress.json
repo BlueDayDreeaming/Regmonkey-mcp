@@ -1,0 +1,4 @@
+{
+  "command": "wcbregress",
+  "abtract": "wcbregress estimates a linear regression model with clustered errors and provides accurate inference either when cluster number is large or small, using the method proposed in Cameron, A. C., Gelbach, J. B., & Miller, D. L. (2008), \"Bootstrap-based improvements for inference with clustered errors\". The Review of Economics and Statistics. The command provides the results from OLS estimation and inferences using the wild cluster bootstrap standard error procedure discussed in section 3.2 of Colin et al(2008). The inference is valid under standard modeling assumptions. In most cases, it requires the cluster number to be large enough (i.e., greater than 30). For the data with fewer clusters, this command also provides a more accurate inference using the bootstrap-t procedure shown in section 3.3 of Colin et al.(2008)."
+}

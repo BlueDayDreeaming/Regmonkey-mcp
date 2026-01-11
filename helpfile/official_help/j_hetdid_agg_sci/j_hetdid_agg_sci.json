@@ -1,0 +1,4 @@
+{
+  "command": "j_hetdid_agg_sci",
+  "abtract": "The `j_hetdid_agg_sci` command computes simultaneous confidence intervals for aggregated average treatment effects on the treated (ATET) across cohorts and time periods. It ensures that the intervals cover all specified aggregations with a minimum probability of 1 - α, using a multiplier bootstrap algorithm as described in Callaway and Sant'Anna (2021). The method relies on bootstrapped standard errors to construct the intervals."
+}

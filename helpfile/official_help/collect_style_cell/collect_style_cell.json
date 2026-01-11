@@ -1,0 +1,4 @@
+{
+  "command": "collect_style_cell",
+  "abtract": "The `collect_style_cell` command in Stata allows users to define and apply various cell appearance styles, such as numeric formats, borders, font styles, and colors, to cells within a collection. These styles can be applied globally, to specific dimensions, or to individual cells, with some style options being format-specific for export."
+}

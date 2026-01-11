@@ -1,0 +1,4 @@
+{
+  "command": "power",
+  "abtract": "The `power` command in Stata is designed for planning studies by conducting power and sample-size analyses for hypothesis testing. It allows users to calculate sample size, power, or minimum detectable effect size based on specified parameters, and results can be displayed in tables or graphs. For confidence interval-based precision analysis, refer to the `ciwidth` command."
+}

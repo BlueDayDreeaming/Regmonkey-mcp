@@ -1,0 +1,4 @@
+{
+  "command": "cmroprobit",
+  "abtract": "cmroprobit fits rank-ordered probit models using maximum simulated likelihood, allowing for the estimation of covariances between error terms to relax the independence of irrelevant alternatives (IIA) assumption. It supports both alternative-specific and case-specific independent variables and shares many features with the cmmprobit command."
+}

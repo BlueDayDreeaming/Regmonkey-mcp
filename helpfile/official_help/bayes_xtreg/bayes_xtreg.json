@@ -1,0 +1,4 @@
+{
+  "command": "bayes_xtreg",
+  "abtract": "The `bayes_xtreg` command fits a Bayesian panel-data random-effects linear regression model to a continuous outcome, leveraging Bayesian inference for parameter estimation in panel data analysis."
+}

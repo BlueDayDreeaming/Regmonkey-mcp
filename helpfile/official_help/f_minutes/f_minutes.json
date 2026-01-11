@@ -1,0 +1,4 @@
+{
+  "command": "f_minutes",
+  "abtract": "The `f_minutes` function in Stata is designed to calculate the total number of minutes from a given time value, typically used for time-series or duration-related analyses. It converts a time variable into minutes, facilitating easier manipulation and comparison of time data."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "miesize",
+  "abtract": "miesize is a Stata program which calculates effect sizes for a binary variable from multiply imputed data in wide format. The estimates and standard errors (used to calculate the confidence intervals) are recombined using Rubin's rules (Rubin 2004). These rules are applied such that the average point estimate for the effect size is calculated from the imputed datasets. The pooled standard error, and hence 95% confidence intervals, are calculated in such a way that accounts for both variance between the imputed datasets, as well as the variance within them. Pooled effect-sizes and confidence intervals for Cohen's d (Cohen 1988), Hedges' g (Hedges 1981) and Glass' Delta (Smith and Glass 1977) are given."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "bayes_truncreg",
+  "abtract": "The `bayes_truncreg` command fits a Bayesian truncated linear regression model to a continuous outcome, allowing for the estimation of parameters in the presence of truncation. It leverages Bayesian methods to provide posterior distributions for model parameters, offering a flexible approach to handling truncated data."
+}

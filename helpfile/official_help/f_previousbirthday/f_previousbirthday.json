@@ -1,0 +1,4 @@
+{
+  "command": "f_previousbirthday",
+  "abtract": "The `f_previousbirthday` function calculates the date of the most recent birthday prior to a specified date, taking into account the year and day of birth. It is useful for determining age or analyzing time intervals related to birthdays in datasets."
+}

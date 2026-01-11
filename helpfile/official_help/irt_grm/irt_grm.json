@@ -1,0 +1,4 @@
+{
+  "command": "irt_grm",
+  "abtract": "The `irt_grm` command fits graded response models to ordinal items, allowing for variation in item difficulty and discrimination. It extends the two-parameter logistic (2PL) model to accommodate ordered categorical responses."
+}

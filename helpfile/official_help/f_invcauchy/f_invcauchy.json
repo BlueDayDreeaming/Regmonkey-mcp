@@ -1,0 +1,4 @@
+{
+  "command": "f_invcauchy",
+  "abtract": "The `f_invcauchy` function computes the inverse cumulative distribution function (CDF) of the Cauchy distribution, returning the value of the random variable for a given probability. It is used to determine the quantile corresponding to a specified cumulative probability in the Cauchy distribution."
+}

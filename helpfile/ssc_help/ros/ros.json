@@ -1,0 +1,4 @@
+{
+  "command": "ros",
+  "abtract": "The command ros is for estimating upper reference bounds for a dataset with possibly non-detectable/censored values and possibly contaminated in the upper end. The upper reference bounds are from the mean and standard deviation from regressing the observed values on the empirical (normal) z-values. The mean and the standard deviation estimated from ros are the intercept and slope of the regression. Box-Cox optimization is done by choosing a transformation with a high R square from the regressions. A dataset can have non-detectable/censored values to the left and can also be contaminated to right by non-healthy participants, so it might be only a small linear part of the qnorm scatter plot that is acceptable for estimation. This means that some of the estimated upper bounds are extrapolations from the acceptable part. The estimated, not extrapolated, upper bounds, are similar to the empirical percentiles."
+}

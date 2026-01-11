@@ -1,0 +1,4 @@
+{
+  "command": "setroot",
+  "abtract": "Use setroot to improve the reproductibility of your research, by ensuring that all code and files are accessed with respect to the top-level directory of your project, instead of using hardcoded or relative paths."
+}

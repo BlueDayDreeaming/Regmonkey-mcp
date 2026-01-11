@@ -1,0 +1,4 @@
+{
+  "command": "causal_glossary",
+  "abtract": "The `causal_glossary` command provides definitions for various causal inference terms, including analysis time, which is a time scale where t=0 marks the onset of risk or the start of failure possibility. Analysis time differs from calendar time, which is typically recorded in datasets, and requires mapping to analysis time units. The origin of analysis time can vary by subject, with t calculated as time minus the origin."
+}

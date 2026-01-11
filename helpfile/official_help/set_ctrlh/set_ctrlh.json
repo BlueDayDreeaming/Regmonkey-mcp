@@ -1,0 +1,4 @@
+{
+  "command": "set_ctrlh",
+  "abtract": "The `set_ctrlh` command in Stata allows users to customize the behavior of the Ctrl+H key for command-line editing in Unix environments. By default, it is set to erase, making Ctrl+H function like a backspace."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "anogi",
+  "abtract": "anogi computes the \"Analysis of Gini\" for population sub-groups proposed by Frick et al. (2006; Sociological Methods and Research 34/4)."
+}

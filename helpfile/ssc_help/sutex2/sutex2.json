@@ -1,0 +1,4 @@
+{
+  "command": "sutex2",
+  "abtract": "sutex2 produces LaTeX tables (table, longtable or tabular) including the number of observations, the mean and the standard deviation of varlist. Optionally, you can include minimum, maximum and percentiles. It extends and updates the sutex command by Antoine Terracol (2001). Some of the options included in sutex are not present in sutex2, while others have been added. In particular, sutex2 allows the inclusion of percentiles."
+}

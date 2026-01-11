@@ -1,0 +1,4 @@
+{
+  "command": "viewresults",
+  "abtract": "viewresults executes a command and displays a copy of the command's output in Stata's Viewer. The package also contains dview, which is a convenience command to displays the results of the describe command in a Viewer named \"describe\"."
+}

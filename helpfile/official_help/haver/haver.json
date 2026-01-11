@@ -1,0 +1,4 @@
+{
+  "command": "haver",
+  "abtract": "The `haver` command in Stata for Windows facilitates the use of economic and financial datasets from Haver Analytics, enabling users to describe the contents of Haver files and load specified variables into Stata's memory."
+}

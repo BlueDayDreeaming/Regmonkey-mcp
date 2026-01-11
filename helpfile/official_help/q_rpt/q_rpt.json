@@ -1,0 +1,4 @@
+{
+  "command": "q_rpt",
+  "abtract": "The `q_rpt` command provides access to datasets included in the Stata Reporting Reference Manual, Release 18. These datasets are designed to illustrate various Stata features and commands but are not intended for actual data analysis. Examples include `auto.dta`, `destring1.dta`, `lbw.dta`, `nhanes2l.dta`, `nhanes2.dta`, and `website.dta`."
+}

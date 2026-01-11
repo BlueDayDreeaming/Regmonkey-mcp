@@ -1,0 +1,4 @@
+{
+  "command": "j_lassocluster",
+  "abtract": "The `j_lassocluster` command performs Lasso regression on clustered data, adjusting the log-likelihood computation and cross-validation process to account for clustering. It sums the log likelihood across cluster levels and ensures that all observations within a cluster are grouped together during cross-validation, maintaining cluster integrity in the subsamples."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sp_intro",
+  "abtract": "The `sp_intro` command provides tools for managing spatial data and fitting spatial autoregressive (SAR) models, which account for spatial relationships in lattice and areal data, including non-geographic contexts like social networks. SAR models incorporate spatial lags of dependent and independent variables along with spatial autoregressive errors, accommodating various spatial concepts used across different fields."
+}

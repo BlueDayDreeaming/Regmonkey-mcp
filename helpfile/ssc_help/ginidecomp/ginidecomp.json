@@ -1,0 +1,4 @@
+{
+  "command": "ginidecomp",
+  "abtract": "The ginidecomp command calculates the Gini coefficient and decomposes it into within-group and between-group inequality terms. The decomposition follows the methodology introduced in Heikkuri and Schief (2024)."
+}

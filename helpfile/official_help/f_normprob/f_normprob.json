@@ -1,0 +1,4 @@
+{
+  "command": "f_normprob",
+  "abtract": "The `f_normprob` functions are outdated as of Stata 7 and have been replaced by newer functions. Users should refer to the updated equivalents or related functions for current usage, as `invchi()` specifically requires the version setting to be less than 7."
+}

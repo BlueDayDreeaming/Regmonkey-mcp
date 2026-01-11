@@ -1,0 +1,4 @@
+{
+  "command": "fractileplot",
+  "abtract": "fractileplot computes and graphs smooths of a response on all of a set of predictors simultaneously; that is, each smooth is adjusted for the others. Each predictor is treated on the scale of its distribution function. By default smoothing is with lpoly. This implements a modern version of the \"fractile graphical analysis\" of Mahalanobis. The package also includes the original version files under the name fractileplot1. In the original smoothing by default was with lowess. but optionally smoothing may be with locpoly."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "palettes",
+  "abtract": "The palettes module contains three commands: colorpalette, symbolpalette, and linepalette. The commands provide color, symbol, and line pattern palettes for use in Stata graphs."
+}

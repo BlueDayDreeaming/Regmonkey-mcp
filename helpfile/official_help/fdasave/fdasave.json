@@ -1,0 +1,4 @@
+{
+  "command": "fdasave",
+  "abtract": "The `fdasave` command in Stata facilitates the conversion of datasets to the U.S. Food & Drug Administration (FDA) format, specifically the SAS XPORT Transport format, for new drug and device applications. It is designed to assist with FDA submissions but is also useful for general data transfer between SAS and Stata, creating XPORT files that include data and value-label definitions for seamless import into SAS."
+}

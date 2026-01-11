@@ -1,0 +1,4 @@
+{
+  "command": "fmm_glm",
+  "abtract": "The `fmm_glm` command in Stata fits finite mixtures of generalized linear regression models, allowing for the modeling of data that arise from multiple unobserved subpopulations with distinct regression relationships. This approach is useful for analyzing data with complex structures where observations may belong to different latent groups. For more details, refer to the related documentation."
+}

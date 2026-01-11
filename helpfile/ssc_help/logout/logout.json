@@ -1,0 +1,4 @@
+{
+  "command": "logout",
+  "abtract": "logout provides a fast and easy way to convert log or ASCII files into various output formats compatible with Word, Excel, LaTeX, or Stata datafile. Can be used as a prefix or by itself after a log file has been created. caplog provides a fast and easy way to capture text-based log file, possibly for use with logout or dataout."
+}

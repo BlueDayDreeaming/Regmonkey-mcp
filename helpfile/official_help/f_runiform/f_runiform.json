@@ -1,0 +1,4 @@
+{
+  "command": "f_runiform",
+  "abtract": "The `f_runiform` function generates random numbers from a uniform distribution, typically used for simulations or random sampling in Stata. It produces values between 0 and 1, inclusive, with each value having an equal probability of being selected."
+}

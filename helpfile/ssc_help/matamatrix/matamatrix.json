@@ -1,0 +1,4 @@
+{
+  "command": "matamatrix",
+  "abtract": "Stata's Mata language comes with a much larger library of functions for matrix operations than the Stata -matrix- command. However, if these were to be applied to Stata matrices, the matrices need first be copied into Mata and the resulting matrix copied back into Stata. -matamatrix- does this automatically, and hence allows simplification of codes (albeit at a cost of speed)."
+}

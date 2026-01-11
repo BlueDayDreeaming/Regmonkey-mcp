@@ -1,0 +1,4 @@
+{
+  "command": "predsurv",
+  "abtract": "predsurv is intended for use in a survival time dataset set up by stset, after streg has been used to fit a survival time model. It computes a survival probability for a user-specified survival time, in the units specified by the scale() option of stset. Note that predsurv can do out-of-sample prediction, if streg has been used to fit a model on a subset of the data."
+}

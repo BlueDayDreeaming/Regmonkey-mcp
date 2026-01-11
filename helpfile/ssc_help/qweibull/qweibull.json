@@ -1,0 +1,4 @@
+{
+  "command": "qweibull",
+  "abtract": "qweibull, for Stata 8, plots the quantiles of varname against the quantiles of a two-parameter Weibull distribution. The package also includes qweibull4, for Stata 4 through 7; that last should be used in conjunction with wbull (q.v.)."
+}

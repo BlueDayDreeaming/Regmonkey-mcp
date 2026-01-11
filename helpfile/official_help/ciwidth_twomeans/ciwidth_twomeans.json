@@ -1,0 +1,4 @@
+{
+  "command": "ciwidth_twomeans",
+  "abtract": "The `ciwidth_twomeans` command calculates sample size, confidence interval (CI) width, and the probability of achieving a specified CI width for the difference between two means from independent samples. It allows users to compute sample size for a given CI width and probability, determine CI width for a specified sample size and probability, or calculate the probability of achieving a given CI width for a specified sample size."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "robreg",
+  "abtract": "robreg provides a number of robust estimators for linear regression models. Among them are the high breakdown-point and high efficiency MM estimator, the Huber and bisquare M estimator, the S estimator, as well as quantile regression, each supporting robust standard errors based on influence functions. Furthermore, basic implementations of LMS/LQS (least median/quantile of squares) and LTS (least trimmed squares) are provided. An older version of this routine is available as robreg10."
+}

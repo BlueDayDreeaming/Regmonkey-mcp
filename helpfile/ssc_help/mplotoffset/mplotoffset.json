@@ -1,0 +1,4 @@
+{
+  "command": "mplotoffset",
+  "abtract": "Produces marginsplot with each plot offset horizontally to allow clearer viewing of plotting symbols and especially confidence intervals."
+}

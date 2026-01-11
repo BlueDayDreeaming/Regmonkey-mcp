@@ -1,0 +1,4 @@
+{
+  "command": "hdquantile",
+  "abtract": "hdquantile estimates quantiles using the method of Harrell and Davis (Biometrika 1982)."
+}

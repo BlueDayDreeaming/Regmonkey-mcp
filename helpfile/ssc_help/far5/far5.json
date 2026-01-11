@@ -1,0 +1,4 @@
+{
+  "command": "far5",
+  "abtract": "far5 computes floating absolute risk for Cox and conditional logit regression."
+}

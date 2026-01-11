@@ -1,0 +1,4 @@
+{
+  "command": "tsrevar",
+  "abtract": "The `tsrevar` command in Stata is used to manage time-series variable combinations. When used with the `substitute` option, it replaces complex variable combinations with temporary variables, while the `list` option generates a list of base variables corresponding to the specified varlist without creating new variables."
+}

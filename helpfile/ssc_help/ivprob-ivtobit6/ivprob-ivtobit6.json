@@ -1,0 +1,4 @@
+{
+  "command": "ivprob-ivtobit6",
+  "abtract": "These programs implement Amemiya Generalized Least Squares (AGLS) estimators for probit and tobit with endogenous regressors. Newey (J.Metr. 1987, eq. 5.6) provides the formulas used. The endogenous regressors are treated as linear functions of the instruments and the other exogenous variables. ivprob and ivtobit are used for estimating probit models where one or more of the independent variables is endogenous. Neither weights nor the robust option are implemented. divprob produces marginal effects for ivprob. The ivtobit6 routine was previously named ivtobit, but renamed to avoid confusion with Stata 9's ivtobit command. Stata 9.x users should use official ivprobit and ivtobit."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "estat_summarize",
+  "abtract": "`estat_summarize` provides a summary of the variables used in the estimation, restricts the analysis to the estimation sample, and includes summaries of the weight variable and cluster structure if applicable."
+}

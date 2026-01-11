@@ -1,0 +1,4 @@
+{
+  "command": "distill",
+  "abtract": "distill implements the \"Distillation Method\" (Adams et al. 2022) to estimate treatment effects within a desired number of strata (quantiles) of the propensity score to determine whether a randomized controlled trial (RCT) may have produced heterogeneous treatment effects. Adams et al. (2022) found treatment effects in the higher strata, corresponding to subjects who were more likely to participate/engage in the intervention."
+}

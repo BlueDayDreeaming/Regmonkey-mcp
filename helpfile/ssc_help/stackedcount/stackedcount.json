@@ -1,0 +1,4 @@
+{
+  "command": "stackedcount",
+  "abtract": "stackedcount produces a stacked area graph for the frequencies (y-axis) of the categories in a labeled numeric categorical variable as a function of a discrete numeric variable (x-axis)."
+}

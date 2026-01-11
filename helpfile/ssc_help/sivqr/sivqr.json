@@ -1,0 +1,4 @@
+{
+  "command": "sivqr",
+  "abtract": "sivqr estimates quantile regression models in which one or more of the regressors are endogenously determined. It is like qreg, but allowing for instrumental variables to address endogeneity. Or, it is like ivregress, but estimating structural coefficients or causal effects at different levels quantiles) of unobserved heterogeneity (rank variable). As with both qreg and ivregress, the structural model is implicitly linear in the regressors, but those regressors may themselves be nonlinear functions of variables in the raw data. The estimator uses smoothing to improve both computational speed and statistical precision. The methodology was proposed and studied by Kaplan and Sun (2017)."
+}

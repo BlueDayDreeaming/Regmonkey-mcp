@@ -1,0 +1,4 @@
+{
+  "command": "stcumh",
+  "abtract": "stcumh plots estimates of the cumulative baseline hazards for two strata in stratavar against each other. The slope of the plotted graph will (at any time point) approximately be the relative risk between the two strata. If the proportional hazards assumption between the two strata (in the equivalent unstratified Cox regression analysis) is fulfilled, the plot should be a straight line through (0,0)."
+}

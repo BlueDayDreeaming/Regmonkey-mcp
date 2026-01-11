@@ -1,0 +1,4 @@
+{
+  "command": "printer",
+  "abtract": "The `printer` command in Stata allows users to define and manage printer settings for sending output to PostScript printers, typically via the Unix `lpr` command. Users can customize the print command, specify printer types, and define multiple printers, with the default printer named `prn`. Defined printers are retained across sessions, and users can query or delete printer definitions as needed."
+}

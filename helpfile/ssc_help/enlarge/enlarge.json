@@ -1,0 +1,4 @@
+{
+  "command": "enlarge",
+  "abtract": "enlarge substitutes all missing values of a variable by the value in no more than one non-missing observation within a group of observations."
+}

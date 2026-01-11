@@ -1,0 +1,4 @@
+{
+  "command": "xtlsdvc",
+  "abtract": "xtlsdvc calculates bias corrected LSDV estimators for the standard autoregressive panel data model using the bias approximations in Bruno (2005a), who extends the results by Bun and Kiviet (2003), Kiviet (1999) and Kiviet (1995) to unbalanced panels."
+}

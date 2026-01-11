@@ -1,0 +1,4 @@
+{
+  "command": "xtgcause",
+  "abtract": "xtgcause allows to test for Granger non-causality in heterogeneous panels using the procedure proposed by Dumitrescu & Hurlin (Economic Modelling, 2012)."
+}

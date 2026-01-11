@@ -1,0 +1,4 @@
+{
+  "command": "findname",
+  "abtract": "findname lists variable names of the dataset currently in memory in a compact or detailed format, and lets you specify subsets of variables to be listed, either by name or by properties (e.g., the variables are numeric). In addition, findname leaves behind in r(varlist) the names of variables selected so that you can use them in a subsequent command. findname, typed without arguments, lists all variable names of the dataset currently in memory in a compact form. If two or more options specifying properties of variables are specified, findname identifies only those variables that satisfy all of the option specifications, i.e. the intersection of all the subsets identified. The not option provides a direct way to identify the complementary set. Findname is offered as a user-written alternative to ds."
+}

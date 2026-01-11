@@ -1,0 +1,4 @@
+{
+  "command": "bayes_probit",
+  "abtract": "The `bayes: probit` command in Stata fits a Bayesian probit regression model to binary outcome data, allowing for Bayesian inference on the parameters of the model. It combines the functionality of the `probit` command with Bayesian estimation methods, enabling users to incorporate prior distributions and obtain posterior estimates."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "mbitobit",
+  "abtract": "mbitobit fits a maximum-likelihood two-equation tobit models, for variables that are left censored at 0. It contains modules for easy estimation of predicted values (predict) and marginal effects (margins) for most commom outcomes for the model. It can also be used to obtained simulated data based on a previously estimated model."
+}

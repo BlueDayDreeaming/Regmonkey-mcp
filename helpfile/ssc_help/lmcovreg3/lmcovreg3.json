@@ -1,0 +1,4 @@
+{
+  "command": "lmcovreg3",
+  "abtract": "lmcovreg3 Computes Breusch-Pagan Lagrange Multiplier Diagonal Covariance Matrix Test after (3SLS-SURE) Regressions"
+}

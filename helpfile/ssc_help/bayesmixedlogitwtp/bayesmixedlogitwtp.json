@@ -1,0 +1,4 @@
+{
+  "command": "bayesmixedlogitwtp",
+  "abtract": "bayesmixedlogitwtp \"fits\" mixed logit models using Bayesian methods in willingness-to-pay (WTP) space. bayesmixedlogitwtp functions in the same way as bayesmixedlogit; the command produces draws from the posterior parameter distribution and then presents summary and other statistics describing the results of the drawing. Detailed analysis of the draws is left to the discretion of the user. Implementation of bayesmixedlogitwtp follows the methods described in Train (2009, chap. 12), and mechanics described in Baker (2014).bayesmixedlogitwtp uses the Mata package amcmc() for adaptive Markov chain Monte Carlo sampling from the posterior distribution of individual level coefficients and fixed coefficients. The theory underlying the WTP model in willingness-to-pay space is described in Train and Weeks (2005), Scarpa, Thiene, and Train (2008), and Hole and Kolstad (2012)."
+}

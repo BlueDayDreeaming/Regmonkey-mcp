@@ -1,0 +1,4 @@
+{
+  "command": "actest",
+  "abtract": "actest performs the general specification test of serial correlation in a time series proposed by Cumby and Huizinga (1990, 1992). It can be applied to a univariate time series or as a postestimation command after OLS or instrumental variables (IV) estimation. The null hypothesis of the test is that the time series is a moving average of known order q, which could be zero or a positive value. The test considers the general alternative that autocorrelations of the time series are nonzero at lags greater than q. The test is general enough to test the hypothesis that the time series has no serial correlation (q=0) or the null hypothesis that serial correlation in the time series exists, but dies out at a known finite lag (q>0)."
+}

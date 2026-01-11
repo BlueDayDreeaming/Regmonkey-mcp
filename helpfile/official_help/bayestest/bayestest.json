@@ -1,0 +1,4 @@
+{
+  "command": "bayestest",
+  "abtract": "bayestest is a Stata command that facilitates Bayesian hypothesis testing by offering two methods: interval hypothesis testing for model parameters and functions of parameters, and model hypothesis testing by computing posterior probabilities of competing models. It leverages existing Bayesian estimation results to evaluate hypotheses within a Bayesian framework."
+}

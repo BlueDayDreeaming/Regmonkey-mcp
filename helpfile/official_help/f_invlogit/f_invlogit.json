@@ -1,0 +1,4 @@
+{
+  "command": "f_invlogit",
+  "abtract": "The `f_invlogit` function in Stata computes the inverse logit transformation, which converts a log-odds value into a probability. This is useful for transforming logistic regression coefficients or log-odds ratios back to the probability scale, facilitating interpretation in terms of probabilities rather than odds."
+}

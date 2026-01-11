@@ -1,0 +1,4 @@
+{
+  "command": "didregress",
+  "abtract": "The `didregress` command estimates the average treatment effect on the treated (ATET) using difference-in-differences (DID) or difference-in-difference-in-differences (DDD) methods. It fits a linear model with time and group or panel fixed effects to analyze the impact of a binary or continuous treatment on a continuous outcome, applicable to both repeated cross-sectional and panel data."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "projmanager",
+  "abtract": "The `projmanager` command in Stata opens a window for organizing Stata files, automatically assuming the `.stpr` extension if none is specified. If the filename includes spaces, it must be enclosed in double quotes."
+}

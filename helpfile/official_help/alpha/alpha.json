@@ -1,0 +1,4 @@
+{
+  "command": "alpha",
+  "abtract": "The `alpha` command in Stata calculates interitem correlations or covariances for all pairs of specified variables and computes Cronbach's alpha statistic for the scale formed by these variables. It requires at least two variables to be specified."
+}

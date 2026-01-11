@@ -1,0 +1,4 @@
+{
+  "command": "grvar",
+  "abtract": "grvar Calculate the future values of a variable from the initial value and a non-constant growth/decrease rate (e.g. inflation). It is useful when we want to fit a variable with a growth rate in a time serie or panel data."
+}

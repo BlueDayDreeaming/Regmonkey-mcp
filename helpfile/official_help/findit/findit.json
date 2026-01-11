@@ -1,0 +1,4 @@
+{
+  "command": "findit",
+  "abtract": "The `findit` command in Stata is a comprehensive search tool that retrieves information on a topic from various sources, including system help, FAQs, the Stata Journal, and user-written additions. It displays results in the Viewer, allowing users to easily access and install relevant resources."
+}

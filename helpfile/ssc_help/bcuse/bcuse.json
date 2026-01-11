@@ -1,0 +1,4 @@
+{
+  "command": "bcuse",
+  "abtract": "bcuse provides easy access to a number of Stata-format datasets used in BC Economics labs. It can access either Stata .dta files or .zip versions of same."
+}

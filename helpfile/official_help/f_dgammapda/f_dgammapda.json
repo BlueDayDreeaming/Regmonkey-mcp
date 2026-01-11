@@ -1,0 +1,4 @@
+{
+  "command": "f_dgammapda",
+  "abtract": "The `f_dgammapda` command is a function designed to calculate the derivative of the gamma probability density function with respect to its parameters. It is particularly useful for statistical modeling and analysis involving gamma distributions, providing a tool for computing gradients necessary for optimization or sensitivity analysis."
+}

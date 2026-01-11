@@ -1,0 +1,4 @@
+{
+  "command": "exquantile",
+  "abtract": "This program estimates (conditional) extremal quantiles based on the nearest neighbor method for Hill's estimator of the tail index. If indepvar is absent in the command line, then the unconditional extremal quantile is computed. If indepvar is present in the command line, then the conditional extremal quantile is computed given the value of indepvar specified by the xval option. To compute conditional extremal quantiles given a continuous indepvar, the data have to be either panel or repeated cross-sectional data. For unconditional extremal quantiles (or conditional extremal quantiles given a discrete variable), on the other hand, data can be cross-sectional or repeated cross-sectional."
+}

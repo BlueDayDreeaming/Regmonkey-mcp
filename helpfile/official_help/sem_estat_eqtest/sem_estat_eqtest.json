@@ -1,0 +1,4 @@
+{
+  "command": "sem_estat_eqtest",
+  "abtract": "The `estat eqtest` command, used after `sem`, performs Wald tests to evaluate whether all coefficients (excluding intercepts) are zero for each equation in the structural equation model."
+}

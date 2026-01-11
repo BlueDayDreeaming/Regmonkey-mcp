@@ -1,0 +1,15 @@
+{
+    "stata-elasticsearch": {
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-Command",
+        "$env:ELASTICSEARCH_HOSTS='https://localhost:9200'; $env:ELASTICSEARCH_USERNAME='elastic'; $env:ELASTICSEARCH_PASSWORD='test123'; $env:VERIFY_CERTS='false'; $env:STATA_HELP_INDEX='stata_help_smoke'; & 'D:\\\\User\\\\private\\\\Desktop\\\\ElasticsearchMcp_smoke_bundle\\\\ElasticsearchMcp_smoke\\\\elasticsearch-mcp-server\\\\.venv-smoke\\\\Scripts\\\\elasticsearch-mcp-server.exe'"
+      ],
+      "env": {
+        "STATA_HELP_INDEX": "stata_help_smoke"
+      }
+    }
+  }

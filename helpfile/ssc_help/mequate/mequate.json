@@ -1,0 +1,4 @@
+{
+  "command": "mequate",
+  "abtract": "This tool performs and Item Response Theory equating method using common items. Specifically, this command calculates the equating constants A & B using the Mean/Mean and Mean/Sigma Methods under the common-item non-equivalent groups design (Kolen & Brennan, 2004). This tool can be used to equate two forms of a test in which common items were administered and to scale tests from multiple administrations. This tool can be used for dichotomous items from one-dimensional tests."
+}

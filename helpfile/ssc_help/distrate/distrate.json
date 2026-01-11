@@ -1,0 +1,4 @@
+{
+  "command": "distrate",
+  "abtract": "distrate estimates directly standardized rates and confidence intervals based on the gamma distribution as proposed by Fay and Feuer (1997). Tiwari, Clegg and Zou (2006) modified the formula of the upper confidence limit showing by simulations that this modified gamma confidence interval performs better than the gamma interval of Fay and Feuer and the other intervals. This method produces valid confidence intervals even when the number of cases is very small."
+}

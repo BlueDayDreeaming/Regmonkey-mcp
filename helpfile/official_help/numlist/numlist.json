@@ -1,0 +1,4 @@
+{
+  "command": "numlist",
+  "abtract": "The `numlist` command in Stata allows users to specify lists of numbers using concise shorthand conventions, including ranges, increments, and reversed sequences, to reduce typing effort. It supports various formats such as simple lists, ranges with steps, and combinations of these, while advising against using commas for separation except in specific contexts like option arguments."
+}

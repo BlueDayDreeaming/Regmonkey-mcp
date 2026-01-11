@@ -1,0 +1,4 @@
+{
+  "command": "diagreg",
+  "abtract": "diagreg computes Model Selection Diagnostic Criteria"
+}

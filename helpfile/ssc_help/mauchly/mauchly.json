@@ -1,0 +1,4 @@
+{
+  "command": "mauchly",
+  "abtract": "mauchly performs sphericity test for repeated measures ANOVA and reports Mauchly (1940) W statistic, Greenhouse_Geiser(1958) and Huynh Feldt (1976) epsilons."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "spmatrix_normalize",
+  "abtract": "The `spmatrix normalize` command normalizes a spatial weighting matrix, typically used after creating or modifying such matrices, to ensure that the weights are appropriately scaled for spatial analysis."
+}

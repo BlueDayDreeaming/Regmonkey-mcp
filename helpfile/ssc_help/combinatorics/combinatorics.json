@@ -1,0 +1,4 @@
+{
+  "command": "combinatorics",
+  "abtract": "This data mining program performs batch OLS estimation, out-of-sample validation and Leave-one-out cross-validation (LOOCV) on all the 2^n models combined from a set of n candidate explanatory variables."
+}

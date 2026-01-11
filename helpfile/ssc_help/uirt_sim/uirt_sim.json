@@ -1,0 +1,4 @@
+{
+  "command": "uirt_sim",
+  "abtract": "uirt_sim generates responses according to IRT model specifications provided by the user. It is capable of generating multigroup and incomplete design datasets. IRT model parameter formulation is the same as in uirt output, so the uirt results can be directly used as input for uirt_sim."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sxpose",
+  "abtract": "sxpose transposes a dataset of string variables, so that observations become variables, and vice versa. It is a rough and ready utility: use circumspectly. With a force option, datasets containing numeric variables may also be transposed."
+}

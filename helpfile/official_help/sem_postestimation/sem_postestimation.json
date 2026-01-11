@@ -1,0 +1,4 @@
+{
+  "command": "sem_postestimation",
+  "abtract": "The `sem_postestimation` command provides a suite of tools for analyzing and testing structural equation models (SEMs) estimated using the `sem` command in Stata. These tools include goodness-of-fit measures, residual analysis, modification indices, Wald tests, and tests of parameter invariance across groups, among others. Additionally, it supports standardized parameter testing, effect decomposition, and stability assessment for nonrecursive systems, while offering options for marginal means and predictive margins."
+}

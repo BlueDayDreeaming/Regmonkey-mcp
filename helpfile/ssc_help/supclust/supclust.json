@@ -1,0 +1,4 @@
+{
+  "command": "supclust",
+  "abtract": "supclust may be used to build superordinate categories based on the values of two or more classification variables. This would be a useful procedure if, for example, you want to identify distinct clusters in a trading network based on the identification codes of sellers and buyers. Another application would be the identification of related entries in a telephone register, based on a common telephone number or address."
+}

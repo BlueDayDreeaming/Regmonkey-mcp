@@ -1,0 +1,4 @@
+{
+  "command": "graph_cmissing",
+  "abtract": "The `graph_cmissing` option in Stata is used to specify how missing values are handled when connecting data points with lines in twoway scatterplots, line plots, and plots with area shading. It determines whether lines are drawn across missing values or if gaps are created in the plot."
+}

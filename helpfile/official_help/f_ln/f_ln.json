@@ -1,0 +1,4 @@
+{
+  "command": "f_ln",
+  "abtract": "The `f_ln` command calculates the natural logarithm of a specified variable or expression, returning the result as a new variable or directly to the display. It is useful for transforming data to a logarithmic scale, which can help stabilize variance or linearize relationships in statistical analyses."
+}

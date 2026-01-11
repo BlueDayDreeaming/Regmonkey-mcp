@@ -1,0 +1,4 @@
+{
+  "command": "net_search",
+  "abtract": "The `net search` command in Stata allows users to search the internet for community-contributed additions, including those published in the Stata Journal, by specifying keywords. It lists available resources that can be downloaded immediately using the `net` command or by clicking a link, providing an efficient way to find and access user-contributed content."
+}

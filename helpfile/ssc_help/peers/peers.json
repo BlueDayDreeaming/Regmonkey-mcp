@@ -1,0 +1,4 @@
+{
+  "command": "peers",
+  "abtract": "peers, an egen function, computes the average characteristics of peers in a given unit (school, firm, etc.) specified by by()."
+}

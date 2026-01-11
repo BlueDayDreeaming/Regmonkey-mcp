@@ -1,0 +1,4 @@
+{
+  "command": "rtnorm",
+  "abtract": "rtnorm() returns truncated normal random variates. The user may specify both the mean and standard deviation before truncation, and the interval for the two-side truncation of the distribution. After installing, issue commands 'net get rtnorm' and 'do rtnorm.mata.do' to compile the function."
+}

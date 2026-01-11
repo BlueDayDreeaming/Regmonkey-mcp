@@ -1,0 +1,4 @@
+{
+  "command": "f_lastdayofmonth",
+  "abtract": "The `f_lastdayofmonth` function calculates the last day of a given month for a specified date, returning the date of the last day in that month. It is useful for date manipulation tasks requiring the identification of month boundaries."
+}

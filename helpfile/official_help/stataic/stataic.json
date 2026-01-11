@@ -1,0 +1,4 @@
+{
+  "command": "stataic",
+  "abtract": "This help file describes Stata/IC, the standard version of Stata prior to Stata 17, which was previously known as Stata/BE. It outlines the three main \"flavors\" of Stata—Stata/IC, Stata/SE, and Stata/MP—and provides guidance on starting Stata/IC, setting its limits, sharing datasets with non-IC users, and querying memory usage. Note that this file is no longer updated, and users should refer to current documentation for Stata/BE and other versions."
+}

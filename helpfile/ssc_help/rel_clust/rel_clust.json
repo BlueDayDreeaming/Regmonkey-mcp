@@ -1,0 +1,4 @@
+{
+  "command": "rel_clust",
+  "abtract": "rel_clust computes indices of relative clusterability of variables according to Steinley and Brusco (2008) and implements their variance-to-range ratio weighting procedure for use in cluster analysis."
+}

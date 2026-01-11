@@ -1,0 +1,4 @@
+{
+  "command": "metacum",
+  "abtract": "metacum provides cumulative pooled estimates and confidence limits obtained from fixed or random effects meta-analysis and plots the cumulative pooled estimates in the style of Lau et al. (1992)."
+}

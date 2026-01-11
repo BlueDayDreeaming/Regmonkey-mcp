@@ -1,0 +1,4 @@
+{
+  "command": "splagvar",
+  "abtract": "splagvar generates spatially lagged variables for both dependent and independent variables repectively listed in varlist1 and varlist2, constructs the Moran scatter plot, and calculates Moran's I statistics to test for the presence of spatial dependence in the variables listed in varlist1. The Moran's I p-value displayed on the Moran scatter plot is calculated using a random permutation procedure. Optionally, quasi-instruments can be generated. Unless quasi-instruments are requested, splagvar requires a spatial weights matrix which must have been created using spwmatrix (q.v.) or any other commands that generate spatial weights. The purpose of splagvar is to facilitate estimation by spatial two-stage least squares and generalized method of moments of spatial econometric models in Stata."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "gs_stat",
+  "abtract": "The `gs_stat` command is used to check the existence of a graph name. Its first syntax verifies whether the graph exists or not, while the second syntax stores the result (\"exists\" or \"!exists\") in a local macro named `lmac`."
+}

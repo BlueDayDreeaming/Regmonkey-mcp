@@ -1,0 +1,4 @@
+{
+  "command": "hibi",
+  "abtract": "hibi generates the Hi-Bi plot and estimates the Hi and Bi metrics to detect the potential impacts of double-zero studies on the results of a meta-analysis. The Hi and Bi metrics are defined by the minimal number of cases added to the treatment arm (Hi) or control arm (Bi) of studies with no cases in a meta-analysis that lead to a change of the direction of the effect or its statistical significance. This idea is inspired by the fragility index discussed by Atal et al."
+}

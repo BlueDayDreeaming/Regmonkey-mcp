@@ -1,0 +1,4 @@
+{
+  "command": "tsfilter_cf",
+  "abtract": "The `tsfilter_cf` command applies the Christiano and Fitzgerald (2003) band-pass filter to decompose a time series into trend and cyclical components, allowing for either deterministic or stochastic trends and isolating stationary cyclical patterns at specified periods."
+}

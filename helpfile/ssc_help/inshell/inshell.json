@@ -1,0 +1,4 @@
+{
+  "command": "inshell",
+  "abtract": "inshell will execute commands or scripts as a shell wrapper and print the output to the Results window. It will also capture and print the standard error and native shell return code in the event of an error."
+}

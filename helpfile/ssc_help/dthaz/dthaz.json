@@ -1,0 +1,4 @@
+{
+  "command": "dthaz",
+  "abtract": "dthaz estimates the hazard and survival probabilities of the population, given the specified model by means of a logit link (default) or by a complementary log-log link. This program requires data in person-period format, and with person-period variables specified as per prsnperd. This package includes msdthaz which extends dthaz by allowing multiple specifications of subpopulations for simultaneous computation."
+}

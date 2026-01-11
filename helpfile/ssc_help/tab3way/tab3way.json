@@ -1,0 +1,4 @@
+{
+  "command": "tab3way",
+  "abtract": "tab3way cross-tabulates three variables and displays any combination of cell frequencies, cell percents, row percents and column percents. \"Missing\" categories may be specified. It optionally provides row, column and supercolumn totals by temporarily augmenting observations in the existing data set and making a new category (labelled \"TOTAL\") for each variable to accommodate these totals. This is version 2.03 of the software."
+}

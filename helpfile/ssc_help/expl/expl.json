@@ -1,0 +1,4 @@
+{
+  "command": "expl",
+  "abtract": "expl lists all the folders and files. Stata displays a clickable link for browsing and opening folders and files."
+}

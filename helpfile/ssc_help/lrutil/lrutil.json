@@ -1,0 +1,4 @@
+{
+  "command": "lrutil",
+  "abtract": "This module contains several utilities for logistic regression which may be loaded as a single package via lrutil."
+}

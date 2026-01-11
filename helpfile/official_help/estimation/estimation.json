@@ -1,0 +1,4 @@
+{
+  "command": "estimation",
+  "abtract": "Estimation commands in Stata store results in `e()`, which retains information from the most recent estimation until a new one is run. These results include details about the estimation process, such as the sample used, and can be accessed using `ereturn list`. The stored results facilitate further analysis and postestimation commands by allowing users to restrict operations to the estimation sample."
+}

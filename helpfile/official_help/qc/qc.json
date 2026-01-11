@@ -1,0 +1,4 @@
+{
+  "command": "qc",
+  "abtract": "The `qc` commands in Stata generate standard quality-control charts, including c charts, p charts (fraction-defective), R charts (range or dispersion), X-bar charts (control line), and vertically aligned X-bar and R charts using the `shewhart` command. These tools are designed to monitor and assess process stability and variability."
+}

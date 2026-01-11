@@ -1,0 +1,4 @@
+{
+  "command": "shell",
+  "abtract": "The `shell` command in Stata enables users to execute operating system commands or launch external programs directly from Stata's command line. It can either wait for the command to complete before resuming or continue execution immediately, depending on the context. On Mac and Unix (GUI) systems, it also provides a dedicated window for command execution."
+}

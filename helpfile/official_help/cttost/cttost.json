@@ -1,0 +1,4 @@
+{
+  "command": "cttost",
+  "abtract": "The `cttost` command in Stata converts count-time data into survival-time format, enabling analysis using Stata's survival analysis tools. This is distinct from counting-process data, which can also be analyzed with Stata's `st` commands but requires a different approach."
+}

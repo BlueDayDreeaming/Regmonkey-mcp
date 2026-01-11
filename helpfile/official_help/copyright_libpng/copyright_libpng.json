@@ -1,0 +1,4 @@
+{
+  "command": "copyright_libpng",
+  "abtract": "Stata incorporates portions of the libpng library under the permission of its authors, acknowledging the contributions of the Contributing Authors and Group 42, Inc. This command provides details on the copyright notices, licenses, and acknowledgments related to various versions of libpng, emphasizing the library's open-source nature and usage permissions."
+}

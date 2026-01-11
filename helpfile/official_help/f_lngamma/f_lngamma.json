@@ -1,0 +1,4 @@
+{
+  "command": "f_lngamma",
+  "abtract": "The `f_lngamma` function in Stata computes the natural logarithm of the gamma function for a given numeric value or expression. It is commonly used in statistical calculations, particularly in contexts involving probability distributions and likelihood functions."
+}

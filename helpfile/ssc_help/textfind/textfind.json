@@ -1,0 +1,4 @@
+{
+  "command": "textfind",
+  "abtract": "textfind is a data-driven program that identifies, analyzes, and converts textual data into categorical variables for further use in quantitative analysis. It uses regular expressions to find one (or more) keyword and exclusion (i.e. n-grams), reporting six statistics summarizing search quality: the number of observations in the dataset that were matched; the number of word occurrences per observation; the textual length in which word is found; the position at which the word was first found; the term frequency-inverse document frequency (tf-idf) of the word used in the search; and the p-value of a means comparison test between samples identified by different search criteria."
+}

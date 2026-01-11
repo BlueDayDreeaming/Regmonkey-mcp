@@ -1,0 +1,4 @@
+{
+  "command": "hetregress",
+  "abtract": "`hetregress` fits a heteroskedastic linear regression model where the variance is modeled as an exponential function of specified variables, using either maximum likelihood estimation (default) or Harvey's two-step generalized least-squares method."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "polyspline",
+  "abtract": "The polyspline package inputs an X-variable and a list of reference points on the X-axis, and generates a basis of reference splines (one per reference point) for a polynomial or other unrestricted spline. This basis can be included in the list of covariates of a regression model. The estimated parameters will then be values of the spline at the reference points, or differences between values of the spline at the reference points and the value of the spline at a base reference point. polyspline is an easy-to-use front end for the SSC package bspline, which must be installed for polyspline to work."
+}

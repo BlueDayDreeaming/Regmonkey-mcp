@@ -1,0 +1,4 @@
+{
+  "command": "addedlinestyle",
+  "abtract": "The `addedlinestyle` option in Stata is used to define the overall appearance of lines added to a graph using the `added_line_options`. This allows for customization of the style, such as color, thickness, or pattern, of these added lines."
+}

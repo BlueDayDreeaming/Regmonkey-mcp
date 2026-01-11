@@ -1,0 +1,4 @@
+{
+  "command": "bkrosenblatt",
+  "abtract": "bkrosenblatt provides a test of bivariate independence due to Blum, Kiefer and Rosenblatt (Ann. Math. Stat. 1961), itself a variant on a test due to Hoeffding (Ann. Math. Stat. 1948). P-values are computed or indicated following the work of Mudholkar and Wilding (Statistician 2003, J. Stat. Planning and Inference 2005)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_nbinomial",
+  "abtract": "The `f_nbinomial` function in Stata is used to calculate the probability mass function (PMF) of the negative binomial distribution. It computes the probability of observing a specific number of failures before a fixed number of successes in a sequence of independent Bernoulli trials, given the probability of success and the number of successes."
+}

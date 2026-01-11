@@ -1,0 +1,4 @@
+{
+  "command": "stmix",
+  "abtract": "stmix fits 2-component parametric mixture survival models. Distribution choices include Weibull-Weibull or Weibull-exponential. stmix can be used with single- or multiple-record or single- or multiple-failure st data."
+}

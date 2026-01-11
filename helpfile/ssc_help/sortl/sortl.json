@@ -1,0 +1,4 @@
+{
+  "command": "sortl",
+  "abtract": "To make an interpretation of a factor solution easier, sortl sorts the rotated loadings (pattern matrix) or rotated components stored by rotate into the matrix e(r_L). It also sorts the matrix e(Psi) of the unique or unexplained variances created by factor or by pca into the same order."
+}

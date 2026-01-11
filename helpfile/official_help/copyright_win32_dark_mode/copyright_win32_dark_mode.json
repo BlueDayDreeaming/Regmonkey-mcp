@@ -1,0 +1,4 @@
+{
+  "command": "copyright_win32_dark_mode",
+  "abtract": "The `copyright_win32_dark_mode` command acknowledges the use of portions of the Win32 Dark Mode library in Stata, which is licensed under the MIT License with permission from the author, Richard Yu. This license allows free use, modification, and distribution of the software, provided that the original copyright and permission notices are retained, and it includes a disclaimer of warranties."
+}

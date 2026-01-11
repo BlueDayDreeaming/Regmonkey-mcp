@@ -1,0 +1,4 @@
+{
+  "command": "lmharchxt",
+  "abtract": "lmharchxt computes Panel Data Heteroscedasticity Engle (ARCH) Test"
+}

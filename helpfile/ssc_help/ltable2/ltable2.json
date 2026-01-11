@@ -1,0 +1,4 @@
+{
+  "command": "ltable2",
+  "abtract": "ltable2 is a modified version of ltable that allows for a rare event, such as a disease that is rare in the population, by providing an extra option, factor(n), where n is the divisor in a ratio (i.e. cases observed per 1000 pop. would be factor(1000). Except for that option, -help ltable- is appropriate."
+}

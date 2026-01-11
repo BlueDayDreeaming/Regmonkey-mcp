@@ -1,0 +1,4 @@
+{
+  "command": "renpfix",
+  "abtract": "The `renpfix` command is outdated as of Stata 12.0 and has been replaced by the enhanced syntax options available with the `rename` command, which now supports group renaming functionalities. For detailed information, refer to the documentation for the `rename` command."
+}

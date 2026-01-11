@@ -1,0 +1,4 @@
+{
+  "command": "lookfor",
+  "abtract": "The `lookfor` command in Stata searches for variables by examining all variable names and labels. It allows searching for multiple strings individually or for a specific phrase enclosed in double quotes."
+}

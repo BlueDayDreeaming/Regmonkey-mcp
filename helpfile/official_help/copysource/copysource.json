@@ -1,0 +1,4 @@
+{
+  "command": "copysource",
+  "abtract": "The `copysource` command searches for a specified file in the directories listed in the `adopath` and, if found, copies it to the current working directory."
+}

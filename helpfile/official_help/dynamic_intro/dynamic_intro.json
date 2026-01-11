@@ -1,0 +1,4 @@
+{
+  "command": "dynamic_intro",
+  "abtract": "Stata's dynamic document commands generate text files, Word documents, and HTML files that seamlessly integrate Stata results, including statistics, regression outputs, and graphs. These documents can be customized using Markdown and automatically update with new data when rerun, ensuring that outputs remain current and consistent."
+}

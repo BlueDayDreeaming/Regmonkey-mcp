@@ -1,0 +1,4 @@
+{
+  "command": "bys",
+  "abtract": "the bys command is very similar to by varlist: command but automatically sorts on the variables in varlist. If a second varlist, varlist2, is specified between parentheses, bys will sort the data on varlist2 within varlist. This may be required for some more complicated commands, in particular to generate variables within subgroups. If the data are already sorted on varlist and further variables, the sort order is not changed. The command may not contain quotes (\"). There is a newer version of this command for Stata version 6.0 available on this site."
+}

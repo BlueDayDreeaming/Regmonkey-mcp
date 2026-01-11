@@ -1,0 +1,4 @@
+{
+  "command": "shadestyle",
+  "abtract": "The `shadestyle` command in Stata is used to define the color and intensity for filled areas, specifically within scheme files. It is not directly accessible through regular commands but is essential for customizing the appearance of graphical elements in Stata's output."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "rrlogit",
+  "abtract": "rrlogit fits a maximum-likelihood logistic regression for randomized response data."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_rcauchy",
+  "abtract": "The `f_rcauchy` function in Stata is used to calculate the probability density function (PDF) of the Cauchy distribution. It evaluates the density at specified points given the location and scale parameters of the distribution."
+}

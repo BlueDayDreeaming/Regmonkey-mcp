@@ -1,0 +1,4 @@
+{
+  "command": "irf_ctable",
+  "abtract": "The `irf ctable` command in Stata generates a table or a combined table of impulse response function (IRF) results, allowing users to specify combinations of named IRF results, impulse variables, response variables, and statistics. It can create separate tables or combine them into a single table, depending on the user's request, and operates on the active IRF file."
+}

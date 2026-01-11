@@ -1,0 +1,4 @@
+{
+  "command": "mod11",
+  "abtract": "mod11 uses modulo 11 to generate Chile's National Identification Number (Rol Unico Tributario, RUT) check digit (Digito Verificador, DV). It can be used in two ways, vectorial operation--such as generate-- and scalar operation."
+}

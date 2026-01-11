@@ -1,0 +1,4 @@
+{
+  "command": "zippkg",
+  "abtract": "zippkg is a Stata helper program to distribute community-contributed content into offline environments (such as data centers / secure enclaves or any other system that is not connected to the internet). It enables users to download Stata packages from the internet (via SSC or user-hosted sites) and directly create ZIP archives from it, so that these archive files can be imported via offline methods (memory sticks, shared network drives, etc) to the target system(s)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "bayes_mestreg",
+  "abtract": "The `bayes_mestreg` command fits a Bayesian multilevel parametric survival model to analyze survival-time outcomes, incorporating hierarchical structures and allowing for flexible modeling of time-to-event data."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "regoptwgt",
+  "abtract": "regoptwgt estimates regression coefficients based on an optimal weighting that takes into account both (1) variance in the error term that is correlated with the inverse of the weighting variable, and (2) variance in the error term that is independent of the weighting variable. Estimates are calculated using limited information maximum likelihood."
+}

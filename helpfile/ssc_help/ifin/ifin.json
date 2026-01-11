@@ -1,0 +1,4 @@
+{
+  "command": "ifin",
+  "abtract": "ifin constructs an if statement selecting multiple values of the same variable. It allows selecting with AND or OR logic and accomodates selecting either strings or numbers. Its primary use is interactive, but it can aid readability in programs as well."
+}

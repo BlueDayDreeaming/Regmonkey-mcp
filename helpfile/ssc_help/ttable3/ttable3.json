@@ -1,0 +1,4 @@
+{
+  "command": "ttable3",
+  "abtract": "The official command ttest tests that a single variable has the same mean within the two groups defined by groupvar, while another official command median do similar things for group medians. ttable3 performs ttest for a group of variables specified in varlist with formatted table output. When median is specified, it performs median test."
+}

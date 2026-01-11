@@ -1,0 +1,4 @@
+{
+  "command": "bayesian_estimation",
+  "abtract": "Bayesian estimation in Stata is performed by prefixing standard estimation commands with `bayes:`, allowing users to apply Bayesian methods to their models. Additionally, users can utilize `bayesmh` evaluators for fitting more complex Bayesian models."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "supsmooth",
+  "abtract": "supsmooth is an implementation of a bivariate regression smoother based on local linear regression with adaptive bandwidths. This method is known as Friedman's super smoother."
+}

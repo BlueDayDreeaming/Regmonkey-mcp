@@ -1,0 +1,4 @@
+{
+  "command": "oaxaca9",
+  "abtract": "-oaxaca9- computes the so-called Blinder-Oaxaca decomposition, which is often used to analyze wage gaps by sex or race. A newer version of this routine is available as -oaxaca-."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "xtcenter",
+  "abtract": "This program centers and parses multi-level variance (i.e. between-person and within-person effects) for use with melogit and mixed commands. It is specifically designed for analysis two-level ecological momentary assessment (EMA) data."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "contents_matrix_other",
+  "abtract": "The `contents_matrix_other` command provides a listing of help files related to matrix commands in Stata, specifically focusing on those that are not part of the core matrix operations. This command is useful for users seeking additional matrix-related functionalities or extensions beyond the standard matrix commands."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "lroc",
+  "abtract": "The `lroc` command in Stata generates a Receiver Operating Characteristic (ROC) curve and computes the area under the curve, requiring that the current estimation results come from logistic regression, probit, or similar models."
+}

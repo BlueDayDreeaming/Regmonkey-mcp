@@ -1,0 +1,4 @@
+{
+  "command": "ftocci",
+  "abtract": "ftocci back calculates the conventional confidence intervals from the floated confidence intervals or from the floated standard errors of a set of relative risks."
+}

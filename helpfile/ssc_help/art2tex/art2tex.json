@@ -1,0 +1,4 @@
+{
+  "command": "art2tex",
+  "abtract": "art2tex is a professional Stata program designed for empirical researchers in economics, management, and related fields. It automatically generates LaTeX paper frameworks that comply with international academic standards, with support for both Chinese and English papers. The program creates complete document structures, preset table environments, mathematical formulas, reference formats, and generates accompanying Stata table export commands and BibTeX reference templates."
+}

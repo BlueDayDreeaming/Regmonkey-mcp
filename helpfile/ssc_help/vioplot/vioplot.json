@@ -1,0 +1,4 @@
+{
+  "command": "vioplot",
+  "abtract": "vioplot displays a violin plot for one or more variables, optionally by categories formed by one or two other variables. Violin plots are a modification of box plots that add plots of the estimated kernel density to the summary statistics displayed by box plots."
+}

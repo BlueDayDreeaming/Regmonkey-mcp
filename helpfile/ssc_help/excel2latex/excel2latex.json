@@ -1,0 +1,4 @@
+{
+  "command": "excel2latex",
+  "abtract": "excel2latex converts Excel table to Latex table. The basic idea is to import the an Excel table to Stata as a data set, and then write the data into an ASCII file in the format of a Latex table. Altough the main purpose is to covert Excel table to Latex table, it also supports tables in .txt, .csv or .dta format. Actually, any data in the memory can export into a Latex table. Thus, one can just import the data/table into Stata, make some modification and the export them into Latex table using excel2latex. Note that excel2latex may not be able to create the table exactly as what you want, but it can help do the most tedious work in making table in Latex. After the conversion, you may still need to add \\cline(#-#), customize the fonts or do something else to beautify your table in Latex."
+}

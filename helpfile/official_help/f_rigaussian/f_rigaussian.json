@@ -1,0 +1,4 @@
+{
+  "command": "f_rigaussian",
+  "abtract": "The `f_rigaussian` command generates random variates from a Gaussian distribution using a transformation method with multiple roots, as described by Michael, Schucany, and Haas (1976). This method is particularly useful for simulating data that follows a normal distribution."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "prtab",
+  "abtract": "prtab plots precision-recall curves. Precision-recall curves are an alternative to ROC curves for examining predictions of a binary outcome. See Cook (2018) for more details on precision-recall curves and this command."
+}

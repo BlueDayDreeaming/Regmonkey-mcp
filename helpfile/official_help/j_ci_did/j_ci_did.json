@@ -1,0 +1,4 @@
+{
+  "command": "j_ci_did",
+  "abtract": "The `j_ci_did` command calculates conservative confidence intervals that are wider than requested, using a bisection optimization algorithm. If identical t-statistics are observed across bootstrap replications, the algorithm may not achieve the exact requested confidence level."
+}

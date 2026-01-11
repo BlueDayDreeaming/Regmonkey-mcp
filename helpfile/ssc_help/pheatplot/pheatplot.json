@@ -1,0 +1,4 @@
+{
+  "command": "pheatplot",
+  "abtract": "pheatplot is a postestimation command that calculates pairwise comparisons of estimates using lincom and visualizes the differences and the p-values of the difference in heat plots."
+}

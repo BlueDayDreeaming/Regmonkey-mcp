@@ -1,0 +1,4 @@
+{
+  "command": "irf_add",
+  "abtract": "The `irf_add` command copies impulse response function (IRF) results from an existing IRF file on disk into the currently active IRF file, allowing for the consolidation of multiple IRF results into a single file for analysis."
+}

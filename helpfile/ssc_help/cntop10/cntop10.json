@@ -1,0 +1,4 @@
+{
+  "command": "cntop10",
+  "abtract": "codelist is a list of stock codes to be downloaded from Hexun. They are separated by spaces. For each code, there will be one stata format data file as an output containing the top 10 shareholders' information for that stock. The code will be the file name, with .dta as the extension."
+}

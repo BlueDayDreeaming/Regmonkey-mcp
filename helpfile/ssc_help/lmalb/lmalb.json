@@ -1,0 +1,4 @@
+{
+  "command": "lmalb",
+  "abtract": "lmalb computes Ljung-Box Autocorrelation LM Test at Higher Order AR(p) after OLS regression"
+}

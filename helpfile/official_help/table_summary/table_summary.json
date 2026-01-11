@@ -1,0 +1,4 @@
+{
+  "command": "table_summary",
+  "abtract": "This command explains how to utilize the `table` command in Stata to generate a table displaying summary statistics for variables of interest."
+}

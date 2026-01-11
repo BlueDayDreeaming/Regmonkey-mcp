@@ -1,0 +1,4 @@
+{
+  "command": "intreg",
+  "abtract": "`intreg` fits a linear regression model for outcomes that are measured as point data, interval data, left-censored data, or right-censored data, extending the capabilities of standard linear regression models."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "pcorr",
+  "abtract": "The `pcorr` command calculates and displays the partial and semipartial correlation coefficients of a specified variable with each variable in a given list, adjusting for the effects of all other variables in the list. It also reports the squared correlations and their significance levels."
+}

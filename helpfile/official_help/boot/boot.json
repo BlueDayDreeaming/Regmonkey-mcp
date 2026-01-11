@@ -1,0 +1,4 @@
+{
+  "command": "boot",
+  "abtract": "The `boot` command is outdated and has been replaced by the more advanced `bootstrap` command, which offers improved functionality and features for bootstrapping in Stata. For sampling, the `bootsamp` command has been replaced by `bsample`. For more information, refer to the documentation for `bootstrap` and `bsample`."
+}

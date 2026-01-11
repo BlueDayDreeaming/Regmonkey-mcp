@@ -1,0 +1,4 @@
+{
+  "command": "collect_composite",
+  "abtract": "The `collect_composite` command facilitates the creation and removal of composite results within a collection, where a composite result is constructed from a specified list of levels in the result dimension."
+}

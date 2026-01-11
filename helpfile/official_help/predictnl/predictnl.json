@@ -1,0 +1,4 @@
+{
+  "command": "predictnl",
+  "abtract": "The `predictnl` command in Stata calculates nonlinear predictions based on estimated model parameters and data, generating predictions for each observation in the dataset. It optionally computes variances, standard errors, Wald test statistics, p-values, and confidence intervals using the delta method. Unlike `testnl` and `nlcom`, which produce scalar results, `predictnl` generates vectorized predictions, allowing users to specify complex expressions using functions like `predict()` and `xb()` to compute predictions and linear predictors."
+}

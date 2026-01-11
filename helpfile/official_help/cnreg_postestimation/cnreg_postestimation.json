@@ -1,0 +1,4 @@
+{
+  "command": "cnreg_postestimation",
+  "abtract": "After running the `cnreg` command in Stata, users can access a variety of postestimation commands for generating predictions, residuals, influence statistics, and other diagnostic measures to further analyze and interpret the results."
+}

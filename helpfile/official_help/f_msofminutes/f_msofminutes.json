@@ -1,0 +1,4 @@
+{
+  "command": "f_msofminutes",
+  "abtract": "The `f_msofminutes` function is designed to calculate the number of minutes between two specified times, typically used for time-based calculations or data manipulation tasks in Stata. It helps in determining time intervals, which can be useful for analyzing temporal data or performing operations that require precise time measurements."
+}

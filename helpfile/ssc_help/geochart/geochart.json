@@ -1,0 +1,4 @@
+{
+  "command": "geochart",
+  "abtract": "This is a module to create interactive map web pages based on Stata's data. Produced maps can be seen only in the browser, and viewing requires internet connection. Shapefiles are not required."
+}

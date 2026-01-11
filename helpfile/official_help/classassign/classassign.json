@@ -1,0 +1,4 @@
+{
+  "command": "classassign",
+  "abtract": "The `classassign` command is used to assign classes or categories to observations based on specified criteria or rules, facilitating data organization and analysis. It is particularly useful for creating new categorical variables or grouping data for further statistical procedures."
+}

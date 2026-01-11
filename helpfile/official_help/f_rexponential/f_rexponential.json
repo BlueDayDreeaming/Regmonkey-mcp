@@ -1,0 +1,4 @@
+{
+  "command": "f_rexponential",
+  "abtract": "The `f_rexponential` function in Stata is used to generate random numbers from an exponential distribution. It is particularly useful for simulations and modeling scenarios where exponential distributions are relevant, such as in survival analysis or reliability studies."
+}

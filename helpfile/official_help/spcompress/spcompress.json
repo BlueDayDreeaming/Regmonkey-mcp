@@ -1,0 +1,4 @@
+{
+  "command": "spcompress",
+  "abtract": "spcompress generates a new Stata-format shapefile by excluding geographical units not present in the spatial data currently loaded in memory, naming the new shapefile based on the in-memory dataset."
+}

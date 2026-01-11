@@ -1,0 +1,4 @@
+{
+  "command": "cibplot",
+  "abtract": "cibplot produces a display of means and confidence intervals. Means are shown by heights or lengths of thick bars and intervals by capped bars. ci is used for the calculations."
+}

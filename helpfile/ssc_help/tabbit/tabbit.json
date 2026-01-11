@@ -1,0 +1,4 @@
+{
+  "command": "tabbit",
+  "abtract": "tabbit produces sets of weighted and unweighted crosstabulation tables and writes them directly to Excel using Stata’s putexcel command. It is designed for survey researchers who need fast, consistent production of large numbers of breakdown tables across many outcome and stratifier variables. The command handles weighted percentages, unweighted counts, row or column distributions, optional disclosure control, multiple sheets, and transparent reporting of missing values. It supports automated report production for survey waves, countries, sample groups, or exploratory analysis workflows."
+}

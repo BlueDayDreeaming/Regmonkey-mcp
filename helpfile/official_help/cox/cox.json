@@ -1,0 +1,4 @@
+{
+  "command": "cox",
+  "abtract": "The `cox` command is outdated as of Stata 8.0, and users should use the updated replacement command instead. Similarly, other related commands such as `weibull[het]`, `lnormal[het]`, `gamma[het]`, `llogist`, `llogistic[het]`, `ereg[het]`, and `gompertz[het]` have also been replaced by newer alternatives."
+}

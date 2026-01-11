@@ -1,0 +1,4 @@
+{
+  "command": "j_xthetdid",
+  "abtract": "The `j_xthetdid` command is designed to estimate heterogeneous treatment effects in panel data settings where the timing of treatment varies across groups. Unlike `xtdidregress`, which assumes a constant treatment effect, `j_xthetdid` accounts for differences in treatment effects based on when the treatment is applied, providing a more nuanced analysis of treatment impacts."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "hpfilter",
+  "abtract": "This package provides extended functionalities for extracting the trend and cyclical components from time series using the Hodrick-Prescott filter. It implements the popular two-sided version as well as the one-sided version of the HP filter described in Stock and Watson (1999). The package is also able to find the optimal smoothing parameter for each series as the ratio of the variance of innovations to the series and the variance of innovations to the trend, as originally proposed by Hodrick and Prescott (1997)."
+}

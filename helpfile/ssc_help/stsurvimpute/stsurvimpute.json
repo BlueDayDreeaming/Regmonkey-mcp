@@ -1,0 +1,4 @@
+{
+  "command": "stsurvimpute",
+  "abtract": "stsurvimpute singly imputes censored observation-times using a parametric survival model. Available basic parametric models are Weibull, log-logistic and lognormal; also supported are Royston-Parmar flexible parametric models, implemented by stpm2. Variables in varlist constitute a prognostic model that is used for predicting individual imputed survival times. Such a model should make the imputations more accurate than using only the overall distribution."
+}

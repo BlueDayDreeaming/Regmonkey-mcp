@@ -1,0 +1,4 @@
+{
+  "command": "xtbreak",
+  "abtract": "xtbreak provides researchers with a complete toolbox for analysing multiple structural breaks in time series and panel data as discussed in Bai & Perron (1998, 2003), Karavias, Narayan, Westerlund (2021) and Ditzen, Karavias, Westerlund (2021). xtbreak can detect the existence of breaks, determine their number and location, and provide break date confidence intervals. The number and period of occurrence of structural breaks can be known and unknown. In the case of a known breakpoint xtbreak can test if the break occurs at a specific point in time. For unknown breaks, three different hypothesises are implemented. The first is no break against the alternative of s breaks, the second hypothesis is no breaks against a lower and upper limit of breaks. The last hypothesis tests the null of s breaks against the alternative of one more break (s+1)."
+}

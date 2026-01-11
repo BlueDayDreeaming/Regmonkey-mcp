@@ -1,0 +1,4 @@
+{
+  "command": "stpp",
+  "abtract": "stpp calculates the Pohar-Perme non-parametric estimate of marginal relative survival, which under assumptions can be interpreted as marginal net survival. The estimate is a step function and changes at each event time. Standardized estimates (usually age standardization) can be obtained in two ways (i) using the traditional approach of calculating separately in subgroups and then obtaining a weighted average (ii) using individual weights where individuals are up or down weighted relative to a reference population."
+}

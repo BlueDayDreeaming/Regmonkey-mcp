@@ -1,0 +1,4 @@
+{
+  "command": "jc",
+  "abtract": "The Stata Dynamic Plugin Loader (DPL) is Stata Java plugin to dynamically load and call other Java plugins. It thus allows developers to quickly iterate and debug their own plugins, without having to restart Stata for each new build. See github.com/philippbc/java-stata-dpl for the full documentation and help forums."
+}

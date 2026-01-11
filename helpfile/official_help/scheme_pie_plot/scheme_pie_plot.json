@@ -1,0 +1,4 @@
+{
+  "command": "scheme_pie_plot",
+  "abtract": "The `scheme_pie_plot` command in Stata provides scheme entries to customize the appearance of pie-slice plots, including fill colors, intensities, outlines, and label placements. These entries allow users to adjust various attributes of pie slices, such as their fill color, outline thickness, and label positioning, to tailor the visual presentation of pie charts. Composite entries for pie slices can also be modified to affect multiple attributes simultaneously, offering flexibility in styling pie plots according to specific design preferences."
+}

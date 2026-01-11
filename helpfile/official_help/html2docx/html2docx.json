@@ -1,0 +1,4 @@
+{
+  "command": "html2docx",
+  "abtract": "The `html2docx` command converts an HTML file, whether stored locally or accessed via a URL, into a Word (.docx) document."
+}

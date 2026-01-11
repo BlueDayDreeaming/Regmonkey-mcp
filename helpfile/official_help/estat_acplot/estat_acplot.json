@@ -1,0 +1,4 @@
+{
+  "command": "estat_acplot",
+  "abtract": "`estat acplot` generates plots of the estimated autocorrelation and autocovariance functions for a stationary process, using the parameters from a previously fitted parametric model. It is designed to be used after specific estimation commands in Stata."
+}

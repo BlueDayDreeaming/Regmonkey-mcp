@@ -1,0 +1,4 @@
+{
+  "command": "fmm_estat_lcprob",
+  "abtract": "The `estat lcprob` command in Stata reports a table of marginal predicted latent class probabilities, which can be visualized using the `marginsplot` command for further analysis."
+}

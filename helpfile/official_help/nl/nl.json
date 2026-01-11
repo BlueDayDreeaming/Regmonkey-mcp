@@ -1,0 +1,4 @@
+{
+  "command": "nl",
+  "abtract": "The `nl` command in Stata fits nonlinear regression models using least squares, allowing users to specify a custom function either interactively or through a substitutable expression program. It offers flexibility for frequently used functions by enabling the creation of specialized programs, with the most advanced option being a function evaluator program that computes the regression function based on parameter vectors and variable lists."
+}

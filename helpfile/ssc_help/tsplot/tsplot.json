@@ -1,0 +1,4 @@
+{
+  "command": "tsplot",
+  "abtract": "tsplot generates a time series plot."
+}

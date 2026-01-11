@@ -1,0 +1,4 @@
+{
+  "command": "texify",
+  "abtract": "provides a fast and easy way to texify or pdflatex your .tex documents."
+}

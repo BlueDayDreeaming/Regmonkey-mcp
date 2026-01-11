@@ -1,0 +1,4 @@
+{
+  "command": "num2words",
+  "abtract": "num2words converts numbers (including real and ordinal numbers) in a single numvar to text. It is useful for converting numbers to text for insertion in graph or table titles, captions, or labels; value or variable labels; charactersics or notes; or, this utility can convert numbers to words for inclusion in the text of a document created from Stata via commands like file write, texdoc (if installed), or rtfutil (if installed)."
+}

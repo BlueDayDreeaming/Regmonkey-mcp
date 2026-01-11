@@ -1,0 +1,4 @@
+{
+  "command": "gsem_builder",
+  "abtract": "The SEM Builder is a tool for creating path diagrams for generalized structural equation models (SEMs), fitting these models, and visualizing the results directly on the path diagram. It builds upon the functionality described in the [SEM] Builder documentation, offering an extended approach to model specification and analysis."
+}

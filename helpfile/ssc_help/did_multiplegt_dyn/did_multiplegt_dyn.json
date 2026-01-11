@@ -1,0 +1,4 @@
+{
+  "command": "did_multiplegt_dyn",
+  "abtract": "did_multiplegt_dyn estimates the effect of a treatment on an outcome, using group-(e.g. county- or state-) level panel data with multiple groups and periods. It computes the DID event-study estimators introduced in de Chaisemartin and D'Haultfoeuille (2020a). did_multiplegt_dyn can be used with a binary and absorbing (staggered) treatment but it can also be used with a non-binary treatment that can increase or decrease multiple times, even if lagged treatments affect the outcome, and if the current and lagged treatments have heterogeneous effects, across space and/or over time. The event-study estimators computed by the command rely on a no-anticipation and parallel trends assumptions."
+}

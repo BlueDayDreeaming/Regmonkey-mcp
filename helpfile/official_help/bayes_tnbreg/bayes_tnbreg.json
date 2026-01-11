@@ -1,0 +1,4 @@
+{
+  "command": "bayes_tnbreg",
+  "abtract": "Bayes_tnbreg is a Stata command that fits a Bayesian truncated negative binomial regression model to positive count data, ensuring that all observed values exceed a specified truncation point. This command is particularly useful for analyzing datasets where counts are naturally restricted to values above a certain threshold."
+}

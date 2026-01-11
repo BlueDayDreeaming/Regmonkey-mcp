@@ -1,0 +1,4 @@
+{
+  "command": "leftalign",
+  "abtract": "-leftalign- changes the variable's format so that values are aligned to the left. -rightalign- changes variables to a right-aligned format. Only the variable's format is changed, the values are not affected."
+}

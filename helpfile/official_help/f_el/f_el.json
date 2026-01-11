@@ -1,0 +1,4 @@
+{
+  "command": "f_el",
+  "abtract": "The `f_el` command is a function designed to extract elements from a matrix or vector in Stata, allowing users to retrieve specific values based on specified indices or conditions. It is particularly useful for data manipulation tasks that require accessing or processing individual elements within matrices or vectors efficiently."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_minint",
+  "abtract": "The `f_minint` function in Stata is designed to find the minimum integer value within a specified range or dataset. It is particularly useful for identifying the smallest integer that meets certain criteria or is present in a given set of values."
+}

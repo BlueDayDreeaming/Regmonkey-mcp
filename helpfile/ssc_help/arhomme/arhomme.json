@@ -1,0 +1,4 @@
+{
+  "command": "arhomme",
+  "abtract": "arhomme fits a conditional quantile regression in the presence of sample selection using the method of Arellano and Bonhomme (Econometrica, 2017). Standard errors are computed by bootstrap or m-out-of-n bootstrap (a subsampling method, see Politis, Romano and Wolf, 2014)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "cprdlsoautil",
+  "abtract": "The cprdlsoautil package is designed for use with the cprdutil package, which creates Stata datasets from text data files produced by the Clinical Practice Research Datalink (CPRD). cprdlsoautil is a suite of utility programs for inputting linkage text data files produced by CPRD to contain social-deprivation data on patients from these patients' home lower layer super output areas (LSOAs), and creating equivalent Stata datasets in the memory."
+}

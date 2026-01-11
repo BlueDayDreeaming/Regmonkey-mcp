@@ -1,0 +1,4 @@
+{
+  "command": "f_logit",
+  "abtract": "The `f_logit` command is a function designed to calculate the logit transformation of a given input, which is commonly used in statistical modeling, particularly in logistic regression, to map probabilities ranging between 0 and 1 to the entire real number line."
+}

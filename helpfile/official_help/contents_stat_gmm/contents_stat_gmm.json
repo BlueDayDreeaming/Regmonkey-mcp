@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_gmm",
+  "abtract": "The `contents_stat_gmm` command provides a listing of help files related to Generalized Method of Moments (GMM) statistical methods in Stata, offering a structured overview of available resources for GMM analysis."
+}

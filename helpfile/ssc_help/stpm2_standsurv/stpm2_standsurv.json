@@ -1,0 +1,4 @@
+{
+  "command": "stpm2_standsurv",
+  "abtract": "stpm2_standsurv can be used after fitting a survival model using stpm2 to obtain standardized (average) survival curves and contrasts between standardized curves. It is similar to the meansurv option of stpm2's predict command, but allows multiple at() options and constrasts (differences or ratios of standardized survival curves). It is substantially faster than the meansurv option when calculation confidence intervals as standard errors are estimated using M-estimation."
+}

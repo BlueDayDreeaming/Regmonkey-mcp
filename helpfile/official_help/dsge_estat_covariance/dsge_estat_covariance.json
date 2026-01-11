@@ -1,0 +1,4 @@
+{
+  "command": "dsge_estat_covariance",
+  "abtract": "The `dsge_estat_covariance` command in Stata displays the model-implied covariances between control variables, providing insights into the relationships among these variables as estimated by the model."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "spmatrix_import",
+  "abtract": "The `spmatrix import` command in Stata is used to read and import spatial matrix files that have been created by other programs or tools. This command facilitates the integration of spatial data into Stata for further analysis and manipulation."
+}

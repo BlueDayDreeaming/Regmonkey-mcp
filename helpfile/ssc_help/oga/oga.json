@@ -1,0 +1,4 @@
+{
+  "command": "oga",
+  "abtract": "oga performs estimation and inference for high-dimensional regression models without imposing a sparsity assumption, based on the methodology of Cha, Chiang, and Sasaki. The estimation procedure combines the orthogonal greedy algorithm (OGA), the high-dimensional Akaike information criterion (HDAIC), and double/debiased machine learning (DML)."
+}

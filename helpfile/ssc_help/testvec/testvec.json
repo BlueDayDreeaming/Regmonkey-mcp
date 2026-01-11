@@ -1,0 +1,4 @@
+{
+  "command": "testvec",
+  "abtract": "testvec can be run after a vec command to retrieve the estimated cointegrating vectors and place them in the e-returns. This permits commands such as test, testparm and lincom to be applied to the point and interval estimates of the cointegrating vectors."
+}

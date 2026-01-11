@@ -1,0 +1,4 @@
+{
+  "command": "estimates_dlg",
+  "abtract": "The `estimates_dlg` command provides a suite of tools for managing estimation results in Stata, including saving and loading results to and from files, storing and restoring results in memory, listing and dropping stored results, redisplaying estimation output, and generating tables for model comparison fit statistics. It also allows users to set titles for estimation results and manage their display options."
+}

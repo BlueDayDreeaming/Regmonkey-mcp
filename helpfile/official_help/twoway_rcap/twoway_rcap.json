@@ -1,0 +1,4 @@
+{
+  "command": "twoway_rcap",
+  "abtract": "The `twoway rcap` command in Stata creates a range plot that displays two y-variables, such as high and low values, using capped spikes (I-beams) to connect the range endpoints, useful for visualizing data like stock prices or confidence intervals."
+}

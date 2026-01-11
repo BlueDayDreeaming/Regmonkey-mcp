@@ -1,0 +1,4 @@
+{
+  "command": "collect_style__cons",
+  "abtract": "The `collect style _cons` command in Stata specifies the placement of the intercept in estimation results tables, allowing users to position it either at the beginning or the end of the list of covariates."
+}

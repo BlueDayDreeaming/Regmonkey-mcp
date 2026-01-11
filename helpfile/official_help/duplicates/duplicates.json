@@ -1,0 +1,4 @@
+{
+  "command": "duplicates",
+  "abtract": "The `duplicates` command in Stata identifies and manages duplicate observations based on specified variables or all variables. It offers subcommands to report, list, tag, or drop duplicates, providing options to display examples, count surplus observations, or generate a variable indicating duplication status."
+}

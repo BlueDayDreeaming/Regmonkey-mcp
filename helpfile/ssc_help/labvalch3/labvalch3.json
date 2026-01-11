@@ -1,0 +1,4 @@
+{
+  "command": "labvalch3",
+  "abtract": "labvalch3 changes value labels specified in namelist. If namelist is not specified, all value labels in memory are changed."
+}

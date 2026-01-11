@@ -1,0 +1,4 @@
+{
+  "command": "gsdata",
+  "abtract": "gsdata downloads high frequency data for a list of stock in ShangHai or ShenZhen from Net Ease (a web site providing financial information in China, www.163.com). gsdata currently queries Net Ease's API for stock transaction data in a day, but you should notice that our codes can only download trading data in recent two weeks. Examples may be out of date, you can try recent trading days to use the codes."
+}

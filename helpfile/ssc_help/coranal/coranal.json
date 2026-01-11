@@ -1,0 +1,4 @@
+{
+  "command": "coranal",
+  "abtract": "The command coranal produces numerical results as well as graphical outputs for simple correspondence analyses. The computation algorithm draws most largely on Blasius and Greenacre, eds., Correspondence Analysis in the Social Sciences - Recent Developments and Applications, 1994."
+}

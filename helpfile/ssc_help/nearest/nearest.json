@@ -1,0 +1,4 @@
+{
+  "command": "nearest",
+  "abtract": "nearest calculates the distance from each point to its nearest neighbour given planar point coordinates. Distance is calculated as straight-line (crow-fly) Euclidean or Pythagorean distance. Optionally, the identity (observation number in current sort order) of the nearest neighbour may also be generated."
+}

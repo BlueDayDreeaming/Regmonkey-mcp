@@ -1,0 +1,4 @@
+{
+  "command": "xbrcspline",
+  "abtract": "xbrcspline displays differences in the predicted responses (linear combinations of coefficients) after estimating a restricted cubic spline model."
+}

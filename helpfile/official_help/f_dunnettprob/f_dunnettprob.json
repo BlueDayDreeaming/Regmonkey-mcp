@@ -1,0 +1,4 @@
+{
+  "command": "f_dunnettprob",
+  "abtract": "The `f_dunnettprob` command calculates probabilities associated with Dunnett's test, which is used for comparing multiple treatment groups against a control group in simultaneous statistical inference. It is based on the methodology described by Miller (1981) and is particularly useful for post-hoc comparisons in experiments with a control and multiple treatment conditions."
+}

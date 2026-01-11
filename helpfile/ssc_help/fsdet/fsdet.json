@@ -1,0 +1,4 @@
+{
+  "command": "fsdet",
+  "abtract": "fsdet computes determinacy coefficient for a factor score obtained from a common factor model (exploratory or confirmatory factor analysis)."
+}

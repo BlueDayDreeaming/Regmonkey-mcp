@@ -1,0 +1,4 @@
+{
+  "command": "by",
+  "abtract": "The `by` prefix in Stata allows commands to be repeated for each group of observations defined by the specified variables, provided the data is sorted accordingly. It is equivalent to `bysort` when the sort option is explicitly included, and it is commonly used with many Stata commands to perform operations grouped by specific variables."
+}

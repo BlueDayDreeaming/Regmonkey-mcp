@@ -1,0 +1,4 @@
+{
+  "command": "sankey",
+  "abtract": "SANKEY: A Stata program for Sankey diagrams. See the help file (help sankey) for details after installation."
+}

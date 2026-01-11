@@ -1,0 +1,4 @@
+{
+  "command": "f_invibeta",
+  "abtract": "The `f_invibeta` function in Stata computes the inverse of the incomplete beta function, which is useful for statistical calculations involving probabilities and cumulative distribution functions. It is often used in hypothesis testing and confidence interval estimation, particularly in contexts where beta distributions are relevant."
+}

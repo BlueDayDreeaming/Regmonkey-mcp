@@ -1,0 +1,4 @@
+{
+  "command": "f_clockdiff_frac",
+  "abtract": "The `f_clockdiff_frac` function calculates the fractional difference in time between two clock values, typically used for precise time interval measurements in Stata. It is useful for applications requiring high-resolution time tracking or synchronization."
+}

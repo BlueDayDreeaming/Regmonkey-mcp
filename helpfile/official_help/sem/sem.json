@@ -1,0 +1,4 @@
+{
+  "command": "sem",
+  "abtract": "The `sem` command in Stata is used for structural equation modeling (SEM), enabling users to estimate complex relationships among observed and latent variables. It supports various modeling techniques, including path analysis, confirmatory factor analysis, and latent growth models, and offers options for specifying constraints, covariance restrictions, and starting values. Additionally, it provides tools for working with summary statistics data and includes postestimation commands for further analysis."
+}

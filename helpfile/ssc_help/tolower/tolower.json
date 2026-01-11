@@ -1,0 +1,4 @@
+{
+  "command": "tolower",
+  "abtract": "tolower varlist makes all variable names in the varlist lower case."
+}

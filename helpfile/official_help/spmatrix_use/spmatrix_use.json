@@ -1,0 +1,4 @@
+{
+  "command": "spmatrix_use",
+  "abtract": "The `spmatrix use` command in Stata is used to load a spatial weighting matrix that was previously saved using the `spmatrix save` command. This allows users to reuse spatial weighting matrices in subsequent analyses without having to recreate them."
+}

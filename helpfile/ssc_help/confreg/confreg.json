@@ -1,0 +1,4 @@
+{
+  "command": "confreg",
+  "abtract": "Sensitivity and specificity for a single modality is estimated by regressing the binary values from the modality on the gold standard using mixed regression and robust variance estimation. The AUC is the mean of the sensitivity and the specificity. There are non-linear formulas for estimating the PPV, NPV, and accuracy using prevalence, sensitivity, and specificity. To model more modalities measured on the same patients, we stack the values of each modality and the pathology and add a categorical modality variable. Sensitivity and specificity are estimated using the stacked dataset by regressing the modality values on the pathology values and the categorical modality variable, with robust variance estimation and random intercepts by patient. The AUC, PPV, NPV, and accuracy are estimated from the prevalence, sensitivity, and specificity as described before."
+}

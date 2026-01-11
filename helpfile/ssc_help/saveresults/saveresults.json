@@ -1,0 +1,4 @@
+{
+  "command": "saveresults",
+  "abtract": "saveresults can be used to save the output of a Stata command in a file on disk using SMCL format or any of the formats supported by Stata's -translate- command."
+}

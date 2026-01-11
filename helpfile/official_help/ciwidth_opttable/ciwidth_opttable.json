@@ -1,0 +1,4 @@
+{
+  "command": "ciwidth_opttable",
+  "abtract": "The `ciwidth, table` command in Stata displays confidence interval width results in a tabular format, automatically implied when multiple elements are specified in the command's arguments or options. It is particularly useful for generating tables alongside graphs or when results are processed iteratively in loops, with the `notable` option available to suppress table output when graphical display is preferred."
+}

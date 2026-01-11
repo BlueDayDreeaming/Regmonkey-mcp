@@ -1,0 +1,4 @@
+{
+  "command": "summarizeby",
+  "abtract": "This routine combines the summarize command with statsby. It iteratively collects summarize results for each variable with statsby and saves the result to memory or to a Stata .dta file."
+}

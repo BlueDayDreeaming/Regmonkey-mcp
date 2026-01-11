@@ -1,0 +1,4 @@
+{
+  "command": "divcat",
+  "abtract": "divcat calculates five measures of diversity for multiple categories: Generalized variance (GV), entropy (H), its normalized counterparts (NGV, NH), and polarization (RQ)."
+}

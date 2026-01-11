@@ -1,0 +1,4 @@
+{
+  "command": "iati",
+  "abtract": "iati downloads and converts aid activity data from the International Aid Transparency Initiative (IATI) into Stata format. Users can select from various aid donor and implementing organizations who publish their data to IATI and import aid activity information directly into Stata for analysis."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sf36",
+  "abtract": "sf36 is a program for processing SF-36 data using Stata. The SF-36 is a general-purpose health survey instrument published by the Medical Outcomes Trust. It is comprised of 36 questions in 8 domains. In addition, if national weighting data are available, two summary measures (PHYSICAL HEALTH and MENTAL HEALTH) may be calculated. This is version 2.2.2 of the software."
+}

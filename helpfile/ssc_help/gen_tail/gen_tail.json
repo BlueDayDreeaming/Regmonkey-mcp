@@ -1,0 +1,4 @@
+{
+  "command": "gen_tail",
+  "abtract": "gen_tail generates an indicator variable, with values of 1 corresponding to the \"tail end\" of a series of observations. The tail starts at the first nonzero value of the input variable and continues until the end of the dataset or by-group."
+}

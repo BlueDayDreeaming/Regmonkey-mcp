@@ -1,0 +1,4 @@
+{
+  "command": "fcline_options",
+  "abtract": "The `fcline_options` control the appearance of a fitted connecting line in various Stata graph contexts, allowing customization of its style, color, and other visual attributes."
+}

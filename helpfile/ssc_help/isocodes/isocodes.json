@@ -1,0 +1,4 @@
+{
+  "command": "isocodes",
+  "abtract": "isocodes creates standardized country codes and names based on an input string. It can generate short ISO 3166 codes and full country names. See the help file (help isocodes) for details after installation."
+}

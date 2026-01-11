@@ -1,0 +1,4 @@
+{
+  "command": "airnet",
+  "abtract": "airnet creates weighted and directed inter-airport or inter-city networks using data from the Bureau of Transportation Statistics' Origin and Destination Survey (DB1D)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "tssmooth_nl",
+  "abtract": "`tssmooth nl` applies nonlinear smoothers to extract the underlying trend from a time series, providing a flexible approach to smoothing and analyzing data patterns."
+}

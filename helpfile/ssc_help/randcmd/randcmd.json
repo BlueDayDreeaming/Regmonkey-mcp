@@ -1,0 +1,4 @@
+{
+  "command": "randcmd",
+  "abtract": "randcmd computes randomization-c and randomization-t p-values for individual treatment effects and joint Wald and Westfall-Young multiple-testing tests of statistical significance for equations with multiple treatment effects and for an experiment as a whole."
+}

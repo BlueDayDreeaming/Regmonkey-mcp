@@ -1,0 +1,4 @@
+{
+  "command": "xtevent",
+  "abtract": "-xtevent- provides commands to estimate linear panel event-study models, create event-study plots, and conduct hypothesis tests after estimation. It implements the plotting suggestions and many of the estimators discussed in Freyaldenhoven et al. (2021)."
+}

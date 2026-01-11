@@ -1,0 +1,4 @@
+{
+  "command": "contour_dlg",
+  "abtract": "The `contour_dlg` command facilitates the creation of contour plots, a specialized type of twoway plot, by guiding users through the standard twoway dialog box. To create a contour plot, users select \"Create...\" and then choose the \"Contour plots\" option from the available radio buttons."
+}

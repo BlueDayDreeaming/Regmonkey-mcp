@@ -1,0 +1,4 @@
+{
+  "command": "estat_sbknown",
+  "abtract": "The `estat_sbknown` command performs a Wald or likelihood-ratio test to assess whether coefficients in a time-series regression differ across periods defined by known break dates, requiring that the current estimation results come from `regress` or `ivregress 2sls`."
+}

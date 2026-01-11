@@ -1,0 +1,4 @@
+{
+  "command": "cns",
+  "abtract": "cns computes the consensus measure (Cns) presented in Tastle et al. ( Issues in Information Systems, 2005, 98) for ordinal survey scales (Likert scales). To use the command, specify the variable of interest and the required options for the (theoretical) minimum and maximum values of the scale (min"
+}

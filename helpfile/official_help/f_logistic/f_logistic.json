@@ -1,0 +1,4 @@
+{
+  "command": "f_logistic",
+  "abtract": "The `f_logistic` command is a function in Stata used to calculate the logistic function, which maps any real-valued number to a value between 0 and 1. It is commonly used in logistic regression and other statistical models to model probabilities or odds."
+}

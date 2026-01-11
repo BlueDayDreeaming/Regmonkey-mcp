@@ -1,0 +1,4 @@
+{
+  "command": "shuffle8",
+  "abtract": "shuffle8 randomly sorts a list of words or numbers. Stata 9 users should download shuffle."
+}

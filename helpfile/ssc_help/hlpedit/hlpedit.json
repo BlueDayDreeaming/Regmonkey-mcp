@@ -1,0 +1,4 @@
+{
+  "command": "hlpedit",
+  "abtract": "hlpedit opens the help file for cmdname in Stata's do-file editor. The program might be useful for users who wish to document their ado files."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "gby",
+  "abtract": "gby makes subgroup graphs including -kdensity- in the same plot. It also works with -means-, -centile- and -summarize- for subgroup calculations."
+}

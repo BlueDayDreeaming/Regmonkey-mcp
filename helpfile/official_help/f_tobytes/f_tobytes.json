@@ -1,0 +1,4 @@
+{
+  "command": "f_tobytes",
+  "abtract": "The `f_tobytes` function in Stata is used to convert a file handle into a byte string, allowing for low-level file manipulation and reading or writing binary data directly from or to a file. This function is particularly useful for tasks requiring precise control over file operations, such as handling binary formats or performing custom file processing."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_maxfloat",
+  "abtract": "The `f_maxfloat` function in Stata returns the largest positive finite floating-point number that can be represented in the system, which is useful for setting upper bounds or handling numerical precision limits in computations."
+}

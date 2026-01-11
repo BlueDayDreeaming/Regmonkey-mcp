@@ -1,0 +1,4 @@
+{
+  "command": "import",
+  "abtract": "This entry serves as a quick guide to help users identify the appropriate method for importing non-Stata data into Stata's memory. For more detailed information, refer to the full documentation."
+}

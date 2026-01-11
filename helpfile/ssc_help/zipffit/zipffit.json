@@ -1,0 +1,4 @@
+{
+  "command": "zipffit",
+  "abtract": "zipffit fits the 1 parameter Zipf distribution or the two parameter Zipf-Mandelbrot distribution by ML using a right truncated zeta distribution."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "itsp_ado",
+  "abtract": "The routines contained in this package are the ado-files and Mata files contained in Baum, Introduction to Stata Programming, Stata Press, 2008. After installing the package, give command itsp_ado to build the Mata object files."
+}

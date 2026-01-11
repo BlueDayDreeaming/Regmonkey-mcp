@@ -1,0 +1,4 @@
+{
+  "command": "interval",
+  "abtract": "The `interval` command in Stata is used to handle interval-censored, left-censored, right-censored, and uncensored time-to-event data, specifying the form of time variables as lower and upper endpoints to accommodate various censoring scenarios."
+}

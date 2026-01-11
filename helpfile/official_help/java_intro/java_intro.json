@@ -1,0 +1,4 @@
+{
+  "command": "java_intro",
+  "abtract": "Stata offers two methods for integrating Java: Java integration, which allows direct execution of Java code within Stata similar to JShell, and Java plugins, which are compiled Java programs invoked via the `javacall` command. Both approaches enable communication between Java and Stata through provided Java packages, as detailed in the Java-Stata API Specification."
+}

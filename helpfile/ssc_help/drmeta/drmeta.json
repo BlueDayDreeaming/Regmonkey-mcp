@@ -1,0 +1,4 @@
+{
+  "command": "drmeta",
+  "abtract": "drmeta estimates parametric dose-response models based on summarized data. It can be used to investigate linear and non-linear dose-response relationships. It fits fixed-effects and random-effects model using a one-stage or a two-stage approach. Effect measures include odds ratios, risk ratios, hazard ratios, mean differences, and standardized mean differences."
+}

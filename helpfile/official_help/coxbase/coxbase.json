@@ -1,0 +1,4 @@
+{
+  "command": "coxbase",
+  "abtract": "The commands `coxbase`, `coxhaz`, and `coxvar` are outdated and have been replaced by newer options and commands for analyzing survival-time data in Stata. Users are encouraged to explore the updated features and commands for more comprehensive and efficient survival analysis."
+}

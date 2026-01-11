@@ -1,0 +1,4 @@
+{
+  "command": "difdetect",
+  "abtract": "Detection of and adjustment for differential item functioning (DIF): Identifies differential item functioning, creates dummy/virtual items to be used to adjust ability (trait) estimates, and calculates the ability estimates and standard errors."
+}

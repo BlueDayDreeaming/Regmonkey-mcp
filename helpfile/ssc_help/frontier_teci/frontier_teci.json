@@ -1,0 +1,4 @@
+{
+  "command": "frontier_teci",
+  "abtract": "frontier_teci generates the confidence intervals for technical efficiency estimates following frontier or xtfrontier."
+}

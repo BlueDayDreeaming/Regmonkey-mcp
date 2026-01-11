@@ -1,0 +1,4 @@
+{
+  "command": "opacity",
+  "abtract": "opacity calculates information opacity measures for listed companies following the methodology of Bhattacharya, Daouk, and Welker (2003). The program computes three components of information opacity and combines them into a comprehensive opacity index."
+}

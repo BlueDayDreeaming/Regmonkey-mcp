@@ -1,0 +1,4 @@
+{
+  "command": "dseg",
+  "abtract": "dseg computes four alternative multigroup indexes of segregation that are additively decomposable."
+}

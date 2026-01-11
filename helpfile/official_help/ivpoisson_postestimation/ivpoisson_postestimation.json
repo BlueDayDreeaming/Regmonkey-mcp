@@ -1,0 +1,4 @@
+{
+  "command": "ivpoisson_postestimation",
+  "abtract": "The `ivpoisson_postestimation` command provides tools for analyzing results after using `ivpoisson`, including tests of overidentifying restrictions and standard postestimation features like marginal means, predictive margins, and residuals. The `predict` command is particularly useful for generating predictions such as the number of events, linear predictions, or residuals, with options to adjust for offsets or exposure."
+}

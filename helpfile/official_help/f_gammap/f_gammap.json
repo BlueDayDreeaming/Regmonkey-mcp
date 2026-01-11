@@ -1,0 +1,4 @@
+{
+  "command": "f_gammap",
+  "abtract": "The `f_gammap` function computes the probability density function (PDF) of the gamma distribution for specified shape and scale parameters. It is used to evaluate the likelihood of a given value under a gamma distribution, which is commonly applied in statistical modeling and analysis."
+}

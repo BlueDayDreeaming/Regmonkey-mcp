@@ -1,0 +1,4 @@
+{
+  "command": "spgrid",
+  "abtract": "spgrid generates two-dimensional grids that can be used by other Stata programs to carry out several kinds of spatial data analysis."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "vallabframe",
+  "abtract": "The vallabframe package inputs a list of value label names, and outputs a new data frame, containing a dataset with 1 observation per value label per value, and data on the label specified by the value label for the value. This dataset may then be listed, stored, or exported to a generic (or proprietary) format of the user's choice."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "wosload",
+  "abtract": "wosload loads textfiles from Web of Science (Wos)."
+}

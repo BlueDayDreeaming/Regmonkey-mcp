@@ -1,0 +1,4 @@
+{
+  "command": "sptobitmstard",
+  "abtract": "sptobitmstard estimates Tobit (m-STAR) Spatial Multiparametric Spatio Temporal AutoRegressive Regression for Spatial Durbin Cross Sections Models."
+}

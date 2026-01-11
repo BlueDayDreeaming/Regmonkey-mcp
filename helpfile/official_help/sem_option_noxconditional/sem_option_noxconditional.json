@@ -1,0 +1,4 @@
+{
+  "command": "sem_option_noxconditional",
+  "abtract": "The `sem_option_noxconditional` option in Stata's `sem` command is rarely needed but allows users to specify certain conditions or constraints that affect the estimation process of structural equation models. It provides advanced control over how the model is estimated, though its use is typically reserved for specialized cases or when default settings do not meet specific analytical requirements."
+}

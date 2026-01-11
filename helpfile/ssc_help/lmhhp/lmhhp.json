@@ -1,0 +1,4 @@
+{
+  "command": "lmhhp",
+  "abtract": "lmhhp computes OLS Heteroscedasticity Hall-Pagan Test"
+}

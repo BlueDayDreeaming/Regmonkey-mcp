@@ -1,0 +1,4 @@
+{
+  "command": "twoway_mband",
+  "abtract": "The `twoway mband` command in Stata calculates cross medians from the data and visualizes them as a line plot, providing a graphical representation of the central tendency across different groups or categories."
+}

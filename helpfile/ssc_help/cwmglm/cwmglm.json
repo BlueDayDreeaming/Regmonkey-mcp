@@ -1,0 +1,4 @@
+{
+  "command": "cwmglm",
+  "abtract": "cwmglm is a flexible package that allows to estimate Cluster Weighted Models (finite mixture of regression with random covariates) using the EM algorithm. In this program, are also included parsimonious models of Gaussian distributions based on the eigenvalue decomposition of the variance-covariance matrix (Celeux and Govaert, 1995). cwmglm is also able to estimate finite mixtures of regressions and mixture of distributions."
+}

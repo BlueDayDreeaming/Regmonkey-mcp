@@ -1,0 +1,4 @@
+{
+  "command": "table1",
+  "abtract": "-table1- generates a \"table 1\" of characteristics for a manuscript. Such tables are commonly used in medical manuscripts and generally include a collection of baseline characteristics which may be either continuous or categorical. The observations are often grouped, eg \"treated\" vs \"controls\", with a p-value column on the right comparing the characteristics between groups. The resulting table can be saved as an Excel file and/or kept in memory, replacing the existing dataset."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_firstweekdayofmonth",
+  "abtract": "The `f_firstweekdayofmonth` function calculates the first weekday of a specified month, returning the day of the week (e.g., Monday, Tuesday) for the first day of the given month. It is useful for date-related analyses requiring knowledge of the starting weekday of a month."
+}

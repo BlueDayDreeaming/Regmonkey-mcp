@@ -1,0 +1,4 @@
+{
+  "command": "dotemplate",
+  "abtract": "-dotemplate- creates template for do-files. Two different type of templates are provided. -dotemplate- is useful for being organized as programmer and standardize do-files among a team or group of programmers."
+}

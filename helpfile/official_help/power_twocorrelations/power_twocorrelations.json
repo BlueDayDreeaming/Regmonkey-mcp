@@ -1,0 +1,4 @@
+{
+  "command": "power_twocorrelations",
+  "abtract": "The `power_twocorrelations` command in Stata is used to calculate sample size, power, or the experimental-group correlation for a two-sample correlations test. It allows users to compute sample size based on specified power and correlation values, determine power given sample size and correlations, or find the experimental-group correlation given sample size, power, and the control-group correlation."
+}

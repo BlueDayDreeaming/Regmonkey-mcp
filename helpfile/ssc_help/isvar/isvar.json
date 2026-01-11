@@ -1,0 +1,4 @@
+{
+  "command": "isvar",
+  "abtract": "isvar takes a list of names that might name variables in your dataset and filters it into a list of those names that are indeed variable names and a list of the others."
+}

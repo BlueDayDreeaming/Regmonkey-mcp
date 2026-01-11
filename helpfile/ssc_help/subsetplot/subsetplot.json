@@ -1,0 +1,4 @@
+{
+  "command": "subsetplot",
+  "abtract": "subsetplot produces an array of scatter or other twoway plots for yvarlist versus xvar according to a further variable byvar. There is one plot for observations for each distinct subset of byvar in which data for that subset are highlighted and the rest of the data shown as backdrop. Graphs are drawn individually and then combined with graph combine."
+}

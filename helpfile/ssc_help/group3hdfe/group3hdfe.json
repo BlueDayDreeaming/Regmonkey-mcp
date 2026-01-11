@@ -1,0 +1,4 @@
+{
+  "command": "group3hdfe",
+  "abtract": "This command calculates the number of restrictions needed to ensure identifiability of the fixed effects in a linear regression model with three high dimensional fixed effects (3hdfe). This number of restrictions can be used to compute the exact degrees of freedom of a regression with 3hdfe. With the option largest the command can be used to identify a subset of the data. If estimation is restricted to this subset then the estimates of the fixed effects are comparable up to an additive scalar factor."
+}

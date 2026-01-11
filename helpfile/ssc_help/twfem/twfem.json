@@ -1,0 +1,4 @@
+{
+  "command": "twfem",
+  "abtract": "twfem is an algorithm to estimate the two-way fixed effect linear model. The algorithm relies on the Frisch-Waugh-Lovell theorem and applies to ordinary least squares (OLS), two-stage least squares (TSLS) and GMM estimators."
+}

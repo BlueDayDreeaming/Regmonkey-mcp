@@ -1,0 +1,4 @@
+{
+  "command": "churdle",
+  "abtract": "The `churdle` command fits a linear or exponential hurdle model for a dependent variable with bounds, combining a selection model that identifies boundary points with an outcome model that predicts nonbounded values. It allows for separate independent covariates in each model, enabling flexible modeling of bounded data."
+}

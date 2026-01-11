@@ -1,0 +1,4 @@
+{
+  "command": "srslogit",
+  "abtract": "srslogit fits a primary logit model for a binary dependent variable in a list of independent variables, followed by a secondary ridit spline model for the same binary dependent variable in the ridit of the predicted dependent variable from the primary logit model. It optionally outputs variables created in this process, including the predicted values (also known as propensity scores) and inverse probability weights (also known as inverse propensity weights) from the primary and secondary logit models. These propensity weights may be used as treatment propensity weights (if the dependent variable is a treatment indicator) or as completeness-propensity weights (if the dependent variable is a completeness indicator). srslogit uses the SSC packages wridit and bspline, which have to be installed in order for srslogit to run."
+}

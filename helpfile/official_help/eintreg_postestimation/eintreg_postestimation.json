@@ -1,0 +1,4 @@
+{
+  "command": "eintreg_postestimation",
+  "abtract": "The `eintreg_postestimation` command provides postestimation tools for models estimated using `eintreg` and `xteintreg`, focusing on treatment effects and potential-outcome means. It offers standard postestimation commands for survey data, including marginal means, predictive margins, and average marginal effects, while noting limitations for certain commands like `forecast`, `hausman`, and `lrtest` with survey results. Additionally, it supports predictions related to treatment effects and advanced features for auxiliary equations."
+}

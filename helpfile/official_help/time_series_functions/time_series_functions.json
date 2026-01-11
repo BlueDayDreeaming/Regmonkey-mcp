@@ -1,0 +1,4 @@
+{
+  "command": "time_series_functions",
+  "abtract": "The `time_series_functions` command provides a suite of functions designed to facilitate the manipulation and analysis of time series data in Stata, offering tools for handling dates, time intervals, and related operations essential for time series research and forecasting."
+}

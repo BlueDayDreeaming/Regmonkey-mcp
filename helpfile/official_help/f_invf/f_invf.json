@@ -1,0 +1,4 @@
+{
+  "command": "f_invf",
+  "abtract": "The `f_invf` function in Stata calculates the inverse of the F-distribution, returning the critical value of the F-distribution for a given probability level and degrees of freedom. It is used to determine the F-value that corresponds to a specified cumulative probability in the context of hypothesis testing or confidence interval calculations."
+}

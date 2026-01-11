@@ -1,0 +1,4 @@
+{
+  "command": "comtrade",
+  "abtract": "comtrade simplifies downloading trade data from UN Comtrade. UN Comtrade trade data is available in the JSON (JavaScript Object Notation) format. comtrade uses the user written command jsonio to download the data in the JSON format, it then parses the retrieved data bringing it in into an user friendly format. Bulk as well as API specific downloads are supported. If requested, a log file is created allowing to download only updated data."
+}

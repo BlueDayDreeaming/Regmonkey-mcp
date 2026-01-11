@@ -1,0 +1,4 @@
+{
+  "command": "spikeplot",
+  "abtract": "Spikeplot generates a frequency plot for a variable, displaying frequencies as vertical lines from zero. Frequencies can represent counts, fractions, or the square root of counts (as in Tukey's rootogram), and the baseline for the lines can be customized by the user."
+}

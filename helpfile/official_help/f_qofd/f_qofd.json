@@ -1,0 +1,4 @@
+{
+  "command": "f_qofd",
+  "abtract": "The `f_qofd` command is a function designed to calculate the quality of data (QoD) for a specified dataset. It evaluates data quality based on predefined criteria, providing a quantitative measure of data reliability and completeness. This function is particularly useful for assessing the integrity of datasets in research and analysis contexts."
+}

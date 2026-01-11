@@ -1,0 +1,4 @@
+{
+  "command": "mss",
+  "abtract": "mss computes the Machado-Santos Silva (2000, Glejser's Test Revisited, Journal of Econometrics, 97, 189-202 ) heteroskedasticity test for quantile and OLS regressions."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "discrim_qda",
+  "abtract": "The `discrim qda` command in Stata performs quadratic discriminant analysis, a statistical method used for classification and discrimination between groups based on multiple predictor variables. This technique assumes that each group has its own covariance matrix, allowing for more flexible decision boundaries compared to linear discriminant analysis."
+}

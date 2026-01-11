@@ -1,0 +1,4 @@
+{
+  "command": "f_comb",
+  "abtract": "The `f_comb` function in Stata is designed to combine multiple variables into a single variable, typically by concatenating their values. It is useful for creating composite variables or summarizing information from multiple columns into one."
+}

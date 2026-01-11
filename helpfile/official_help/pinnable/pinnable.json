@@ -1,0 +1,4 @@
+{
+  "command": "pinnable",
+  "abtract": "The `set pinnable` command in Stata enables or disables the ability to pin certain windows on Windows computers. When set to `on`, users can pin or unpin windows, while `off` disables this functionality. The default setting is `on`."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "pcacoefsave",
+  "abtract": "pcacoefsave saves coefficients and other results from a principal component analysis to a new Stata dataset. New variables are created for variable names and labels, correlations between components and variables, loadings ditto, eigenvalues of components, and means and SDs of variables."
+}

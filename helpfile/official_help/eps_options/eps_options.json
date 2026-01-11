@@ -1,0 +1,4 @@
+{
+  "command": "eps_options",
+  "abtract": "The `eps_options` are used with the `graph export` command in Stata to customize settings when exporting graphs as Encapsulated PostScript (EPS) files. These options allow users to specify various parameters for the EPS output, enhancing the flexibility and quality of the exported graph."
+}

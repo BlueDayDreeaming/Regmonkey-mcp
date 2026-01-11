@@ -1,0 +1,4 @@
+{
+  "command": "norm_dist",
+  "abtract": "invnorm computes the inverse cumulative standard normal distribution function and normd computes the cumulative standard normal distribution, allowing the user to specify the means and standard deviations. This extends official Stata's invnormal and normal functions that assume a mean of 0 and a standard deviation of 1. invnorm is equivalent to R's qnorm function and normd is equivalent to R's pnorm function."
+}

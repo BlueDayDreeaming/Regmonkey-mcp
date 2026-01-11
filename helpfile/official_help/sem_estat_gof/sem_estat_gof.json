@@ -1,0 +1,4 @@
+{
+  "command": "sem_estat_gof",
+  "abtract": "The `estat gof` command is used after running a structural equation model (SEM) in Stata, providing a range of overall goodness-of-fit statistics to assess the model's fit to the data. It is specifically designed for use with `sem` and not `gsem`."
+}

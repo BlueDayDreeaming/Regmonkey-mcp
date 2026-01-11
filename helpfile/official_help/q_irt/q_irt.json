@@ -1,0 +1,4 @@
+{
+  "command": "q_irt",
+  "abtract": "The `q_irt` command provides datasets used in the Stata Item Response Theory Reference Manual, Release 18. These datasets are designed to illustrate the use of Stata's IRT commands and have been modified for instructional purposes. They should not be used for actual data analysis."
+}

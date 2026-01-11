@@ -1,0 +1,4 @@
+{
+  "command": "boxcox",
+  "abtract": "The `boxcox` command in Stata estimates the parameters of the Box-Cox transformation, coefficients for independent variables, and the standard deviation of normally distributed errors using maximum likelihood. It requires all variables to be strictly positive and allows options to specify which variables remain untransformed."
+}

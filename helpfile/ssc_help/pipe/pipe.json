@@ -1,0 +1,4 @@
+{
+  "command": "pipe",
+  "abtract": "pipe either takes a dataset and suggests the next dose combination and reports various outputs or it performs simulations."
+}

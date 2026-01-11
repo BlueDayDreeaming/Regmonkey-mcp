@@ -1,0 +1,4 @@
+{
+  "command": "set_coeftabresults",
+  "abtract": "The `set coeftabresults` command in Stata enables users to specify whether coefficient table results should be stored in the `r()` return list. By default, these results are stored, but this command provides the option to disable or enable this behavior as needed."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sem_estat_lcgof",
+  "abtract": "The `estat lcgof` command is used after running a `gsem` model in Stata to display various goodness-of-fit statistics specifically tailored for latent class models. It provides an overview of how well the model fits the data, offering insights into the adequacy of the latent class structure."
+}

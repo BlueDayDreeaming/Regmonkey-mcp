@@ -1,0 +1,4 @@
+{
+  "command": "power_rsquared",
+  "abtract": "The `power rsquared` command in Stata calculates sample size, power, or target R-squared for an R-squared test in multiple linear regression. It supports testing the significance of all coefficients or a subset of coefficients, allowing users to specify parameters such as power, R-squared values of the tested or full/reduced models, and the number of control covariates. The command offers flexibility in computing different parameters based on user input."
+}

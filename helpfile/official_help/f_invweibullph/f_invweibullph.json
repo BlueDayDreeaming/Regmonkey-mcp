@@ -1,0 +1,4 @@
+{
+  "command": "f_invweibullph",
+  "abtract": "The `f_invweibullph` command computes the inverse of the Weibull proportional hazards cumulative distribution function, which is useful for survival analysis and modeling time-to-event data. It transforms probabilities into corresponding survival times based on the Weibull distribution, allowing for the analysis of failure rates or event occurrences over time."
+}

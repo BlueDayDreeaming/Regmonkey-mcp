@@ -1,0 +1,4 @@
+{
+  "command": "labvalpool",
+  "abtract": "labvalpool pools (sets of) value labels specified in lblnamelist. A valuelabel set, newlblname, is defined, pooling definitions from lblname1 ... lblnamek in lblnamelist. At least two value label sets must be combined."
+}

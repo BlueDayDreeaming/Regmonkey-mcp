@@ -1,0 +1,4 @@
+{
+  "command": "sem_estat_eqgof",
+  "abtract": "The `estat eqgof` command, used after `sem`, provides equation-by-equation goodness-of-fit statistics, including R-squared and the Bentler-Raykov squared multiple-correlation coefficient. These measures assess model fit, with R-squared and the Bentler-Raykov coefficient being equivalent for recursive SEMs and univariate linear regression but distinct for nonrecursive SEMs. Additionally, the command reports equation-level variance decomposition and the overall model coefficient of determination."
+}

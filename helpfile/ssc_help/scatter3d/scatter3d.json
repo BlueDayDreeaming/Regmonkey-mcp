@@ -1,0 +1,4 @@
+{
+  "command": "scatter3d",
+  "abtract": "scatter3d creates 3D scatter plots for the web, using HTML5 3D feature and java api developped by CanvasXpress."
+}

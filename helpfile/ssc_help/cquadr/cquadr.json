@@ -1,0 +1,4 @@
+{
+  "command": "cquadr",
+  "abtract": "cquadr collects Stata routines that allow to execute the R package cquad inside Stata. This package makes use of the Stata module rcall (https://github.com/haghish/rcall) that lets Stata and R to communicate. The R package performs the estimation, based on conditional maximum likelihood, of the quadratic exponential model proposed by Bartolucci and Nigro (2010, 2012) and of a simplified and a modified version of this model."
+}

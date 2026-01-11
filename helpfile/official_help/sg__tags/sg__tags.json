@@ -1,0 +1,4 @@
+{
+  "command": "sg__tags",
+  "abtract": "The `sg__tags` command in Stata's SEM Builder allows users to control the presentation of results, labels, and other elements in structural equation modeling diagrams by assigning tags to variables and connections. Tags can specify what information is displayed, such as means, standard errors, or labels, and can include control tags to determine when certain elements are shown. Additionally, users can combine multiple tags with normal text and utilize standard Stata graph tags for formatting, such as subscripts, superscripts, and Greek letters."
+}

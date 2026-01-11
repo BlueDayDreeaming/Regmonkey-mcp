@@ -1,0 +1,4 @@
+{
+  "command": "putpdf_begin",
+  "abtract": "The `putpdf_begin` command initializes a new PDF file, which becomes the active document for subsequent `putpdf` commands to modify. It serves as the starting point for creating and editing PDF content, with additional commands available to describe, save, or close the document as needed."
+}

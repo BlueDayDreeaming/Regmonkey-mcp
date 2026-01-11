@@ -1,0 +1,4 @@
+{
+  "command": "factortest",
+  "abtract": "factortest performs Bartlett's test for sphericity and calculates the Kaiser-Meyer-Olkin Measure of Sampling Adequacy. Both tests should be used prior to a factor or a principal component analysis."
+}

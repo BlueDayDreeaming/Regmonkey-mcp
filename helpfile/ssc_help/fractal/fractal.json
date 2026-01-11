@@ -1,0 +1,4 @@
+{
+  "command": "fractal",
+  "abtract": "fractal generates points that correspond to the fractal given by the shape specified. Results are saved in the variables _frctlx and _frctly."
+}

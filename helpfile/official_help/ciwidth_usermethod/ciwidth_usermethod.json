@@ -1,0 +1,4 @@
+{
+  "command": "ciwidth_usermethod",
+  "abtract": "The `ciwidth_usermethod` command enables users to incorporate custom methods into the `ciwidth` framework, automatically generating tables and graphs to display the results of their analyses."
+}

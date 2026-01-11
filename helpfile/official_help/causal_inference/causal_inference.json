@@ -1,0 +1,4 @@
+{
+  "command": "causal_inference",
+  "abtract": "The `causal_inference` command in Stata is designed to facilitate causal inference analysis, enabling researchers to estimate treatment effects and explore how changes in one variable (often a treatment) influence an outcome of interest. It provides tools specifically tailored for causal research questions, complementing Stata's broader suite of estimation commands."
+}

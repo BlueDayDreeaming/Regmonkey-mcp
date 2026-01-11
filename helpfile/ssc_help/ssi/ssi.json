@@ -1,0 +1,4 @@
+{
+  "command": "ssi",
+  "abtract": "ssi is meant to be used by investigators needing sample size estimation for prospective randomized controlled trials (RCTs). Although Stata ships with a sample size estimation command, sampsi, it is not designed to estimate trial sizes for non-inferiority or equivalence trials."
+}

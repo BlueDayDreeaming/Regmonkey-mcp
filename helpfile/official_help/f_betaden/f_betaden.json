@@ -1,0 +1,4 @@
+{
+  "command": "f_betaden",
+  "abtract": "The `f_betaden` command is a function designed to calculate the density of the beta distribution, which is commonly used in statistical modeling and analysis to represent probabilities or proportions. It provides a way to evaluate the probability density at specific points for given shape parameters, making it useful for tasks such as hypothesis testing, parameter estimation, and simulation studies involving beta-distributed random variables."
+}

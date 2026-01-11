@@ -1,0 +1,4 @@
+{
+  "command": "mlr2sls",
+  "abtract": "mlr2sls calculates the standard error for over-identified 2SLS. Under treatment effect heterogeneity an instrument identifies the instrument-specific local average treatment effect (LATE). When multiple instruments are used together for estimation, the 2SLS estimand is a weighted average of the LATEs and this makes the underlying moment condition be misspecified. As a result the conventional heteroskedasticity-robust standard error is biased. mlr2sls provides a standard error which corrects for this bias and is consistent. It is also robust to heteroskedasticity and clustering is allowed. See Lee, Journal of Business and Economic Statistics, 2017."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sqrtlasso",
+  "abtract": "The `sqrtlasso` command in Stata performs variable selection and linear model fitting using the square-root lasso method, offering an alternative to traditional lasso for prediction and model selection. It saves estimated coefficients but does not display them directly, allowing users to leverage postestimation commands for further analysis, such as generating predictions or reporting model fit measures."
+}

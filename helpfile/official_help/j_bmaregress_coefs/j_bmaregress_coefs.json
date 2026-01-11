@@ -1,0 +1,4 @@
+{
+  "command": "j_bmaregress_coefs",
+  "abtract": "The `j_bmaregress_coefs` command reports model-averaged estimates for coefficients in Bayesian model averaging (BMA) results, which are appropriate for parameters with consistent interpretations across models, such as intercepts and error variances. However, caution is needed when interpreting partial regression coefficients, as their meaning can vary depending on the predictors included in the model, especially if predictors are not orthogonal."
+}

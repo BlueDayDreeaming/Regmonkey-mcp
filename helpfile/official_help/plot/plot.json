@@ -1,0 +1,4 @@
+{
+  "command": "plot",
+  "abtract": "The `plot` command in Stata generates a two-way scatterplot of `yvar` against `xvar` using typewriter characters. If multiple `yvar` variables are specified, the command overlays their plots into a single diagram. For more advanced plotting capabilities, the `graph` command is recommended."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sem_intro",
+  "abtract": "The `sem_intro` command provides an overview of structural equation modeling (SEM) in Stata, covering foundational concepts, path diagrams, command syntax, factor-variable notation, model types, group comparisons, postestimation techniques, robust standard errors, survey data analysis, and strategies for addressing convergence issues."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "cnclean",
+  "abtract": "This command provides functions to normalize and standardize Chinese text strings in Stata, facilitating data cleaning and text analysis involving Chinese characters."
+}

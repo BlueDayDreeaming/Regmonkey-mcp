@@ -1,0 +1,4 @@
+{
+  "command": "dirtools",
+  "abtract": "The package contain several programs for managing Stata files in the working directory. It produces a lists of Stata files in the working directory along with clickable items that allow to select frequent requested tasks for the specific files."
+}

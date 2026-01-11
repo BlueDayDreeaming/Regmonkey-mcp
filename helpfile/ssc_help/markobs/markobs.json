@@ -1,0 +1,4 @@
+{
+  "command": "markobs",
+  "abtract": "markobs is a wrapper for official Stata's mark and markout commands. It creates and modifies a 0/1 to-use variable that records which observations are to be used in subsequent code."
+}

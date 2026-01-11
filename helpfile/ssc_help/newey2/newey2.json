@@ -1,0 +1,4 @@
+{
+  "command": "newey2",
+  "abtract": "newey2 provides extensions to Stata's official newey. It accepts panel as well as time series data sets, and can instrument variables. For time series data without instruments, newey2 behaves the same as newey. The neweydmexog and neweyvif commands, included in this package, permit those commands to work after newey2."
+}

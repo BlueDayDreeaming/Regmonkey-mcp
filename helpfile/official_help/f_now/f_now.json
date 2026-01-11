@@ -1,0 +1,4 @@
+{
+  "command": "f_now",
+  "abtract": "The `f_now` function retrieves the current date and time in Stata's internal numeric format, which represents the number of milliseconds since January 1, 1960. This function is useful for capturing precise timestamps for data logging or time-sensitive operations."
+}

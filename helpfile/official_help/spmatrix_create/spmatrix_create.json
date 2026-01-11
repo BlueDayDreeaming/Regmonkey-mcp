@@ -1,0 +1,4 @@
+{
+  "command": "spmatrix_create",
+  "abtract": "The `spmatrix create` command generates standard-format spatial weighting matrices, which are essential for spatial data analysis, enabling the representation of spatial relationships between observations."
+}

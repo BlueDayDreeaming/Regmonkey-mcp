@@ -1,0 +1,4 @@
+{
+  "command": "prais_postestimation",
+  "abtract": "The `prais_postestimation` command provides postestimation tools for models estimated using the `prais` command, offering functionalities such as predicting linear predictions, calculating standard errors, and generating residuals. It also supports the estimation of marginal effects and average marginal effects through the `margins` command, enabling comprehensive analysis of the model's outcomes."
+}

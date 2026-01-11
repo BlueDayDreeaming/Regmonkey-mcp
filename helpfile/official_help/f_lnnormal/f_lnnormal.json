@@ -1,0 +1,4 @@
+{
+  "command": "f_lnnormal",
+  "abtract": "The `f_lnnormal` function in Stata computes the natural logarithm of the standard normal density function for a given value. It is useful for statistical calculations involving normal distributions, particularly when working with log-likelihood functions or transformations of normal density values."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "scfcombo",
+  "abtract": "scfcombo calculates and combines the imputation uncertainty and bootstrapped standard errors for estimation commands run on the Survey of Consumer Finances (SCF)."
+}

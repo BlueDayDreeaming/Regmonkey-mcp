@@ -1,0 +1,4 @@
+{
+  "command": "gsdesign",
+  "abtract": "The `gsdesign` command in Stata calculates stopping boundaries and sample sizes for interim analyses in clinical trials using group sequential designs (GSDs). It supports stopping for efficacy, futility, or both, and can be applied to sample sizes derived from various methods, including user-defined approaches."
+}

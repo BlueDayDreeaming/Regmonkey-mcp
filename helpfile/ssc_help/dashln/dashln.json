@@ -1,0 +1,4 @@
+{
+  "command": "dashln",
+  "abtract": "dashln adds one or more specified dashed straight lines to a Stata graph just drawn. The lines extend from y0,x0 to y1,x1 where values are given in the scale of the data. The line style can be adjusted by specifying the length of the dashes and relative amount of space between dashes as well as the pen #."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "plot_confidently",
+  "abtract": "plotF_confidently allows users to visualize the mean and confidence interval of a specified variable, with options for up to two levels of disaggregation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "jnsn",
+  "abtract": "jnsn comprises four commands that collectively fit parameters of Johnson distributions by two methods (moment matching and quantiles), transform a variable into a quasinormal deviate after fitting Johnson distribution parameter estimates, and generate random variates that follow Johnson distributions when fed Johnson distribution parameters."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "miinc",
+  "abtract": "Implements Burnham and Anderson’s (2004; Sociological Methods & Research) multi-model inference framework for model averaging, model selection, and independent variable inclusion probability determination."
+}

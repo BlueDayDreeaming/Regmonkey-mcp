@@ -1,0 +1,4 @@
+{
+  "command": "expy",
+  "abtract": "expy calculates the EXPY-index as proposed by Hausmann et al (2007). Its calculation requires unilateral and disaggregated trade data and PRODY-values. The result is stored in an external file which is specified by using filename."
+}

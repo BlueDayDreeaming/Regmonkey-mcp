@@ -1,0 +1,4 @@
+{
+  "command": "bayes_tobit",
+  "abtract": "The `bayes_tobit` command fits a Bayesian tobit regression model to a censored continuous outcome, allowing for the estimation of parameters in the presence of censoring using Bayesian methods. It extends the standard tobit model by incorporating prior distributions and posterior inference."
+}

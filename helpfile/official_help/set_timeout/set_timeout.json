@@ -1,0 +1,4 @@
+{
+  "command": "set_timeout",
+  "abtract": "The `set_timeout` command in Stata allows users to adjust the time limits for establishing an initial connection (`timeout1`) and subsequent data transfer (`timeout2`) with a remote host. The default settings are 30 seconds for `timeout1` and 180 seconds for `timeout2`, and exceeding these limits results in a \"connection timed out\" error. These settings are rarely needed to be modified."
+}

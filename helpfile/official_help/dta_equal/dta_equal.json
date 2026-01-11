@@ -1,0 +1,4 @@
+{
+  "command": "dta_equal",
+  "abtract": "The `dta_equal` command compares two Stata datasets, `filename1.dta` and `filename2.dta`, variable by variable, and reports any differences. It identifies unique variables in each dataset and lists common variables, ensuring both datasets are identical in structure and content after excluding specified variables. If discrepancies are found, the command aborts with error r(9); otherwise, it returns r(0) upon successful comparison."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "biasepi",
+  "abtract": "This package contains biascon, biasmis, and biasselect which perform Quantitative Bias Analysis on Epidemiologic Data."
+}

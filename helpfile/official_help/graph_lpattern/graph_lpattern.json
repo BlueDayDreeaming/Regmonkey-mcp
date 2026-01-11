@@ -1,0 +1,4 @@
+{
+  "command": "graph_lpattern",
+  "abtract": "The `graph_lpattern` command in Stata allows users to customize the appearance of lines connecting data points or range spikes in graphs by specifying line patterns using the `lpattern()` option. This feature provides flexibility in visualizing data trends and ranges by enabling the use of various line styles."
+}

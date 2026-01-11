@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_ts_multivariate",
+  "abtract": "This command provides a listing of help files related to multivariate time series analysis in Stata, offering guidance on statistical methods and tools for analyzing multiple time series data."
+}

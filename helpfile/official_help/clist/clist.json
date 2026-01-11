@@ -1,0 +1,4 @@
+{
+  "command": "clist",
+  "abtract": "`clist` is a command in Stata that provides the same functionality as the older `list` command used before Stata 8, offering a traditional output style for users who prefer the previous format. While `list` is the recommended command, `clist` is retained for compatibility with older scripts or users who require the original output style."
+}

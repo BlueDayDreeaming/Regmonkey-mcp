@@ -1,0 +1,4 @@
+{
+  "command": "labgen",
+  "abtract": "labgen generates a new variable using generate, except that the definition of the variable, i.e. whatever follows the equals sign, including any if or in qualifiers specified, becomes the variable label. labreplace replaces an existing variable using replace, except that the definition of the variable becomes the variable label."
+}

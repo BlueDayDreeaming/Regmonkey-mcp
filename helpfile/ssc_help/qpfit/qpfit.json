@@ -1,0 +1,4 @@
+{
+  "command": "qpfit",
+  "abtract": "qpfit contains various quantile and probability plot commands for assessing the fit of specific distributions, namely the Dagum, generalised beta (second kind), lognormal and Singh-Maddala. This package was written as auxiliary to Stephen Jenkins' dagumfit, gb2fit, lognfit and smfit packages."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "staticfc",
+  "abtract": "staticfc runs a specified linear regression on a recursive rolling sample: that is, on a sequence of estimation periods successively including each additional period. It then generates an out-of-sample, or ex ante, forecast and standard error of forecast for each estimation period. These variables (along with the number of degrees of dfreedom used for each period) are returned. The actual series and its recursive ex ante forecast may optionally be graphed, along with its 95% confidence interval."
+}

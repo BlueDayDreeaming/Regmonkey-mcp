@@ -1,0 +1,4 @@
+{
+  "command": "rq",
+  "abtract": "rq computes the ethnic polarization measure proposed by Reunal-Querol (J of Conflict Resolution, 2002)."
+}

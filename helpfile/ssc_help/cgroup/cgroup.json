@@ -1,0 +1,4 @@
+{
+  "command": "cgroup",
+  "abtract": "cgroup inputs a list of variables specified by a varlist, and generates, as output, a new integer-valued variable, indicating, in each observation, membership of a group of contiguous observations with identical values of the varlist. It is therefore a non-sorting version of gsort."
+}

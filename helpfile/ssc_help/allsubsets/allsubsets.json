@@ -1,0 +1,4 @@
+{
+  "command": "allsubsets",
+  "abtract": "_allsubsets_ performs all subsets (combinatorial) meta-analysis in a set of studies, as described in the paper by Olkin I, Dahabreh IJ, Trikalinos TA. GOSH - A graphical display of study heterogeneity. Research Synthesis Methods. 2012;3(3):214-223."
+}

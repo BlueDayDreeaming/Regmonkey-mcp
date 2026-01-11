@@ -1,0 +1,4 @@
+{
+  "command": "graph_close",
+  "abtract": "The `graph close` command in Stata is used to close specified Graph windows or all open Graph windows, allowing users to manage their graphical output efficiently."
+}

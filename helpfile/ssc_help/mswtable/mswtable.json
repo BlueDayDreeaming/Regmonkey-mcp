@@ -1,0 +1,4 @@
+{
+  "command": "mswtable",
+  "abtract": "mswtable produces a table in MSWord format. As input, mswtable requires either: 1. Stata matrix; 2. Equations stored via estimates store. These can be augmented with an additional matrix and/or Excel spreadsheet. Among the features the user can control: width of columns; row titles; column titles (multiple levels); number of decimal points; inclusion of statistics (r-squared, AIC, etc.); inclusion of coefficient tests (standard errors and/or confidence intervals and/or t-statistics and/or p-values and/or asterisks); title and subtitle; footnotes; font (type and size). Multiple-panel tables can be constructed."
+}

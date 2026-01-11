@@ -1,0 +1,4 @@
+{
+  "command": "estat_con",
+  "abtract": "The `estat con` command provides postestimation options for different Stata commands: `estat concordance` is related to `stcox` postestimation, while `estat config` is associated with `mds` postestimation. For detailed help on each option, refer to the respective postestimation documentation."
+}

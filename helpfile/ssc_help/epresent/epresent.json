@@ -1,0 +1,4 @@
+{
+  "command": "epresent",
+  "abtract": "epresent reports exp(beta) for non-linear associations between a previously transformed or untransformed exposure (specified in transformedexposure) and an outcome (specified by depvar) on the original scale of the exposure (specified in exposure). exp(beta)'s are calculated to a reference level of the exposure, the number of comparing levels is specified in the nq option. To model non-linear relationships between the previously transformed or untransformed exposure and the outcome the mfp command is used. epresent reports a table including exp(beta)'s and its confidence intervals for the chosen quantiles of the exposure in comparison to the reference level of the exposure. Furthermore a graphic of the exp(beta)'s over the full range of the exposure is presented."
+}

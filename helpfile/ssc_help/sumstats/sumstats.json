@@ -1,0 +1,4 @@
+{
+  "command": "sumstats",
+  "abtract": "sumstats easily generates a table of summary statistics with various if-restrictions and prints them to a specified output file using putexcel."
+}

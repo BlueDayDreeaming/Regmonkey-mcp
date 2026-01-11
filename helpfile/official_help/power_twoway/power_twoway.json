@@ -1,0 +1,4 @@
+{
+  "command": "power_twoway",
+  "abtract": "The `power_twoway` command in Stata calculates sample size, power, or effect size for two-way ANOVA designs, allowing users to specify parameters such as power, effect size, and number of cells. It supports testing for main effects (row or column) or their interaction, providing flexibility in planning and analyzing two-way ANOVA studies."
+}

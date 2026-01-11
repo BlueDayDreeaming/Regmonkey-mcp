@@ -1,0 +1,4 @@
+{
+  "command": "fxbcr",
+  "abtract": "fxbcr estimates Benefit-Cost Ratio (BCR), Cost-Benefit Ratio (CBR), for many projects at once and can estimate seasonal data"
+}

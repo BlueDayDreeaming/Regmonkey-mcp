@@ -1,0 +1,4 @@
+{
+  "command": "gr7star",
+  "abtract": "The `gr7star` command in Stata generates a star chart, allowing up to 16 variables to be visualized. For more information on `graph7`, refer to the introductory documentation."
+}

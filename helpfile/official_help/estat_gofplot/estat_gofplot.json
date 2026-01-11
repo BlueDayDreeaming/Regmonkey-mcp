@@ -1,0 +1,4 @@
+{
+  "command": "estat_gofplot",
+  "abtract": "The `estat gofplot` command generates a plot of the estimated cumulative hazard function against Cox-Snell residuals to visually evaluate the goodness of fit for models estimated using `streg`, `stcox`, `stintreg`, or `stintcox`. This helps assess whether the model adequately captures the underlying hazard structure of the data."
+}

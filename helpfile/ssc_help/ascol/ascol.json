@@ -1,0 +1,4 @@
+{
+  "command": "ascol",
+  "abtract": "ascol program converts daily stock returns or stock prices data to weekly, monthly, quarterly, or yearly frequencies. For stock returns, the program uses the Stata built-in collapse package while for stock prices, the program retains the last prices of the specified frequency."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "set_prefix",
+  "abtract": "The `set prefix` command in Stata appends a specified prefix name to the global macro `c(prefix)`, enabling other programs to track which prefix commands are currently active. This mechanism is utilized by various prefix commands to manage their execution context, with the prefix list automatically resetting when a program or do-file completes."
+}

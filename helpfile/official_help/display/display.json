@@ -1,0 +1,4 @@
+{
+  "command": "display",
+  "abtract": "The `display` command in Stata is used to show strings and the results of scalar expressions, serving as a tool for generating output in user-written programs. It can also function as a simple calculator for evaluating expressions interactively."
+}

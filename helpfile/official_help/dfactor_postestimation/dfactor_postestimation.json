@@ -1,0 +1,4 @@
+{
+  "command": "dfactor_postestimation",
+  "abtract": "The `dfactor_postestimation` command provides postestimation tools for models estimated using the `dfactor` command in Stata. It includes the `predict` command, which generates various predictions such as expected values, unobserved factors, autocorrelated disturbances, and innovations, along with options for controlling dynamic forecasting and specifying root mean squared errors. Additional standard postestimation commands are available, though their details are not included in this help file."
+}

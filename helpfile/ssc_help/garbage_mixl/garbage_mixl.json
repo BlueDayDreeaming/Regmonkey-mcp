@@ -1,0 +1,4 @@
+{
+  "command": "garbage_mixl",
+  "abtract": "garbage_mixl fits standard and garbage class mixed logit models using Bayesian MCMC methods via a C++ plugin for computational efficiency"
+}

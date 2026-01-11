@@ -1,0 +1,4 @@
+{
+  "command": "odkmeta",
+  "abtract": "odkmeta creates a do-file to import ODK data, using the metadata from the survey and choices worksheets of the XLSForm."
+}

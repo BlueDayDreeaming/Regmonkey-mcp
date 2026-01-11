@@ -1,0 +1,4 @@
+{
+  "command": "ocratio",
+  "abtract": "ocratio fits models based on continuation-ratio probabilities to ordinal responses (using maximum-likelihood). Three models are available using the logit, probit and complementary-log-log (f(x)=log[-log(1-x)]) functions. These models are an alternative to the models based on cumulative probabilities fitted by ologit and oprobit. ocratio also enables the fitting of a \"ocloglog\" model by using the cumulative option. This is possible because the \"ocloglog\" model is equivalent to the continuation-ratio complementary-log-log."
+}

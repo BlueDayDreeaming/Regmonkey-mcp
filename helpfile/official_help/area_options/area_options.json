@@ -1,0 +1,4 @@
+{
+  "command": "area_options",
+  "abtract": "The `area_options` control the appearance of areas or rectangles created by specific Stata commands. These options are interchangeable with similar settings when used in certain contexts, allowing for consistent customization of visual elements."
+}

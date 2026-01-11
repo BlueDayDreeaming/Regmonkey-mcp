@@ -1,0 +1,4 @@
+{
+  "command": "twoway_rarea",
+  "abtract": "The `twoway rarea` command in Stata is used to create a range plot, which visually represents the difference between two y-variables (e.g., high and low stock prices or confidence limits) as a shaded area. This is particularly useful for illustrating variability or uncertainty in data."
+}

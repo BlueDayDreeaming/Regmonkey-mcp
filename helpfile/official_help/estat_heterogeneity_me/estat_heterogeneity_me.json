@@ -1,0 +1,4 @@
+{
+  "command": "estat_heterogeneity_me",
+  "abtract": "The `estat heterogeneity` command calculates multilevel heterogeneity statistics following a multilevel meta-regression analysis performed using `meta multilevel` or `meta meregress`. It provides measures to assess the variability in effect sizes across studies or levels in a meta-analysis."
+}

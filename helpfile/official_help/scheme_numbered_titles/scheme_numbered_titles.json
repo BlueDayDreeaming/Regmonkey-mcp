@@ -1,0 +1,4 @@
+{
+  "command": "scheme_numbered_titles",
+  "abtract": "The `scheme_numbered_titles` command in Stata manages the appearance of numbered graph titles across various graph families by defining the styles for titles such as `t1title`, `t2title`, `b1title`, and others. These styles are controlled through composite entries like `textboxstyle`, which typically default to \"heading\" or \"subheading\" for main and subtitle styles, respectively, but can be customized using associated scheme entries."
+}

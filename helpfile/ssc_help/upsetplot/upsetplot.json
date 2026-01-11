@@ -1,0 +1,4 @@
+{
+  "command": "upsetplot",
+  "abtract": "upsetplot produces a bar chart alternative to Euler or Venn diagrams showing the frequencies (or more generally abundances) of subsets of observations as defined jointly by a bundle of numeric indicator variables and possibly a weight variable. The plot resembles what have been called UpSetPlots elsewhere. The display uses various subcommands of graph twoway. The most distinctive feature is a matrix- or table-like legend below the bar chart with marker symbols shown on each row whenever any indicator is 1 in a subset. Correspondingly, absence of a marker symbol implies that that indicator is 0 in that subset. The reduced dataset used by upsetplot may be saved for future work."
+}

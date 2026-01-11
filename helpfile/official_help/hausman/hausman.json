@@ -1,0 +1,4 @@
+{
+  "command": "hausman",
+  "abtract": "The `hausman` command performs Hausman's specification test, which compares the consistency of two estimators, typically used to determine whether a more efficient estimator is also consistent."
+}

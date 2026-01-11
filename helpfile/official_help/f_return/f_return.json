@@ -1,0 +1,4 @@
+{
+  "command": "f_return",
+  "abtract": "The `f_return` function in Stata is used to return a value from a user-defined function. It allows the function to pass a result back to the calling program or script, enabling the use of custom functions in Stata's programming environment."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "q_bma",
+  "abtract": "The `q_bma` command provides datasets for demonstrating Stata's Bayesian Model Averaging (BMA) features in the Reference Manual, Release 18. These datasets are tailored to illustrate specific functionalities and should not be used for actual analysis. Examples include `bmaintro.dta`, `bmaintrosmall.dta`, `performance.dta`, `uscrime.dta`, `econgrowth.dta`, and `ameshouses.dta`."
+}

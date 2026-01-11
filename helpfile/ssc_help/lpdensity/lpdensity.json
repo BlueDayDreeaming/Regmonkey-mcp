@@ -1,0 +1,4 @@
+{
+  "command": "lpdensity",
+  "abtract": "lpdensity implements the local polynomial regression based density (and derivatives) estimator proposed in Cattaneo, Jansson and Ma (2020). Robust bias-corrected inference, both pointwise (confidence intervals) and uniform (confidence bands) are also implemented following the results in Cattaneo, Jansson and Ma (2020) and Cattaneo, Jansson and Ma (2022a). See Cattaneo, Jansson and Ma (2022b) for more implementation details and illustrations."
+}

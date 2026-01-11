@@ -1,0 +1,4 @@
+{
+  "command": "smoothfonts",
+  "abtract": "The `smoothfonts` command in Stata enables or disables font smoothing (antialiased text) in the Results, Viewer, and Data Editor windows. While font smoothing is enabled by default, disabling it may not work well for all fonts, particularly those lacking italic variants, as the operating system must simulate italics by slanting the text."
+}

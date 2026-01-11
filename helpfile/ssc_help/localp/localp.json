@@ -1,0 +1,4 @@
+{
+  "command": "localp",
+  "abtract": "localp is a customised version of lpoly, smoothing yvar as a function of xvar. Defaults include kernel(biweight), degree(1), bwidth() given by rounding 0.2 of the range of xvar down to a nice number, at(xvar), ms(Oh) and title(, size(medium) place(w)) with text such as \"local linear smooth\". R-square and RMSE statistics of the smoother are shown based on regression of smoothed on original values of yvar for the values of xvar."
+}

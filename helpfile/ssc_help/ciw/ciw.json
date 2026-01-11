@@ -1,0 +1,4 @@
+{
+  "command": "ciw",
+  "abtract": "ciw computes standard errors and binomial confidence intervals for 0/1 variables. ciwi is the immediate form of ciw, for which specify the number of observations and the number of successes. With both commands confidence intervals are calculated as Wilson score intervals."
+}

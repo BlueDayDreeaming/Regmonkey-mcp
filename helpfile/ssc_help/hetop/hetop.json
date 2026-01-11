@@ -1,0 +1,4 @@
+{
+  "command": "hetop",
+  "abtract": "hetop estimates means and standard deviations of underlying normal distributions for multiple groups using heteroskedastic ordered probit models. The hetop command allows users to estimate these means and standard deviations when only data in the form of ordered frequency counts are available for each group. These ordered frequency counts arise from coarsening the underlying distributions with a common set of cutscores across groups. hetop provides the estimates in a standardized metric and can also be used to estimate homoskedastic or partially constrained heteroskedastic ordered probit models. Details of the models are described in a paper by Reardon et al. (2017) cited in the help file."
+}

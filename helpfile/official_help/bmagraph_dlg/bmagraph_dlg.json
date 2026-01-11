@@ -1,0 +1,4 @@
+{
+  "command": "bmagraph_dlg",
+  "abtract": "The `bmagraph_dlg` command generates various graphical outputs for Bayesian model averaging (BMA) regression analyses, including model probability plots, model size distribution plots, variable inclusion maps, and regression coefficient density plots. These visualizations help assess model uncertainty, variable importance, and coefficient distributions in BMA contexts."
+}

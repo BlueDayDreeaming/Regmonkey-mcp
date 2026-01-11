@@ -1,0 +1,4 @@
+{
+  "command": "spset",
+  "abtract": "The `spset` command in Stata is essential for preparing spatial data, enabling the use of other spatial analysis commands. It reports the current spatial data configuration, initializes spatial data settings, and allows for modifications to these settings at any time."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_ustrunescape",
+  "abtract": "The `f_ustrunescape` function in Stata is designed to process and manipulate Unicode strings, specifically by unescaping special characters or sequences within the string. It is useful for handling text data that contains encoded Unicode characters, ensuring proper interpretation and formatting."
+}

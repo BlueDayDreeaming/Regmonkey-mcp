@@ -1,0 +1,4 @@
+{
+  "command": "mog",
+  "abtract": "This program produces one way and two way tables of means for easier analysis and publication, and also performs quality control checks and significance tests. Tests of significant differences between cells and a reference category can be automatically performed and symbols inserted to indicate significance. It has many options to control: the column widths in the table, the number of decimal places and rounding. It will also perform checks on cell sample sizes and coefficients of variation to ensure estimates meet publication quality control guidelines. Symbols are displayed beside cells that fail these checks. A handy tool for analysing descriptive statistics."
+}

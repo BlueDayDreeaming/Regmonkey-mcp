@@ -1,0 +1,4 @@
+{
+  "command": "enforce",
+  "abtract": "enforce forces variables to satisfy an arbitrary set of accounting identities. It also checks that the system of accounting identities is feasible and plausible, and uses the identities to fill in missing values when possible."
+}

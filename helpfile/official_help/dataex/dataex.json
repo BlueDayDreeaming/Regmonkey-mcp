@@ -1,0 +1,4 @@
+{
+  "command": "dataex",
+  "abtract": "The `dataex` command in Stata generates a formatted data example suitable for posting on Statalist, allowing users to recreate the dataset shown. It ensures that numeric variables are correctly formatted and value labels are preserved, and it can optionally include commands to regenerate variable labels, facilitating clear and reproducible data sharing."
+}

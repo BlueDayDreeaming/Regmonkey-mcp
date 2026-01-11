@@ -1,0 +1,4 @@
+{
+  "command": "estat_kmo",
+  "abtract": "The `estat kmo` command in Stata is used to calculate and display Kaiser-Meyer-Olkin (KMO) measures of sampling adequacy, which assess the suitability of data for factor analysis. It provides an overall KMO measure and individual measures for each variable, indicating how well each variable can be predicted by the other variables in the dataset."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "trimplot",
+  "abtract": "trimplot produces plots of trimmed means versus depth or percent trimmed or deviation for one or more numeric variables. Such plots may help specifically in choosing or assessing measures of level and generally in assessing the symmetry or skewness of distributions. They can be used to compare distributions or to assess whether transformations are necessary or effective."
+}

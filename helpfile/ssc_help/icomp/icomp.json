@@ -1,0 +1,4 @@
+{
+  "command": "icomp",
+  "abtract": "Calculates informational criteria (AIC, SBIC, ICOMP) used to select the best model, in terms of goodness of fit to the nubmer of parameters trade-off, after any estimation command that produces a log-likelihood function value."
+}

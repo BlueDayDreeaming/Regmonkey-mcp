@@ -1,0 +1,4 @@
+{
+  "command": "dta_contents",
+  "abtract": "The `dta_contents` command provides access to example datasets installed with Stata, allowing users to describe or utilize them. It also offers web access to datasets referenced in the Stata documentation for version 18."
+}

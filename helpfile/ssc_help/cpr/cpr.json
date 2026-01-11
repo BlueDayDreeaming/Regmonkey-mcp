@@ -1,0 +1,4 @@
+{
+  "command": "cpr",
+  "abtract": "cpr repeats a Stata command using all possible n-tuples of arguments from between one and five lists: each possible argument from one list, each possible pair of arguments from two lists, and so forth. The name cpr is derived from Cartesian product. cpr is based on cp (STB-45) written for Stata 5.0. cp in Stata 6.0 is a built-in command. cpr does not understand quoted strings, or varlists as such."
+}

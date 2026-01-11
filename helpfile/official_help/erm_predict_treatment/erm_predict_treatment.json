@@ -1,0 +1,4 @@
+{
+  "command": "erm_predict_treatment",
+  "abtract": "The `erm_predict_treatment` command in Stata allows users to predict potential-outcome means, treatment effects, and treatment effects on the treated following models estimated with the `entreat()` or `extreat()` options. It provides advanced prediction capabilities and is complemented by `estat teffects` for reporting average treatment statistics."
+}

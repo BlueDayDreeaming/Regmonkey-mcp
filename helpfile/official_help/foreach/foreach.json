@@ -1,0 +1,4 @@
+{
+  "command": "foreach",
+  "abtract": "The `foreach` command in Stata iterates over elements in a specified list, setting a local macro to each element and executing a block of commands for each iteration. It supports various list types, including general lists, local or global macros, variable lists, new variable names, and number lists, with different interpretations and functionalities for each type."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "textgph",
+  "abtract": "textgph executes a graph (twoway) command, and then adds strings of text to the graph."
+}

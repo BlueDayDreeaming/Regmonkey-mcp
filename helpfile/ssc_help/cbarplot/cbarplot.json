@@ -1,0 +1,4 @@
+{
+  "command": "cbarplot",
+  "abtract": "cbarplot shows absolute or relative frequencies of a specified variable as centred bar plots. If a second variable is specified, a bar plot is shown for each distinct value of that variable. By default, each bar plot has horizontal bars with absolute or relative frequencies shown as marker labels. In archaeology, such plots are often called battleship diagrams."
+}

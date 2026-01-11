@@ -1,0 +1,4 @@
+{
+  "command": "f_d",
+  "abtract": "The `d()` option is a synonym for `td()` in Stata, but its use is now considered outdated. For current usage, refer to the documentation for `td()`."
+}

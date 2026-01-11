@@ -1,0 +1,4 @@
+{
+  "command": "f_lnigaussianden",
+  "abtract": "The `f_lnigaussianden` command calculates the natural logarithm of the density function for a Gaussian distribution, which is useful for statistical modeling and analysis involving normal distributions. It provides a precise way to compute log-likelihoods or probabilities associated with Gaussian random variables."
+}

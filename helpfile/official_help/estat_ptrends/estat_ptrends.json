@@ -1,0 +1,4 @@
+{
+  "command": "estat_ptrends",
+  "abtract": "The `estat ptrends` command is used after a regression command to estimate and test for linear trends in the coefficients of a categorical variable, typically representing ordered categories or time periods. It provides a way to assess whether there is a consistent increase or decrease in the effect across the levels of the categorical variable."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "rewrite",
+  "abtract": "rewrite copies modelfile to finalfile. The difference with copy is that modelfile is not copied verbatim: rewrite performs macro substitution on modelfile using the values of global macros that are valid for the current Stata session."
+}

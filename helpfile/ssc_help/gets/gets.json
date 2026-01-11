@@ -1,0 +1,4 @@
+{
+  "command": "gets",
+  "abtract": "gets is an algorithm for general-to-specific model prediction in Stata. It is designed to search a large number of explanatory variables, and from these explanatory variables select the 'best' model based upon their relevance and power in explaining the dependent variable of interest. gets implements a series of tests and search paths as outlined in the (growing) econometric literature on general-to-specific modelling. This package has been superseded by -genspec- on SSC (q.v.)"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "ztnbp",
+  "abtract": "ztnbp fits a zero-truncated Negbin-P model. Setting P=1 or P=2 gives the ztnb-1 or ztnb-2 model. Otherwise ztnbp generalizes these models in the sense that you get an estimate for P. ztnbp thus nests these popular specifications which makes it possible to test them by appropriate parametric restrictions."
+}

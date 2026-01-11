@@ -1,0 +1,4 @@
+{
+  "command": "dynpandoc",
+  "abtract": "dynpandoc converts a file in one markup format containing Stata dynamic tags to a file in another markup format with dynamic tags replaced with Stata results, outputs, and graphs. stpandoc converts file in one markup format to another using pandoc."
+}

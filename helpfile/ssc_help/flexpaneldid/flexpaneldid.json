@@ -1,0 +1,4 @@
+{
+  "command": "flexpaneldid",
+  "abtract": "flexpaneldid is a Stata package for causal analysis of treatments with varying start dates and varying treatment durations within panel data with more than two observation times. It estimates the average treatment effect for the treated, using different matching approaches and offers several quality and robustness checks."
+}

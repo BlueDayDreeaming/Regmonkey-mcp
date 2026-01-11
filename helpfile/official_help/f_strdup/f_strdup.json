@@ -1,0 +1,4 @@
+{
+  "command": "f_strdup",
+  "abtract": "The `f_strdup` function in Stata is used to create a duplicate of a string, returning a new string that is an exact copy of the original. This function is particularly useful for ensuring that modifications to the copied string do not affect the original string."
+}

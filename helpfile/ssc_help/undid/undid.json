@@ -1,0 +1,4 @@
+{
+  "command": "undid",
+  "abtract": "undid provides a framework for estimating difference-in-differences with unpoolable data, based on Karim, Webb, Austin, and Strumpf (2024). Supports common or staggered adoption, multiple groups, and the inclusion of covariates. Also computes p-values for the aggregate average treatment effect on the treated via the randomization inference procedure described in MacKinnon and Webb (J. Econometrics, 2020)."
+}

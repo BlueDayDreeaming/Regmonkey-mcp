@@ -1,0 +1,4 @@
+{
+  "command": "estat",
+  "abtract": "`estat` is a post-estimation command in Stata that displays scalar and matrix-valued statistics, complementing `predict` for variable calculations. It provides commonly used statistics like Akaike's and Schwarz's Bayesian information criteria, summarizes model variables and sample restrictions, and displays covariance or correlation matrices of parameter estimates."
+}

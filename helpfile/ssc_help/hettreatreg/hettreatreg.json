@@ -1,0 +1,4 @@
+{
+  "command": "hettreatreg",
+  "abtract": "hettreatreg represents OLS estimates of the effect of a binary treatment as a weighted average of the average treatment effect on the treated (ATT) and the average treatment effect on the untreated (ATU). The program estimates the OLS weights on these parameters, computes the associated model diagnostics, and reports the implicit OLS estimate of the average treatment effect (ATE). See Sloczynski (2019) for the underlying theoretical results and further details."
+}

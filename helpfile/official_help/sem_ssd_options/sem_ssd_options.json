@@ -1,0 +1,4 @@
+{
+  "command": "sem_ssd_options",
+  "abtract": "The `sem_ssd_options` command allows structural equation modeling (SEM) in Stata using summary statistics, such as means, standard deviations, variances, correlations, or covariances, when raw data are unavailable. This approach enables SEM analysis based on aggregated data rather than individual observations."
+}

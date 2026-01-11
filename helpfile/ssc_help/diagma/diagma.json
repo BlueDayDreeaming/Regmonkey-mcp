@@ -1,0 +1,4 @@
+{
+  "command": "diagma",
+  "abtract": "diagma generates a summary ROC curve and uses the split component synthesis (SCS) method for diagnostic meta-analysis. The SCS method synthesises the diagnostic odds ratio (DOR) across studies using the inverse variance heterogeneity model (by default). The pooled DOR is partitioned into its components (summary sensitivity [Se] and specificity [Sp]) using ordinary least squares (OLS) regressions of study-specific logit Se and logit Sp on the centred ln DOR, these OLS regressions produce an intercept equal to the desired summary logit Se and logit Sp. This method has no assumption on the outcome distribution and maintains expected performance metrics under considerable heterogeneity."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "lmadwnl",
+  "abtract": "lmadwnl computes NLS Autocorrelation Durbin-Watson Test at Higher Order AR(p)"
+}

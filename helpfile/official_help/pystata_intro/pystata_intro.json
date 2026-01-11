@@ -1,0 +1,4 @@
+{
+  "command": "pystata_intro",
+  "abtract": "PyStata enables seamless interaction between Stata and Python through two mechanisms: Python integration, which allows Python code to be executed within Stata, and the pystata Python package, which facilitates calling Stata from Python environments like IPython, Jupyter, and IDEs. Both approaches leverage the Stata Function Interface module to bridge Python's capabilities with Stata's core features, enabling data manipulation, analysis, and integration across both platforms."
+}

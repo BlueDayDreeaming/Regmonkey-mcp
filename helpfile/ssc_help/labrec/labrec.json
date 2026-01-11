@@ -1,0 +1,4 @@
+{
+  "command": "labrec",
+  "abtract": "labrec modifies value labels and recodes all variables they are attached to accordingly. In value labels, values specified in numlist are changed to # and any text associated with these values is deleted. A user defined label is associated with #. If no label is specified labrec combines text associated with values in numlist and attaches it to #."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "bayes_xtologit",
+  "abtract": "The `bayes_xtologit` command fits a Bayesian panel-data random-effects ordered logistic model to an ordinal outcome, leveraging Bayesian methods for parameter estimation in the context of longitudinal data."
+}

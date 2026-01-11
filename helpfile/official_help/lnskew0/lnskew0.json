@@ -1,0 +1,4 @@
+{
+  "command": "lnskew0",
+  "abtract": "The `lnskew0` command transforms a variable by applying a logarithmic transformation with a chosen constant `k` and sign to ensure the resulting variable has zero skewness. The `bcskew0` command applies a Box-Cox power transformation to achieve zero skewness, selecting the appropriate lambda value, provided the input variable is strictly positive."
+}

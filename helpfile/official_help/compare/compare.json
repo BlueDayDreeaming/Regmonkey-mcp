@@ -1,0 +1,4 @@
+{
+  "command": "compare",
+  "abtract": "The `compare` command in Stata identifies and reports the differences and similarities between two variables, `varname1` and `varname2`, providing a detailed comparison of their values and characteristics."
+}

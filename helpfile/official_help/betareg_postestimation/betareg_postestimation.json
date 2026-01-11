@@ -1,0 +1,4 @@
+{
+  "command": "betareg_postestimation",
+  "abtract": "The `betareg_postestimation` command provides postestimation tools for models estimated using the `betareg` command in Stata. These tools include commands for calculating marginal means, predictive margins, and various types of predictions such as conditional means, variances, and linear predictions for both the conditional-mean and conditional-scale equations. Additionally, options are available for generating standard errors and equation-level score variables."
+}

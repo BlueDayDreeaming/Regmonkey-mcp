@@ -1,0 +1,4 @@
+{
+  "command": "graphexportpdf",
+  "abtract": "graphexportpdf is an alternative to the standard graph export syntax, which produces unsatisfactory pdf files in Mac and does not support pdf for Linux or Solaris at all. graphexportpdf provides superior pdf output for UNIX-like systems (sorry, no Windows support) by first saving as eps then translating to pdf."
+}

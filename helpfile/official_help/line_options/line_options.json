@@ -1,0 +1,4 @@
+{
+  "command": "line_options",
+  "abtract": "The `line_options` command allows users to customize the appearance of lines in various graphical contexts within Stata."
+}

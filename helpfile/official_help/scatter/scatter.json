@@ -1,0 +1,4 @@
+{
+  "command": "scatter",
+  "abtract": "The `scatter` command in Stata is used to create scatterplots and serves as the foundational plot type for various twoway graph types. It can be used as a standalone command or as a plot type within the `graph twoway` framework, allowing for flexible combinations with other plot types like lines or fitted lines."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "desmat",
+  "abtract": "desmat is a replacement for xi. Categorical variables and interaction effects can be included in any Stata procedure using a number of predefined contrasts. Results are presented using informative labels by the companion program desrep. A second companion program destest can be used to perform Wald tests on model terms."
+}

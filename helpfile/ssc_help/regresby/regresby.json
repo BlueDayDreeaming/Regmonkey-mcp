@@ -1,0 +1,4 @@
+{
+  "command": "regresby",
+  "abtract": "The syntax is regresby varlist [if ] [in ] [weight], by(byvarlist) generate(resvar) [regress_options] to get the residuals from by byvarlist: regress varlist ..., regress_options"
+}

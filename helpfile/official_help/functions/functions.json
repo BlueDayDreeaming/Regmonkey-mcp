@@ -1,0 +1,4 @@
+{
+  "command": "functions",
+  "abtract": "The `functions` command provides quick references for various types of functions in Stata, including date and time, mathematical, matrix, programming, random-number, time-span selection, statistical, string, and trigonometric functions."
+}

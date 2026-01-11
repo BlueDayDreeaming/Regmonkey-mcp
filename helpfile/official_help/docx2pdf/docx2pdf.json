@@ -1,0 +1,4 @@
+{
+  "command": "docx2pdf",
+  "abtract": "The `docx2pdf` command converts a Word (.docx) document into a PDF file, facilitating easy sharing and viewing in a universally compatible format."
+}

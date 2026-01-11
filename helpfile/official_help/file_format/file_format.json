@@ -1,0 +1,4 @@
+{
+  "command": "file_format",
+  "abtract": "This command provides information about the file formats used by Stata, including the dataset (.dta) and frameset (dtas) formats, with detailed descriptions available in the respective file format documentation."
+}

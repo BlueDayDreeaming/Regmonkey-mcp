@@ -1,0 +1,4 @@
+{
+  "command": "gr7axes",
+  "abtract": "The `gr7axes` command is part of Stata's outdated graph7 system, used for creating and customizing graph titles and axes. It allows users to specify various options for titles, axes, and labels, including requests to suppress axes or borders, and to customize tick marks and scales. This command is invoked under version control or when using the `graph7` or `gr7` commands."
+}

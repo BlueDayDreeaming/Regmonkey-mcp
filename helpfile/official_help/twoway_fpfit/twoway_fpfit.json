@@ -1,0 +1,4 @@
+{
+  "command": "twoway_fpfit",
+  "abtract": "The `twoway fpfit` command estimates a fractional polynomial model for the relationship between `yvar` and `xvar`, calculates the predicted values of `yvar`, and visualizes the resulting curve in a twoway plot."
+}

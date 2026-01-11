@@ -1,0 +1,4 @@
+{
+  "command": "xtregdhp",
+  "abtract": "xtregdhp estimates Han-Philips (2010) Linear Dynamic Panel Data Regression with be, fe, re Effects, and calculate Panel Heteroscedasticity, Model Selection Diagnostic Criteria, and Marginal Effects and Elasticities."
+}

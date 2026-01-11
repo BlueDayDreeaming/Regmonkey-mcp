@@ -1,0 +1,4 @@
+{
+  "command": "jackknife_mse",
+  "abtract": "The \"Jknife *\" notation in Stata indicates that standard errors were computed using the jackknife resampling method, with the asterisk (*) signifying that the mean squared error (MSE) formula was used for variance estimation. This approach is applicable to both general and survey data, where the jackknife method resamples data by omitting one observation at a time to estimate variability."
+}

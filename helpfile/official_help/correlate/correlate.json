@@ -1,0 +1,4 @@
+{
+  "command": "correlate",
+  "abtract": "The `correlate` command in Stata generates a correlation or covariance matrix for specified variables or all variables in the dataset, providing pairwise correlation coefficients to assess relationships between variables."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "dfgls",
+  "abtract": "The `dfgls` command performs a modified Dickey-Fuller t-test for a unit root, using a generalized least-squares regression to transform the series, which helps account for serial correlation in the data."
+}

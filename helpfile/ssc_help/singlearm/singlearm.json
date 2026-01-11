@@ -1,0 +1,4 @@
+{
+  "command": "singlearm",
+  "abtract": "A selection of commands to determine (single-stage, group-sequential, admissable, curtailed, Bayesian-frequentist, and Gehan) single-arm clinical trial designs for a single binary primary outcome variable. Commands for performing analyses (point estimates, confidence intervals, p-values) in single-stage and group-sequential single-arm trials are also available."
+}

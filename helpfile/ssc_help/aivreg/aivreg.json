@@ -1,0 +1,4 @@
+{
+  "command": "aivreg",
+  "abtract": "aivreg implements the anti-IV estimator outlined in Bell, Billings, Calder-Wang, & Zhong (2024). The method allows the user to estimate implicit amenity prices in the presence of an unobservable confounder."
+}

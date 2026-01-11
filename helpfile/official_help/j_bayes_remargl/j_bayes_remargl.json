@@ -1,0 +1,4 @@
+{
+  "command": "j_bayes_remargl",
+  "abtract": "The log marginal-likelihood (LML) is not reported by default for multilevel models in Stata's `bayes` prefix due to computational challenges and accuracy issues when dealing with a large number of parameters. The computation of LML becomes increasingly complex and inaccurate as the dimensionality of the model grows, making it impractical for high-dimensional models like multilevel models. However, for models with a small number of random effects, the `remargl` option can be used to compute and display the LML, though it may still not be available for certain models."
+}

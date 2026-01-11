@@ -1,0 +1,4 @@
+{
+  "command": "pspline",
+  "abtract": "pspline uses xtmixed to fit a penalized spline regression and plots the smoothed function. Additional covariates can be specified to adjust the smooth and plot partial residuals."
+}

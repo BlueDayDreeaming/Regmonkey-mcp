@@ -1,0 +1,4 @@
+{
+  "command": "ritest",
+  "abtract": "ritest performs randomization inference and permutation tests, allowing for arbitrary randomization procedures and with (almost) any Stata command."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "python",
+  "abtract": "This module includes code for the \"python_plugin\" C plugin, and associated files. The plugin makes the Python language available within Stata, and provides Python functions to interact with Stata data, matrices, macros, and numeric scalars. The plugin can be used through an interactive interpreter or be used to execute Python files. This code is experimental. In particular, that means that it should be used with caution. See python_plugin.pdf for more information."
+}

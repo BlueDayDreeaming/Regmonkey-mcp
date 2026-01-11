@@ -1,0 +1,4 @@
+{
+  "command": "sem_reporting_options",
+  "abtract": "The `sem_reporting_options` control the display format and content of estimation results produced by the `sem` command in Stata."
+}

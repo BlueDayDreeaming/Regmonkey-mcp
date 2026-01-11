@@ -1,0 +1,4 @@
+{
+  "command": "adodev",
+  "abtract": "adodev re-orders the {ado-file path to start with the Stata system folders UPDATES, BASE, ., PERSONAL, PLUS, SITE, and OLDPLACE, in that order. adoind re-orders the {ado-file path to start with the Stata system folders UPDATES, BASE, PERSONAL, PLUS, SITE, ., and OLDPLACE, in that order. adofac re-orders the {ado-file path to start with the Stata system folders UPDATES, BASE, SITE, ., PERSONAL, PLUS, and OLDPLACE, in that order."
+}

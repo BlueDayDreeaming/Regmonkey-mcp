@@ -1,0 +1,4 @@
+{
+  "command": "f_dofh",
+  "abtract": "The `f_dofh` command is a function designed to calculate degrees of freedom for hypothesis testing in statistical models, typically used in the context of regression analysis or similar inferential procedures. It helps determine the appropriate degrees of freedom for tests involving fixed effects, providing a crucial component for accurate hypothesis testing and confidence interval estimation."
+}

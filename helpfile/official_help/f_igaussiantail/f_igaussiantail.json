@@ -1,0 +1,4 @@
+{
+  "command": "f_igaussiantail",
+  "abtract": "The `f_igaussiantail` command computes the inverse of the Gaussian tail function, which is useful for calculating the quantiles of a standard normal distribution based on the upper tail probability. It is often used in statistical analysis to determine critical values or thresholds for hypothesis testing or confidence intervals."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "mmeiv",
+  "abtract": "mmeiv implements a multiple marginal effects estimation using instrumental variables, as proposed in Caetano and Escanciano. (https://www.dropbox.com/s/hf94cqp61e56l88/CaetanoEscanciano.pdf?dl=0)"
+}

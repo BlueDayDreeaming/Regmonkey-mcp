@@ -1,0 +1,4 @@
+{
+  "command": "bstat",
+  "abtract": "bstat is a Stata command designed for programmers to compute and display estimation results from bootstrap statistics, including covariance matrices, bias estimates, and various confidence intervals (normal, percentile, BC, and BCa) for variables in a dataset. It can process bootstrap datasets stored in memory or on disk and is particularly useful for post-estimation analysis, with results accessible via `estat bootstrap`."
+}

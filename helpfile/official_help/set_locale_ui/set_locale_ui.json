@@ -1,0 +1,4 @@
+{
+  "command": "set_locale_ui",
+  "abtract": "The `set locale_ui` command in Stata allows users to specify the language for the user interface (UI), such as menus and dialogs, by setting a locale. If a matching localization package is available, the UI will display in the specified language; otherwise, it defaults to English. Setting `locale_ui` to `default` uses the system's locale, with English as a fallback if no match is found."
+}

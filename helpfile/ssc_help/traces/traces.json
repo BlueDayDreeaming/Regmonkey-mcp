@@ -1,0 +1,4 @@
+{
+  "command": "traces",
+  "abtract": "traces displays the classical, cumulative or logistic traces of dichotomous or polytomous items."
+}

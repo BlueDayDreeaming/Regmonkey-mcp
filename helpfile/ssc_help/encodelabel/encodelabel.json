@@ -1,0 +1,4 @@
+{
+  "command": "encodelabel",
+  "abtract": "encodelabel is an alternative to encode with the label() option that adds to the value label starting with the value 1 and skipping the values that are already present."
+}

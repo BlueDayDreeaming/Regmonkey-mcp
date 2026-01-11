@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_survival",
+  "abtract": "The `contents_stat_survival` command provides a listing of help files related to survival analysis in Stata, offering a comprehensive overview of available statistical tools and resources for analyzing survival data."
+}

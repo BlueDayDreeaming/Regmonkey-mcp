@@ -1,0 +1,4 @@
+{
+  "command": "vardistinct",
+  "abtract": "The vardistinct command generates a new variable representing the number of distinct observations or values with respect to the variables in varlist. Variables are considered jointly so that newvar represents the number of distinct groups defined by the values of variables in varlist."
+}

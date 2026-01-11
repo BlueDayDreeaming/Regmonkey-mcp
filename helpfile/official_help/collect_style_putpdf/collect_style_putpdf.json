@@ -1,0 +1,4 @@
+{
+  "command": "collect_style_putpdf",
+  "abtract": "The `collect style putpdf` command in Stata is used to specify styles for exporting tables from a collection using the `putpdf collect` command. When invoked without options, it clears the current styles for the specified collection."
+}

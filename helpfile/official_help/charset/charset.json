@@ -1,0 +1,4 @@
+{
+  "command": "charset",
+  "abtract": "The `charset` command in Stata for Mac allows users to set the character set used for rendering ASCII text, enabling support for a wider range of characters across different languages. It supports encodings like ISO-8859-1 (Latin1) for Windows and Unix, and Mac OS Roman for Mac, with the default setting for Mac being Mac OS Roman. Typing the command without arguments displays the current character set."
+}

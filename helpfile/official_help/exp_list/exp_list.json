@@ -1,0 +1,4 @@
+{
+  "command": "exp_list",
+  "abtract": "The `exp_list` command defines a set of expressions that adhere to a specific grammar, where each expression can include variables, operators, and functions. While the entire list should not be enclosed in parentheses, individual expressions may use parentheses as needed."
+}

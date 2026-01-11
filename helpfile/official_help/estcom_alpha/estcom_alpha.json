@@ -1,0 +1,4 @@
+{
+  "command": "estcom_alpha",
+  "abtract": "The `estcom_alpha` command provides a comprehensive quick reference guide for Stata's built-in estimation commands, categorizing them by statistical analysis type. It covers a wide range of models, including regression, survival analysis, panel data, multilevel models, and structural equation modeling, but excludes community-contributed commands. For a complete list, including community contributions, users can use the `search` command."
+}

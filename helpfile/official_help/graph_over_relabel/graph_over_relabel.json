@@ -1,0 +1,4 @@
+{
+  "command": "graph_over_relabel",
+  "abtract": "The `graph_over_relabel` command allows users to customize the labels of categories within `over` groups for various graph types, such as bar, box, and dot graphs. It enables the renaming of specific categories by specifying their position (`#`) and the desired label (`text`), with the ability to relabel multiple categories as needed."
+}

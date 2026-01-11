@@ -1,0 +1,4 @@
+{
+  "command": "tssmooth_dlg",
+  "abtract": "The `tssmooth_dlg` command provides a graphical interface for applying various time series smoothing techniques, including moving averages, single and double exponential smoothing, Holt-Winters smoothing (both nonseasonal and seasonal), and nonlinear filtering, to facilitate data smoothing and trend analysis."
+}

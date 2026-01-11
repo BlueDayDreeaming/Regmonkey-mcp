@@ -1,0 +1,4 @@
+{
+  "command": "graph_jitterseed",
+  "abtract": "The `graph_jitterseed` command is used to specify a seed value for jittering in matrix graphs and twoway scatterplots, ensuring reproducibility of jittered data positions across different runs. It helps maintain consistency in visualizations by controlling the randomization process applied to data points."
+}

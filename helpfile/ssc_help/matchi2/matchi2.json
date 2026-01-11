@@ -1,0 +1,4 @@
+{
+  "command": "matchi2",
+  "abtract": "matchi2 calculates and displays Pearson's chi-squared for the hypothesis that the rows and columns in a two-way matrix are independent. It is a convenient alternative to tabi when data are already stored in matrix form."
+}

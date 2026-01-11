@@ -1,0 +1,4 @@
+{
+  "command": "fiscal_impoverishment",
+  "abtract": "Estimates fiscal impoverishment (FI) and fiscal gains to the poor (FGP) from Higgins and Lustig (J. Development Economics, 2016). Graphs FI and FGP curves."
+}

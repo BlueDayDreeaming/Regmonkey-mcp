@@ -1,0 +1,4 @@
+{
+  "command": "sem_estat_eform",
+  "abtract": "The `estat eform` command is used after `gsem` estimation in Stata to display exponentiated coefficients and their standard errors, providing an alternative representation of the model results. It is not applicable after `sem` estimation."
+}

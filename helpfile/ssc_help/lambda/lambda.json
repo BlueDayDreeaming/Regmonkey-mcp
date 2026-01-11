@@ -1,0 +1,4 @@
+{
+  "command": "lambda",
+  "abtract": "lambda cross-tabulates two variables and treats them as nominal variables for calculation of Goodman and Kruskal's lambda measures of association (JASA 1954)."
+}

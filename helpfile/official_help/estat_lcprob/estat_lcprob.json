@@ -1,0 +1,4 @@
+{
+  "command": "estat_lcprob",
+  "abtract": "The `estat lcprob` command in Stata is used to estimate latent class probabilities after fitting a latent class model. It provides the estimated probabilities of each observation belonging to each latent class, based on the model's parameters."
+}

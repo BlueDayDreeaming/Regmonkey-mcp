@@ -1,0 +1,4 @@
+{
+  "command": "f_datediff",
+  "abtract": "The `f_datediff` function calculates the difference between two dates, returning the number of days, weeks, months, or years between them based on the specified time unit. It is useful for date arithmetic and time interval calculations in Stata."
+}

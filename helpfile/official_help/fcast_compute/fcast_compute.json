@@ -1,0 +1,4 @@
+{
+  "command": "fcast_compute",
+  "abtract": "The `fcast_compute` command generates dynamic forecasts for the dependent variables in a model previously estimated using `arima`, `var`, or `vec`. It creates new variables and, if needed, extends the dataset's time frame to accommodate the prediction horizon."
+}

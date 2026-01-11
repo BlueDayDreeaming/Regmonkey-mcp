@@ -1,0 +1,4 @@
+{
+  "command": "f_word",
+  "abtract": "The `f_word` function is designed to process and manipulate text data, typically used for extracting, counting, or analyzing words within strings. It can be particularly useful for tasks such as natural language processing, text mining, or generating word-based statistics in Stata."
+}

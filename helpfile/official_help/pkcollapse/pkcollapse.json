@@ -1,0 +1,4 @@
+{
+  "command": "pkcollapse",
+  "abtract": "`pkcollapse` is a command that generates new variables containing pharmacokinetic summary measures, serving as part of the `pk` command suite for analyzing pharmacokinetic data."
+}

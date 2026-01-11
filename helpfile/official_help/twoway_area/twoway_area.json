@@ -1,0 +1,4 @@
+{
+  "command": "twoway_area",
+  "abtract": "The `twoway_area` command in Stata creates a two-way graph that displays (y,x) data points connected by straight lines, with the area underneath the lines shaded for visual emphasis."
+}

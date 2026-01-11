@@ -1,0 +1,4 @@
+{
+  "command": "bayes_zioprobit",
+  "abtract": "The `bayes: zioprobit` command fits a Bayesian zero-inflated ordered probit regression model to an ordinal outcome variable, particularly suited for datasets with a high proportion of zero values. This model accounts for excess zeros by combining an ordered probit model with a zero-inflation component, allowing for more accurate estimation of the underlying data-generating process."
+}

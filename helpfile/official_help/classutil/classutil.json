@@ -1,0 +1,4 @@
+{
+  "command": "classutil",
+  "abtract": "The `classutil` command in Stata provides utilities for managing and inspecting the class system, allowing users to drop top-level class instances, describe objects, list defined objects, display available classes, and identify the corresponding `.class` file for a specified class."
+}

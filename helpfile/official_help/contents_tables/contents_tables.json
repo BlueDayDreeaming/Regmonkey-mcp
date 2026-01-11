@@ -1,0 +1,4 @@
+{
+  "command": "contents_tables",
+  "abtract": "The `contents_tables` command provides a listing of help files available in Stata, organized in a structured table format. It helps users navigate and locate specific help topics efficiently by displaying them in a clear, tabular structure."
+}

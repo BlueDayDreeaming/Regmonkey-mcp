@@ -1,0 +1,4 @@
+{
+  "command": "descriptive_table",
+  "abtract": "descriptive_table creates a descriptive table, optionally with suppression in an active Word document generated using [RPT] putdocx. The suppression algorithm is meant to suppress values below the threshold AND a sufficient number of other cells to avoid deriving the suppressed values by simple addition or subtraction across rows or columns."
+}

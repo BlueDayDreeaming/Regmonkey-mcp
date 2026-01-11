@@ -1,0 +1,4 @@
+{
+  "command": "xtivreg2",
+  "abtract": "xtivreg2 implements IV/GMM estimation of the fixed-effects and first-differences panel data models with possibly endogenous regressors. It is essentially a wrapper for ivreg2, which must be installed for xtivreg2 to run: ssc install ivreg2, replace). xtivreg2 supports all the estimation and reporting options of ivreg2; see help ivreg2 for full descriptions and examples. In particular, all the statistics available with ivreg2 (heteroskedastic, cluster- and autocorrelation-robust covariance matrix and standard errors, overidentification and orthogonality tests, first-stage and weak/underidentification statistics, etc.) are also supported by xtivreg2 and will be reported with any degrees-of-freedom adjustments required for a panel data estimation."
+}

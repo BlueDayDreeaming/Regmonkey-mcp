@@ -1,0 +1,4 @@
+{
+  "command": "label_language",
+  "abtract": "The `label language` command in Stata enables users to manage multiple sets of data, variable, and value labels within a single dataset, allowing for flexibility in organizing and switching between different label configurations. These sets can represent different languages, label lengths, or other categorizations, with up to 100 sets supported. Users can create, rename, delete, or switch between these label sets, ensuring that Stata commands display labels according to the currently selected set."
+}

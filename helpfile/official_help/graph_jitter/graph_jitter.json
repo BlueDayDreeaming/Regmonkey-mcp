@@ -1,0 +1,4 @@
+{
+  "command": "graph_jitter",
+  "abtract": "The `graph_jitter` command provides options for adding jitter to data points in matrix graphs and twoway scatterplots, helping to reduce overplotting and improve the visualization of data distributions."
+}

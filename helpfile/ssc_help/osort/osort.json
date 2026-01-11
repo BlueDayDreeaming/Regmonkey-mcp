@@ -1,0 +1,4 @@
+{
+  "command": "osort",
+  "abtract": "osort combines the order and sort commands into a single command."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sctree",
+  "abtract": "sctree is a Stata wrapper for the R functions \"tree()\", \"randomForest()\", and \"gbm()\". It allows to implement the following classification tree models: (1) classification tree with optimal pruning, (2) bagging, (3) random forests, and (4) boosting."
+}

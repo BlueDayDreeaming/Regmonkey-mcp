@@ -1,0 +1,4 @@
+{
+  "command": "margdistfit",
+  "abtract": "margdistfit checks the distributional assumptions underlying a parametric regression model by displaying a graph that compares the distribution of dependent variable with the marginal distribution implied by the model. The idea behind a parametric regression model is that it assumes a distribution for the dependent variable, and this distribution can be described in terms of a small number of parameters, e.g. the mean and the standard deviation in case of the normal/Gaussian distribution. One or more of these distribution parameters, typically the mean, is allowed to differ from observation to observation depending on the values of the explanatory variables. So the marginal distribution of the dependent variable implied by the model is a mixture distribution of N distributions, such that each component distribution gets the parameters of one of the observations in the data."
+}

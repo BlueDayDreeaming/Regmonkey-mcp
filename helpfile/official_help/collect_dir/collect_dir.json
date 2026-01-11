@@ -1,0 +1,4 @@
+{
+  "command": "collect_dir",
+  "abtract": "The `collect_dir` command in Stata lists all collections currently stored in memory and highlights the active collection. It is equivalent to simply typing `collect` without any additional arguments."
+}

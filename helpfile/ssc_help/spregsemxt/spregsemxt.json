@@ -1,0 +1,4 @@
+{
+  "command": "spregsemxt",
+  "abtract": "spregsemxt estimates Maximum Likelihood Estimation Spatial Error Panel Regression. spregsemxt calculates Spatial Autocorrelation, Non Normality, Heteroscedasticity, and Total, Direct, and InDirect Marginal Effects and Elasticities, spregsemxt can fit continuous and truncated dependent variables models."
+}

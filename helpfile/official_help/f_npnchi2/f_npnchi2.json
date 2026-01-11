@@ -1,0 +1,4 @@
+{
+  "command": "f_npnchi2",
+  "abtract": "The `f_npnchi2` function computes the noncentral F distribution, which is used to calculate probabilities or critical values for the F distribution when the null hypothesis is not strictly true. It is particularly useful in statistical hypothesis testing and modeling scenarios where the effect size is non-zero."
+}

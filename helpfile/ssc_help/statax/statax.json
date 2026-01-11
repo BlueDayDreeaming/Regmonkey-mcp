@@ -1,0 +1,4 @@
+{
+  "command": "statax",
+  "abtract": "Statax is a JavaScript engine for highlighting Stata syntax in web-based documents. It can be used in online forum or any website or blog for highlighting Stata syntax. The program acurately highlights Stata commands, functions, string, local and global macros, digits, comments, and braces. The engine can also highlight the operator signs, but since Stata does not highlight operators, the default CSS shows them in black color."
+}

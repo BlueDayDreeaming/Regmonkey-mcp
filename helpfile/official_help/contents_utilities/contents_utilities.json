@@ -1,0 +1,4 @@
+{
+  "command": "contents_utilities",
+  "abtract": "The `contents_utilities` command provides utilities for managing and listing categories and content within a Stata environment, facilitating organization and navigation of various elements such as datasets, programs, and other resources."
+}

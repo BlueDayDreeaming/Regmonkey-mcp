@@ -1,0 +1,4 @@
+{
+  "command": "axis_scale_options",
+  "abtract": "The `axis_scale_options` control the scaling method (arithmetic, logarithmic, reversed), the range, and the visual appearance of the axes in Stata graphs."
+}

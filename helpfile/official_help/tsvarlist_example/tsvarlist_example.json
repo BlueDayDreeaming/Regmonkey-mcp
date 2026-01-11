@@ -1,0 +1,4 @@
+{
+  "command": "tsvarlist_example",
+  "abtract": "The `tsvarlist_example` command allows for time-series operations on variables, including lags, leads, differences, and seasonal differences. It supports concise notation for applying operations to multiple variables, such as second differences, making it efficient for time-series analysis."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "byprog",
+  "abtract": "This abstract explains how to modify Stata ado-files to enable compatibility with the `by varlist:` prefix, allowing commands to process data grouped by specified variables. It provides guidance for programmers to ensure their custom programs can utilize Stata's `by` functionality effectively."
+}

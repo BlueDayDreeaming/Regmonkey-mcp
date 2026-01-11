@@ -1,0 +1,4 @@
+{
+  "command": "melt",
+  "abtract": "Comparable with summarize, melt generates aggregated data of all variables in the variable list. However, instead of displaying an output of all data the aggregated information become transfered into a new dataset."
+}

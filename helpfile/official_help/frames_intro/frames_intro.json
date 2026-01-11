@@ -1,0 +1,4 @@
+{
+  "command": "frames_intro",
+  "abtract": "Frames in Stata enable the storage and management of multiple datasets in memory, allowing users to switch between datasets and link data across frames for flexible data analysis."
+}

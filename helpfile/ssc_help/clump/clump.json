@@ -1,0 +1,4 @@
+{
+  "command": "clump",
+  "abtract": "clump computes permutation test approach to assessing genetic associations with case/control status."
+}

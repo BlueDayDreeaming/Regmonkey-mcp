@@ -1,0 +1,4 @@
+{
+  "command": "fcast_dlg",
+  "abtract": "The `fcast_dlg` command in Stata is used to compute and graph dynamic forecasts, allowing users to generate and visualize predictions based on specified models and data. It provides a graphical interface for setting up and executing dynamic forecasting tasks."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "candisc",
+  "abtract": "The `candisc` command in Stata performs canonical linear discriminant analysis (LDA), which is similar to the `discrim lda` command but presents the results differently. It is used for analyzing group differences based on multiple predictor variables."
+}

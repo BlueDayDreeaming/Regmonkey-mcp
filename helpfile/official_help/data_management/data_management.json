@@ -1,0 +1,4 @@
+{
+  "command": "data_management",
+  "abtract": "The abstract for the Stata command help-file \"data_management\" would be: This manual provides comprehensive documentation of Stata's data management capabilities, covering essential tasks such as loading, saving, and describing datasets, manipulating variables, and reorganizing data for statistical analysis. It also includes advanced features like working with multiple datasets using frames, importing and exporting data in various formats, and performing operations such as sorting, merging, and reshaping data. Additionally, it offers utilities for file manipulation, Unicode handling, and memory management, making it a valuable resource for both beginners and experienced users."
+}

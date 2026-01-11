@@ -1,0 +1,4 @@
+{
+  "command": "brier",
+  "abtract": "The `brier` command calculates the Brier mean probability score and its decompositions (Yates, Sanders, and Murphy) to assess the accuracy of probabilistic forecasts by measuring the disagreement between predicted probabilities and observed outcomes."
+}

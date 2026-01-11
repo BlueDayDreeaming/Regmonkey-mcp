@@ -1,0 +1,4 @@
+{
+  "command": "bayes_meglm",
+  "abtract": "The `bayes: meglm` command in Stata fits Bayesian multilevel generalized linear models to various types of outcomes, including continuous, binary, and count data, providing a flexible approach to modeling hierarchical or clustered data structures."
+}

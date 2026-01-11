@@ -1,0 +1,4 @@
+{
+  "command": "stexpect",
+  "abtract": "stexpect implements computation of expected survival probability after merging the data with a suitable file of \"standard\" rates. You must specify in ratevar(varname) a reference rate variable and in output(filename) a file where the estimates will be saved."
+}

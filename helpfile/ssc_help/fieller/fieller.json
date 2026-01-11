@@ -1,0 +1,4 @@
+{
+  "command": "fieller",
+  "abtract": "fieller and fielleri calculate confidence intervals of quotients of normal data from two independent samples. The method is based upon Fieller's theorem."
+}

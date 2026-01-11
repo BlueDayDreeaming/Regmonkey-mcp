@@ -1,0 +1,4 @@
+{
+  "command": "ivfprobit",
+  "abtract": "ivfprobit is a command used to estimate a fractional probit model for dependent variables that are proportions or rates, ranging from 0 to 1, while accounting for endogeneity in one or more continuous covariates. It employs instrumental variables to address potential bias caused by endogeneity, ensuring more reliable parameter estimates."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "j_bayes_displayre",
+  "abtract": "The `j_bayes_displayre` command explains that not all random effects are displayed when the total number of parameters, including random effects, surpasses the current maximum matrix dimension (`c(max_dim)`). This limitation ensures that the number of parameters shown and stored in `e(b)` does not exceed `c(max_matdim)`. To view subsets of the remaining random effects, users can utilize the `showreffects()` and `show()` options during replay or after estimation."
+}

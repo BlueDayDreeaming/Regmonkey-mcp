@@ -1,0 +1,4 @@
+{
+  "command": "bootstrap",
+  "abtract": "The `bootstrap` command in Stata performs nonparametric bootstrap estimation by resampling the data with replacement to estimate specified statistics or expressions for nonestimation commands, functions of coefficients, or user-written programs. It is designed for scenarios where the vce(bootstrap) option is not available, offering a flexible approach to obtain robust standard errors and confidence intervals."
+}

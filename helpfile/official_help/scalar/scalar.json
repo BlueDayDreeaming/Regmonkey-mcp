@@ -1,0 +1,4 @@
+{
+  "command": "scalar",
+  "abtract": "The `scalar` command in Stata is used to define, list, and manage scalar variables, which can store either numeric or string values, including arbitrarily long strings and binary data. It allows users to create, view, and delete scalar variables in memory, providing a flexible way to store and manipulate data values."
+}

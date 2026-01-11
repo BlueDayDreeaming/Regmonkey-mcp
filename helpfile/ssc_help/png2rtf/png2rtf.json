@@ -1,0 +1,4 @@
+{
+  "command": "png2rtf",
+  "abtract": "png2rtf includes PNG graphs in RTF output, for several popular word processors."
+}

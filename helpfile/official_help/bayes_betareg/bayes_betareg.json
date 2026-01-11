@@ -1,0 +1,4 @@
+{
+  "command": "bayes_betareg",
+  "abtract": "The `bayes_betareg` command fits a Bayesian beta regression model to fractional outcomes that are strictly between 0 and 1, leveraging Bayesian inference for parameter estimation."
+}

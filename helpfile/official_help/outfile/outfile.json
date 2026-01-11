@@ -1,0 +1,4 @@
+{
+  "command": "outfile",
+  "abtract": "The `outfile` command in Stata saves data to a plain-text file that can be read by other programs. It does not save data in Stata's native format, allowing for interoperability with external applications. The file extension defaults to `.txt` unless specified otherwise, and filenames with spaces must be enclosed in double quotes."
+}

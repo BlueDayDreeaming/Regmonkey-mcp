@@ -1,0 +1,4 @@
+{
+  "command": "lsens",
+  "abtract": "The `lsens` command in Stata generates a graph of sensitivity and specificity against probability cutoffs and can optionally create new variables containing these values. It is designed to work with estimation results from specific commands, such as logistic regression or probit models."
+}

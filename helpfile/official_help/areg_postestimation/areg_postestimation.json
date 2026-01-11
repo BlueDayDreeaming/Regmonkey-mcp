@@ -1,0 +1,4 @@
+{
+  "command": "areg_postestimation",
+  "abtract": "The `areg_postestimation` command provides postestimation tools for the `areg` command in Stata, enabling users to compute various predictions and statistics such as fitted values, standard errors, residuals, and individual coefficients for absorbed variables. It includes options for calculating marginal means, predictive margins, and average marginal effects, with specific syntax for the `predict` command to generate new variables based on these statistics."
+}

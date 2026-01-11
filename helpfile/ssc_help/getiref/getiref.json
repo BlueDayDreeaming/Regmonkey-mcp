@@ -1,0 +1,4 @@
+{
+  "command": "getiref",
+  "abtract": "getiref make it easy to get meta data of most academic articles using their DOIs. It gets information like Author name, Publication year, article Title, page range, and even provides links to PDFs, as well as .bibtex/.ris files associated with an anticle. The citation information can be displayed and exported in various styles, including Markdown, LaTeX, or Plain text. This feature enables easy insertion or pasting into .md, .docx, or .tex documents. It proves highly practical for efficient literature note-taking, significantly saving time on downloading, organizing PDF documents, and managing references."
+}

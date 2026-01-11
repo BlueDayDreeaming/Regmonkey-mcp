@@ -1,0 +1,4 @@
+{
+  "command": "regoprob",
+  "abtract": "regoprob is a user-written procedure to estimate random effects generalized ordered probit models in Stata. The actual values taken on by the dependent variable are irrelevant except that larger values are assumed to correspond to \"higher\" outcomes. The generalized model relaxes the parallel regression assumption of standard ordered probit models and its random effects counterpart. It is a rewritten version of goprobit for panel data. The likelihood for each unit is approximated by Gauss-Hermite quadrature."
+}

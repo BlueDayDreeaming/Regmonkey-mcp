@@ -1,0 +1,4 @@
+{
+  "command": "j_bayesmh_marglmiss",
+  "abtract": "The log marginal-likelihood (LML) may be reported as missing in Stata's `bayesmh` command when the MCMC sample size is too small, leading to a singular covariance matrix, or when dealing with high-dimensional models like multilevel models. Missing LML values can also occur with the `exclude()` option or when using the Laplace-Metropolis approximation, as these methods require simulation results for all parameters. To address this, increasing the MCMC sample size or using the `marglmethod(hmean)` option for a harmonic-mean approximation may be helpful, though the latter is less precise."
+}

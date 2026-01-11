@@ -1,0 +1,4 @@
+{
+  "command": "glmdeco",
+  "abtract": "This command performs aggregate and detailed decompositions of the average outcome differential between two groups. The command can accomodate all generalized linear models that can be fit with the Stata command glm. The procedure is an extension of the Oaxaca-Blinder decomposition to nonlinear models."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sem_estat_stdize",
+  "abtract": "The `estat stdize` command in Stata is used after `sem` (but not `gsem`) to standardize coefficients and correlation metrics. When prefixed with `estat stdize`, commands like `test`, `lincom`, `testnl`, and `nlcom` operate in the standardized metric, where coefficients are standardized and variances are fixed at 1, while correlation coefficients replace covariances."
+}

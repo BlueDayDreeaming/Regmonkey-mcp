@@ -1,0 +1,4 @@
+{
+  "command": "estimates_store",
+  "abtract": "The `estimates_store` command in Stata allows users to save, restore, query, list, drop, or clear estimation results. It provides functionality to manage stored estimation results, enabling users to save results under a name, retrieve them later, check their status, display a list of stored results, and remove specific or all stored results without affecting the current active estimation."
+}

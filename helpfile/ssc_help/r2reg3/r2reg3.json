@@ -1,0 +1,4 @@
+{
+  "command": "r2reg3",
+  "abtract": "r2reg3 computes overall system R-squared (R2), overall system F-Test, and overall system Chi2-Test significance, (3SLS) and (SUR)"
+}

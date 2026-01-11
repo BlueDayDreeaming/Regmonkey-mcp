@@ -1,0 +1,4 @@
+{
+  "command": "meaning",
+  "abtract": "The command searches meaning for a word or phrase, and paste the search result in a temporary notepad file. If you close the notepad window, the search result is deleted. If you specify pronunciation option, make sure to turn on the audio from your computer. You can listen to the pronunciation using pronounce option."
+}

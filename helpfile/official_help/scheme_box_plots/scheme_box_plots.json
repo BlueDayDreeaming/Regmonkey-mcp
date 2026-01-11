@@ -1,0 +1,4 @@
+{
+  "command": "scheme_box_plots",
+  "abtract": "The `scheme_box_plots` command provides a set of graphics scheme entries to customize the appearance of box plots in Stata. These entries allow users to control various aspects of box plots, including fill colors, outlines, whiskers, median values, and outside value markers, enabling detailed customization of the overall look and feel of the plots."
+}

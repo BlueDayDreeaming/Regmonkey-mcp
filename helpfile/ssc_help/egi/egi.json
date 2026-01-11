@@ -1,0 +1,4 @@
+{
+  "command": "egi",
+  "abtract": "EGI calculates Ellison and Glaeser's index of geographical concentration of various industries. The module computes industry and region specific share of employment and also suitable for survey data where information up to plant level is available. EGI also evaluate other components of Ellison and Glaeser's index like square deviation of employment share and Herfindahl index of plant level employment concentration."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_monthly",
+  "abtract": "The `f_monthly` command is a function designed to process or analyze data on a monthly basis, likely involving operations such as aggregating, summarizing, or transforming monthly time series data. It may be used for tasks such as calculating monthly averages, totals, or other statistics from a dataset."
+}

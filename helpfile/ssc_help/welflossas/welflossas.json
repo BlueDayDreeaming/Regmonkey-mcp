@@ -1,0 +1,4 @@
+{
+  "command": "welflossas",
+  "abtract": "welflossas computes a family of indices measuring the well-being (monetary) gain/loss of a group associated with its segregation as proposed by Del Río and Alonso-Villar (2015) and Alonso-Villar and Del Río (2016). welflossas also computes the FGT indices and produces the Social Welfare Loss curves as proposed by Del Río and Alonso-Villar (2017)."
+}

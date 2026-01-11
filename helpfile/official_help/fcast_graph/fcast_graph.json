@@ -1,0 +1,4 @@
+{
+  "command": "fcast_graph",
+  "abtract": "Generates dynamic forecasts of endogenous variables from a previously estimated VAR(p) or VECM model, allowing for visualization of forecasted paths."
+}

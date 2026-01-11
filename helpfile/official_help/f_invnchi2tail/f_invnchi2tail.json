@@ -1,0 +1,4 @@
+{
+  "command": "f_invnchi2tail",
+  "abtract": "The `f_invnchi2tail` function in Stata calculates the inverse of the noncentral chi-squared distribution, returning the value of the random variable for a given probability, degrees of freedom, and noncentrality parameter. This function is useful for statistical analyses involving noncentral chi-squared distributions, such as power calculations or hypothesis testing."
+}

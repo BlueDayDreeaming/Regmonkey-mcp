@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_sample",
+  "abtract": "The `contents_stat_sample` command provides a listing of help files related to statistical commands in Stata, offering a structured overview of available statistical resources and functionalities."
+}

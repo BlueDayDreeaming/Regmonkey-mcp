@@ -1,0 +1,4 @@
+{
+  "command": "sem_estat_ginvariant",
+  "abtract": "The `estat ginvariant` command in Stata is used after `sem` estimation to perform score (Lagrange multiplier) and Wald tests for assessing parameter constraints across groups. It evaluates whether parameters constrained to be equal across groups can be relaxed or whether parameters allowed to vary could be constrained, based on the methodology outlined by S and Wooldridge (2010)."
+}

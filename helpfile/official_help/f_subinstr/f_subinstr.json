@@ -1,0 +1,4 @@
+{
+  "command": "f_subinstr",
+  "abtract": "The `f_subinstr` function is designed to replace substrings within a string, particularly when the string contains Unicode characters. It provides functionality similar to the `subinstr` command but is tailored to handle Unicode strings effectively."
+}

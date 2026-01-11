@@ -1,0 +1,4 @@
+{
+  "command": "hte",
+  "abtract": "-hte- performs heterogeneous treatment effect analyses as proposed by Xie, Brand, and Jann (2012, Sociological Methodology 42: 314-347). Three methods are supported, the stratification-multilevel method (-hte sm-), the matching-smoothing method (-hte ms-), and the smoothing-differencing method (-hte sd-). The -pscore- command (see -net sj 5-3 st0026_2-) and the -psmatch2- command (see -ssc describe psmatch2-) are required."
+}

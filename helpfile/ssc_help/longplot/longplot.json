@@ -1,0 +1,4 @@
+{
+  "command": "longplot",
+  "abtract": "longplot plots values of a response variable yvar against a time variable xvar such that each individual with a unique identifier is shown by a distinct connected line. If you specify a group variable, different groups are represented by different colors and different symbols. This is version 1.3.3 of the software."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "bugsdat",
+  "abtract": "bugsdat will convert selected variables from the loaded Stata dataset into a text file that can be read into the WinBUGS software package. The text file is created using a log file so will automatically close open log files. The resulting file will be an ASCII file that can be easily cut and pasted into WinBUGS."
+}

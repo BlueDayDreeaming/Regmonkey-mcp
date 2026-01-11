@@ -1,0 +1,4 @@
+{
+  "command": "f_sin",
+  "abtract": "The `f_sin` command is a function that calculates the sine of a specified angle, typically used in mathematical computations within Stata. It operates on numeric inputs and returns the sine value, facilitating trigonometric calculations in data analysis and modeling tasks."
+}

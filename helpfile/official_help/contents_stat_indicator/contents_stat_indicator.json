@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_indicator",
+  "abtract": "The `contents_stat_indicator` command provides a listing of help files related to statistical indicators in Stata, offering a structured overview of available documentation for statistical analysis tools."
+}

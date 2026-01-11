@@ -1,0 +1,4 @@
+{
+  "command": "bayes_gnbreg",
+  "abtract": "The `bayes_gnbreg` command fits a Bayesian generalized negative binomial regression model to analyze nonnegative count outcomes, providing a flexible approach to modeling overdispersed count data."
+}

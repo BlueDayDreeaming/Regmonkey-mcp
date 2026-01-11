@@ -1,0 +1,4 @@
+{
+  "command": "q_power",
+  "abtract": "The `q_power` command provides datasets for the Stata Power, Precision, and Sample-Size Reference Manual, Release 18. These datasets are designed to illustrate how to use Stata for power, precision, and sample-size calculations, with some datasets modified to highlight specific features. Users should not use these datasets for actual analysis."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "gclsort",
+  "abtract": "clsort is an extension to generate function. The generated variable is obtained by sorting a variable provided as argument (either in increasing order or based on a specified key variable). Unlike {cmd:sort} and {cmd:gsort}, this leaves the rest of the data unaffected."
+}

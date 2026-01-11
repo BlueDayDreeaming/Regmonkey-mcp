@@ -1,0 +1,4 @@
+{
+  "command": "ralpha",
+  "abtract": "ralpha generates a variable with pseudorandom characters/letters or words. It uses -runiform- to draw random numbers that are converted or assigned to a list of alpha characters ([A-Za-z]). The user can tell ralpha to select random variates from a subset of the list of alpha characters using the range option. The length option can be used to generate random words as a string variable."
+}

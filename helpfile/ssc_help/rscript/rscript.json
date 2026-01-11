@@ -1,0 +1,4 @@
+{
+  "command": "rscript",
+  "abtract": "rscript calls the R script filename.R from Stata. It displays the R output (and errors, if applicable) in the Stata console."
+}

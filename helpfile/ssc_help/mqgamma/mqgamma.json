@@ -1,0 +1,4 @@
+{
+  "command": "mqgamma",
+  "abtract": "The -mqgamma- command estimates the quantiles of the potential-outcome distributions for each treatment level from censored observational data in which the dependent variable is inherently positive, such as time-to-event data and health-expenditure data. Differences in these marginal quantiles are quantile treatment effects. The implemented estimator is a regression-adjustment type estimator based on a two-parameter gamma distribution for each potential outcome."
+}

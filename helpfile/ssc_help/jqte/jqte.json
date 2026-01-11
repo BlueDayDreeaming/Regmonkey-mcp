@@ -1,0 +1,4 @@
+{
+  "command": "jqte",
+  "abtract": "jqte command provides navigation functionality for the Journal of Quantitative & Technological Economics , supporting browsing and downloading of journal articles and their attachments. This command directly accesses the official website data of Journal of Quantitative & Technological Economics, supporting browsing and attachment downloads for all journal content from 2018 to present."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "primes",
+  "abtract": "primes creates a new dataset in Stata memory containing the prime numbers, up to the user-specified ceiling."
+}

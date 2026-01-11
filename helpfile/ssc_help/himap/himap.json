@@ -1,0 +1,4 @@
+{
+  "command": "himap",
+  "abtract": "himap creates heatmaps for the web, using java api developped by highcharts"
+}

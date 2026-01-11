@@ -1,0 +1,4 @@
+{
+  "command": "invcdf",
+  "abtract": "invcdf applies the inverse empirical cumulative distribution function (the quantile function) of a reference variable to the values of another variable."
+}

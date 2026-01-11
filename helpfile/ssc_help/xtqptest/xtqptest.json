@@ -1,0 +1,4 @@
+{
+  "command": "xtqptest",
+  "abtract": "xtqptest calculates the bias-corrected Q(P) statistic for serial correlation described in Born & Breitung (Econometric Reviews, 2016) for varlist of ue-residuals."
+}

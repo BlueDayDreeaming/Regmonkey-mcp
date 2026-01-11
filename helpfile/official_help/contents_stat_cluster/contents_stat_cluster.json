@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_cluster",
+  "abtract": "The `contents_stat_cluster` command provides a listing of help files related to cluster analysis and related statistical methods in Stata, offering a structured overview of available resources for cluster-based statistical techniques."
+}

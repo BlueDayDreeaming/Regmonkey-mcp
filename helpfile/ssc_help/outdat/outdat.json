@@ -1,0 +1,4 @@
+{
+  "command": "outdat",
+  "abtract": "outdat writes data to a disk file in ASCII format, a format that can be read by other programs such as LIMDEP, RATS, and SPSS. To read the data into other programs you need a data dictionary, which is also produced by outdat. outdat can also write files to create tables in a SQL database such as mySQL or Oracle."
+}

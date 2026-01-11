@@ -1,0 +1,4 @@
+{
+  "command": "factor_postestimation",
+  "abtract": "Factor_postestimation provides a suite of tools for analyzing results after factor analysis or factormat commands, including postestimation commands for assessing model fit, factor loadings, and residuals, as well as visualization options for factor loadings and eigenvalues. These tools help evaluate the adequacy of the factor model, compare rotated and unrotated loadings, and summarize the estimation sample."
+}

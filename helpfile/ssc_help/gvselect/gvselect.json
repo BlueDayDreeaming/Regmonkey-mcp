@@ -1,0 +1,4 @@
+{
+  "command": "gvselect",
+  "abtract": "gvselect performs best subsets variable selection. The Furnival-Wilson (Technometrics, 1974) leaps-and-bounds algorithm is applied using the log likelihoods of candidate models, allowing variable selection to be performed on a wide family of normal and non-normal regression models. This method is described in Lawless and Singhal (Biometrics, 1978). The log likelihood, Akaike's information criterion, and the Bayesian information criterion are reported for the best regressions at each predictor quantity."
+}

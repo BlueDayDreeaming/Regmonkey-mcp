@@ -1,0 +1,4 @@
+{
+  "command": "fcstats",
+  "abtract": "fcstats calculates several measures of forecast accuracy for one or two forecast series. The measures include root mean squared error (RMSE), mean absolute error (MAE), mean absolute percent error (MAPE), quasi-likelihood loss function (QLIKE) and Theil's U."
+}

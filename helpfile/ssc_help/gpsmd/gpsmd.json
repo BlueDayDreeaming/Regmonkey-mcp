@@ -1,0 +1,4 @@
+{
+  "command": "gpsmd",
+  "abtract": "Estimator of the dose-response function when the treatment is multidimensional. The package implements Egger, P. H., & von Ehrlich, M. (2013). Generalized propensity scores for multiple continuous treatment variables. Economics Letters, 119(1), 32–34. https://doi.org/10.1016/j.econlet.2013.01.006"
+}

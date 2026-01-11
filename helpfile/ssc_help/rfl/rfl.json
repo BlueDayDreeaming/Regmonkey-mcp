@@ -1,0 +1,4 @@
+{
+  "command": "rfl",
+  "abtract": "rfl is an enhanced Most Recently Used Files List allowing the user to open a dataset from a list of previously opened datasets. Every file opened with rfl is added to a list of recently used files and may be accessed via rfl's dialog window or Stata's User menu (in Stata 9, also via Stata's Open Recent menu). In addition, the user can set the memory allocated to Stata (in fact, rfl automatically determines the amount of memory needed to open the dataset), attach a short description to each dataset loaded, and open appropriate log and cmdlog files, all in one step. If data are present in memory at the time rfl is called, the user is prompted to save and close open files from within rfl's dialog. rfl supports file names of any length, even in Stata's non-SE Intercooled. Stata 8.2 or 9 is required. Version 3.6 runs on all platforms."
+}

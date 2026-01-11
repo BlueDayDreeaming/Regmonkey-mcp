@@ -1,0 +1,4 @@
+{
+  "command": "bmastats_pip",
+  "abtract": "The `bmastats_pip` command reports posterior inclusion probabilities (PIPs) and grouping information for predictors specified in the model, providing insights into variable importance and structure."
+}

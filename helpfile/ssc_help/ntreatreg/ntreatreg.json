@@ -1,0 +1,4 @@
+{
+  "command": "ntreatreg",
+  "abtract": "ntreatreg estimates Average Treatment Effects (ATEs) under Conditional Mean Independence (CMI) when neighbourhood interactions may be present. It incorporates such externalities within the traditional Rubin's potential outcome model. As such, it provides an attempt to relax the Stable Unit Treatment Value Assumption (SUTVA) generally used in observational studies."
+}

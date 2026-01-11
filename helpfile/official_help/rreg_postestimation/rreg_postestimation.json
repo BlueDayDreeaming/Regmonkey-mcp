@@ -1,0 +1,4 @@
+{
+  "command": "rreg_postestimation",
+  "abtract": "The `rreg_postestimation` command provides tools for analyzing results after running a robust regression (`rreg`) in Stata. It includes postestimation commands such as `predict` for generating predictions like linear predictions, standard errors, residuals, and hat matrix diagonals, and `margins` for estimating marginal effects. These tools help assess model fit and interpret regression outcomes effectively."
+}

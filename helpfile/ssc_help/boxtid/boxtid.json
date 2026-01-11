@@ -1,0 +1,4 @@
+{
+  "command": "boxtid",
+  "abtract": "boxtid is a generalization of fracpoly in which continuous rather than fractional powers of the continuous covariates are estimated. boxtid fits Box & Tidwell's (Technometrics, 1962) power transformation model to yvar with predictors in xvarlist. boxtid also fits exponential models for predictors specified in expon(). This is an updated version of Royston & Ambler, Stata Tech. Bull. 49, 50 (1999), and contains support routines that handle factor variables for prediction and plotting."
+}

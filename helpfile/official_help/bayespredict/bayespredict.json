@@ -1,0 +1,4 @@
+{
+  "command": "bayespredict",
+  "abtract": "Bayespredict computes Bayesian predictions from models estimated using bayesmh or Bayesian commands like bayes: var or bayes: xtreg, saving simulated outcomes from the posterior predictive distribution in a separate dataset. It can also compute posterior summaries of these outcomes and store them as new variables in the current dataset, aiding in model fit assessment."
+}

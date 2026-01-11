@@ -1,0 +1,4 @@
+{
+  "command": "spregsdm",
+  "abtract": "spregsdm estimates Maximum Likelihood Estimation Spatial Durbin Cross Sections Regression spregsdm calculates Spatial Autocorrelation, Non Normality, Heteroscedasticity, and Total, Direct, and InDirect Marginal Effects and Elasticities, spregsdm can fit continuous and truncated dependent variables models."
+}

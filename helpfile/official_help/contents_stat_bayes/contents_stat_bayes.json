@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_bayes",
+  "abtract": "The `contents_stat_bayes` command provides a listing of help files related to Bayesian statistics in Stata, offering a structured overview of available Bayesian statistical tools and resources."
+}

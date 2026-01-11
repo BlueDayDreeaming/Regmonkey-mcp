@@ -1,0 +1,4 @@
+{
+  "command": "bayes_var_postestimation",
+  "abtract": "The `bayes_var_postestimation` command provides a suite of tools for analyzing Bayesian vector autoregressive (VAR) models estimated using the `bayes: var` command in Stata. These tools include Bayesian dynamic forecasts, impulse-response functions, stability checks, and various standard Bayesian postestimation diagnostics such as convergence assessments, effective sample sizes, and predictive p-values. Additionally, it supports graphical summaries, hypothesis testing, and Bayesian predictions, enabling comprehensive model evaluation and interpretation."
+}

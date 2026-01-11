@@ -1,0 +1,4 @@
+{
+  "command": "remap",
+  "abtract": "The `remap` command is outdated and should no longer be used; refer to the documentation for updated alternatives."
+}

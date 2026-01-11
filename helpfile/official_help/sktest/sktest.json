@@ -1,0 +1,4 @@
+{
+  "command": "sktest",
+  "abtract": "The `sktest` command in Stata performs univariate tests for normality by assessing skewness and kurtosis for each variable, combining these into an overall test statistic. It requires a minimum of eight observations per variable and is distinct from `mvtest normality`, which conducts multivariate normality tests."
+}

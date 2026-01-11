@@ -1,0 +1,4 @@
+{
+  "command": "coefplot",
+  "abtract": "coefplot plots results from estimation commands or Stata matrices. Results from multiple models or matrices can be combined in a single graph. The default behavior of coefplot is to draw markers for coefficients and horizontal spikes for confidence intervals. However, coefplot can also produce various other types of graphs."
+}

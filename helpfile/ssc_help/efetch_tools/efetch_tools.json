@@ -1,0 +1,4 @@
+{
+  "command": "efetch_tools",
+  "abtract": "This module contains three commands--genefetch, pmidfetch, and snpfetch--that download genetic data from the US NCBI (National Center for Biotechnology Information) databases."
+}

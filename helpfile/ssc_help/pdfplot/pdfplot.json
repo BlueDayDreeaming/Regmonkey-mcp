@@ -1,0 +1,4 @@
+{
+  "command": "pdfplot",
+  "abtract": "pdfplot is a tool to efficiently plot the PDF of one of the above distributions with chosen parameter values. It uses twoway_function to do so. pdfplot was originally developed as a companion to gintreg, which performs maxiumum likelihood estimation on any of the same set of accepted distributions and is compatible with numerous forms of data, including point, interval, truncated, censored and grouped data."
+}

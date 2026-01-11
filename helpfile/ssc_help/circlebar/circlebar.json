@@ -1,0 +1,4 @@
+{
+  "command": "circlebar",
+  "abtract": "A Stata program for polar and stacked polar bar graphs. See the help file (help circlebar) for details after installation."
+}

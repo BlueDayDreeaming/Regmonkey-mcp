@@ -1,0 +1,4 @@
+{
+  "command": "stckar",
+  "abtract": "This package generates a stacked area graph of up to 10 variables. The variables are sorted by a summary statistic to improve the read- and comparability of the graph. It allows for (alternating) positive and negative variable values."
+}

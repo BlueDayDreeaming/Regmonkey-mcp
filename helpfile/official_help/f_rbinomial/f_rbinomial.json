@@ -1,0 +1,4 @@
+{
+  "command": "f_rbinomial",
+  "abtract": "The `f_rbinomial` command generates random variates from a binomial distribution using efficient algorithms referenced from academic literature, including methods by Kachitvichyanukul and Schmeiser (1988) and Kemp (1986), which focus on optimizing the generation of binomial random variables."
+}

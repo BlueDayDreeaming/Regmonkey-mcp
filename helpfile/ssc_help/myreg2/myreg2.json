@@ -1,0 +1,4 @@
+{
+  "command": "myreg2",
+  "abtract": "myreg2 exports regression results to a Word document after the collection command in Stata 17. It is designed for creating tables formatted like Table 2 in epidemiological journals. The command combines regression results for a sepcific exposure variable or all variables from multiple models into a single Table."
+}

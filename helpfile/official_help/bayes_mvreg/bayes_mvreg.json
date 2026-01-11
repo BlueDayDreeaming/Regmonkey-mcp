@@ -1,0 +1,4 @@
+{
+  "command": "bayes_mvreg",
+  "abtract": "The `bayes: mvreg` command in Stata fits a Bayesian multivariate regression model to multiple continuous outcomes, allowing for the estimation of relationships between multiple dependent variables and a set of predictors using Bayesian methods."
+}

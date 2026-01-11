@@ -1,0 +1,4 @@
+{
+  "command": "iis",
+  "abtract": "The commands `iis` and `tis` are outdated as of Stata 10 and have been replaced by a newer command. Users should use the updated command instead for improved functionality and compatibility."
+}

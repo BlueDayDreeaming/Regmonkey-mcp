@@ -1,0 +1,4 @@
+{
+  "command": "ctohri",
+  "abtract": "ctohri estimates the hazard ratio along with a confidence interval and Wald-type hypothesis test under the assumptions (constant baseline hazard and proportional hazards) of an Exponential (or Poisson) survival model. The force underlying censoring should be similar in both groups. Specifically, it requires six inputs: the number of participants, number of events, and total follow-up time for both the treatment and control groups. It can be used for meta-analyses when individual-level survival data are not available."
+}

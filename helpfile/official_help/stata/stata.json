@@ -1,0 +1,4 @@
+{
+  "command": "stata",
+  "abtract": "Stata is a comprehensive statistical software package offered in three editions: Stata/BE for mid-sized datasets, Stata/SE for larger datasets, and Stata/MP, the fastest edition designed for multicore and multiprocessor computers to handle the largest datasets efficiently."
+}

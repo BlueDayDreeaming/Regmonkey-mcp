@@ -1,0 +1,4 @@
+{
+  "command": "irf_graph",
+  "abtract": "The `irf_graph` command in Stata is used to visualize impulse-response functions (IRFs), dynamic-multiplier functions, and forecast-error variance decompositions (FEVDs) over time, providing graphical representations of dynamic relationships and forecast uncertainty in time-series models."
+}

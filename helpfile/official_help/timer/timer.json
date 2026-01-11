@@ -1,0 +1,4 @@
+{
+  "command": "timer",
+  "abtract": "The `timer` command in Stata allows users to manage up to 100 interval timers, enabling them to start, stop, and report timing results in seconds. It provides options to clear timers, begin and pause timings, and accumulate time across multiple intervals, with the ability to list active timers."
+}

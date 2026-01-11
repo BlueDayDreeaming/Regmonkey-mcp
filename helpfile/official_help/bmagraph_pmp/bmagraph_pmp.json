@@ -1,0 +1,4 @@
+{
+  "command": "bmagraph_pmp",
+  "abtract": "The `bmagraph_pmp` command generates graphical summaries of models visited during Bayesian model averaging (BMA), displaying posterior model probabilities (PMPs) and cumulative PMPs (CPMPs). It is particularly useful for assessing the convergence of Markov chain Monte Carlo (MCMC) processes in BMA models."
+}

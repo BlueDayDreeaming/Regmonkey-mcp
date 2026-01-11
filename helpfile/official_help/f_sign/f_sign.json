@@ -1,0 +1,4 @@
+{
+  "command": "f_sign",
+  "abtract": "The `f_sign` function in Stata is designed to determine the sign of a given value or expression. It returns 1 if the value is positive, -1 if negative, and 0 if the value is zero, providing a straightforward way to assess the sign of numerical inputs."
+}

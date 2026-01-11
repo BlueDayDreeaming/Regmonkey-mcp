@@ -1,0 +1,4 @@
+{
+  "command": "moransi",
+  "abtract": "The moransi command computes Moran's I statistic to test for global spatial autocorrelation in Stata."
+}

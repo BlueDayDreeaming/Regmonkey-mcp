@@ -1,0 +1,4 @@
+{
+  "command": "bayes_xtmlogit",
+  "abtract": "The `bayes_xtmlogit` command fits a Bayesian panel-data random-effects multinomial logit model to categorical outcomes, leveraging the capabilities of Stata's Bayesian framework to estimate parameters for multilevel data with multiple categories."
+}

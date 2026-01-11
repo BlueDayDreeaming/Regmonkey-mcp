@@ -1,0 +1,4 @@
+{
+  "command": "bayes_meintreg",
+  "abtract": "The `bayes: meintreg` command fits a Bayesian multilevel interval regression model to continuous outcomes measured as intervals, allowing for hierarchical or clustered data structures. It extends the capabilities of interval regression by incorporating random effects to account for group-level variation."
+}

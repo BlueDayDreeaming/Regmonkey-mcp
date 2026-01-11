@@ -1,0 +1,4 @@
+{
+  "command": "f_ustrnormalize",
+  "abtract": "The `f_ustrnormalize` command is a function designed to normalize Unicode strings in Stata, ensuring consistent representation by applying Unicode normalization forms. This is particularly useful for handling text data with special characters or diacritics, ensuring compatibility and accurate processing across different systems."
+}

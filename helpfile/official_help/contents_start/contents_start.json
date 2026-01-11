@@ -1,0 +1,4 @@
+{
+  "command": "contents_start",
+  "abtract": "The `contents_start` command is used to begin the listing of help files in Stata, typically used in conjunction with other commands to organize and display help file contents in a structured manner. It is part of the help file listing system, allowing users to navigate and access detailed documentation for various Stata commands and features."
+}

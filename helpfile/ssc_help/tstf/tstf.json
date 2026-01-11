@@ -1,0 +1,4 @@
+{
+  "command": "tstf",
+  "abtract": "tstf fits intervention time-series models. The command tstf is a wrapper for the arimax package in R. Therefore R needs to be installed."
+}

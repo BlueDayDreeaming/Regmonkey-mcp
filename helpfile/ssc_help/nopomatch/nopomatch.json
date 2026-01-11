@@ -1,0 +1,4 @@
+{
+  "command": "nopomatch",
+  "abtract": "This is a module to decompose the gap in an outcome between two groups using matching, following the methodology developed by Nopo (2008). nopomatch performs the matching, computes the gap decomposition and provides the standard deviation of the unexplained component of the gap."
+}

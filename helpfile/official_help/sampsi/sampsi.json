@@ -1,0 +1,4 @@
+{
+  "command": "sampsi",
+  "abtract": "The `sampsi` command in Stata is used to estimate sample size or power for statistical tests comparing two groups, applicable for both simple studies with single measurements and more complex studies involving repeated measurements. It supports comparisons of means and proportions, allowing users to specify parameters such as hypothesized values, standard deviations, and effect sizes to compute either sample size or power based on the study design and specified options."
+}

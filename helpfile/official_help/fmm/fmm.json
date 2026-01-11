@@ -1,0 +1,4 @@
+{
+  "command": "fmm",
+  "abtract": "The `fmm` prefix in Stata is used to fit finite mixture models, allowing users to estimate models that account for unobserved heterogeneity by combining multiple component models. For a comprehensive list of supported commands, refer to the `fmm estimation` documentation."
+}

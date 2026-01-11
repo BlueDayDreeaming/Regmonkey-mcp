@@ -1,0 +1,4 @@
+{
+  "command": "ir",
+  "abtract": "The `ir` command in Stata is designed for analyzing incidence-rate data, calculating point estimates and confidence intervals for the incidence-rate ratio (IRR) and incidence-rate difference (IRD). It also computes attributable or prevented fractions for both the exposed and total population, with `iri` serving as its immediate form."
+}

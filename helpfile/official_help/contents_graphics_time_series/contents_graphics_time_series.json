@@ -1,0 +1,4 @@
+{
+  "command": "contents_graphics_time_series",
+  "abtract": "The `contents_graphics_time_series` command provides a listing of help files related to creating and customizing time-series graphics in Stata, offering a comprehensive guide to visualizing temporal data."
+}

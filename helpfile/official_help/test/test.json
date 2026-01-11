@@ -1,0 +1,4 @@
+{
+  "command": "test",
+  "abtract": "The `test` command in Stata performs Wald tests for simple and composite linear hypotheses about the parameters of the most recently estimated model. It supports survey (svy) estimators, automatically adjusting the Wald test for survey data, and allows for testing hypotheses using standard Stata notation, including expressions and operators."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "power_onemean",
+  "abtract": "The `power onemean` command in Stata is used to calculate sample size, power, or target mean for a one-sample mean test. It can compute sample size for a given power and mean parameters under null and alternative hypotheses, or calculate power for a given sample size and means, or determine the target mean for a specified power and sample size. For cluster randomized designs, the cluster option is available, and for precision analysis of confidence intervals, the `ciwidth onemean` command can be used."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "spregsac",
+  "abtract": "spregsac calculates Spatial Autocorrelation, Non Normality, Heteroscedasticity, and Total, Direct, and InDirect Marginal Effects and Elasticities, spregsac can fit continuous and truncated dependent variables models."
+}

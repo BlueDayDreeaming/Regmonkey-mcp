@@ -1,0 +1,4 @@
+{
+  "command": "f_colnfreeparms",
+  "abtract": "The `f_colnfreeparms` function in Stata is designed to calculate the number of free parameters in a specified column of a matrix or dataset. It is particularly useful for statistical analyses where determining the degrees of freedom or assessing model complexity is required."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "estat_transition",
+  "abtract": "The `estat transition` command is used after fitting a model to display transition matrices, which summarize the movement between categories or states in a categorical or ordinal response variable. It is particularly useful for analyzing multinomial or ordered logit/probit models, providing insights into the probabilities of transitioning between different outcomes."
+}

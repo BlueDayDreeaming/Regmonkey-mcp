@@ -1,0 +1,4 @@
+{
+  "command": "xtmipolateu",
+  "abtract": "xtmipolateu replaces missing values in a time series, two- or multidimensional varlist with interpolated (extrapolated) ones using (SSC) mipolate, at the same time allowing the user to export related descriptive statistics (mean, sd, min and max) collected with (SSC) summarizeby (an extension of statsby for summarize with the same syntax but no \": command\") and to write corresponding tsline or xtline graphs and tables with these statistics into a new or existing report document using putdocx or putpdf, keeping it open or saving it and finishing work."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "cluster",
+  "abtract": "Stata's cluster command provides a suite of hierarchical and partition clustering methods, enabling users to analyze data or dissimilarity matrices through various linkage techniques. It also offers postclustering summarization tools, including stopping rules, dendrograms, and grouping variables, along with management utilities for organizing and manipulating cluster results. The clustermat command extends these capabilities by applying hierarchical clustering to user-supplied dissimilarity matrices."
+}

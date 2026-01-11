@@ -1,0 +1,4 @@
+{
+  "command": "ttable2",
+  "abtract": "varlist is a list of numerical variables to be tested. For each of those variables, we need to perform a standard t-test to compare the mean difference between two groups specified by {hi:by(varname)}"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "weaver",
+  "abtract": "Weaver produces dynamic reports in HTML, LaTeX, and PDF. It includes a built-in JavaScript syntax highlighter and a simplified markup language which makes writing and styling text more convenient. Weaver is primarily a new log system that can be run in parallel with Stata smcl log system. However, it is not autonomous and allows the users to select what should appear in the HTML or LaTeX log. The log can is updated in real-time and the user can create a PDF preview of the document at any point."
+}

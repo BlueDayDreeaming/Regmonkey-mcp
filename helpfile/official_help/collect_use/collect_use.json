@@ -1,0 +1,4 @@
+{
+  "command": "collect_use",
+  "abtract": "The `collect use` command loads a saved collection from a file into memory, setting it as the current collection. If no new name is specified, the collection retains the name from the file."
+}

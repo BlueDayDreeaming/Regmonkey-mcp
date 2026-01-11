@@ -1,0 +1,4 @@
+{
+  "command": "rensheet",
+  "abtract": "This program allows you to edit variable names and labels (and value labels) in a spreadsheet format, and save changes in the form of a do file."
+}

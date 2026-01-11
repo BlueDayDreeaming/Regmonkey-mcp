@@ -1,0 +1,4 @@
+{
+  "command": "f_mreldif",
+  "abtract": "The `f_mreldif` function calculates the maximum relative difference between two numeric values or matrices, which is useful for comparing numerical results and assessing convergence in iterative algorithms. It provides a robust measure of discrepancy by considering the relative scale of the values involved."
+}

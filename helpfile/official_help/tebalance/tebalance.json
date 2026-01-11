@@ -1,0 +1,4 @@
+{
+  "command": "tebalance",
+  "abtract": "The `tebalance` postestimation command provides diagnostic statistics, test statistics, and plots to evaluate whether a treatment effect estimation command successfully balanced covariates across different treatment levels."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "level",
+  "abtract": "The `level` command in Stata sets the default confidence level for confidence intervals across all commands that report them, with the initial value being 95, indicating 95% confidence intervals."
+}

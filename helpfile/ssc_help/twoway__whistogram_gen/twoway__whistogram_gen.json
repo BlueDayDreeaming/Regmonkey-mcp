@@ -1,0 +1,4 @@
+{
+  "command": "twoway__whistogram_gen",
+  "abtract": "twoway__whistogram_gen (note double underscore, then single underscore) generates a variable containing densities, fractions, percents, or frequencies of the occurrence of bins (class intervals) of s numeric variable and a corresponding variable containing bin midpoints. Its distinctive feature is support for aweights and iweights."
+}

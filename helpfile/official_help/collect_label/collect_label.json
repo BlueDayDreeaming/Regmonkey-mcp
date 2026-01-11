@@ -1,0 +1,4 @@
+{
+  "command": "collect_label",
+  "abtract": "The `collect_label` command manages dimension and level labels within a collection in Stata. It allows defining, removing, saving, loading, and listing labels for dimensions and their levels, with operations defaulting to the current collection unless specified otherwise."
+}

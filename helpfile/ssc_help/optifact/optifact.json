@@ -1,0 +1,4 @@
+{
+  "command": "optifact",
+  "abtract": "optifact is a program to find the combination of items that makes the best summated rating scale. Each possible combination of items is called a candidate scale. optifact uses common factor analysis on every candidate scale, does canonical correlation (if requested) on each of the candidate scales, and sorts the candidate scales which have only one dimension in descending order of Cronbach's alpha, for each size of scale. The alphas are not compared across scale sizes, since alpha usually increases with the addition of an item, even if that item does not significantly add to the measurement."
+}

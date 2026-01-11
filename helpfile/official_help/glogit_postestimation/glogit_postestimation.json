@@ -1,0 +1,4 @@
+{
+  "command": "glogit_postestimation",
+  "abtract": "The `glogit_postestimation` command provides a suite of postestimation tools for models estimated using `glogit`, `gprobit`, `blogit`, and `bprobit`. These tools include information criteria (AIC and BIC), likelihood-ratio tests, marginal means, predictive margins, marginal effects, predictions, residuals, influence statistics, and diagnostic measures, though some options are not applicable after certain commands."
+}

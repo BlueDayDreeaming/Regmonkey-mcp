@@ -1,0 +1,4 @@
+{
+  "command": "webdoc",
+  "abtract": "webdoc provides tools to create a HTML or Markdown document from within Stata in a weaving fashion. This is especially useful if you want to produce a HTML or Markdown document that contains Stata output."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "rotate2",
+  "abtract": "rotate2 is a wrapper for rotate. It facilitates interpretation by regrouping variables according to their loadings and using variable labels as rownames."
+}

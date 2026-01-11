@@ -1,0 +1,4 @@
+{
+  "command": "varlabdef",
+  "abtract": "varlabdef creates (or extends) a value label, with one value for each of a list of variables, and labels copied from the variable labels, variable names, or other variable attributes. This value label may be re-used in output datasets (or resultssets), with observations corresponding to the variables. Such output datasets may be created using packages such as parmest, downloadable from SSC."
+}

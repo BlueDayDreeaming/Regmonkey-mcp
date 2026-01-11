@@ -1,0 +1,4 @@
+{
+  "command": "unicode",
+  "abtract": "The `unicode` command offers tools for managing Unicode strings in Stata data, particularly useful when working with characters beyond standard ASCII (e.g., accented letters, symbols, or non-Latin scripts). It is unnecessary if your data contains only basic ASCII characters."
+}

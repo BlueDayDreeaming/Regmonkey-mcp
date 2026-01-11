@@ -1,0 +1,4 @@
+{
+  "command": "cluster_dendrogram",
+  "abtract": "The `cluster_dendrogram` command in Stata generates dendrograms, or cluster trees, to visually represent hierarchical clustering results. Dendrograms illustrate how observations are grouped at different levels of similarity or dissimilarity, with vertical line lengths indicating the strength of separation between clusters, where longer lines suggest more distinct groupings."
+}

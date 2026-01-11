@@ -1,0 +1,4 @@
+{
+  "command": "transint",
+  "abtract": "This is a Stata help file with expository material on transformations. It grows out of my teaching and advising. transint requires Stata 8. Also herewith is transint6 which requires only Stata 6."
+}

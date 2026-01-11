@@ -1,0 +1,4 @@
+{
+  "command": "misum",
+  "abtract": "misum calculates summary statistics in MI datasets. The program combines results from summarize, applying Rubin's combination rules."
+}

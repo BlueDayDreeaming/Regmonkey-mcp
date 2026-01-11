@@ -1,0 +1,4 @@
+{
+  "command": "estat_eform",
+  "abtract": "The `estat eform` command in Stata is used to display exponentiated coefficients, which are often interpreted as odds ratios, hazard ratios, or incidence rate ratios, depending on the context of the model estimated. It is typically applied after estimation commands to provide a more interpretable form of the results."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "twoway_fpfitci",
+  "abtract": "The `twoway fpfitci` command in Stata estimates a fractional polynomial model for the relationship between `yvar` and `xvar`, calculates the predicted values, and visualizes the resulting curve along with the confidence interval for the mean prediction."
+}

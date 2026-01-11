@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_epidemiology",
+  "abtract": "The `contents_stat_epidemiology` command provides a listing of help files related to epidemiological statistics in Stata, offering a structured overview of available statistical tools and resources for epidemiological research and analysis."
+}

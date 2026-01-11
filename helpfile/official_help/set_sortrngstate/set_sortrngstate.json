@@ -1,0 +1,4 @@
+{
+  "command": "set_sortrngstate",
+  "abtract": "The `set_sortrngstate` command in Stata allows users to manage the state of the randomizer used by the `sort` and `gsort` commands, ensuring consistent sorting behavior when tied values are present. This utility is primarily intended for advanced users who need reproducible sorting results across multiple runs, as it affects commands that rely on sorting."
+}

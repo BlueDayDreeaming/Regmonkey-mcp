@@ -1,0 +1,4 @@
+{
+  "command": "vsave",
+  "abtract": "vsave saves the Stata dataset in the Stata format implied by version control."
+}

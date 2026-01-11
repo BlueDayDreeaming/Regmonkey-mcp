@@ -1,0 +1,4 @@
+{
+  "command": "twoway_rline",
+  "abtract": "The `twoway rline` command in Stata creates a range plot that visualizes two y-variables, such as high and low values, by connecting them with lines to represent ranges like daily stock price fluctuations or confidence intervals."
+}

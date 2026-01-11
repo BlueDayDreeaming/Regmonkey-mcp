@@ -1,0 +1,4 @@
+{
+  "command": "wtpcikr",
+  "abtract": "wtpcikr computes mean and/or median willingness to pay (WTP), confidence intervals (CI) based on the Krinsky and Robb (1986) method, achieved significance levels (ASL) for testing the null hypothesis that WTP"
+}

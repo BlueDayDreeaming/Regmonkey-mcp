@@ -1,0 +1,4 @@
+{
+  "command": "hlist",
+  "abtract": "hlist lists data horizontally, that is, variables are listed as rows and observations are listed as columns. varlist must contain only numeric variables. hlist will be expensive or absurd or impossible with large numbers of variables or observations. Users are urged to consider what they are asking."
+}

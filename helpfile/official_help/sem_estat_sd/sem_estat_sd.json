@@ -1,0 +1,4 @@
+{
+  "command": "sem_estat_sd",
+  "abtract": "The `estat sd` command is used after `gsem` to display the fitted variance components as standard deviations and correlations, providing a more interpretable summary of the model's variance structure."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "irscharities",
+  "abtract": "irscharities provides a convenient method of obtaining and converting Statewide data on tax exempt organizations in the US. Currently, the program only supports importing/formatting/coding a single state file at a time, but future releases will include capability to pull area and region level collections."
+}

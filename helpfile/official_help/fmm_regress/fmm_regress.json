@@ -1,0 +1,4 @@
+{
+  "command": "fmm_regress",
+  "abtract": "The `fmm_regress` command in Stata fits finite mixtures of linear regression models, allowing for the modeling of data that may come from multiple underlying subpopulations or components. This approach is useful for analyzing datasets where the relationship between variables varies across different groups within the population."
+}

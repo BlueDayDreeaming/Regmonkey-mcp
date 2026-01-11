@@ -1,0 +1,4 @@
+{
+  "command": "grmap",
+  "abtract": "grmap is a versatile Stata command for visualizing spatial data, enabling users to create thematic maps and display spatial analysis results. It operates by first drawing a base map of a study region, then allowing users to superimpose various spatial objects (e.g., polygons, polylines, points) and additional map elements (e.g., scale bars, titles). With customizable options and proper spatial data, grmap supports diverse map types, including choropleth, proportional symbol, and pie chart maps, offering extensive control for highly tailored visualizations."
+}

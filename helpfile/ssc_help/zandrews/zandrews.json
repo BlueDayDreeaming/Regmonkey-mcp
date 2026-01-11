@@ -1,0 +1,4 @@
+{
+  "command": "zandrews",
+  "abtract": "zandrews calculates the Zivot-Andrews (JBES 1992) unit root test for a timeseries allowing for one structural break in the series, which may appear in intercept, trend or both. Various criteria for detecting the structural break are supported, and the t-statistics calculated for each breakpoint may be graphed. The routine has been modified to work with a single time series from a panel."
+}

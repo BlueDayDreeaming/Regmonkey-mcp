@@ -1,0 +1,4 @@
+{
+  "command": "appendfile",
+  "abtract": "appendfile appends a text file to a second text file."
+}

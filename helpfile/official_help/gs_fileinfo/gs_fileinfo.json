@@ -1,0 +1,4 @@
+{
+  "command": "gs_fileinfo",
+  "abtract": "The `gs_fileinfo` command determines whether a specified filename is old, asis, or live, and provides additional details such as the generating command if the file is live."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "didplacebo",
+  "abtract": "didplacebo implements placebo tests for estimating difference-in-differences (DID) models, where policy adoption may be synchronized or staggered. In particular, didplacebo performs in-time placebo tests using fake treatment times, in-space placebo tests using fake treatment units (randomly selected), and mixed placebo tests using both fake treatment units and times (both randomly selected). Moreover, didplacebo produces convenient graphs for visualization."
+}

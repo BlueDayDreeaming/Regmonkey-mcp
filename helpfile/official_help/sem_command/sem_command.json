@@ -1,0 +1,4 @@
+{
+  "command": "sem_command",
+  "abtract": "The `sem` command in Stata is used to fit structural equation models (SEMs), allowing for the estimation of complex relationships among observed and latent variables. It is the underlying command used even when models are specified through the SEM Builder interface."
+}

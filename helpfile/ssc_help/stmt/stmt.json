@@ -1,0 +1,4 @@
+{
+  "command": "stmt",
+  "abtract": "stmt fits flexible parametric survival models (Royston-Parmar models) on the log hazard scale where multiple timescales are allowed"
+}

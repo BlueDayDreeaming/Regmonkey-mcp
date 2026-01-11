@@ -1,0 +1,4 @@
+{
+  "command": "sankeyplot",
+  "abtract": "'sankeyplot' is a command that can be used to plot variables as Sankey type plots."
+}

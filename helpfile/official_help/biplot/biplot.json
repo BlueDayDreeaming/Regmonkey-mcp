@@ -1,0 +1,4 @@
+{
+  "command": "biplot",
+  "abtract": "The biplot command in Stata generates a two-dimensional visualization that simultaneously represents both observations and variables in a dataset. Observations are depicted as points, while variables are shown as arrows, allowing for the interpretation of variable relationships through the angles between arrows and the relative positions of observations. This visualization preserves the approximate distances between observations and uses the cosine of the angle between variable arrows to approximate their correlations."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "pca2",
+  "abtract": "pca2 applies the Principal Component Analysis (PCA) to a set of different variables, or to a set of GMM-style lags of the same variable, or to a set of lags of different variables. PCA is aimed at data reduction and consists of an eigenvalue-eigenvector decomposition of the correlation or covariance matrix of the variables in order to obtain a set of orthogonal linear combinations of the original variables that account for most of the variability in the original data."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "frame_put",
+  "abtract": "The `frame_put` command copies selected variables or observations from the current frame to a specified frame, leaving the original data unchanged. It functions similarly to Stata's `keep` command but instead of modifying the current frame, it creates a copy in a new frame."
+}

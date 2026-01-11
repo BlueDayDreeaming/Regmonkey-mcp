@@ -1,0 +1,4 @@
+{
+  "command": "power_oneslope",
+  "abtract": "The `power oneslope` command in Stata calculates sample size, power, or the target slope coefficient for a test of a slope in a simple linear regression. It can compute sample size given power and the slope coefficient, power given sample size and the slope coefficient, or the target slope coefficient given sample size, power, and the null hypothesis coefficient."
+}

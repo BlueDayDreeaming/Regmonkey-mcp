@@ -1,0 +1,4 @@
+{
+  "command": "t2docx",
+  "abtract": "varlist is a list of numerical variables to be tested. For each of those variables, we need to perform a standard t-test to compare it's mean difference between two groups specified by option by(groupvar). groupvar must be a dichotomous variable for the sample specified by [if] and [in]."
+}

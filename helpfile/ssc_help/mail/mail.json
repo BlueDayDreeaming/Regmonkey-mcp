@@ -1,0 +1,4 @@
+{
+  "command": "mail",
+  "abtract": "mail calls your OS's underlying sendmail program and uses it to send email. It should work on Mac OS X/Linux/Unix systems."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "gmci",
+  "abtract": "gmci Calculates geometric means, and level-specified confidence intervals, for one, or several variables at a time. This software is now available in Stata Technical Bulletin STB-41, January 1998."
+}

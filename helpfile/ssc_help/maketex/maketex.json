@@ -1,0 +1,4 @@
+{
+  "command": "maketex",
+  "abtract": "maketex creates a TeXable file from the using file, enclosing it between a preamble and \\end{document}. Preamble can be customized using available options. The file is saved as a .tex file, whatever its name was."
+}

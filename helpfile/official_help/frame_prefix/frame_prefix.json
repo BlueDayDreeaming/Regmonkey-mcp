@@ -1,0 +1,4 @@
+{
+  "command": "frame_prefix",
+  "abtract": "The `frame_prefix` command enables executing Stata commands in a different frame while keeping the current frame intact, facilitating data manipulation across multiple datasets without altering the active frame."
+}

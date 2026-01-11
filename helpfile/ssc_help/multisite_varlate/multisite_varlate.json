@@ -1,0 +1,4 @@
+{
+  "command": "multisite_varlate",
+  "abtract": "multisite_varLATE estimates and conducts inference on the variance of LATEs across sites in multi-site randomized trials studied in de Chaisemartin & Deeb (2024), and provides the ratio of the standard deviation of LATEs across sites to the average LATE. The command can also be used to estimate the variance of LATEs across strata in stratified RCTs."
+}

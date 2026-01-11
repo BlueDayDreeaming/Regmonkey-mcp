@@ -1,0 +1,4 @@
+{
+  "command": "statajava",
+  "abtract": "stata-java is a Java library of helper classes for Stata plug-ins. The SSC package contains no ado-files, and the library is meant for indirect use in other packages."
+}

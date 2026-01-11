@@ -1,0 +1,4 @@
+{
+  "command": "pcm",
+  "abtract": "pcm estimates the parameters of a Partial Credit Model (PCM) or of a Rating Scale Model (RSM). Parameters are estimated using Marginal Maximum Likelihood (MML). Several graphical representations can be easily obtained: comparison bserved and theorical Item Characteristic Curves (ICC), Map difficulty parameters/Scores, results of the split tests, and information function (for the scale and by item). pcm allow equating two sets of items."
+}

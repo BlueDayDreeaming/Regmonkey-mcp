@@ -1,0 +1,4 @@
+{
+  "command": "inten",
+  "abtract": "The `inten` command in Stata converts integers from a specified base into their decimal equivalents, facilitating the transformation of numbers represented in non-decimal systems into standard decimal format."
+}

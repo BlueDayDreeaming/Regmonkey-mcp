@@ -1,0 +1,4 @@
+{
+  "command": "cnstroke",
+  "abtract": "cnstroke can get the stroke count of any Chinese character, and the result is returned in r(cnstroke), as long as that is not empty."
+}

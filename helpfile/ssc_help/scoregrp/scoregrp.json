@@ -1,0 +1,4 @@
+{
+  "command": "scoregrp",
+  "abtract": "scoregrp performs a score test for the equality of (a) parameter(s) across groups of observations. It is a postestimation command and works after poisson, logit, logistic, probit and regress."
+}

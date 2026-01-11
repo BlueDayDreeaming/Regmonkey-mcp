@@ -1,0 +1,4 @@
+{
+  "command": "putdocx_table",
+  "abtract": "The `putdocx_table` command in Stata is used to create and modify tables within an active .docx file. It supports generating tables from various data sources, such as in-memory datasets, matrices, and estimation results, providing flexibility for integrating statistical outputs into Word documents."
+}

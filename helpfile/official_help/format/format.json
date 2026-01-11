@@ -1,0 +1,4 @@
+{
+  "command": "format",
+  "abtract": "The `format` command in Stata is used to set or display the display format for variables. It allows users to specify how numeric or string variables are presented, overriding default formats based on variable type, and can also be used to view the current formats of variables, either individually or collectively."
+}

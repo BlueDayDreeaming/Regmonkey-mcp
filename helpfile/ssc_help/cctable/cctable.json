@@ -1,0 +1,4 @@
+{
+  "command": "cctable",
+  "abtract": "Univariate case control analysis for each exposure, results are summarized into one table. One row, one exposure."
+}

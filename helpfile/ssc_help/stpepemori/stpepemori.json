@@ -1,0 +1,4 @@
+{
+  "command": "stpepemori",
+  "abtract": "stpepemori tests the equality of cumulative incidences or conditional probabilities across two groups. So varname specifying the groups to be compared can take just two values."
+}

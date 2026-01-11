@@ -1,0 +1,4 @@
+{
+  "command": "threshold_postestimation",
+  "abtract": "The `threshold_postestimation` command provides postestimation tools for models estimated using the `threshold` command in Stata. It includes the `predict` command, which generates predictions such as linear predictions, standard errors, and residuals, with options for dynamic forecasting starting at a specified time point."
+}

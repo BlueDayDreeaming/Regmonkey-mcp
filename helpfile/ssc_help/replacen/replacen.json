@@ -1,0 +1,4 @@
+{
+  "command": "replacen",
+  "abtract": "replacen executes the replace command, but checks whether exactly n observations have been modified. If not, an error is issued."
+}

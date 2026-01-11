@@ -1,0 +1,4 @@
+{
+  "command": "gdiagonal",
+  "abtract": "The `gdiagonal` command in Stata allows users to customize diagonal labels in a matrix or table, using variable labels as defaults or specifying custom labels for each variable in the varlist. Users can input a list of strings, optionally enclosed in quotes, to replace default labels, with missing entries reverting to the variable's default label."
+}

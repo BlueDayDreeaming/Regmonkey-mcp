@@ -1,0 +1,4 @@
+{
+  "command": "f_matmissing",
+  "abtract": "The `f_matmissing` function is designed to handle missing values in matrices, providing tools to identify, count, or replace missing entries within matrix structures. It is particularly useful for data cleaning and preprocessing tasks where missing data management is critical."
+}

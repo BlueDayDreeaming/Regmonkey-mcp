@@ -1,0 +1,4 @@
+{
+  "command": "fsl",
+  "abtract": "The `fsl` command is an outdated program in Stata, introduced before version 7.0, and is no longer recommended for use. It was used for translating data formats and printing log files, but alternative methods should be considered for current Stata versions."
+}

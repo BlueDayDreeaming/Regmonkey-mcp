@@ -1,0 +1,4 @@
+{
+  "command": "set_sortmethod",
+  "abtract": "The `set_sortmethod` command allows users to explicitly choose between two sorting methods in Stata: fsort (the default since Stata 17, offering faster performance) and qsort (the previous default). This command provides flexibility in selecting the sorting method based on specific needs or preferences."
+}

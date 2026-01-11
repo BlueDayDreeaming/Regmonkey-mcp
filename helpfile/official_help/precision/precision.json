@@ -1,0 +1,4 @@
+{
+  "command": "precision",
+  "abtract": "Stata operates using binary representation, storing data in float precision by default while performing calculations in double precision. This combination can lead to unexpected results until users carefully consider the implications of precision differences."
+}

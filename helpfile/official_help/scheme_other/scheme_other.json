@@ -1,0 +1,4 @@
+{
+  "command": "scheme_other",
+  "abtract": "The `scheme_other` command in Stata provides rarely-used entries for controlling text attributes such as size, style, justification, and alignment, which may be referenced by community-contributed schemes or when recasting plots. It includes composite entries for textbox styles that define various text elements like body text, headings, labels, and markers, as well as entries for horizontal and vertical text alignment."
+}

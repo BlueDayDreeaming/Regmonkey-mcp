@@ -1,0 +1,4 @@
+{
+  "command": "graph_dlg",
+  "abtract": "The `graph_dlg` command provides a graphical user interface for creating and managing various types of Stata graphs, including twoway graphs, bar graphs, dot plots, pie charts, histograms, box plots, scatterplot matrices, and tables of graphs. It also allows users to manage graphs in memory, such as renaming, copying, dropping, and describing them, as well as setting the current graph and customizing styles and schemes."
+}

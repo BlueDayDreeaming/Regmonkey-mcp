@@ -1,0 +1,4 @@
+{
+  "command": "f_bofd",
+  "abtract": "The `f_bofd` command is a function designed to compute the probability density function (PDF) of the beta distribution, which is commonly used in statistical modeling to describe random variables that are constrained to intervals. It takes parameters such as shape parameters and a value at which to evaluate the PDF, returning the corresponding density value."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "readwind",
+  "abtract": "readwind is a command to import downloaded data from the Wind database into Stata more efficiently. Note that, the work (fastreshpe) of Michael Droste helped us to solve the problem of converting the data form of long/wide into wide/long, and it's appreciated."
+}

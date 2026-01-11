@@ -1,0 +1,4 @@
+{
+  "command": "wyoung",
+  "abtract": "wyoung controls the family-wise error rate when performing multiple hypothesis tests by estimating adjusted p-values using the free step-down resampling methodology of Westfall and Young (1993). See also Jones, D., D. Molitor, and J. Reif. 2018. \"What Do Workplace Wellness Programs Do? Evidence from the Illinois Workplace Wellness Study.\" National Bureau of Economic Research Working Paper No. 24229."
+}

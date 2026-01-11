@@ -1,0 +1,4 @@
+{
+  "command": "xttacce",
+  "abtract": "Time Averaged Common Correlated Effects estimator (TACCE) for fixed-N panel data and SUR, with interactive fixed effects in the errors. The idea is to use time averages of the observables to asymptotically purge the interactive fixed effects. These averages are included as additional regressors and the resulting augmented regression model is estimated by least squares. The estimator is developed in Westerlund, Kaddoura, and Karavias (2025)."
+}

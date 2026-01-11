@@ -1,0 +1,4 @@
+{
+  "command": "estat_bubbleplot",
+  "abtract": "The `estat bubbleplot` command generates a bubble plot following a simple meta-regression with one continuous moderator, displaying effect sizes against a moderator of interest. The plot includes a regression line and confidence intervals, with marker sizes (\"bubbles\") reflecting study weights."
+}

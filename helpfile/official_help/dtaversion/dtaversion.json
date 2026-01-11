@@ -1,0 +1,4 @@
+{
+  "command": "dtaversion",
+  "abtract": "The `dtaversion` command displays the .dta file format and the Stata version associated with a specified .dta file."
+}

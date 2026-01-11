@@ -1,0 +1,4 @@
+{
+  "command": "contour",
+  "abtract": "contour draws a contour plot for a variable list on the x-axis and the observations on the y-axis. This is an update of the program published for earlier Stata graphics in STB-51 (gr40)."
+}

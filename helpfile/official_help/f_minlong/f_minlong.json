@@ -1,0 +1,4 @@
+{
+  "command": "f_minlong",
+  "abtract": "The `f_minlong` function in Stata is designed to identify the minimum value in a list of numeric arguments, ensuring that the result is stored as a long integer type. It is particularly useful for handling large numbers that require the precision and range of a long integer."
+}

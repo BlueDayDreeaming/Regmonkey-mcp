@@ -1,0 +1,4 @@
+{
+  "command": "bayes_heckprobit",
+  "abtract": "The `bayes: heckprobit` command fits a Bayesian sample-selection probit regression model to a binary outcome that is partially observed, accounting for selection bias in the data. It extends the standard probit model by incorporating a selection equation to handle cases where the outcome is only observed for a subset of the population."
+}

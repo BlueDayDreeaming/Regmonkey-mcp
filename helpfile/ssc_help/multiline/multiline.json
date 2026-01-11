@@ -1,0 +1,4 @@
+{
+  "command": "multiline",
+  "abtract": "multiline by default plots yvars against xvar as a series of line plots in separate panels. A common application is to multiple time series, especially those measured in different units and/or on very different scales."
+}

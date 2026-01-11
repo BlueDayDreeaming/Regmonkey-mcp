@@ -1,0 +1,4 @@
+{
+  "command": "heckpoisson",
+  "abtract": "The `heckpoisson` command fits a Poisson regression model that accounts for endogenous sample selection, addressing issues such as nonignorability of selection or missing not at random data. Unlike standard Poisson models, it does not assume equidispersion, allowing for more flexible modeling of count data with selection bias."
+}

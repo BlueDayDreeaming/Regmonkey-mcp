@@ -1,0 +1,4 @@
+{
+  "command": "heckoprobit",
+  "abtract": "The `heckoprobit` command in Stata fits maximum-likelihood ordered probit models that account for sample selection bias, allowing for the estimation of relationships between ordinal outcomes and predictors while addressing potential selection effects."
+}

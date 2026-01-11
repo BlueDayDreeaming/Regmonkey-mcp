@@ -1,0 +1,4 @@
+{
+  "command": "baplot",
+  "abtract": "baplot produces Bland-Altman plots, that is, plots of the difference of paired variables versus their average. This is a revised version of the routine, originally published in STB-55."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "eregress_predict",
+  "abtract": "This command demonstrates how to generate new variables that store observation-level predictions following the estimation of models using the `eregress` or `xteregress` commands in Stata."
+}

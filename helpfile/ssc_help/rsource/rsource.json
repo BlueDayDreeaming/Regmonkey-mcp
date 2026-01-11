@@ -1,0 +1,4 @@
+{
+  "command": "rsource",
+  "abtract": "The program rsource runs the Rterm command of R from inside Stata, using an R source file, if R is installed on the user's system. The output and/or the source file can be listed to the Stata log file and/or to the Stata Results window in an interactive Stata session. If the R directory on the user's system is not on the user's default path, then the user must set the global macro Rterm_path to contain the path for the Rterm command, possibly in the profile.do file (see on-line help for details)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "cvplot",
+  "abtract": "`cvplot` generates a graph of the cross-validation (CV) function following a lasso fit, allowing users to visualize the CV performance for models estimated using commands like `lasso`, `elasticnet`, `sqrtlasso`, or `telasso`, with options for different selection criteria such as CV, adaptive, BIC, or no selection."
+}

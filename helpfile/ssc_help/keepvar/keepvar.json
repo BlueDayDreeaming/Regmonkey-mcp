@@ -1,0 +1,4 @@
+{
+  "command": "keepvar",
+  "abtract": "keepvar, a wrapper for Stata's keep and order, keeps variables in the order of their appearance in a varlist."
+}

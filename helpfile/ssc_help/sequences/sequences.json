@@ -1,0 +1,4 @@
+{
+  "command": "sequences",
+  "abtract": "sequences is a versatile alternative to official Stata's egen seq() for generating numerical sequences. In contrast to egen seq(), sequences can generate sequences when there are currently no observations in the data (_N == 0), and sequences accepts non-integer values for from(), to(), and by() options, thereby generating non-integer sequences. Like egen seq(), sequences can generate sequences which are negative, or span from negative to positive values."
+}

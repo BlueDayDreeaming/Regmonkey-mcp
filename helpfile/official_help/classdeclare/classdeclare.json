@@ -1,0 +1,4 @@
+{
+  "command": "classdeclare",
+  "abtract": "The `classdeclare` command defines a new Stata class by specifying its structure, member variables, and member programs in a file named `classname.class`. This file typically includes a version statement, declarations of member variables, and code for member programs, all structured within a defined format."
+}

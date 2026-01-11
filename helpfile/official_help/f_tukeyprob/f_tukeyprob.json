@@ -1,0 +1,4 @@
+{
+  "command": "f_tukeyprob",
+  "abtract": "The `f_tukeyprob` command calculates probabilities associated with Tukey's studentized range distribution, which is used for multiple comparisons in statistical inference, particularly in the context of simultaneous hypothesis testing. This function is based on the methodology described by Miller (1981) in \"Simultaneous Statistical Inference.\""
+}

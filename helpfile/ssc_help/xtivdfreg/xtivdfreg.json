@@ -1,0 +1,4 @@
+{
+  "command": "xtivdfreg",
+  "abtract": "xtivdfreg implements the two-stage instrumental variables estimator for large-T panel data models, as developed by Norkute, Sarafidis, Yamagata, and Cui (J. Econometrics, 2021). The instruments are defactored to control for a multifactor error structure. Heterogeneous slope coefficients can be allowed using a mean-group estimator. The command accommodates unbalanced panel data and permits highly flexible instrumentation strategies. spxtivdfreg implements an extended version of the estimator for spatial panel data models. The calculation of direct, indirect, and total impacts is implemented as a postestimation feature."
+}

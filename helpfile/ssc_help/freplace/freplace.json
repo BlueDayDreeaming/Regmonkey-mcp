@@ -1,0 +1,4 @@
+{
+  "command": "freplace",
+  "abtract": "This package provides a batch process to replace the oldpattern of all file_extension type of files in current directory to the newpattern."
+}

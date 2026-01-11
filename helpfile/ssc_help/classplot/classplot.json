@@ -1,0 +1,4 @@
+{
+  "command": "classplot",
+  "abtract": "classplot graphs predicted probability and empirical values after a binary response model. It is an extension of estat classification and provides a simple way to search for cut-off values."
+}

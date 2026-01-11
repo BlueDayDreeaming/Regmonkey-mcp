@@ -1,0 +1,4 @@
+{
+  "command": "cnreg",
+  "abtract": "The `cnreg` command in Stata fits a censored normal regression model, allowing for both observed and censored data in the dependent variable. It accommodates varying censoring values across observations, making it suitable for analyzing data with upper or lower bounds."
+}

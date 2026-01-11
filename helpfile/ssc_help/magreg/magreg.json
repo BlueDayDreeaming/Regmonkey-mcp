@@ -1,0 +1,4 @@
+{
+  "command": "magreg",
+  "abtract": "magreg estimates the maximum agreement regression model specified in varlist."
+}

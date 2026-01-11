@@ -1,0 +1,4 @@
+{
+  "command": "probcalc",
+  "abtract": "probcalc calculates the probability mass function for the discrete binomial and Poisson distributions and the probability density function for the continuous normal distribution. Output is written to the display in a format useful for learning probability calculations."
+}

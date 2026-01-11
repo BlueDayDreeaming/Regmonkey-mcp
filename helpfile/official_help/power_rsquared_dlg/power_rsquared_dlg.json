@@ -1,0 +1,4 @@
+{
+  "command": "power_rsquared_dlg",
+  "abtract": "The `power_rsquared_dlg` command performs power analysis for R-squared tests, allowing users to evaluate the statistical power of tests for all coefficients or a subset of coefficients in a regression model. This tool is particularly useful for planning studies or assessing the adequacy of sample sizes in regression analyses."
+}

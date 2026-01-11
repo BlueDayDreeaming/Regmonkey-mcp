@@ -1,0 +1,4 @@
+{
+  "command": "eclpci",
+  "abtract": "eclpci calculates exact and approximate confidence limits for a Poisson count (#obs). It provides a Standardized Mortality Ratio (SMR=#obs/#exp) and its confidence limits if the expected number of events (#exp) is specified. It is an immediate command."
+}

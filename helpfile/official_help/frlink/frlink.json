@@ -1,0 +1,4 @@
+{
+  "command": "frlink",
+  "abtract": "frlink is a command that facilitates the creation and management of links between datasets in different frames, enabling variables from one frame to be accessed by another, thereby enhancing data integration and analysis capabilities."
+}

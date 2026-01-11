@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_factor",
+  "abtract": "The `contents_stat_factor` command provides a listing of help files related to factor analysis and related statistical methods in Stata, offering a structured overview of available resources for users working with factor analysis techniques."
+}

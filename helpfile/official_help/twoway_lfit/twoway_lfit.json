@@ -1,0 +1,4 @@
+{
+  "command": "twoway_lfit",
+  "abtract": "The `twoway lfit` command in Stata performs a linear regression of the dependent variable (`yvar`) on the independent variable (`xvar`) and plots the resulting regression line, providing a visual representation of the linear relationship between the two variables."
+}

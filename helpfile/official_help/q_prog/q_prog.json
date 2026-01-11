@@ -1,0 +1,4 @@
+{
+  "command": "q_prog",
+  "abtract": "The `q_prog` command provides access to datasets included in the Stata Programming Reference Manual, Release 18, which are designed to illustrate various programming features in Stata. These datasets are tailored for educational purposes and should not be used for actual data analysis. Examples include `auto.dta`, `maccumxmpl.dta`, `labtech.dta`, `homework.dta`, `gower.dta`, and `test.dta`."
+}

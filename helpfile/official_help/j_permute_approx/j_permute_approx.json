@@ -1,0 +1,4 @@
+{
+  "command": "j_permute_approx",
+  "abtract": "The `j_permute_approx` command calculates approximate standard errors and confidence intervals for two-sided p-values derived from permutation tests. It uses an ad hoc method to estimate these values by doubling the count of the minimum one-sided p-value and assuming its distribution is approximately binomial, then applying Wald-based confidence intervals. One-sided p-values and their exact confidence intervals are computed directly from the binomial distribution."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "scheme_sj",
+  "abtract": "The `scheme_sj` command in Stata applies the official scheme used by the Stata Journal, defining the overall appearance of graphs according to its design standards."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "orse",
+  "abtract": "orse allows you to save the odds ratios for logit and ordered logit models as Stata matrices. It also saves the standard errors of the odds ratios. These statistics are displayed on the output if the or option is used in logit and ologit, but are not otherwise accessible. Optionally, orse can save these statistics with the saved estimates for display by estout. That option requires that estout is installed."
+}

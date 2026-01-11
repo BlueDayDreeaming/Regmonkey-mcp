@@ -1,0 +1,4 @@
+{
+  "command": "unabcmd",
+  "abtract": "The `unabcmd` command checks whether a given name or abbreviation corresponds to a valid Stata command, including both built-in commands and ado-files. If valid, it returns the unabbreviated command name in `r(cmd)`; otherwise, it displays an error message."
+}

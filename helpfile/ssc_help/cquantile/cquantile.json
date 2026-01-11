@@ -1,0 +1,4 @@
+{
+  "command": "cquantile",
+  "abtract": "cquantile generates corresponding quantiles, namely, those quantiles that would be shown on a quantile-quantile plot, as in qqplot. Given either two numeric variables, or one numeric variable and one grouping variable defining two groups, two new variables are generated containing the quantiles."
+}

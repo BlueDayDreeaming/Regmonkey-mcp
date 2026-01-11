@@ -1,0 +1,4 @@
+{
+  "command": "f_dgammapdada",
+  "abtract": "The `f_dgammapdada` function calculates the derivative of the digamma function with respect to its parameter, which is useful in statistical computations involving gamma distributions and related functions. It provides a precise numerical approximation for the second derivative of the logarithm of the gamma function."
+}

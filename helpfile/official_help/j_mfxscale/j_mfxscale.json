@@ -1,0 +1,4 @@
+{
+  "command": "j_mfxscale",
+  "abtract": "The `j_mfxscale` command addresses issues with numerical stability when calculating marginal effects and their standard errors in Stata. It provides guidance on rescaling variables to help `mfx` find suitable changes in coefficients, especially when small changes in coefficients lead to large changes in marginal effects, which can hinder accurate derivative approximations. Rescaling variables by dividing or multiplying them by a constant ensures that marginal effects and standard errors are adjusted proportionally, maintaining the same test statistics and p-values."
+}

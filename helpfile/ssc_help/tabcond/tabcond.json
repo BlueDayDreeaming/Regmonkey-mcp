@@ -1,0 +1,4 @@
+{
+  "command": "tabcond",
+  "abtract": "tabcond tabulates frequencies satisfying up to 5 specified conditions. Zero frequencies are shown explicitly. There are two syntaxes. With tabcond groups, the rows of the table show the distinct groups of varname and the columns show the frequencies of observations satisfying specified conditions. With tabcond variables, the rows of the table show the variables specified and the columns show the frequencies of observations satisfying specified conditions: the conditions must each include a wildcard @ for which is substituted in turn each variable name."
+}

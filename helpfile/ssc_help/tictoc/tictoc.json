@@ -1,0 +1,4 @@
+{
+  "command": "tictoc",
+  "abtract": "tic & toc are Matlab-style commands for measuring elapsed time"
+}

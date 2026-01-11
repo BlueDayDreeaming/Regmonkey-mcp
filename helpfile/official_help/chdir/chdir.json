@@ -1,0 +1,4 @@
+{
+  "command": "chdir",
+  "abtract": "The `chdir` command is outdated in Stata, and users should use the `cd` command as a synonym for changing directories. For more information, refer to the help documentation for `cd`."
+}

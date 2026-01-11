@@ -1,0 +1,4 @@
+{
+  "command": "lmhmss2",
+  "abtract": "lmhmss2 computes 2SLS-IV Heteroscedasticity Machado-Santos-Silva Test"
+}

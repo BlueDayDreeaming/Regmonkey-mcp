@@ -1,0 +1,4 @@
+{
+  "command": "dta_114",
+  "abtract": "The abstract for the `dta_114` command help file is as follows: This section describes the structure of Stata's .dta file format version 114, which is an older format that remains compatible with newer Stata versions. It details the technical specifications for datasets, including header information, descriptors, variable labels, and data storage, aimed at developers writing programs to read and write these files in languages like C."
+}

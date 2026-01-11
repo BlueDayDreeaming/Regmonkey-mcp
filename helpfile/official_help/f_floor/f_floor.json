@@ -1,0 +1,4 @@
+{
+  "command": "f_floor",
+  "abtract": "The `f_floor` function in Stata returns the largest integer less than or equal to the specified number, effectively rounding down to the nearest whole number. It is useful for mathematical operations requiring integer truncation."
+}

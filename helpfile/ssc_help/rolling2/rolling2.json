@@ -1,0 +1,4 @@
+{
+  "command": "rolling2",
+  "abtract": "rolling2 is identical to the official rolling prefix with one exception. Although not documented as such, official rolling operates separately on each panel of a panel data set. Under some circumstances, you may want to estimate a model (such as a linear regression) pooling all data available during a fixed window, generating a single set of coefficients. This can be achieved by rolling2 with the onepanel option. Without that option, rolling2 produces the same results as official rolling."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "eivreg",
+  "abtract": "The `eivreg` command in Stata fits errors-in-variables regression models, accounting for measurement error in one or more independent variables. It requires an estimate of each variable's reliability or assumes error-free measurement for those without such estimates."
+}

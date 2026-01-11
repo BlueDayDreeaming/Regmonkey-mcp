@@ -1,0 +1,4 @@
+{
+  "command": "bootstrap_options",
+  "abtract": "The `bootstrap_options` in Stata's `svy` command allow for additional settings when conducting bootstrap variance estimation, providing greater flexibility and control over the estimation process. For a comprehensive explanation of these options, refer to the `svy bootstrap` documentation."
+}

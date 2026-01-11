@@ -1,0 +1,4 @@
+{
+  "command": "power_oneway",
+  "abtract": "The `power_oneway` command in Stata is used to calculate sample size, power, or effect size for one-way ANOVA. It defaults to computing sample size based on specified power and effect size but can also determine power or effect size given other parameters, such as sample size, number of groups, and desired power."
+}

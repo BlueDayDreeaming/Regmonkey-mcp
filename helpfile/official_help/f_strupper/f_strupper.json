@@ -1,0 +1,4 @@
+{
+  "command": "f_strupper",
+  "abtract": "The `f_strupper` command is used to convert Unicode characters in a string to uppercase. It provides functionality to manipulate string data by transforming character cases, specifically targeting uppercase conversion."
+}

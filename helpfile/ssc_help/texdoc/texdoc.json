@@ -1,0 +1,4 @@
+{
+  "command": "texdoc",
+  "abtract": "texdoc provides tools to create a LaTeX document from within Stata in a weaving fashion. This is especially useful if you want to produce a LaTeX document that contains Stata output, such as, e.g., a Stata Journal article or solutions to statistics homework assignments."
+}

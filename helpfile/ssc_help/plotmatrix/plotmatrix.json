@@ -1,0 +1,4 @@
+{
+  "command": "plotmatrix",
+  "abtract": "This command will display the values of a matrix using twoway rarea. Each value of the matrix will be represented by a coloured rectangular block. A legend is automatically created using percentiles but the user can also specify how to split the data."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_invchi2tail",
+  "abtract": "The `f_invchi2tail` function in Stata calculates the inverse of the chi-squared distribution, returning the value of the chi-squared statistic for a given probability and degrees of freedom. This function is useful for statistical inference, particularly in hypothesis testing and confidence interval estimation."
+}

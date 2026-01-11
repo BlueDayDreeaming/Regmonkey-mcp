@@ -1,0 +1,4 @@
+{
+  "command": "inspect",
+  "abtract": "The `inspect` command in Stata offers a concise overview of a numeric variable, highlighting counts of negative, zero, and positive values, integers, nonintegers, unique values, and missing values, along with a small histogram, to help users quickly understand the characteristics of unfamiliar data."
+}

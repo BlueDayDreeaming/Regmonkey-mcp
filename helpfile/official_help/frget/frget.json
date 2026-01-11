@@ -1,0 +1,4 @@
+{
+  "command": "frget",
+  "abtract": "The `frget` command copies variables and their metadata from a linked frame to the current frame in Stata, transferring relevant observations to the appropriate locations. It is used to integrate data from one frame into another, ensuring that the copied variables align correctly with the current frame's structure."
+}

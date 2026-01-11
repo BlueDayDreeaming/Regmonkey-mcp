@@ -1,0 +1,4 @@
+{
+  "command": "smcfcs",
+  "abtract": "smcfcs implements multiple imputation of covariates by substantive model compatible fully conditional specification. This approach modifies the popular fully conditional specification (chained equations) approach to multiple imputation, by ensuring that each covariate is imputed from a model which is compatible with a user specified substantive model. This is particularly useful when the latter contains interactions or non-linear covariate effects, where conventional approaches may lead to biased estimates. At present linear, logistic and Cox proportional hazards substantive models are supported. Competing risks can also be handled, assuming a Cox model for each cause specific hazard function."
+}

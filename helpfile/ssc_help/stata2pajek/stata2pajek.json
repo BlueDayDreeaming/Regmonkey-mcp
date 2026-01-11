@@ -1,0 +1,4 @@
+{
+  "command": "stata2pajek",
+  "abtract": "stata2pajek exports data to the \".net\" format read by Pajek, Network Workbench, and many other social network analysis packages."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "gaodeweather",
+  "abtract": "gaodeweather queries weather data in bulk through Amap Weather API (v3). This command: - Automatically processes each observation in the dataset - Supports current weather (base) and weather forecast (all) modes - Automatically creates a structured dataset with 11 meteorological variables"
+}

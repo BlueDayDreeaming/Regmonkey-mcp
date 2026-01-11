@@ -1,0 +1,4 @@
+{
+  "command": "f_poisson",
+  "abtract": "The `f_poisson` command is a function designed to calculate probabilities or other statistics related to the Poisson distribution, which is commonly used to model the number of events occurring in a fixed interval of time or space. It can be used to compute probabilities, cumulative probabilities, or other relevant measures for Poisson-distributed data."
+}

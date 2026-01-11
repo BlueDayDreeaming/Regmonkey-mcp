@@ -1,0 +1,4 @@
+{
+  "command": "anova_terms",
+  "abtract": "The `anova_terms` command provides a summary of the right-hand-side variables and terms used in an ANOVA or MANOVA model, along with information about continuous variables and specific options like `noconstant` and `cont()`. It is primarily useful for users working with Stata versions set to less than 11, as it retrieves details relevant to those settings."
+}

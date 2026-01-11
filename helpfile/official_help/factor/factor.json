@@ -1,0 +1,4 @@
+{
+  "command": "factor",
+  "abtract": "The `factor` and `factormat` commands in Stata perform factor analysis on correlation matrices, offering various methods such as principal factor, iterated principal factor, principal-component factor, and maximum-likelihood factor analyses. They display eigenvalues, factor loadings, and variable uniqueness, with `factor` working with variable data and supporting weights and subgroup analyses, while `factormat` is designed for use with correlation or covariance matrices."
+}

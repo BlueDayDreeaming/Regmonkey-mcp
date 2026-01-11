@@ -1,0 +1,4 @@
+{
+  "command": "ted",
+  "abtract": "ted estimates the \"local average treatment effect\" (LATE), the \"compliers' probabilty discontinuity\" (CPD), and \"treatment effect derivative\" (TED) for either sharp or fuzzy Regression Discontinuity (RD) models. Estimation and inference for TED are especially useful for testing the stability of LATE estimates in RD models when infinitesimal changes of the threshold value are allowed. According to Dong and Lewbel (2015) and Cerulli, et al. (2016), a TED which is significantly different from zero signals that LATE estimate is instable any time very small changes of the threshold value are considered, thus questioning the validity of RD results. In the fuzzy case, standard errors for LATE, CPD, and TED are estimated using the delta method. ted provides also a graphical representation of LATE and TED, by jointly plotting the potential outcome functions and their tangents at threshold."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "j_table_cmd_results",
+  "abtract": "The `j_table_cmd_results` command allows users to specify and include specific results from Stata commands in a table. These results can include predefined identifiers stored in `r()` or `e()` (e.g., `r(mean)` or `e(chi2)`), as well as custom named expressions derived from these identifiers. By default, numeric scalars from `r()` for r-class commands and `_r_b` for e-class commands are included, but users can customize the list to suit their needs."
+}

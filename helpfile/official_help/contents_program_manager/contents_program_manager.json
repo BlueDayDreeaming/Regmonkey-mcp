@@ -1,0 +1,4 @@
+{
+  "command": "contents_program_manager",
+  "abtract": "The `contents_program_manager` command provides a structured listing of help files related to programming in Stata, offering an organized overview of available documentation for programming tasks."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "outwrite",
+  "abtract": "outwrite reads multiple regressions saved with estimates store, consolidates them into a single table, and exports the results to a .xlsx, .xls, .csv, or .tex file. Alternatively, as a programming command, it will accept a single matrix and print that; it will also look for matrix_STARS and affix that number of stars to each cell."
+}

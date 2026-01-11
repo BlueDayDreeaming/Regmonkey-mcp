@@ -1,0 +1,4 @@
+{
+  "command": "nbfit",
+  "abtract": "nbfit fits a negative binomial distribution to a single variable by the method of maximum likelihood. Frequency weights may be used to fit variables given in frequency distribution form."
+}

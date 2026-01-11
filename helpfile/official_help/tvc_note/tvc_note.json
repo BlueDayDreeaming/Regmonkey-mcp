@@ -1,0 +1,4 @@
+{
+  "command": "tvc_note",
+  "abtract": "This abstract demonstrates an alternative method for handling time-varying covariates in Stata by manually splitting the data at failure times using `stsplit` and generating interaction terms, offering flexibility for additional features beyond the standard approach."
+}

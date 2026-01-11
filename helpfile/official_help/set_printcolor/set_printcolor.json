@@ -1,0 +1,4 @@
+{
+  "command": "set_printcolor",
+  "abtract": "The `set_printcolor` command in Stata controls how colors are managed when graphs are printed, while `set_copycolor` (available on Mac and Windows) specifies how colors are handled when graphs are copied to the clipboard. The `query graphics` command displays the current graphics settings."
+}

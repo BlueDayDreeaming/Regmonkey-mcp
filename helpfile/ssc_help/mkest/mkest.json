@@ -1,0 +1,4 @@
+{
+  "command": "mkest",
+  "abtract": "mkest provides a fast and easy way to convert variables into estimates matrices e(b) and e(V). mkest thus facilitates exporting of variables into non-Stata format through programs such as est_table, xml_tab, or outreg2."
+}

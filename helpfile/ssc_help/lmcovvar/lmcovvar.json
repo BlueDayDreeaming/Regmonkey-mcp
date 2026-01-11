@@ -1,0 +1,4 @@
+{
+  "command": "lmcovvar",
+  "abtract": "lmcovvar computes (VAR) Breusch-Pagan Diagonal Covariance Matrix Test after var command"
+}

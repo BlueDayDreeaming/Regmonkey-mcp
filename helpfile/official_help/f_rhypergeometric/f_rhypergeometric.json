@@ -1,0 +1,4 @@
+{
+  "command": "f_rhypergeometric",
+  "abtract": "The `f_rhypergeometric` command generates random variates from a hypergeometric distribution, utilizing algorithms developed by Kachitvichyanukul and Schmeiser, which are based on efficient computational methods for simulating hypergeometric random variables. These methods are rooted in earlier work on generating Poisson, binomial, and hypergeometric variates, as detailed in Kachitvichyanukul's PhD thesis and subsequent journal publication."
+}

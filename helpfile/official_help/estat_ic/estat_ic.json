@@ -1,0 +1,4 @@
+{
+  "command": "estat_ic",
+  "abtract": "The `estat_ic` command calculates various information criteria, including Akaike's Information Criterion (AIC), consistent Akaike's Information Criterion (CAIC), corrected Akaike's Information Criterion (AICc), and Schwarz's Bayesian Information Criterion (BIC), to evaluate model fit and compare different models."
+}

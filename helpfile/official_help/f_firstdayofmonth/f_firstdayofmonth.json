@@ -1,0 +1,4 @@
+{
+  "command": "f_firstdayofmonth",
+  "abtract": "The `f_firstdayofmonth` function in Stata is designed to calculate the first day of the month for a given date. It takes a date variable as input and returns the date corresponding to the first day of the month in which the input date falls. This function is useful for data manipulation tasks that require monthly aggregation or analysis based on the start of a month."
+}

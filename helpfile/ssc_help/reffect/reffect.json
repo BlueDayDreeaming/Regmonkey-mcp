@@ -1,0 +1,4 @@
+{
+  "command": "reffect",
+  "abtract": "Pearson's r effect size computations for main effects and interactions after running anova."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "ccmpre",
+  "abtract": "ccmpre calculates proportional reduction in error measures for Cultural Consensus Models (CCM) (Romney, Batchelder, and Weller 1986). These 0/1 normed measures summarize the extent to which the responses to items analyzed with a CCM can be predicted better by using the key and the competence scores from the CCM results than they can be by prediction using various marginal guessing models."
+}

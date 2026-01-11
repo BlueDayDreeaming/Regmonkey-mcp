@@ -1,0 +1,4 @@
+{
+  "command": "doubleb",
+  "abtract": "This command uses maximum likelihood (under the assumption of normality) to estimate the double-bounded dichotomous choice model for contingent valuation proposed by Hanemann, Loomis and Kanninen (1991)."
+}

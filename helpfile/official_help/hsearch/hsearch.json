@@ -1,0 +1,4 @@
+{
+  "command": "hsearch",
+  "abtract": "The `hsearch` command in Stata searches help files for specified keywords and displays a clickable list of results in the Viewer. Using the `build` option rebuilds the help index before performing the search, while `hsearch, build` alone rebuilds the index without conducting a search."
+}

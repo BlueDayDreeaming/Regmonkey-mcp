@@ -1,0 +1,4 @@
+{
+  "command": "f_get",
+  "abtract": "The `f_get` matrix function retrieves a copy of an internal Stata system matrix, offering a way to access matrices that are otherwise available through direct references to estimation results, such as coefficient vectors (e(b)), variance-covariance matrices (e(V)), and constraints matrices (e(Cns)). This function is particularly useful for accessing system matrices programmatically when direct references are not sufficient."
+}

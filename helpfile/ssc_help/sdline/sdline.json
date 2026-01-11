@@ -1,0 +1,4 @@
+{
+  "command": "sdline",
+  "abtract": "sdline produces a scatter plot of yvar versus xvar with the SD line or reduced major axis superimposed. This line goes through the intersection of the means and has slope given by sign of corr(xvar, yvar) * (SD of yvar) / (SD of xvar)."
+}

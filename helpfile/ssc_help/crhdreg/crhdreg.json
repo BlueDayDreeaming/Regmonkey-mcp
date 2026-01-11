@@ -1,0 +1,4 @@
+{
+  "command": "crhdreg",
+  "abtract": "crhdreg estimates high-dimensional regressions and high-dimensional IV regressions with one-way or two-way cluster-robust standard errors based on Chiang, Kato, Ma and Sasaki (JBES, 2022). The high-dimensional regression estimation is executed by the (multiway) cluster-robust double/debiased machine learning with the high-dimensional nuisance parameters estimated via the elastic net (LASSO by default)."
+}

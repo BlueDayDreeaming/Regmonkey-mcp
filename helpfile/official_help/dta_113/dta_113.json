@@ -1,0 +1,4 @@
+{
+  "command": "dta_113",
+  "abtract": "This abstract describes the .dta file format used by Stata version 11.3, detailing its structure and components such as headers, descriptors, variable labels, and data storage formats. It explains how Stata manages dataset formats across different computer systems, ensuring compatibility and ease of use for users, while also providing technical insights for developers writing programs to interact with .dta files."
+}

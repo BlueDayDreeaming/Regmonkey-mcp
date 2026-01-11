@@ -1,0 +1,4 @@
+{
+  "command": "centpow",
+  "abtract": "module to calculate degree centrality, alter-based centrality and power, and beta centrality and power for each node in a symmetric network."
+}

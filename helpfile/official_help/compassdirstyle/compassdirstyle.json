@@ -1,0 +1,4 @@
+{
+  "command": "compassdirstyle",
+  "abtract": "The `compassdirstyle` command specifies a direction, typically used within options like the `placement()` suboption of `title()` in graph commands. It allows for the specification of directional placements, with support for shorthand notations and the ability to use a list of multiple directions separated by spaces."
+}

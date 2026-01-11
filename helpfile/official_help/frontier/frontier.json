@@ -1,0 +1,4 @@
+{
+  "command": "frontier",
+  "abtract": "The `frontier` command in Stata fits stochastic production or cost frontier models, estimating parameters for a linear model with a disturbance that is a mixture of two components: a strictly nonnegative inefficiency component and a symmetric error term. It supports various distributions for the inefficiency component, including half-normal, exponential, and truncated-normal, and defaults to a production frontier model."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "svmatf",
+  "abtract": "svmatf saves a matrix as a dataset. It can be saved as a separate dataset - or it can be added to an existing dataset. This module makes use of Nicholas J. Cox' routine svmat2, which must be downloaded from STB-56."
+}

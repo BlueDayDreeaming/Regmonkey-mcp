@@ -1,0 +1,4 @@
+{
+  "command": "spregsdmxt",
+  "abtract": "spregsdmxt estimates Maximum Likelihood Estimation Spatial Panel Durbin Regression. spregsdmxt calculates Spatial Autocorrelation, Non Normality, Heteroscedasticity, and Total, Direct, and InDirect Marginal Effects and Elasticities, spregsdmxt can fit continuous and truncated dependent variables models."
+}

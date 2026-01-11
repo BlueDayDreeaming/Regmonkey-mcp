@@ -1,0 +1,4 @@
+{
+  "command": "f_has_eprop",
+  "abtract": "The `f_has_eprop` function is designed to check whether a specified property exists in an entity or dataset. It evaluates the presence of a particular attribute or characteristic, returning a logical value indicating whether the property is found. This function is useful for conditional logic and data validation tasks in Stata."
+}

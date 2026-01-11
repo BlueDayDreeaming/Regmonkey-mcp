@@ -1,0 +1,4 @@
+{
+  "command": "graph_dir",
+  "abtract": "The `graph dir` command in Stata lists the names of graphs that are currently stored in memory and those saved on disk in the current directory."
+}

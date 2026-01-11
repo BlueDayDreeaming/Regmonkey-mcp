@@ -1,0 +1,4 @@
+{
+  "command": "r2var",
+  "abtract": "r2var Computes (VAR) Overall System R2, F-Test, and Chi2-Test"
+}

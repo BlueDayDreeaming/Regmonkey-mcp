@@ -1,0 +1,4 @@
+{
+  "command": "size",
+  "abtract": "The `size` option in Stata allows you to specify the dimensions of text, markers, margins, and other graphical elements using printer points, inches, centimeters, or relative size. Sizes can be explicitly defined with unit suffixes (e.g., `12pt` for 12 printer points), while relative sizes adjust proportionally as the graph size changes."
+}

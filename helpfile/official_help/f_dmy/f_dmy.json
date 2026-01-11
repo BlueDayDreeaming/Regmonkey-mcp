@@ -1,0 +1,4 @@
+{
+  "command": "f_dmy",
+  "abtract": "The `f_dmy` function in Stata is used to create dummy variables from a categorical variable, typically for use in regression analysis or other statistical modeling. It generates a set of binary variables, each representing a category of the input variable, which can be included in models to capture the effects of different categories."
+}

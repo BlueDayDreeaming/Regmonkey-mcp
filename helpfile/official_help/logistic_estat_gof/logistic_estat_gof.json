@@ -1,0 +1,4 @@
+{
+  "command": "logistic_estat_gof",
+  "abtract": "The `logistic_estat_gof` command reports either the Pearson goodness-of-fit test or the Hosmer-Lemeshow goodness-of-fit test, which assess the fit of logistic regression models. It is applicable to estimation results from `logit`, `logistic`, or `clogit` commands and is used to evaluate how well the model fits the observed data."
+}

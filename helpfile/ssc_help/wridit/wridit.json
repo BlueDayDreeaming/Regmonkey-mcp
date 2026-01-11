@@ -1,0 +1,4 @@
+{
+  "command": "wridit",
+  "abtract": "wridit inputs a variable and generates its weighted ridits. If no weights are provided, then all weights are assumed equal to 1, so unweighted ridits are generated."
+}

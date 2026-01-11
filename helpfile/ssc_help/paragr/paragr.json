@@ -1,0 +1,4 @@
+{
+  "command": "paragr",
+  "abtract": "paragr provides a fast and easy way to compare a coefficient across different equations within an estimation. It can used to visualize the parallel assumption of ordered logit or the equality of coefficients for quantile regression, etc."
+}

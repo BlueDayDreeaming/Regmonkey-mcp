@@ -1,0 +1,4 @@
+{
+  "command": "stack",
+  "abtract": "The `stack` command rearranges data by stacking variables vertically, creating a new dataset with a total of *(Nv/Nn)* observations, where *Nv* is the number of variables in the specified list and *Nn* is the number of observations in the new variables. It also generates a new variable `_stack` to identify the groups formed during the stacking process."
+}

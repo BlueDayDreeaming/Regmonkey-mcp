@@ -1,0 +1,4 @@
+{
+  "command": "serset",
+  "abtract": "The `serset` command is used to create and manipulate sersets, which are primarily utilized by Stata's graphics system. It allows for writing sersets to files using `sersetwrite` and reading them back with `sersetread`. Sersets can store variables, including `strL` variables, but only the first 244 bytes of each value are retained. For managing multiple datasets in memory, Stata's data frames are recommended instead."
+}

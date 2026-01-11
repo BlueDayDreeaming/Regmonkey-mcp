@@ -1,0 +1,4 @@
+{
+  "command": "duncan",
+  "abtract": "duncan computes the Duncan and Duncan segregation statistic (dissimilarity index D) from individual level data."
+}

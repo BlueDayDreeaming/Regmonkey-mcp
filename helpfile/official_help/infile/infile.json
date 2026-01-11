@@ -1,0 +1,4 @@
+{
+  "command": "infile",
+  "abtract": "The `infile` command in Stata is used to read non-Stata data into memory, offering two primary methods: free-format files (without a dictionary) and fixed-format files (with a dictionary). Additional commands like `insheet`, `import`, and `import delimited` provide alternative ways to import data from disk."
+}

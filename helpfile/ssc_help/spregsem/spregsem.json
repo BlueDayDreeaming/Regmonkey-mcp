@@ -1,0 +1,4 @@
+{
+  "command": "spregsem",
+  "abtract": "spregsem estimates Maximum Likelihood Estimation Spatial Error Cross Sections Regression. spregsem calculates Spatial Autocorrelation, Non Normality, Heteroscedasticity, and Total, Direct, and InDirect Marginal Effects and Elasticities, spregsem can fit continuous and truncated dependent variables models."
+}

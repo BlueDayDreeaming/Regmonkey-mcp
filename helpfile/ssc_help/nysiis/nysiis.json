@@ -1,0 +1,4 @@
+{
+  "command": "nysiis",
+  "abtract": "nysiis calculates the nysiis codes of a string variable using the nysiis algorithm described by Taft 1970. The nysiis phonetic code is often used to facilitate record linkage when spelling mistakes in names may occur."
+}

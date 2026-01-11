@@ -1,0 +1,4 @@
+{
+  "command": "lmcovnlsur",
+  "abtract": "Stata Module to Compute Breusch-Pagan Lagrange Multiplier Diagonal Covariance Matrix Test after (NL-SUR) Regressions"
+}

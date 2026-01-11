@@ -1,0 +1,4 @@
+{
+  "command": "rcolp2mat",
+  "abtract": "rcolp2mat produces a two-way table with row or column percentages and saves results in a matrix with appropriate labels."
+}

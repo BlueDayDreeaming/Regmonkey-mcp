@@ -1,0 +1,4 @@
+{
+  "command": "dfactor",
+  "abtract": "The `dfactor` command estimates parameters of dynamic-factor models using maximum likelihood, accommodating multivariate time series data with unobserved factors that follow a vector autoregressive structure, allowing for exogenous covariates in both factor and dependent variable equations, and accounting for autocorrelation in dependent variable disturbances."
+}

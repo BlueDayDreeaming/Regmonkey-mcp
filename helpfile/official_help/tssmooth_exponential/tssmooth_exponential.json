@@ -1,0 +1,4 @@
+{
+  "command": "tssmooth_exponential",
+  "abtract": "The `tssmooth exponential` command models the trend of a variable where changes from the previous value exhibit serial correlation, specifically by assuming the first difference follows a low-order moving-average process."
+}

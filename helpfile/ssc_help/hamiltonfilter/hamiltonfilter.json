@@ -1,0 +1,4 @@
+{
+  "command": "hamiltonfilter",
+  "abtract": "hamiltonfilter calculates the Hamilton filter for a single time series or for a panel dataset. The command uses the Hamilton filter to separate a time series into trend and cyclical components. The Hamilton filter is utilized as an alternative to the Hodrick-Prescott high-pass filter. The theory behind the command hamiltonfilter is provided by Hamilton (2017). The paper also gives the criticisms of the Hodrick-Prescott filter and explains why the Hamilton filter is a superior alternative."
+}

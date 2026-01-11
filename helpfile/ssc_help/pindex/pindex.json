@@ -1,0 +1,4 @@
+{
+  "command": "pindex",
+  "abtract": "pindex computes several price index series."
+}

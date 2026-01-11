@@ -1,0 +1,4 @@
+{
+  "command": "f_tin",
+  "abtract": "The `f_tin` function is a utility in Stata that checks whether a specified value falls within a given range, returning 1 if the value is within the range and 0 otherwise. It is commonly used for conditional evaluations or data filtering based on range criteria."
+}

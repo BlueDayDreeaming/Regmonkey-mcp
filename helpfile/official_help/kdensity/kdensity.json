@@ -1,0 +1,4 @@
+{
+  "command": "kdensity",
+  "abtract": "The `kdensity` command in Stata generates kernel density estimates for a variable and optionally graphs the resulting density curve, providing a visual representation of the data's distribution."
+}

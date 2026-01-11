@@ -1,0 +1,4 @@
+{
+  "command": "bmastats_msize",
+  "abtract": "bmastats msize generates a summary of model sizes in Bayesian model averaging (BMA), weighted by prior and posterior probabilities, to evaluate overall model complexity and assess how data influences the analysis."
+}

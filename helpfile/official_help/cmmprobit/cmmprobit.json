@@ -1,0 +1,4 @@
+{
+  "command": "cmmprobit",
+  "abtract": "The `cmmprobit` command in Stata fits a multinomial probit (MNP) model that relaxes the independence of irrelevant alternatives (IIA) assumption, offering a more flexible approach to modeling choice behavior. It requires multiple observations per case, each representing a potential alternative, and supports both alternative-specific and case-specific independent variables."
+}

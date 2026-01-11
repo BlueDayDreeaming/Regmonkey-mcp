@@ -1,0 +1,4 @@
+{
+  "command": "table_regression",
+  "abtract": "This entry explains how to generate tables summarizing regression results in Stata, incorporating coefficients, standard errors, confidence intervals, and other outputs from estimation commands."
+}

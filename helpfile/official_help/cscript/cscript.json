@@ -1,0 +1,4 @@
+{
+  "command": "cscript",
+  "abtract": "The `cscript` command in Stata initializes a certification script by resetting the environment to default conditions, ensuring that each script runs independently without interference from previous runs. It performs several actions, including dropping data, value labels, macros, programs, and frames, setting `linesize` to 79, `maxiter` to 100, and `emptycells` to `keep`, to standardize the environment and prevent excessive run times for problematic models."
+}

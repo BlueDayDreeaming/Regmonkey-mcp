@@ -1,0 +1,4 @@
+{
+  "command": "rho_xtregar",
+  "abtract": "rho_xtregar estimates the autoregressive parameter for cross-sectional time-series regression models when the disturbance term is first-order autoregressive. It generalizes to the unbalanced case the method exposed in Bargava, Franzini and Narendranathan (Rev.Ec.Stud. 1982). As such, it returns r(rho_BFN). rho_xtregar can accommodate unbalanced panels whose observations are unequally spaced over time."
+}

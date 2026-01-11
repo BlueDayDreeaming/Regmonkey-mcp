@@ -1,0 +1,4 @@
+{
+  "command": "roman",
+  "abtract": "The Stata programs toroman and fromroman convert decimal numbers to and from Roman numerals. The file roman.mata contains matching Mata functions."
+}

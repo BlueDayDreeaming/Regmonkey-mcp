@@ -1,0 +1,4 @@
+{
+  "command": "qsim",
+  "abtract": "qsim provides a wrapper for the clarify (q.v.) series of programs that automates simulation with dummy variables produced by Stata's xi prefix. If xi: variables are not used, the automation process works without them. It requires Nicholas Cox' levels package, which is installed as part of this package."
+}

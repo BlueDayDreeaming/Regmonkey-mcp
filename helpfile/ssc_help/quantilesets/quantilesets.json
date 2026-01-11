@@ -1,0 +1,4 @@
+{
+  "command": "quantilesets",
+  "abtract": "quantilesets computes percentile or quantile sets. It is a wrapper for the Mata function quantile() added to Stata 19.50 on 12 November 2025. The help for quantile() and the corresponding manual entry should be consulted for more detail. Typically the user will specify one or more probability levels between 0 and 1 inclusive using the required option prob(). There are two syntaxes, for variables and for groups of observations. quantilesets by default lists its results. Although saving to a permanent dataset is optional, that is the intended key to many useful applications, graphical and otherwise."
+}

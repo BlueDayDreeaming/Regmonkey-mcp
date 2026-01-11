@@ -1,0 +1,4 @@
+{
+  "command": "oprobit",
+  "abtract": "The `oprobit` command fits ordered probit models, which analyze the relationship between an ordinal dependent variable and independent variables, assuming that higher numerical values of the dependent variable represent higher outcomes."
+}

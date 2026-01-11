@@ -1,0 +1,4 @@
+{
+  "command": "gsem_estimation_options",
+  "abtract": "The `gsem_estimation_options` control various aspects of model estimation in Stata, including setting starting values, performing numerical integration (quadrature), and determining how variance estimates are calculated."
+}

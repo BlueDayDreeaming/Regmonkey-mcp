@@ -1,0 +1,4 @@
+{
+  "command": "scmd_ttlspan",
+  "abtract": "The `scmd_ttlspan` command controls whether text objects like titles, captions, and legends are centered over the entire graph or just the plot region, allowing for customization of their horizontal span."
+}

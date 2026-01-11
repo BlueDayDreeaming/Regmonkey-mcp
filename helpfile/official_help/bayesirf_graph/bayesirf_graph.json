@@ -1,0 +1,4 @@
+{
+  "command": "bayesirf_graph",
+  "abtract": "The `bayesirf_graph` command in Stata is used to visualize Bayesian impulse-response functions (IRFs), dynamic-multiplier functions, and forecast-error variance decompositions (FEVDs) over time, providing insights into the dynamic effects of shocks in time-series models."
+}

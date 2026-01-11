@@ -1,0 +1,4 @@
+{
+  "command": "dynsimpie",
+  "abtract": "dynsimpie is a program to dynamically examine compositional dependent variables, first detailed in Philips, Rutherford, and Whitten (2015a) and used in Philips, Rutherford, and Whitten (2015b). Their modeling strategy uses an error correction model within a seemingly unrelated regression to simulate dynamic changes in each compositional dependent variable in response to a counterfactual \"shock\" to an independent variable during the simulation. The program then saves predicted average proportions of each dependent variable over time to a dataset, along with associated confidence intervals."
+}

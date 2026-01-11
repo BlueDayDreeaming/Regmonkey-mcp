@@ -1,0 +1,4 @@
+{
+  "command": "statplot",
+  "abtract": "statplot plots summary statistics. It is a wrapper for graph hbar, or bar, or dot. It is offered as an alternative command that may on occasion produce graphs that are more congenial or more convenient than those yielded by the equivalent Stata commands. The graphs produced are typically based more on axis labeling than on the use of legends, and typically are shown in one color rather than several."
+}

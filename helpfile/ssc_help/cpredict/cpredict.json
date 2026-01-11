@@ -1,0 +1,4 @@
+{
+  "command": "cpredict",
+  "abtract": "This routine provides a small extension to the built-in command predict by setting some explanatory variables to their sample mean. Hence, we can compute the conditional expectation given that some control variables are at their sample means. This can be very useful when analysing non-linear models and being interested in the relationship between one particular explanatory variable and the dependent variable."
+}

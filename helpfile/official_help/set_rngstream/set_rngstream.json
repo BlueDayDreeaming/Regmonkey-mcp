@@ -1,0 +1,4 @@
+{
+  "command": "set_rngstream",
+  "abtract": "The `set_rngstream` command in Stata specifies a unique subsequence, or stream, for the stream random-number generator to draw random numbers. This is particularly useful in parallel computing scenarios, such as bootstrap estimation or Monte Carlo simulations, where setting the same seed across machines but different streams ensures independent random number generation on each machine."
+}

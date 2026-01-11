@@ -1,0 +1,4 @@
+{
+  "command": "bcstats",
+  "abtract": "bcstats compares back check (i.e., field audit, reinterview) data and original survey data, producing a data set of comparisons. It completes enumerator checks for type 1 and type 2 variables and stability checks for type 2 and type 3 variables. See the help file for definitions of the variable types."
+}

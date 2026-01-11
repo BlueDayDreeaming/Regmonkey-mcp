@@ -1,0 +1,4 @@
+{
+  "command": "f_weibullphden",
+  "abtract": "The `f_weibullphden` command is a function designed to calculate the probability density function (PDF) for the Weibull distribution under a proportional hazards model. It is typically used in survival analysis to model time-to-event data, providing insights into the hazard rate and distribution characteristics of the data."
+}

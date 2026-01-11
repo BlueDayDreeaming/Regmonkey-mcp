@@ -1,0 +1,4 @@
+{
+  "command": "cfout",
+  "abtract": "cfout compares the dataset in memory (the master dataset) to a using dataset. It uses unique ID variables to match observations. cfout optionally saves the list of differences to file."
+}

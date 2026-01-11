@@ -1,0 +1,4 @@
+{
+  "command": "did_multiplegt_stat",
+  "abtract": "Estimation of heterogeneity-robust difference-in differences (DID) estimators, with a binary, discrete, or continuous treatment or instrument, in designs with stayers, assuming that past treatments do not affect the current outcome."
+}

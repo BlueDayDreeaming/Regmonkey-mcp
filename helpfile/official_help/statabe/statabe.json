@@ -1,0 +1,4 @@
+{
+  "command": "statabe",
+  "abtract": "Stata/BE is the basic edition of Stata, offering limited dataset capacity compared to Stata/SE and Stata/MP. It supports up to 2,048 variables and can share datasets with other editions without modification. Users can start Stata/BE via different methods depending on their operating system and query memory usage using built-in commands."
+}

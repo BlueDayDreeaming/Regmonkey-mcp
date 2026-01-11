@@ -1,0 +1,4 @@
+{
+  "command": "exampleobs",
+  "abtract": "Prints (randomly selected) example observations and optionally stores the examples in a local macro"
+}

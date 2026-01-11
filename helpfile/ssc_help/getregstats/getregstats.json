@@ -1,0 +1,4 @@
+{
+  "command": "getregstats",
+  "abtract": "getregstats computes all the statistics reported in a regression table when the user specifies the coefficient and one other statistic. This is useful in situations when a minimal amount of information is available, such as values reported in a journal article, or when those statistics are not naturally provided by some other commands in Stata, such as in tables for epidemiologists."
+}

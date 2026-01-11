@@ -1,0 +1,4 @@
+{
+  "command": "resetxt",
+  "abtract": "resetxt computes Panel Data REgression Specification Error Tests (RESET)"
+}

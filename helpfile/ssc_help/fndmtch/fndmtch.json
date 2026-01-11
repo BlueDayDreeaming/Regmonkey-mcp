@@ -1,0 +1,4 @@
+{
+  "command": "fndmtch",
+  "abtract": "fndmtch finds observations in which the value of a specified variable matches (equals) the value(s) of one or more variables in a variable list to be searched."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "bmastats",
+  "abtract": "The `bmastats` command provides various post-estimation statistics for Bayesian model averaging, including summaries of model sizes, posterior inclusion probabilities (PIPs) for predictors, measures of joint inclusion among predictors, and log predictive scores. These statistics help assess variable importance and model performance in Bayesian model selection contexts."
+}

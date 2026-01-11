@@ -1,0 +1,4 @@
+{
+  "command": "supercompress",
+  "abtract": "supercompress is a command designed for organizations that 1) work with very large datasets and 2) experience data constraints. It attempts to reduce the amount of memory used by your data by running Stata's native compress command on every Stata dataset it can find within a given folder and all of its subfolders."
+}

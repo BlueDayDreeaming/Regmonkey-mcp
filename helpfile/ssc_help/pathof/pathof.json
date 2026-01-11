@@ -1,0 +1,4 @@
+{
+  "command": "pathof",
+  "abtract": "pathof returns the absolute path of any parent directory of the current working directory."
+}

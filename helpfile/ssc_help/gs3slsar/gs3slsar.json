@@ -1,0 +1,4 @@
+{
+  "command": "gs3slsar",
+  "abtract": "gs3slsar estimates Generalized Spatial Autoregressive Three Stage Least Squares (3SLS) Cross Sections Regression and calculates Spatial Autocorrelation, Non Normality, Heteroscedasticity tests, and Marginal Effects and Elasticities"
+}

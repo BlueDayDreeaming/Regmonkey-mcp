@@ -1,0 +1,4 @@
+{
+  "command": "glogit",
+  "abtract": "The `glogit` command in Stata produces weighted least-squares estimates for grouped data, where the total number of positive responses and the total population are specified as variables. It is used for estimating logit models on blocked data, offering an alternative to maximum-likelihood estimation methods like `blogit`."
+}

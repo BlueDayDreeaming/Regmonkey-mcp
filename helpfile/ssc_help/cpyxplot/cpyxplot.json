@@ -1,0 +1,4 @@
+{
+  "command": "cpyxplot",
+  "abtract": "cpyxplot produces an array of scatter or twoway plots for yvarlist versus xvarlist. There is one plot for each y variable from yvarlist and each x variable from xvarlist. The name cpyxplot is derived from Cartesian product of y and x. cp may also be interpreted as `cross pairs'. The backslash \\ must be used to separate the yvarlist and the xvarlist. A neat arrangement of the individual graphs is produced if the number of y variables is equal to the number of x variables, or the number of y variables is 1, or the number of x variables is 1. cpyxplot requires Stata 8. cpyxplot6 is the original written for Stata 6."
+}

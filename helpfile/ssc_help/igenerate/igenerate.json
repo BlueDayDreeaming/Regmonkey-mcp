@@ -1,0 +1,4 @@
+{
+  "command": "igenerate",
+  "abtract": "igenerate generates new indicator variables from categorical predictors, including weighted effect coded interactions. Note that Stata’s built-in command contrast does this job for most coding schemes and I recommend using contrast for most situations in applied research. igenerate does, however, construct weighted effect coded interactions, something contrast cannot do. For more information on this approach see the paper “Weighted effect coded interaction effects: a novel moderated regression model for observational studies” by Te Grotenhuis et al. /2016) in the International Journal of Public Health. Furthermore, igenerate might be useful for didactical purposes."
+}

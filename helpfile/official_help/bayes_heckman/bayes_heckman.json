@@ -1,0 +1,4 @@
+{
+  "command": "bayes_heckman",
+  "abtract": "The `bayes: heckman` command in Stata fits a Bayesian sample-selection linear regression model to a partially observed continuous outcome, accounting for selection bias in the data. It extends the traditional Heckman model by incorporating Bayesian estimation methods for more flexible and robust inference."
+}

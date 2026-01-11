@@ -1,0 +1,4 @@
+{
+  "command": "tfinsert",
+  "abtract": "The tfinsert package inserts text from an instream dataset and/or an existing text file into a text file open for text input and identified by a handle recognised by the file command. This allows the user to insert text into a TeX, HTML or XML file that is being built by a Stata do-file."
+}

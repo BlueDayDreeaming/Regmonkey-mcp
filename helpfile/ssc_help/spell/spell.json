@@ -1,0 +1,4 @@
+{
+  "command": "spell",
+  "abtract": "spell is a fairly general tool for dividing sequential data into spells, according to changes of a variable or some condition defining the start of a spell or defining whatever remains true during a spell. This is version 1.7.1 of the software."
+}

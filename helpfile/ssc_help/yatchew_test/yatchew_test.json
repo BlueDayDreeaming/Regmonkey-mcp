@@ -1,0 +1,4 @@
+{
+  "command": "yatchew_test",
+  "abtract": "This program implements a non-parametric test that the expectation of Y given D is linear. The program implements both the original test proposed by Yatchew (1997) and its heteroskedasticity-robust version proposed by de Chaisemartin, D'Haultfoeuille & Gurgand (2024)."
+}

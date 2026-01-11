@@ -1,0 +1,4 @@
+{
+  "command": "collect_stars",
+  "abtract": "The `collect_stars` command facilitates the creation and management of stars to indicate the significance of results within a collection, allowing users to also include a note explaining the meaning of the stars."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "checkvar",
+  "abtract": "This command displays a table showing each value of a created variable, followed by each unique combination of values of the component variables that were used to create it, and the frequency of each combination. This command is more useful if the created and component variables have few discrete values than if they have a large number of values."
+}

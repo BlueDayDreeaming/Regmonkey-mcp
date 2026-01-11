@@ -1,0 +1,4 @@
+{
+  "command": "f_lnnormalden",
+  "abtract": "The `f_lnnormalden` function in Stata calculates the natural logarithm of the normal density function for a given value, mean, and standard deviation. It is useful for statistical computations, particularly in maximum likelihood estimation and other likelihood-based analyses where log-likelihoods are required."
+}

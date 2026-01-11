@@ -1,0 +1,4 @@
+{
+  "command": "scheme_labels",
+  "abtract": "The `scheme_labels` command defines textbox styles for labels and small labels in Stata graphs, allowing customization of text size, color, margin, justification, and alignment. Schemes can modify these styles, including the appearance of the box around the text, though such changes may affect other text elements sharing the same styles."
+}

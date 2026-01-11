@@ -1,0 +1,4 @@
+{
+  "command": "capture",
+  "abtract": "The `capture` command in Stata executes a specified command while suppressing all output, including error messages, and returns a zero code. The actual return code from the command is stored in the scalar `_rc`, allowing for error handling. It can also be used to suppress output for blocks of commands."
+}

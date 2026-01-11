@@ -1,0 +1,4 @@
+{
+  "command": "grxtqreg",
+  "abtract": "grxtqreg graphs the coefficients of the quantile regression for panel data. It also has the option to graph the confidence interval, the general FE (fixed effect) coefficient and the FE confidence interval on the same graph. The command is based on xtqreg. A panel variable and a time variable must be specified; use xtset."
+}

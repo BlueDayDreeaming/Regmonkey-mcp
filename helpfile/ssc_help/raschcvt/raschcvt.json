@@ -1,0 +1,4 @@
+{
+  "command": "raschcvt",
+  "abtract": "raschcvt converts and formats Stata data to produce control and data files for use in WINSTEPS, a Rasch analysis program. torumm requires Stata 7."
+}

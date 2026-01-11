@@ -1,0 +1,4 @@
+{
+  "command": "dsge_postestimation",
+  "abtract": "The `dsge_postestimation` command provides a suite of tools for analyzing and interpreting results from dynamic stochastic general equilibrium (DSGE) models estimated using the `dsge` command. It includes specialized postestimation commands for displaying policy and transition matrices, assessing system stability, and generating impulse response functions (IRFs) and forecast error variance decompositions (FEVDs). Additionally, it offers standard postestimation features like prediction options for observed and latent variables, with controls for static and dynamic forecasting."
+}

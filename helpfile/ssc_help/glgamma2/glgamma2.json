@@ -1,0 +1,4 @@
+{
+  "command": "glgamma2",
+  "abtract": "glgamma2 fits a maximum-likelihood generalized 2-parameter log-gamma regression model of depvar on indepvars, where depvar is a non-negative count variable. The program may be used to model under-dispersed Poisson count data. Under-dispersion is indicated if the scale parameter, phi, is greater than 1; values under 1 indicate over-dispersion. Other methods are available for modeling overdispersed Poisson data, including the negative binomial, but few methods are commonly available to deal with under-dispersion. glgamma2 can also be used with models having a positive continuous response."
+}

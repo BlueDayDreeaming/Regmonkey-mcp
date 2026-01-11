@@ -1,0 +1,4 @@
+{
+  "command": "classtab",
+  "abtract": "classtab reports various classification statistics and their exact confidence intervals (also known in the literature as Clopper-Pearson [1934] binomial confidence intervals) and provides a 2 x 2 classification table. classtabi is the immediate form of classtab."
+}

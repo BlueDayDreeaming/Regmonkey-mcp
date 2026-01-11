@@ -1,0 +1,4 @@
+{
+  "command": "lclogit2",
+  "abtract": "lclogit2 is an enhanced version of lclogit, and uses the EM algorithms to estimate latent class conditional logit models. Since -lclogit2- carries out its core algebraic operations in Mata, it can estimate the same model specification considerably faster than -lclogit-. -lclogit2- also makes it easier to impose linear constraints on parameters. -lclogit2- comes with a parallel command -lclogitml2- that uses usual gradient-based algorithms to estimate latent class conditional logit models."
+}

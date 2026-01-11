@@ -1,0 +1,4 @@
+{
+  "command": "pksumm",
+  "abtract": "`pksumm` calculates summary statistics based on the first four moments of pharmacokinetic measurements and assesses whether their distribution is normally distributed. It is part of the `pk` command suite for pharmacokinetic data analysis."
+}

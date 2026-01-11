@@ -1,0 +1,4 @@
+{
+  "command": "git",
+  "abtract": "git manages git repositories through a series of basic commands. It installs, updates, lists and removes git repositories containing Stata user-written programs. An alternative to sharing through ssc or net. Git repositories are saved in the same location as the ado and personal directories."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_ssc",
+  "abtract": "The `f_ssc` command is a function designed to facilitate interactions with the Stata Statistical Software Components (SSC) repository. It provides a streamlined way to search, install, and manage user-written programs and packages available through SSC, enhancing the accessibility and usability of these resources within Stata."
+}

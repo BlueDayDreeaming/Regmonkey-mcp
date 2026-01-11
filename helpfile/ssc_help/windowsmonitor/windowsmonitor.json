@@ -1,0 +1,4 @@
+{
+  "command": "windowsmonitor",
+  "abtract": "windowsmonitor send a winexec command to a Windows operating system and display the output in the Stata results window in (almost) real time. More details available at https://github.com/stan-dev/statastan."
+}

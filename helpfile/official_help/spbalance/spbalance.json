@@ -1,0 +1,4 @@
+{
+  "command": "spbalance",
+  "abtract": "The `spbalance` command checks whether panel data are strongly balanced and can optionally adjust the data to ensure balance if necessary. It requires the data to meet specific criteria for panel structure."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "ssm",
+  "abtract": "ssm is a gllamm `wrapper' that estimates by ML endogenous switching and sample selection models for binary, count, and ordinal variables. ssm accepts data in the usal wide form, has a straightforward syntax, and reports output in a manner that is easily interpretable. One important feature of ssm is that the log-likelihood can be evaluated using adaptive quadrature."
+}

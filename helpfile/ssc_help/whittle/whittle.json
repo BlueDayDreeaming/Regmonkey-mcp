@@ -1,0 +1,4 @@
+{
+  "command": "whittle",
+  "abtract": "The Whittle routine implements the local Whittle and exact local Whittle estimators of the order of fractional integration of a time series."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "odi",
+  "abtract": "odi is a program to calculate the Oswestry Disability Index using Stata. The ODI questionnaire is a 10 item questionnaire which indicates the extent to which a person's functional level is restricted by disability This algorithm supports ODI versions 1.0, 2.0, and 2.1a."
+}

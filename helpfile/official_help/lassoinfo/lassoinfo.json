@@ -1,0 +1,4 @@
+{
+  "command": "lassoinfo",
+  "abtract": "The `lassoinfo` command provides a summary of basic information about the lasso or lassos fit by any command that performs lasso estimation, offering insights into the model's structure and parameters."
+}

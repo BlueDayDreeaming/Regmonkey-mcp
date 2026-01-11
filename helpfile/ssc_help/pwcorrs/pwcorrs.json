@@ -1,0 +1,4 @@
+{
+  "command": "pwcorrs",
+  "abtract": "pwcorrs combines pwcorr and spearman into a single command that has enhanced formatting. This is a corrected version of that published and available from STB-35, from whence its help file may be downloaded. This is version 1.8.2 of the software."
+}

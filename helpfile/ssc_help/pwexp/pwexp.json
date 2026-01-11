@@ -1,0 +1,4 @@
+{
+  "command": "pwexp",
+  "abtract": "swexp fits a piecewise exponential distribution function defined by the time change(s) and end points listed in time(numlist) with the corresponding survival values of survival(numlist). These together define the implied failure rate of each defined time interval."
+}

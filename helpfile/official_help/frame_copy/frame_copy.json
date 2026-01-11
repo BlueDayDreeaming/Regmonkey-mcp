@@ -1,0 +1,4 @@
+{
+  "command": "frame_copy",
+  "abtract": "The `frame_copy` command duplicates an existing Stata frame, either by creating a new frame with a specified name or by replacing the contents of an existing frame. It copies all data and metadata from the source frame to the target frame."
+}

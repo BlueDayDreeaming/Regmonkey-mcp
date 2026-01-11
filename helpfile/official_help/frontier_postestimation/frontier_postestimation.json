@@ -1,0 +1,4 @@
+{
+  "command": "frontier_postestimation",
+  "abtract": "The `frontier_postestimation` command provides postestimation tools for frontier models, enabling users to generate predictions such as linear predictions, standard errors, and estimates of technical efficiency. These predictions can be calculated both in and out of sample, with options to specify different statistics and customize the output based on the model's structure and requirements."
+}

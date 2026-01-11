@@ -1,0 +1,4 @@
+{
+  "command": "hetoprobit",
+  "abtract": "The `hetoprobit` command fits a heteroskedastic ordered probit model, allowing the variance of the error term to vary as a function of independent variables and differ across subjects or groups, providing a more flexible approach to modeling ordinal dependent variables compared to standard ordered probit models."
+}

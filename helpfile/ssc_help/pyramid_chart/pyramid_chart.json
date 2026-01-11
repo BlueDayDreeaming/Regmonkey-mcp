@@ -1,0 +1,4 @@
+{
+  "command": "pyramid_chart",
+  "abtract": "pyramid_chart generates a population pyramid chart for a given numeric variable, with categories defined by two categorical variables. The chart displays the distribution of the numeric variable across the levels of the first categorical variable, split by the levels of the second categorical variable."
+}

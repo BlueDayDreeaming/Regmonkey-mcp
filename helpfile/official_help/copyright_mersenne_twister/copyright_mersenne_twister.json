@@ -1,0 +1,4 @@
+{
+  "command": "copyright_mersenne_twister",
+  "abtract": "The `copyright_mersenne_twister` command in Stata provides information about the use of the Mersenne Twister pseudorandom number generator, detailing its licensing history and current terms of use, which allow for unrestricted commercial and non-commercial applications under specific conditions."
+}

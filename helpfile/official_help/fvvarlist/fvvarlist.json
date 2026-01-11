@@ -1,0 +1,4 @@
+{
+  "command": "fvvarlist",
+  "abtract": "Factor variables in Stata extend standard variable lists by enabling the creation of indicator variables, interactions, and polynomials from categorical and continuous variables. They are used in estimation and postestimation commands, allowing for the specification of complex variable interactions without explicitly creating new variables in the dataset. Factor variables can also be combined with time-series operators for dynamic modeling."
+}

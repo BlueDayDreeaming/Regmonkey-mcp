@@ -1,0 +1,4 @@
+{
+  "command": "f_strtrim",
+  "abtract": "The `f_strtrim` command utilizes functions to remove Unicode whitespace and blank characters from strings, ensuring cleaner and more standardized text processing in Stata."
+}

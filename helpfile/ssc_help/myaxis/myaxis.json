@@ -1,0 +1,4 @@
+{
+  "command": "myaxis",
+  "abtract": "yaxis maps an existing \"categorical\" variable, meaning usually a numeric variable with integer codes and value labels, or equivalently a string variable, to a new variable with integer values 1 up and with value labels, sorted according to a specified criterion. The element \"axis\" arises from a leading application of the command. You have a categorical variable that would define an axis of a graph, or one dimension of a table (the rows, or the columns, say), but the existing order of categories is not ideal. Some graph and table commands offer sorting on the fly, but this command may help wherever other commands do not offer that."
+}

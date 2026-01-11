@@ -1,0 +1,4 @@
+{
+  "command": "q_tables",
+  "abtract": "The `q_tables` command provides datasets used in the Stata Customizable Tables and Collected Results Reference Manual, Release 18. These datasets are designed to demonstrate Stata features and are not intended for actual analysis. Examples include `nhanes2l.dta` and `nhanes2.dta`, which are available for exploration using the `use` and `describe` commands."
+}

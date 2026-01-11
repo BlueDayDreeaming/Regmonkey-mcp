@@ -1,0 +1,4 @@
+{
+  "command": "blockboot",
+  "abtract": "blockboot implements four bootstrap schemes for dependent timeseries data: nbb: Nonoverlapping block bootstrap of observations; see Carlstein (Ann. Stat., 1986) mbb: Moving block bootstrap of observations; see Künsch (Ann. Stat., 1989) and Liu and Singh (1992) cbb: Circular block bootstrap of observations; see Politis and Romano (1992) sbb: Stationary block bootstrap of observations; see Politis and Romano (JASA, 1994)"
+}

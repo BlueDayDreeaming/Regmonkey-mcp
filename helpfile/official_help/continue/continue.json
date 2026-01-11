@@ -1,0 +1,4 @@
+{
+  "command": "continue",
+  "abtract": "The `continue` command in Stata is used within `foreach`, `forvalues`, or `while` loops to skip the remaining commands of the current loop iteration and proceed to the next iteration. If the `break` option is specified, execution resumes with the command following the loop instead of restarting the loop."
+}

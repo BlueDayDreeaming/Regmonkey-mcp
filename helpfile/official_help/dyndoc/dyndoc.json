@@ -1,0 +1,4 @@
+{
+  "command": "dyndoc",
+  "abtract": "The `dyndoc` command in Stata converts dynamic Markdown documents, which combine formatted text with Stata commands and dynamic tags, into HTML or Word documents. It processes the Markdown text and Stata dynamic tags to generate the output, enabling the inclusion of Stata commands, output, and graphs within the formatted document."
+}

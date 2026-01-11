@@ -1,0 +1,4 @@
+{
+  "command": "gsem_fvstandard",
+  "abtract": "The `gsem_fvstandard` option in Stata's `gsem` command modifies how factor-variable levels are tracked within interaction terms when the `fvtrack` factor is active, ensuring consistent handling of factor variables in complex models."
+}

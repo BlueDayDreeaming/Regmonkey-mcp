@@ -1,0 +1,4 @@
+{
+  "command": "matwrite",
+  "abtract": "matwrite is a Stata plugin that allows the user to export data to the MATLAB MAT-file format from within Stata. \"matwrite\" allows you to export all (or selected) variables as column vectors, and all (or selected) matrices as matrices. Furthermore, the user is able to specify groups of variables to export as matrices. The compiled plugin for matwrite is only currently available for Windows systems."
+}

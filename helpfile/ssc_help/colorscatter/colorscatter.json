@@ -1,0 +1,4 @@
+{
+  "command": "colorscatter",
+  "abtract": "colorscatter Draws a scatter plot using x and y as coordinates; c is visualized as color gradient."
+}

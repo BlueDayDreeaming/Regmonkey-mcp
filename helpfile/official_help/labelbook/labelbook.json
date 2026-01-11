@@ -1,0 +1,4 @@
+{
+  "command": "labelbook",
+  "abtract": "The `labelbook` command in Stata displays information about value labels, either for specified labels or all labels in the dataset. It supports multilingual datasets by listing variables with value labels across all defined languages and offers options to prefix numeric values to labels or remove prefixes. The `uselabel` command extracts value-label information into a new dataset, facilitating further analysis or editing."
+}

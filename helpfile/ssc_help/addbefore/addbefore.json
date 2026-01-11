@@ -1,0 +1,4 @@
+{
+  "command": "addbefore",
+  "abtract": "addbefore can add number or character before a variable, and you can set the digits of the variable as well."
+}

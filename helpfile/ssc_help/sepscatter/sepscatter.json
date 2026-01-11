@@ -1,0 +1,4 @@
+{
+  "command": "sepscatter",
+  "abtract": "sepscatter produces a scatter or other twoway plot for yvar versus xvar. Points, or as recast lines, are portrayed separately according to the distinct values of a third variable."
+}

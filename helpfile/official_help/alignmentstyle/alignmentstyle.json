@@ -1,0 +1,4 @@
+{
+  "command": "alignmentstyle",
+  "abtract": "The `alignmentstyle` option in Stata specifies the vertical alignment of text within a textbox, treating the textbox as horizontal regardless of its orientation. It can be used within options like `alignment()` in commands such as `title()`, and can also be specified as a list (alignmentstylelist) for more complex configurations. Shorthand notations are available to simplify the specification of alignment styles."
+}

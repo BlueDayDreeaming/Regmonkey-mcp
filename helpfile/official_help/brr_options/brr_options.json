@@ -1,0 +1,4 @@
+{
+  "command": "brr_options",
+  "abtract": "The `brr_options` command in Stata provides additional options for performing BRR (Balanced Repeated Replication) variance estimation within the `svy` command framework. For a comprehensive understanding of these options and their usage, refer to the `svy brr` documentation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "dsginideco",
+  "abtract": "dsginideco implements the decomposition of changes in (generalized) Gini coefficients into progressivity/pro-poor growth and reranking components proposed in Jenkins and Van Kerm, Oxford Economic Papers, 2006. See the online manual (http://medim.ceps.lu/stata/dsginideco_v1.pdf) for details on methods, option descriptions and usage examples."
+}

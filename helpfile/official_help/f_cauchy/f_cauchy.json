@@ -1,0 +1,4 @@
+{
+  "command": "f_cauchy",
+  "abtract": "The `f_cauchy` command is a function in Stata that computes the probability density function (PDF) of the Cauchy distribution. It is used to evaluate the likelihood of a given value under the Cauchy distribution, which is characterized by its heavy tails and lack of defined moments."
+}

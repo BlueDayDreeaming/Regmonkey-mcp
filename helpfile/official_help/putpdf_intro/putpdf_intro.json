@@ -1,0 +1,4 @@
+{
+  "command": "putpdf_intro",
+  "abtract": "The `putpdf` suite of commands in Stata enables users to create and format PDF documents, incorporating text, images, and tables of estimation results or summary statistics. It provides tools for managing PDF files, including creating, saving, closing, and adding content such as pages, sections, paragraphs, and tables."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "dyadid",
+  "abtract": "dyadid links records in a file using IDs. Where a file contains records about multiple individuals within groups (e.g., persons within households), it creates an index variable to create specific dyads, such as spouse pairs, making it easy to create variables in ego's record containing alter's information."
+}

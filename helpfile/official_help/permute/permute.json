@@ -1,0 +1,4 @@
+{
+  "command": "permute",
+  "abtract": "The `permute` command in Stata conducts permutation tests by either generating Monte Carlo permutations or enumerating all possible distinct permutations of a specified variable. It estimates or fully determines the permutation distribution for statistics produced by a Stata command or user-written program, allowing for robust hypothesis testing."
+}

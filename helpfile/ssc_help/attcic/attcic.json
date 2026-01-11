@@ -1,0 +1,4 @@
+{
+  "command": "attcic",
+  "abtract": "attcic implements the CiC attrition corrections proposed in Ghanem et al. (J of Econometrics, 2024). These corrections exploit baseline outcome data to recover the ATT-R, ATE-R, and ATE, and can be applied to randomized experiments as well as quasi-experimental difference-in-difference designs. In addition to these corrections, attcic also reports the results of comparator approaches such as the IPW corrections, Manski bounds, and Lee bounds."
+}

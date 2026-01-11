@@ -1,0 +1,4 @@
+{
+  "command": "tebalance_box",
+  "abtract": "The `tebalance_box` command generates box plots to visually assess balance in matched samples, helping to evaluate whether covariates are similarly distributed between treatment and control groups after matching."
+}

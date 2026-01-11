@@ -1,0 +1,4 @@
+{
+  "command": "markupest",
+  "abtract": "markupest implements the markup estimation micro-approach proposed by De Loecker and Warzynski (AER, 2012), and the macro estimation routines proposed by Hall (JPE, 1988), Roeger (JPE, 1995) and Hall (WP, 2018)."
+}

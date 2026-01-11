@@ -1,0 +1,4 @@
+{
+  "command": "hotvalue",
+  "abtract": "hotvalue constructs a summated rating scale with conditional imputation of missing values."
+}

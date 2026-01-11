@@ -1,0 +1,4 @@
+{
+  "command": "f_invvech",
+  "abtract": "The `f_invvech` function in Stata is used to convert a vectorized lower triangular matrix back into a full symmetric matrix. This is particularly useful when working with covariance or correlation matrices, as it reconstructs the original symmetric matrix from its vectorized form."
+}

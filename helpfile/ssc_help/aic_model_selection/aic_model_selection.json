@@ -1,0 +1,4 @@
+{
+  "command": "aic_model_selection",
+  "abtract": "aic_model_selection performs a regression on a sequence of models adding one x-variable (in the order specified) at a time, as defined by a forward stepwise regression."
+}

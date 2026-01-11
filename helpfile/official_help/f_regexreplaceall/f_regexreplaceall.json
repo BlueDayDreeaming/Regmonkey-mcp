@@ -1,0 +1,4 @@
+{
+  "command": "f_regexreplaceall",
+  "abtract": "The `f_regexreplaceall` command in Stata allows users to perform advanced string manipulations using regular expressions, enabling tasks such as pattern matching, searching, and replacing text within strings. It leverages Stata's built-in regular expression capabilities to handle complex string operations efficiently, as demonstrated through examples involving email validation and case-insensitive replacements."
+}

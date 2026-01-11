@@ -1,0 +1,4 @@
+{
+  "command": "fmm_tobit",
+  "abtract": "The `fmm: tobit` command in Stata fits finite mixtures of tobit regression models, allowing for the analysis of data with censored outcomes by modeling the data as a combination of multiple tobit components. This approach is useful for identifying latent subgroups within the data that may have different underlying relationships between the predictors and the outcome."
+}

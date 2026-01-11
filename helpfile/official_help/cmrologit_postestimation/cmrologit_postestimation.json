@@ -1,0 +1,4 @@
+{
+  "command": "cmrologit_postestimation",
+  "abtract": "The `cmrologit_postestimation` command provides postestimation tools for the `cmrologit` model, enabling users to generate adjusted predictions, predictive margins, and marginal effects. The `predict` command is a key feature, allowing the creation of new variables containing various predictions such as probabilities, linear predictions, and standard errors, with options to customize the type of prediction and handle missing values based on the deletion method used in the original `cmrologit` estimation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "nbreg",
+  "abtract": "The `nbreg` command in Stata fits a negative binomial regression model for nonnegative count data, accommodating overdispersion by allowing the variance to exceed the mean, unlike a standard Poisson model. This approach is useful when the data exhibit greater variability than expected under a Poisson distribution. The `gnbreg` command extends this model by generalizing the parameterization of the shape parameter alpha."
+}

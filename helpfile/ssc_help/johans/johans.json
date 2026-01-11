@@ -1,0 +1,4 @@
+{
+  "command": "johans",
+  "abtract": "This command is an updated version of mlcoint, originally written by Heinecke and Morris, part of the tslib (Stata 5) time-series package, the use of which is somewhat problematic under Stata 6 or 7. This version of mlcoint implements the Johansen and Juselius maximum likelihood procedure for cointegration (the maximum eigenvalue and trace test statistics) as well as likelihood-ratio and Wald test statistics for the exclusion of variables from the cointegrating relationship. This is version 3.0 of the software, which requires Stata 7."
+}

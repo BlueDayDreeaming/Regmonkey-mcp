@@ -1,0 +1,4 @@
+{
+  "command": "rrreg",
+  "abtract": "rrreg fits a linear probability model for randomized response data."
+}

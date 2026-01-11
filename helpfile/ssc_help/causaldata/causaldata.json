@@ -1,0 +1,4 @@
+{
+  "command": "causaldata",
+  "abtract": "usecausaldata provides information about the data sets you have downloaded with the causaldata package. Currently, the list of data sets includes the data necessary to run example code in The Effect by Huntington-Klein, Causal Inference: The Mixtape by Scott Cunningham, and Causal Inference: What If? by Hernán and Robins."
+}

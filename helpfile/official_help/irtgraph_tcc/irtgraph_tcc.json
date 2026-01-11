@@ -1,0 +1,4 @@
+{
+  "command": "irtgraph_tcc",
+  "abtract": "The `irtgraph_tcc` command generates a plot of the test characteristic curve (TCC) for the IRT model that is currently fitted, illustrating the relationship between the latent trait and the expected total test score."
+}

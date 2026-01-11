@@ -1,0 +1,4 @@
+{
+  "command": "reglike",
+  "abtract": "After running regress, reglike computes the log-likelihood and puts its value into the global macro S_E_ll."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "nwassortativity",
+  "abtract": "This routine computes the assortativity coefficient for networks following Newman, M. E. (2003). Mixing patterns in networks. Physical review E, 67(2), 026126."
+}

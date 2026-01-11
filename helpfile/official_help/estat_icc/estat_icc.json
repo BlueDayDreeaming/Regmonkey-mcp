@@ -1,0 +1,4 @@
+{
+  "command": "estat_icc",
+  "abtract": "The `estat icc` command in Stata calculates and displays the intraclass correlation (ICC) for pairs of responses at each nested level of a mixed-effects model estimated using commands like `mixed`, `meintreg`, `metobit`, `melogit`, `meprobit`, `meologit`, `meoprobit`, `mecloglog`, or `meglmm` (for specific model types). ICCs are provided for random-intercept and random-coefficients models under certain conditions, but are not available for crossed-effects models or models with non-independent residual error structures."
+}

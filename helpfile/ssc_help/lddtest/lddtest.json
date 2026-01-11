@@ -1,0 +1,4 @@
+{
+  "command": "lddtest",
+  "abtract": "lddtest performs equivalence testing on logarithmic density discontinuities of running variables at the cutoff in regression discontinuity designs, as described in Fitzgerald (2024). lddtest is functionally a wrapper for McCrary's (2008) classical DCdensity command."
+}

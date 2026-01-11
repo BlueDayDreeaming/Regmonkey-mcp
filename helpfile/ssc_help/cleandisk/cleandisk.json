@@ -1,0 +1,4 @@
+{
+  "command": "cleandisk",
+  "abtract": "cleandisk is a Windows utility command that helps clean up disk space by removing temporary and unnecessary files from specified drives. By default, it cleans all default drives (C, D, E, F) unless specified otherwise."
+}

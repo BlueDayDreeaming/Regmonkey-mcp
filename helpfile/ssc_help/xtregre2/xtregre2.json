@@ -1,0 +1,4 @@
+{
+  "command": "xtregre2",
+  "abtract": "xtregre2 estimates a random effects model with weights. It is an update to Kevin McKinney's rfregk. xtregre2 only accepts aweights and the alternative variance estimators are not supported."
+}

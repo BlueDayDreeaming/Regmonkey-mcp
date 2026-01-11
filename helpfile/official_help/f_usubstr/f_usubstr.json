@@ -1,0 +1,4 @@
+{
+  "command": "f_usubstr",
+  "abtract": "The `f_usubstr` command provides functions to extract substrings from a string variable. It allows extraction based on display columns or bytes, offering flexibility in handling string data."
+}

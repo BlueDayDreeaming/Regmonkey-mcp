@@ -1,0 +1,4 @@
+{
+  "command": "winsor4",
+  "abtract": "winsor4 provides methods for handling outliers in your data by either trimming (i.,e., replacing the outliers with missing values) or winsorizing (i.e., replacing outliers with the maximum and minimum specified). Outliers can either be identified by specifying a pre-determined level in the distribution (e.g., bottom 5% and top 95%), or by using the interquartile range (IQR) method. The distribution can be computed unconditionally over the full distribution of varname, or within specified groups (e.g., for each year). Only one variable at a time is supported."
+}

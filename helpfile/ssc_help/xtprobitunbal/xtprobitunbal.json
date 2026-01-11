@@ -1,0 +1,4 @@
+{
+  "command": "xtprobitunbal",
+  "abtract": "This package contains the xtprobitunbal command that implements method discussed in Albarran et al. (2019) to estimate dynamic probit correlated random effects models with unbalanced panels. A correlated random effect model is estimated for each subpanel and then the common parameters are estimated by minimum distance. This method is asymptotically equivalent to the Maximum Likelihood (ML) estimator, but reduces its computational burden. An additional command, mgf_unbal, is also included. When run after the main estimation command, xtprobitunbal, it computes the marginal effect of an explanatory variable in the model."
+}

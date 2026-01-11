@@ -1,0 +1,4 @@
+{
+  "command": "fren",
+  "abtract": "rename all txt files in current directory. as if they're characters bad in file name, it will be changed to good."
+}

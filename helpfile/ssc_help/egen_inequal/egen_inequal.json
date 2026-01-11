@@ -1,0 +1,4 @@
+{
+  "command": "egen_inequal",
+  "abtract": "The set of programs in this package uses egen to create newvar of the optionally specified storage type equal to one of the standard inequality and Foster-Greer-Thorbecke (FGT) poverty measures."
+}

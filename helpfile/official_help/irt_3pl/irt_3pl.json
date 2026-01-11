@@ -1,0 +1,4 @@
+{
+  "command": "irt_3pl",
+  "abtract": "The `irt_3pl` command fits three-parameter logistic (3PL) models to binary items, allowing for variation in item difficulty and discrimination while accounting for the possibility of guessing."
+}

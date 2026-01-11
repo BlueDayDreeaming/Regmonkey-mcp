@@ -1,0 +1,4 @@
+{
+  "command": "netio",
+  "abtract": "The `netio` command in Stata provides tools for configuring network settings, particularly when using proxy servers. It allows users to specify proxy hostnames, ports, and authentication details, enabling seamless communication with the internet for commands like `net`, `update`, and those that read files from URLs. These settings are remembered across sessions, simplifying network operations and troubleshooting when proxy servers are involved."
+}

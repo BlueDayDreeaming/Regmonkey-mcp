@@ -1,0 +1,4 @@
+{
+  "command": "kwallis",
+  "abtract": "The `kwallis` command conducts a Kruskal-Wallis test to evaluate whether multiple samples originate from the same population, serving as a nonparametric extension of the two-sample Wilcoxon (Mann-Whitney) rank-sum test for comparing more than two groups."
+}

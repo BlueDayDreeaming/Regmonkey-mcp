@@ -1,0 +1,4 @@
+{
+  "command": "bayes_intreg",
+  "abtract": "The `bayes: intreg` command fits a Bayesian interval regression model to continuous outcomes that are measured as intervals, providing a Bayesian framework for analyzing such data."
+}

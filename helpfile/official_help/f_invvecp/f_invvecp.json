@@ -1,0 +1,4 @@
+{
+  "command": "f_invvecp",
+  "abtract": "The `f_invvecp` function computes the inverse vector of probabilities, transforming a vector of probabilities into a vector of quantiles corresponding to a specified distribution. This is useful for generating quantiles from probability values, often employed in statistical modeling and simulation tasks."
+}

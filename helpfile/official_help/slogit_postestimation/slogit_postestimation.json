@@ -1,0 +1,4 @@
+{
+  "command": "slogit_postestimation",
+  "abtract": "The `slogit_postestimation` command provides postestimation tools for models estimated using the `slogit` command, offering functionalities such as calculating marginal means, predictive margins, and average marginal effects. It also supports the creation of new variables containing predictions like probabilities, indexes for specific outcomes, and standard errors, with options to specify outcomes and dimensions."
+}

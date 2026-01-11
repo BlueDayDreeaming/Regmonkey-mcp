@@ -1,0 +1,4 @@
+{
+  "command": "uirt",
+  "abtract": "uirt is a Stata module for estimating variety of unidimensional IRT models (2PLM, 3PLM, GRM, PCM, GPCM). It features multi-group modelling, DIF analysis, item-fit analysis and generating plausible values (PVs) conditioned via latent regression. uirt implements the EM algorithm (Dempster, Laird & Rubin, 1977) in the form of marginal maximum likelihood estimation (MML) proposed by Bock & Aitkin (1981) with normal Gauss-Hermite quadrature. LR test is used for DIF testing and model based P-DIF effect size measures are provided (Wainer, 1993). Generating PVs is performed by adapting a MCMC method developed for IRT models by Patz & Junker (1999). Observed response proportions are plotted against the item characteristic curves to allow for detailed graphical item fit analysis. Two item-fit statistics are available: S-X2 by Orlando and Thissen (2000) and chi2W developed by the author (Kondratek, 2022)."
+}

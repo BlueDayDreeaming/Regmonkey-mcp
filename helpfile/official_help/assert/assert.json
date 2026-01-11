@@ -1,0 +1,4 @@
+{
+  "command": "assert",
+  "abtract": "The `assert` command in Stata checks whether a specified condition is true. If the condition is true, it produces no output; if false, it reports an \"assertion is false\" error and returns a code of 9."
+}

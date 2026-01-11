@@ -1,0 +1,4 @@
+{
+  "command": "sumup",
+  "abtract": "sumup returns the same set of statistics than summarize, computed by groups. sumup, table, tabstat, collapse have similar functionalities, but sumup is ten times faster."
+}

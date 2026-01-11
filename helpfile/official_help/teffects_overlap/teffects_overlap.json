@@ -1,0 +1,4 @@
+{
+  "command": "teffects_overlap",
+  "abtract": "The `teffects_overlap` command is a postestimation tool that generates density plots of the probability of receiving each treatment level, allowing users to visually assess whether the overlap assumption—essential for valid treatment effect estimation—is violated."
+}

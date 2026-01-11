@@ -1,0 +1,4 @@
+{
+  "command": "event_plot",
+  "abtract": "This routine plots the staggered-adoption diff-in-diff (\"event study\") estimates: coefficients post treatment (\"lags\") and, if available, pre-trend coefficients (\"leads\") along with confidence intervals (CIs). This command is used once estimates have been produced by the imputation estimator of Borusyak et al. 2021 (did_imputation), other methods robust to treatment effect heterogeneity (did_multiplegt, csdid, eventstudyinteract), and conventional event-study OLS."
+}

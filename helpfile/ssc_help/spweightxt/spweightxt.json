@@ -1,0 +1,4 @@
+{
+  "command": "spweightxt",
+  "abtract": "spweightxt creates or generates panel spatial weight matrix among neighbor locations, for using in panel spatial regression analysis"
+}

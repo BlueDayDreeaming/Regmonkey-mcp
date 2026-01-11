@@ -1,0 +1,4 @@
+{
+  "command": "lrdrop1",
+  "abtract": "lrdrop1 performs likelihood-ratio tests by dropping a term for maximum likelihood models such as those estimated by stcox, logit, logistic, poisson and streg."
+}

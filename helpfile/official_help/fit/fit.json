@@ -1,0 +1,4 @@
+{
+  "command": "fit",
+  "abtract": "The `fit` command is outdated, as its features are now fully integrated into the `regress` command. Regression diagnostics can now be accessed directly after running `regress`, as detailed in the `regress postestimation` documentation."
+}

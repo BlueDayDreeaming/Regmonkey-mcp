@@ -1,0 +1,4 @@
+{
+  "command": "erm_options",
+  "abtract": "This abstract describes the shared options available across extended regression commands in Stata, providing a unified overview for users of these commands."
+}

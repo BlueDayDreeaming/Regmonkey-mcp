@@ -1,0 +1,4 @@
+{
+  "command": "qap",
+  "abtract": "qap implements the quadratic assignment procedure, a simulation-based method for determining confidence intervals for parameter estimates when the data set is dyadic. It generates reps() QAP samples and runs the user-defined program progname on each sample."
+}

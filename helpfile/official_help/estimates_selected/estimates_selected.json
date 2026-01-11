@@ -1,0 +1,4 @@
+{
+  "command": "estimates_selected",
+  "abtract": "The `estimates selected` command in Stata generates a table summarizing coefficients from one or more estimation results, indicating which coefficients were estimated in each model. It can also display the coefficient values and allows sorting based on coefficient values or variable names."
+}

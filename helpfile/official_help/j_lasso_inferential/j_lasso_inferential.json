@@ -1,0 +1,4 @@
+{
+  "command": "j_lasso_inferential",
+  "abtract": "The `j_lasso_inferential` command discusses the importance of meeting specific conditions for valid inference when using commands like `ds`, `po`, and `xpo` in Stata. It highlights the differences between plugin and cross-validation (CV) selection methods, emphasizing that each is appropriate under different assumptions and requirements. Practical recommendations are provided for comparing results from both methods to ensure robustness and validity of the inference."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "pkshape",
+  "abtract": "The `pkshape` command in Stata reorganizes data, particularly for Latin-square and crossover designs, into a format suitable for analysis, making it easier to use with other Stata commands. It is part of the `pk` suite of commands designed to facilitate the analysis of specific experimental designs."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "audit_cc",
+  "abtract": "audit_cc analyzes analysis of matched case-control audits of cervical cancer screening. The data must be in long format (see help reshape), with each screening test on a separate line. Women with no screening event must be included in the data set with a single record where the date and result of the test are missing. Each matched group must contain one case and one or more controls matched on age and, if necessary, other characteristics."
+}

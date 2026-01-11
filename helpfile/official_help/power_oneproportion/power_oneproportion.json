@@ -1,0 +1,4 @@
+{
+  "command": "power_oneproportion",
+  "abtract": "The `power oneproportion` command in Stata is used to calculate sample size, power, or target proportion for a one-sample proportion test. It can compute sample size for a specified power and proportion parameters under null and alternative hypotheses, or determine power for a given sample size and proportions. It also supports analysis in cluster randomized designs with the `cluster` option."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "ctset",
+  "abtract": "The `ctset` command in Stata is used to declare and manage count-time data, ensuring that the dataset is appropriately configured for analysis. It allows users to specify key variables such as time and failure counts, checks the validity of the data declaration, and provides options to suppress or restore the display of variable identities. Additionally, `ctset` can be used to remind users of their current settings or revalidate the data after modifications."
+}

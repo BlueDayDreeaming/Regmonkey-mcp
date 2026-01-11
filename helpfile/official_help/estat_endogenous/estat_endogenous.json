@@ -1,0 +1,4 @@
+{
+  "command": "estat_endogenous",
+  "abtract": "The `estat endogenous` command is used after estimation commands to test for endogeneity in models, helping to determine whether certain variables are correlated with the error term, which is crucial for assessing model validity and reliability."
+}

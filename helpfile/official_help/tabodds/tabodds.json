@@ -1,0 +1,4 @@
+{
+  "command": "tabodds",
+  "abtract": "The `tabodds` command in Stata is used to analyze case-control and cross-sectional data by tabulating odds of failure against a categorical explanatory variable. It performs tests for homogeneity of odds and linear trend in log odds, based on the score statistic, and can optionally adjust odds ratios for additional variables or use a user-defined reference group. When no explanatory variable is specified, it reports overall odds."
+}

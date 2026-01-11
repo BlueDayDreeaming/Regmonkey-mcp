@@ -1,0 +1,4 @@
+{
+  "command": "pwlaw",
+  "abtract": "This program calculates the test statistic for power-law behavior proposed by Urzúa (Stata J., 2020). It is locally optimal if the possible alternative distributions are contained in the Pareto type (IV) family."
+}

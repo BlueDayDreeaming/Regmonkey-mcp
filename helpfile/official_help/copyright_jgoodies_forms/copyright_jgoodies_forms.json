@@ -1,0 +1,4 @@
+{
+  "command": "copyright_jgoodies_forms",
+  "abtract": "The `copyright_jgoodies_forms` command provides information about the BSD license under which Stata uses portions of JGoodies Forms, ensuring compliance with the redistribution and usage conditions specified by JGoodies Software GmbH."
+}

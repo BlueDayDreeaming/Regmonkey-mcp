@@ -1,0 +1,4 @@
+{
+  "command": "list",
+  "abtract": "The `list` command in Stata displays the values of specified variables, or all variables if none are explicitly listed. It provides a straightforward way to view data values in the dataset."
+}

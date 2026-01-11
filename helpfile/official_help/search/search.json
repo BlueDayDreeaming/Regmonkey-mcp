@@ -1,0 +1,4 @@
+{
+  "command": "search",
+  "abtract": "The `search` command in Stata queries a keyword database and the Internet to find materials related to your query, ignoring capitalization and special characters. It provides a comprehensive search across various sources, including system help, FAQs, the Stata Journal, and community-contributed content, allowing users to access or install relevant resources directly from the results."
+}

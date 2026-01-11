@@ -1,0 +1,4 @@
+{
+  "command": "wtp",
+  "abtract": "wtp estimates confidence intervals for willingness to pay (WTP) measures of the type -b_k/b_/c, where b_c is the cost coefficient and b_k is the coefficient for attribute x_k. It uses one of three methods: the delta method, Fieller's method or the Krinsky Robb (parametric bootstrap) method."
+}

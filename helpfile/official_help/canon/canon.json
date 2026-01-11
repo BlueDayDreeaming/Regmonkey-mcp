@@ -1,0 +1,4 @@
+{
+  "command": "canon",
+  "abtract": "The `canon` command in Stata estimates canonical correlations and calculates the coefficients for the linear combinations that correspond to these correlations. When used without arguments, it redisplays the results of the most recent estimation."
+}

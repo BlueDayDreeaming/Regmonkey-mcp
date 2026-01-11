@@ -1,0 +1,4 @@
+{
+  "command": "dataplink",
+  "abtract": "Dataplink allows users to easily import tab-delimited exports from plink, properly formatting data and importing variable names."
+}

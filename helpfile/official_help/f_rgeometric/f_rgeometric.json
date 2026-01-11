@@ -1,0 +1,4 @@
+{
+  "command": "f_rgeometric",
+  "abtract": "The `f_rgeometric` command generates random variates from a geometric distribution, which models the number of trials needed to achieve the first success in a sequence of independent Bernoulli trials. It is useful for simulations and statistical analyses involving discrete probability distributions."
+}

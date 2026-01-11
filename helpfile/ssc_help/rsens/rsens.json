@@ -1,0 +1,4 @@
+{
+  "command": "rsens",
+  "abtract": "rsens calculates Rosenbaum sensitivity bounds following nearest neighbour matching with up to 20 nearest neighbours. While not mandatory, it is designed to be used after {help psmatch2}, as detailed below."
+}

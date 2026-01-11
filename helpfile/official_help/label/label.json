@@ -1,0 +1,4 @@
+{
+  "command": "label",
+  "abtract": "The `label` command in Stata is used for managing dataset and variable labels, as well as creating, attaching, copying, and deleting value labels. It allows users to attach descriptive labels to datasets and variables, define value labels for numeric values, and manage these labels within the memory or save them for future use."
+}

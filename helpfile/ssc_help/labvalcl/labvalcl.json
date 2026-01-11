@@ -1,0 +1,4 @@
+{
+  "command": "labvalcl",
+  "abtract": "labvalcl removes null strings from value labels and detaches empty value labels from variables. Empty value labels are dropped from memory."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "multivrs",
+  "abtract": "multivrs allows users to conduct a \"many worlds\" or multiverse analysis of modeling assumptions. Users specify a preferred model, as well as alternative estimation commands, control variables, variable coding, and standard error calculations that reflect different plausible assumptions. The model specification set is all possible combinations of these inputs. After estimating each specification, results are reported as a distribution of estimates."
+}

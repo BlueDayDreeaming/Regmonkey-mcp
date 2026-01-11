@@ -1,0 +1,4 @@
+{
+  "command": "power_tworoc",
+  "abtract": "power tworoc computes sample size or power for a two-sample receiver operating characteristic (ROC) analysis. When there is no correlation corr(0) between the two alternative AUCs (auc1 and auc2), power tworoc computes sample size (power) for an independent two-sample test. When the correlation does not equal 0, power tworoc computes sample size (power) for a paired two-sample test. Variance functions are computed using either the method described in Obuchowski, Lieber and Wians (2004) for ordinal data assuming a binormal distribution, or the method described by Hanley and McNeil (1982) for continuous data which is based on the Mann-Whitney version of the rank-sum test (the default)."
+}

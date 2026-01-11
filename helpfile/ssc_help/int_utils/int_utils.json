@@ -1,0 +1,4 @@
+{
+  "command": "int_utils",
+  "abtract": "Interval arithmetic allows calculations with intervals rather than scalars. The package contains functions that allow one to add, subtract and multiply intervals; and also perform some basic matrix-interval operations. The package also contains functions that allow one to subdivide intervals, and form unions and intersections of intervals."
+}

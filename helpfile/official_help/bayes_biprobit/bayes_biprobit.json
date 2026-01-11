@@ -1,0 +1,4 @@
+{
+  "command": "bayes_biprobit",
+  "abtract": "The `bayes_biprobit` command fits a Bayesian bivariate probit regression model to two binary outcomes, allowing for the estimation of the correlation between the error terms of the two equations. It is an extension of the standard `biprobit` model, incorporating Bayesian methods for parameter estimation."
+}

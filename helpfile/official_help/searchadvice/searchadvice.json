@@ -1,0 +1,4 @@
+{
+  "command": "searchadvice",
+  "abtract": "This abstract provides guidelines for effectively using the `search` command in Stata, emphasizing that capitalization, punctuation, and word order are irrelevant. It suggests abbreviating words, ignoring common articles, using singular nouns, and avoiding computer jargon, plurals, and \"-ing\" words. Additionally, it recommends specifying search criteria in English, using American spellings, and employing context-specific terms like \"data,\" \"stats,\" or \"graph\" to refine searches."
+}

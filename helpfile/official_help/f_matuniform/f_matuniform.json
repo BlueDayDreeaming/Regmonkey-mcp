@@ -1,0 +1,4 @@
+{
+  "command": "f_matuniform",
+  "abtract": "The `f_matuniform` function generates a matrix of random numbers uniformly distributed between 0 and 1, with dimensions specified by the user. It is useful for simulations, random sampling, or initializing matrices with random values in Stata."
+}

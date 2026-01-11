@@ -1,0 +1,4 @@
+{
+  "command": "qqplotg",
+  "abtract": "qqplotg plots the quantiles of one distribution against the quantiles of another distribution. It is a generalization of official command qqplot. There are two syntaxes. In the first, emulating qqplot, the two distributions are given by the values of two variables, varname1 and varname2. In the second, the distributions are given by the values of varname for two distinct groups of groupvar. Optionally, the distributions may be plotted as differences between corresponding quantiles versus their means."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "tif_options",
+  "abtract": "The `tif_options` are used to customize settings when exporting graphs as TIFF files in Stata, providing additional control over the output format. For more details, refer to the `graph export` command."
+}

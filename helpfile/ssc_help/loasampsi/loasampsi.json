@@ -1,0 +1,4 @@
+{
+  "command": "loasampsi",
+  "abtract": "loasampsi computes sample size at a specified power, and power at a specified sample size, for Bland and Altman's (1986) limits of agreement (LOA) analysis, according to the method developed by Lu et al. (2016). The results produced by loasampsi are identical to those produced by the PASS Sample Size Software and the R package blandPower."
+}

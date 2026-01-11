@@ -1,0 +1,4 @@
+{
+  "command": "putdocx_paragraph",
+  "abtract": "The `putdocx_paragraph` command in Stata is used to add a new paragraph to a document, which then becomes the active paragraph for subsequent text or images. Additional commands such as `putdocx text`, `putdocx textblock`, and `putdocx image` allow for appending text, managing blocks of text, and embedding various image formats into the active paragraph, respectively."
+}

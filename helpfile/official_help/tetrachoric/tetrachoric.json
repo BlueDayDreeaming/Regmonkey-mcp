@@ -1,0 +1,4 @@
+{
+  "command": "tetrachoric",
+  "abtract": "The `tetrachoric` command estimates tetrachoric correlation coefficients for binary variables, assuming an underlying bivariate normal distribution. It uses an iterative maximum likelihood approach, starting with a noniterative estimator, to compute pairwise correlations, which can then be used for factor or principal component analysis of binary data."
+}

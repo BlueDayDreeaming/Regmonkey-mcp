@@ -1,0 +1,4 @@
+{
+  "command": "f_ustrreverse",
+  "abtract": "The `f_ustrreverse` function in Stata is used to reverse the characters in a string. It takes a string input and outputs a new string with the characters in reverse order, which can be useful for text manipulation or data processing tasks."
+}

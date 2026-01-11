@@ -1,0 +1,4 @@
+{
+  "command": "spmstarhxt",
+  "abtract": "spmstarhxt estimates (m-STAR) Spatial Multiparametric Spatio Temporal AutoRegressive Regression for Spatial Lag Multiplicative Heteroscedasticity Panel Models spmstarhxt calculates Spatial Autocorrelation, Non Normality, Heteroscedasticity, and Total, Direct, and InDirect Marginal Effects and Elasticities, spmstarhxt can fit continuous and truncated dependent variables models."
+}

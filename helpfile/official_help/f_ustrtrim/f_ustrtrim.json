@@ -1,0 +1,4 @@
+{
+  "command": "f_ustrtrim",
+  "abtract": "The `f_ustrtrim` command in Stata is used to trim only ASCII space characters (char(32)) from strings, ensuring that other whitespace characters or non-ASCII spaces are preserved. It provides functions to remove leading, trailing, or both types of spaces from string variables."
+}

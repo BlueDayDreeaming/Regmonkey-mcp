@@ -1,0 +1,4 @@
+{
+  "command": "plottabs",
+  "abtract": "The plottabs suite is a set of graphing commands for large datasets, producing highly customizable plots in a fraction of time required by Stata's native graphing commands."
+}

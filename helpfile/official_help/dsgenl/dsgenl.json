@@ -1,0 +1,4 @@
+{
+  "command": "dsgenl",
+  "abtract": "The `dsgenl` command fits nonlinear dynamic stochastic general equilibrium (DSGE) models to multiple time series using perturbation methods. DSGE models are theoretical systems where expectations of future variable values influence current values, and their parameters are often linked to economic theory for direct interpretation."
+}

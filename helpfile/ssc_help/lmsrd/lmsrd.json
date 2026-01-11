@@ -1,0 +1,4 @@
+{
+  "command": "lmsrd",
+  "abtract": "lmsrd Computes Spurious Regression Diagnostic after OLS Regression"
+}

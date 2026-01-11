@@ -1,0 +1,4 @@
+{
+  "command": "copyright_icu",
+  "abtract": "The `copyright_icu` command in Stata provides information about the copyright and permission notice for the International Components for Unicode (ICU) library, which Stata uses with permission. The notice outlines the terms of use, including the software's free distribution and modification rights, while emphasizing that it is provided \"as is\" without warranties or liability for damages. It also specifies conditions for using the copyright holder's name and respecting trademark rights."
+}

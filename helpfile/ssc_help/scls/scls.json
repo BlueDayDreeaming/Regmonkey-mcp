@@ -1,0 +1,4 @@
+{
+  "command": "scls",
+  "abtract": "scls implements Powell's (Powell, J. L., 1986, Symmetrically Trimmed Least Squares Estimation for Tobit Models, Econometrica, 54, 1235-1460) symmetrically censored least squares estimator and reports standard errors and t-statistics that are asymptotically valid under heteroskedasticity. The robust covariance matrix is computed following Powell (1986). Additionally, scls reports the value of the objective function, the size of the sample and the number of observations effectively used. Two optimization algorithms are available and it is also possible to choose how the starting values are computed."
+}

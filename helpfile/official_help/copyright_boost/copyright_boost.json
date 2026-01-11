@@ -1,0 +1,4 @@
+{
+  "command": "copyright_boost",
+  "abtract": "The command `copyright_boost` provides information about Stata's use of Boost software under the Boost Software License, detailing the permissions granted for using, distributing, and modifying the software while requiring the preservation of copyright notices and the license terms. It also includes a disclaimer stating that the software is provided \"as is\" without warranties or liability."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sqmc",
+  "abtract": "sqmc computes the variance each variable shares with the remaining variables in a correlation matrix. Each variable is regressed on the remaining variables using OLS and the resulting R-square values would represent the squared multiple correlations."
+}

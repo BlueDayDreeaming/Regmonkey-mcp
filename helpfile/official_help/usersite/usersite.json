@@ -1,0 +1,4 @@
+{
+  "command": "usersite",
+  "abtract": "The `usersite` command in Stata provides instructions for creating a personal website to distribute user-contributed additions such as do-files, ado-files, help files, and datasets, enabling other users to easily access and install these resources using Stata's `net` command. It outlines the process of setting up a homepage, placing files in the appropriate directory, and ensuring compatibility with HTML pages, allowing global access to shared content."
+}

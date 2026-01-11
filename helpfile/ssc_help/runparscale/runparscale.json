@@ -1,0 +1,4 @@
+{
+  "command": "runparscale",
+  "abtract": "Builds a PARSCALE data file and command file, executes the command file, displays the PARSCALE log file in Stata results window, and merges the PARSCALE theta estimates and their standard errors back into the original data set."
+}

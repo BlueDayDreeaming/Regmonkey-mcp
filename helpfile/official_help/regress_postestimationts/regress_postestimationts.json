@@ -1,0 +1,4 @@
+{
+  "command": "regress_postestimationts",
+  "abtract": "The `regress_postestimationts` command provides postestimation tools for time series data after running a regression, offering diagnostics such as tests for ARCH effects, serial correlation, and structural breaks. These tools require the data to be `tsset` and include tests like the Breusch-Godfrey test, Durbin's alternative test, and the Durbin-Watson statistic, among others, to assess model assumptions and stability in time series contexts."
+}

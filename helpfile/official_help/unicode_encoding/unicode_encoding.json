@@ -1,0 +1,4 @@
+{
+  "command": "unicode_encoding",
+  "abtract": "The `unicode_encoding` command in Stata provides tools for managing and listing available Unicode encodings, including aliases and criteria-based filtering, and allows users to set an encoding for use with the `unicode translate` command. It also offers guidance on selecting appropriate encodings and lists common options."
+}

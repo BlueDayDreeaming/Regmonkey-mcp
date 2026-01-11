@@ -1,0 +1,4 @@
+{
+  "command": "estimates_notes",
+  "abtract": "The `estimates notes` command in Stata allows users to add, list, or remove notes associated with the current estimation results. It provides functionality to annotate estimation outputs, manage existing notes, and selectively delete specific notes from the list."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "set_insertmode",
+  "abtract": "The `set insertmode` command in Stata allows users to configure how command-line editing operates in Unix environments, switching between overwrite and insert modes. By default, it is set to overwrite mode, but users can enable insert mode for different editing behavior."
+}

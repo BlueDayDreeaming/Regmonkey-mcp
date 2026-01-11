@@ -1,0 +1,4 @@
+{
+  "command": "eprobit_predict",
+  "abtract": "This command demonstrates how to generate new variables that store observation-specific predictions following the estimation of models using the `eprobit` or `xteprobit` commands in Stata."
+}

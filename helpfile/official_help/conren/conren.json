@@ -1,0 +1,4 @@
+{
+  "command": "conren",
+  "abtract": "The `conren` command in Stata allows users to customize the display of output on their screen by setting color, font, and underlining schemes, enhancing readability and visual appeal. It provides predefined styles and underlining options, enabling users to tailor the output appearance to their monitor's capabilities. Additionally, the `set conren` command offers low-level control over specific display codes, allowing for more granular customization."
+}

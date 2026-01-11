@@ -1,0 +1,4 @@
+{
+  "command": "q_sp",
+  "abtract": "The `q_sp` command provides access to datasets used in Stata's Spatial Autoregressive Models Reference Manual, Release 18. These datasets are designed to illustrate various features and functionalities of Stata's spatial analysis tools, but they are not intended for actual research analysis. Examples include datasets related to homicide rates, shapefile integration, and spatial panel data, among others."
+}

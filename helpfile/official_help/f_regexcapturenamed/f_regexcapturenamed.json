@@ -1,0 +1,4 @@
+{
+  "command": "f_regexcapturenamed",
+  "abtract": "The `f_regexcapturenamed` function in Stata allows users to extract specific parts of a string using named capture groups in regular expressions. This is particularly useful for parsing structured text, such as names, where different components (e.g., first and last names) can be captured and stored in new variables."
+}

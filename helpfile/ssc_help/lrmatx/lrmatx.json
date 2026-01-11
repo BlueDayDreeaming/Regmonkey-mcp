@@ -1,0 +1,4 @@
+{
+  "command": "lrmatx",
+  "abtract": "lrmatx must be run after a logistic regression. It stores the output that you see from a logistic regression as easily accessible matrices. It is intended for use during model building. By making coefficients accessible, you can easily compare changes in coefficients between different models."
+}

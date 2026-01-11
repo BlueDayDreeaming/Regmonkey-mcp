@@ -1,0 +1,4 @@
+{
+  "command": "cooksd2",
+  "abtract": "cooksd2 generates Cook's (1977) distance measures after regress or xtreg, which summarize the effect of deleting an observation, or an entire subject, on the estimated regression coefficients. The procedure uses efficient updating formulas, based on Christensen et al. (1992) and Banerjee and Frees (1997)."
+}

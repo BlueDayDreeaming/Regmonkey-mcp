@@ -1,0 +1,4 @@
+{
+  "command": "bitobit",
+  "abtract": "bitobit fits a two equation seemingly-unrelated model of the y1 variable on the x1 variables and the y2 variable on the x2 variables, where the censoring status is determined by the censor1 and censor2 variables."
+}

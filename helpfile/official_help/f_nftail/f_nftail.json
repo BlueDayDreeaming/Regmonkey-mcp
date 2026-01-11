@@ -1,0 +1,4 @@
+{
+  "command": "f_nftail",
+  "abtract": "The `f_nftail` command calculates the tail probabilities for the normal distribution, providing a function reference based on the work by Johnson, Kotz, and Balakrishnan (1995) in their comprehensive text on continuous univariate distributions."
+}

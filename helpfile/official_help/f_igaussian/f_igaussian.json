@@ -1,0 +1,4 @@
+{
+  "command": "f_igaussian",
+  "abtract": "The `f_igaussian` command is a function that computes the inverse of the cumulative distribution function (CDF) for the standard Gaussian (normal) distribution. It takes a probability value as input and returns the corresponding z-score, which is the number of standard deviations from the mean that corresponds to the given cumulative probability."
+}

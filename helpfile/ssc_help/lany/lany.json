@@ -1,0 +1,4 @@
+{
+  "command": "lany",
+  "abtract": "lany lists the values of variables for all observations in subsets defined by the by() option when the if condition is true for at least one observation in a subset. For example, we may have a panel dataset on educational careers of individuals and some individuals report that they went from primary school immediately to university. This seems unlikely, so you want to see the entire educational history of all persons who went to university after primary education to see what is going on."
+}

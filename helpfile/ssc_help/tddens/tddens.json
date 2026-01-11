@@ -1,0 +1,4 @@
+{
+  "command": "tddens",
+  "abtract": "tddens estimates bivariate density using a symmetric triangle kernel with bandwidth given as a proportion of sample range (default 10%) and produces several graphs. A \"heat map\" is produced by default; option sgraph shows a surface plot as points, and option bgraph shows a bar graph that offers an alternative view of the surface."
+}

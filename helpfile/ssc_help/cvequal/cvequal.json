@@ -1,0 +1,4 @@
+{
+  "command": "cvequal",
+  "abtract": "cvequal tests the hypothesis that the coefficients of variation (CV) are the same for k populations, with unequal sample sizes (Feltz & Miller 1996). This statistic is invariant under the choice of the order of the populations, and is asymptotically chi2. (Feltz & Miller 1996)."
+}

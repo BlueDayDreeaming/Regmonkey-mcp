@@ -1,0 +1,4 @@
+{
+  "command": "filename",
+  "abtract": "Stata allows filenames to be specified according to the conventions of the operating system, including support for spaces within filenames when enclosed in double quotes. Filenames can also be URLs when loading data, and Stata accommodates various file extensions, ensuring compatibility across different systems."
+}

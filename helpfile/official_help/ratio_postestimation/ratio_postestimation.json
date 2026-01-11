@@ -1,0 +1,4 @@
+{
+  "command": "ratio_postestimation",
+  "abtract": "The `ratio_postestimation` command provides tools for analyzing and testing results obtained from the `ratio` command in Stata. It allows users to graph ratio estimates and perform hypothesis tests, such as checking if a ratio is significantly different from a specified value or comparing two ratios."
+}

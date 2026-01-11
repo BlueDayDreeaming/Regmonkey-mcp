@@ -1,0 +1,4 @@
+{
+  "command": "himatrix",
+  "abtract": "himatrix draws a scatterplot matrix highlighting the observations selected by an expression."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "fmm_streg",
+  "abtract": "The `fmm: streg` command in Stata fits finite mixtures of parametric survival regression models, allowing for the analysis of survival data with unobserved heterogeneity by combining multiple survival distributions. This approach is useful for modeling complex survival patterns that cannot be adequately captured by a single distribution."
+}

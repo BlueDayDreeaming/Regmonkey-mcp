@@ -1,0 +1,4 @@
+{
+  "command": "forecast",
+  "abtract": "The `forecast` command suite in Stata is designed for generating forecasts by solving models composed of equations that determine the outcomes of variables. These models can include stochastic relationships estimated using commands like `regress` or `var`, nonstochastic identities, and exogenous variables. The suite supports dynamic forecasting, incorporates external information through add factors, allows conditional forecasting based on specified variable paths, and provides confidence intervals via stochastic simulation. It is applicable to both time-series and panel datasets, with specific requirements for dataset structure."
+}

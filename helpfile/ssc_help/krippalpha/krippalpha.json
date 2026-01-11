@@ -1,0 +1,4 @@
+{
+  "command": "krippalpha",
+  "abtract": "krippalpha calculates Krippendorff's intercoder reliability coefficient, which can deal with nominal, ordinal, interval and ratio level data, correcting for missing values. It is used to assess coder reliability (e.g. when doing media content analyses)."
+}

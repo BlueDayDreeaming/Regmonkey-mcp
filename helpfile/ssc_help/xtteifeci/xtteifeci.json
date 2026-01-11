@@ -1,0 +1,4 @@
+{
+  "command": "xtteifeci",
+  "abtract": "xtteifeci is designed for estimation and inference of treatment effects and provides nonparametric confidence intervals for panel data models with interactive fixed effects as proposed by Li et al. (2024), which augments the works of Gobillon and Magnac (2016), Xu (2017), and Bai and Ng (2021). xtteifeci supports statistical inference through reporting confidence intervals and p-values, applicable to models with diverse specifications, including those with or without covariates and/or nonstationary trends. For detailed guidance on the usage of xtteifeci, see Yan et al. (2024)."
+}

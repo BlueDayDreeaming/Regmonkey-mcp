@@ -1,0 +1,4 @@
+{
+  "command": "import_dbase",
+  "abtract": "The `import_dbase` command in Stata reads version III or IV dBase (.dbf) files into memory, while `export dbase` exports Stata data to a version IV dBase file. For alternative import options, consult additional documentation or commands."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "power_twoproportions",
+  "abtract": "The `power_twoproportions` command in Stata is used to calculate sample size, power, or the experimental-group proportion for a two-sample proportions test. It allows users to compute sample size for a given power and group proportions, determine power for a specified sample size and proportions, or find the experimental-group proportion for a given sample size, power, and control-group proportion. For cluster randomized designs, the `power twoproportions, cluster` option is available."
+}

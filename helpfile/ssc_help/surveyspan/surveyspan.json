@@ -1,0 +1,4 @@
+{
+  "command": "surveyspan",
+  "abtract": "surveyspan is an r-class command that analyzes timestamp metadata from field surveys to monitor data quality. As its core function, it calculates survey durations and flags potential problems like rushed or after-hours interviews. It can also generate an Excel workbook containing comprehensive statistics by group, including mean durations, excluded observations, and quality indicators."
+}

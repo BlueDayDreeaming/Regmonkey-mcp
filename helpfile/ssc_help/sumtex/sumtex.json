@@ -1,0 +1,4 @@
+{
+  "command": "sumtex",
+  "abtract": "sumtex generates publication-quality descriptive statistics tables in standalone LaTeX format. The command automatically processes numeric variables, applies variable labels, escapes special LaTeX characters, and produces a complete compilable .tex document."
+}

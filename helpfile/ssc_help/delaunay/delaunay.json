@@ -1,0 +1,4 @@
+{
+  "command": "delaunay",
+  "abtract": "This is a Stata package for for Delaunay triangulation, Convex hull, and Voronoi tesselations. It implements the S-Hull algorithm (Sinclair 2016) for generating the Delaunay triangles. The Convex hull is a derived as a residual. The Voronoi tessellations are generated as a dual to the triangles."
+}

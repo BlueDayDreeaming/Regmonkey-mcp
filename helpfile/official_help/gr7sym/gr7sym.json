@@ -1,0 +1,4 @@
+{
+  "command": "gr7sym",
+  "abtract": "The `gr7sym` command is part of Stata's outdated `graph7` system, used for creating graphs under version control or when explicitly invoking the older graph commands. It allows users to customize line and symbol styles, including connecting points with various patterns, drawing median bands, and using different symbol types, such as circles, squares, or text-based symbols."
+}

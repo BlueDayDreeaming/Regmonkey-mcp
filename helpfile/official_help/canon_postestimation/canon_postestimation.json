@@ -1,0 +1,4 @@
+{
+  "command": "canon_postestimation",
+  "abtract": "The `canon_postestimation` command provides tools for analyzing results after performing canonical correlation analysis with the `canon` command. It includes specialized postestimation commands for displaying correlation and loading matrices, rotating coefficients or loadings, and comparing rotated and unrotated results, as well as standard postestimation features like prediction of linear combinations and their standard errors."
+}

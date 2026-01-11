@@ -1,0 +1,4 @@
+{
+  "command": "java_utilities",
+  "abtract": "The `java_utilities` command in Stata provides tools for querying and configuring the Java environment, including setting the JVM path, adjusting heap memory, and manually initializing the JVM. It allows users to manage system information and settings related to Java integration, though automatic initialization is generally preferred."
+}

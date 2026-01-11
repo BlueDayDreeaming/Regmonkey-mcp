@@ -1,0 +1,4 @@
+{
+  "command": "eteffects",
+  "abtract": "`eteffects` estimates treatment effects (ATE, ATET, and POMs) from observational data with correlated treatment assignment and potential outcomes. It supports various outcome types and uses a control-function approach to address endogeneity by including residuals from the treatment model in the outcome models."
+}

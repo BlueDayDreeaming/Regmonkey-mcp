@@ -1,0 +1,4 @@
+{
+  "command": "j_hetdidsw",
+  "abtract": "The `j_hetdidsw` command addresses heterogeneous treatment effects in difference-in-differences (DiD) analyses, where treatment effects may vary across groups based on the timing of treatment. Unlike `didregress`, which assumes a constant treatment effect, this command allows for group-specific treatment effects, accommodating variations in treatment timing."
+}

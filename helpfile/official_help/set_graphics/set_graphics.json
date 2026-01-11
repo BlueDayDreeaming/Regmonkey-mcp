@@ -1,0 +1,4 @@
+{
+  "command": "set_graphics",
+  "abtract": "The `set_graphics` command in Stata allows users to manage graph display settings, enabling them to control whether graphs are shown. The `query graphics` option provides a summary of the current graphics settings."
+}

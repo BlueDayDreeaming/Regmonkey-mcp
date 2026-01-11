@@ -1,0 +1,4 @@
+{
+  "command": "set_cformat",
+  "abtract": "The `set_cformat`, `set_pformat`, and `set_sformat` commands in Stata allow users to customize the output format for coefficients, standard errors, confidence limits, p-values, and test statistics in coefficient tables, providing greater control over the presentation of statistical results."
+}

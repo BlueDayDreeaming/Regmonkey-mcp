@@ -1,0 +1,4 @@
+{
+  "command": "f_maxlong",
+  "abtract": "The `f_maxlong` function in Stata is designed to determine the maximum length of a string variable or a list of string variables. It is particularly useful for identifying the longest string value within a dataset, which can be helpful for formatting or data management tasks."
+}

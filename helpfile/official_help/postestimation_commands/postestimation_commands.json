@@ -1,0 +1,4 @@
+{
+  "command": "postestimation_commands",
+  "abtract": "This abstract provides a concise overview of Stata's postestimation commands, highlighting their purpose for generating predictions, residuals, influence statistics, and diagnostic measures. It explains how to access detailed information for each command and notes that availability varies based on the estimation command used, with some commands offering additional specialized postestimation options."
+}

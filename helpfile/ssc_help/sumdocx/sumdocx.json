@@ -1,0 +1,4 @@
+{
+  "command": "sumdocx",
+  "abtract": "The sumdocx package generates comprehensive summary statistics and comparison tables in Word format. It streamlines the process of producing detailed variable summaries, including two-group comparisons with t-tests, and is highly customizable to meet the formatting needs of researchers and organizations."
+}

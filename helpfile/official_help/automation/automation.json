@@ -1,0 +1,4 @@
+{
+  "command": "automation",
+  "abtract": "The Automation command in Stata enables communication between Stata and other Microsoft Windows applications, allowing external programs (automation clients) to access and utilize Stata's internal methods and properties, facilitating direct interaction and manipulation of Stata's services."
+}

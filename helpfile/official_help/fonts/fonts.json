@@ -1,0 +1,4 @@
+{
+  "command": "fonts",
+  "abtract": "The `fonts` command allows users to set font and window preferences in Stata, with specific help available for Windows, Mac, and Unix (GUI) users. It provides guidance on customizing display settings to enhance usability across different operating systems."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "project_manager",
+  "abtract": "The Project Manager is a tool in Stata that organizes and provides easy access to all files associated with a project, including do-files, data, and graphs, through a unified interface. It streamlines workflow by allowing users to open files directly from the manager, with additional support for opening non-Stata documents on Mac systems."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "ifcmd",
+  "abtract": "The `ifcmd` command evaluates an expression (`exp`). If the result is true (nonzero), the commands within the braces are executed; otherwise, they are skipped, and any subsequent `else` statement is executed instead."
+}

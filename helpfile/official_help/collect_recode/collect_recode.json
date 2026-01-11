@@ -1,0 +1,4 @@
+{
+  "command": "collect_recode",
+  "abtract": "The `collect_recode` command in Stata is used to recode the levels of dimensions associated with values in the current collection, allowing for the transformation or reclassification of data within the collection framework."
+}

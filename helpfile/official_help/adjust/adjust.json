@@ -1,0 +1,4 @@
+{
+  "command": "adjust",
+  "abtract": "The `adjust` command in Stata calculates adjusted predictions, such as linear predictions, probabilities, or exponentiated predictions, after an estimation command. It computes these predictions for each level of specified variables, setting them to their mean or a specified value, while holding other variables constant at their observed values or group means."
+}

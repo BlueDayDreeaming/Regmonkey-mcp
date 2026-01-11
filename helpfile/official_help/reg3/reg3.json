@@ -1,0 +1,4 @@
+{
+  "command": "reg3",
+  "abtract": "The `reg3` command in Stata estimates a system of structural equations using three-stage least squares (3SLS), accommodating endogenous explanatory variables. It supports iterated generalized least squares (GLS) estimation, linear constraints, and alternative estimation methods such as seemingly unrelated regression (SURE), multivariate regression (MVREG), and equation-by-equation OLS or 2SLS."
+}

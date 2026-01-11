@@ -1,0 +1,4 @@
+{
+  "command": "labelsof",
+  "abtract": "labelsof displays and returns in r(values) and r(labels) the labeled values of a variable."
+}

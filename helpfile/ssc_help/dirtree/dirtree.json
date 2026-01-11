@@ -1,0 +1,4 @@
+{
+  "command": "dirtree",
+  "abtract": "dirtree shows inside Stata the content of a directory, including sub-directories, as a tree. By default, files that can be opened in Stata are shown as clickable links."
+}

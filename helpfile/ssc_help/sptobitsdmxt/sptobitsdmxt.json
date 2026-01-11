@@ -1,0 +1,4 @@
+{
+  "command": "sptobitsdmxt",
+  "abtract": "sptobitsdmxt estimates Tobit MLE Spatial Panel Durbin Regression and calculates Spatial Autocorrelation, Non Normality, Heteroscedasticity, and Total, Direct, and InDirect Marginal Effects and Elasticities."
+}

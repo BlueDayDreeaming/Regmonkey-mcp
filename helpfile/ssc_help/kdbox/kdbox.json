@@ -1,0 +1,4 @@
+{
+  "command": "kdbox",
+  "abtract": "kdbox plots a boxplot above a kernel density plot. The whiskers on the boxplot extend to min and max. Potential outliers are not indicated."
+}

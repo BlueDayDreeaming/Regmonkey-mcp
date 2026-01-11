@@ -1,0 +1,4 @@
+{
+  "command": "encode",
+  "abtract": "The `encode` command in Stata creates a new numeric variable based on a string variable, optionally associating it with a value label. It is used to convert string data into numeric codes, while `decode` reverses this process by creating a string variable from a numeric variable and its value label."
+}

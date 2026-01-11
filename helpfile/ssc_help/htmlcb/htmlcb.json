@@ -1,0 +1,4 @@
+{
+  "command": "htmlcb",
+  "abtract": "htmlcb creates an codebook in an html file from one or more Stata datasets."
+}

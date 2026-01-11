@@ -1,0 +1,4 @@
+{
+  "command": "p2ci",
+  "abtract": "p2ci is an immediate command to calculate the standard error and confidence limits of a regression coefficient when only its p-value is known."
+}

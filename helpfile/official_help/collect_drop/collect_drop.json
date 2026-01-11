@@ -1,0 +1,4 @@
+{
+  "command": "collect_drop",
+  "abtract": "The `collect_drop` command removes specified collections from memory, while `collect_keep` retains the collections you specify instead of deleting them. Both commands manage collections in memory, allowing for selective inclusion or exclusion."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "educationdata",
+  "abtract": "The educationdata package makes it easy for you to download and format the school, school district, and college & university data from the Urban Institute Education Data Portal Application Programming Interface (API). For help troubleshooting, please visit https://github.com/UrbanInstitute/education-data-package-stata for commonly asked questions or to submit an issue."
+}

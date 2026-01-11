@@ -1,0 +1,4 @@
+{
+  "command": "eitc",
+  "abtract": "eitc calculates the amount of Earned Income Tax Credit (EITC) receipts received by a married couple filing jointly with a specified total annual income inc, investment income invinc and number of dependent children present child in any year year between 1975 and 2005."
+}

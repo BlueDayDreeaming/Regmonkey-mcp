@@ -1,0 +1,4 @@
+{
+  "command": "rmanova",
+  "abtract": "rmanova computes within and between sum of squares, with error for each as interaction Example: rmanova bp patnum time drug will compute the ANOVA table for: effect of independent factor(s) drug1 drug2 drug 3 (between effects) on dependent var bp, measured on subjects patnum, adjusted for repeated measures over time (within effect). Data should be in LONG format."
+}

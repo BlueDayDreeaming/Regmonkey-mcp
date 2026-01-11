@@ -1,0 +1,4 @@
+{
+  "command": "spmatrix_matafromsp",
+  "abtract": "The `spmatrix matafromsp` command copies a weighting matrix named `spmatname` from the Stata spatial matrix (Sp) into Mata, while leaving the original weighting matrix in Sp unchanged."
+}

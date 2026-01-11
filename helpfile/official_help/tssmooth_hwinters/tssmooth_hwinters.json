@@ -1,0 +1,4 @@
+{
+  "command": "tssmooth_hwinters",
+  "abtract": "`tssmooth hwinters` is a command used for smoothing or forecasting time series data that exhibit a linear trend with varying intercepts and time coefficients over time. It applies the Holt-Winters method to account for seasonality and trend components in the data."
+}

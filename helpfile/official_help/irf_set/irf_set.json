@@ -1,0 +1,4 @@
+{
+  "command": "irf_set",
+  "abtract": "The `irf_set` command in Stata is used to manage the active impulse response function (IRF) file. Without arguments, it reports the identity of the active IRF file if one exists. With a filename, it creates and sets the specified file as the active IRF file, and with the `clear` option, it unsets any active IRF file."
+}

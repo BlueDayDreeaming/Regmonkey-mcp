@@ -1,0 +1,4 @@
+{
+  "command": "bmagraph_varmap",
+  "abtract": "`bmagraph_varmap` generates a variable-inclusion map for top models ranked by their highest posterior model probability (PMP), highlighting predictors with a posterior inclusion probability (PIP) greater than 0.01."
+}

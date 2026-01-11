@@ -1,0 +1,4 @@
+{
+  "command": "scheme_rbn1mono",
+  "abtract": "scheme_rbn1mono contains Roger Newson's default graphics schemes. The scheme rbn1mono specifies a minimal and photocopier-friendly black-and-white look, with gray background lines and minimal gray shading. It is slightly more minimal and photocopier-friendly than s1mono (which is its mother scheme), and slightly less minimal and photocopier-friendly than Svend Juul's lean schemes (which can be downloaded in their latest form using the findit command). The package scheme_rbn1mono now includes a second scheme rbn2mono, which is an alternative version of rbn1mono which does not alter text sizes, marker sizes and line widths when by graphs and/or graph combine and/or graph matrix are used. It also includes the schemes rbn3mono and rbn4mono, which are alternative versions of rbn1mono and rbn2mono, respectively, with thinner default line weights."
+}

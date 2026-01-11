@@ -1,0 +1,4 @@
+{
+  "command": "set_docx",
+  "abtract": "The `set_docx` command in Stata configures how `putdocx textblock` handles spaces and paragraph breaks in text blocks. It allows users to control whether spaces at the beginning of lines are respected or added automatically, and whether blank lines are treated as paragraph breaks or ignored."
+}

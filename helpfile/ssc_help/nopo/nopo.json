@@ -1,0 +1,4 @@
+{
+  "command": "nopo",
+  "abtract": "nopo implements a matching-based decomposition analysis of differences in outcomes between two groups following Ñopo (REStat, 2008) and some convenient postestimation features. Allowed matching types are (coarsened) exact matching, multivariate-distance matching, and propensity-score matching."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "addtxt",
+  "abtract": "addtxt adds text to the most recent graph, positioned at graph coordinates (x,y). This program translates graph coordinates into screen coordinates, and is otherwise a wrapper for the -gph text- command. It is based on the addtext program printed in the manual [G] gph, p.64; but includes additional syntax options which are passed to -gph- commands."
+}

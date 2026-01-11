@@ -1,0 +1,4 @@
+{
+  "command": "xmiss",
+  "abtract": "xmiss tabulates the frequency and percentage of missing values in one variable by levels of a second variable"
+}

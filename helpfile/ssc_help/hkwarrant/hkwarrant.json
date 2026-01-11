@@ -1,0 +1,4 @@
+{
+  "command": "hkwarrant",
+  "abtract": "hkwarrant is used to download warrant or warrant's information associated with a list of Hong Kong public firms from Hong Kong Stock Exchange. The generated warrant information includes deadline, warrant name, strike price, exchange ratio, etc."
+}

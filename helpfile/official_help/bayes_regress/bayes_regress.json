@@ -1,0 +1,4 @@
+{
+  "command": "bayes_regress",
+  "abtract": "The `bayes: regress` command in Stata fits a Bayesian linear regression model to a continuous outcome variable, allowing users to incorporate prior distributions and estimate posterior distributions for model parameters. This approach provides a flexible framework for statistical inference and prediction, leveraging Bayesian principles."
+}

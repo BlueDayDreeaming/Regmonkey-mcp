@@ -1,0 +1,4 @@
+{
+  "command": "dta_121",
+  "abtract": "The abstract for the `dta_121` command describes the technical specifications of the .dta file format introduced in Stata 18, specifically designed for datasets containing alias variables and more than 32,767 variables. This format, known as .dta format 121, is intended for developers writing programs in C or other languages to handle such datasets, and it highlights changes from the previous format 119."
+}

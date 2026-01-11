@@ -1,0 +1,4 @@
+{
+  "command": "mcmcstats",
+  "abtract": "This package provides two commands for analyzing results from Markov Chain Monte Carlo (MCMC) estimation. mcmcconverge calculates convergence statistics for scalar estimands. mcmcsummarize calculates summary statistics of the marginal distribution of scalar estimands."
+}

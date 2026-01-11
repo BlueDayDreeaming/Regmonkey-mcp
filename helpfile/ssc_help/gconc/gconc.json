@@ -1,0 +1,4 @@
+{
+  "command": "gconc",
+  "abtract": "gconc computes the generalized measures of inequality and concentration."
+}

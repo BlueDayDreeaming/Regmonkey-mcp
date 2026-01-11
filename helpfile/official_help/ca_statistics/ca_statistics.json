@@ -1,0 +1,4 @@
+{
+  "command": "ca_statistics",
+  "abtract": "The `ca_statistics` command provides detailed statistics for correspondence analysis (CA), multiple correspondence analysis (MCA), and related methods, including decomposition of inertia, principal inertia, singular values, and various summary statistics for row and column points. It reports measures such as mass, quality (fit), inertia, coordinates, squared correlations, and contributions, all normalized according to the specified format, with options for compact display using abbreviated column headers."
+}

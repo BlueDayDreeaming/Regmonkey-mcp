@@ -1,0 +1,4 @@
+{
+  "command": "unicode_advice",
+  "abtract": "Unicode support in Stata allows for the inclusion of accented characters, symbols, and non-Latin characters in various file types, ensuring consistent display across platforms. Users migrating from Stata 13 or earlier may need to translate files that previously used extended ASCII to fully leverage Unicode features."
+}

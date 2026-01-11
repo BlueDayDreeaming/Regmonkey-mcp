@@ -1,0 +1,4 @@
+{
+  "command": "forecast_exogenous",
+  "abtract": "The `forecast_exogenous` command in Stata is used to specify exogenous variables within the current forecast model, allowing users to define variables that are not influenced by the model's endogenous relationships but are instead treated as external inputs for forecasting purposes."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_maxdouble",
+  "abtract": "The `f_maxdouble()` function in Stata is a built-in function designed to return the largest finite value that can be represented as a double-precision floating-point number. This value is useful for setting upper bounds in calculations or comparisons where extremely large numbers are involved."
+}

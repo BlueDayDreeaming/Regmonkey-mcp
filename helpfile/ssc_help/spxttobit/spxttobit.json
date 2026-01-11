@@ -1,0 +1,4 @@
+{
+  "command": "spxttobit",
+  "abtract": "spxttobit estimates Tobit Spatial Panel Autoregressive Generalized Least Squares Regression"
+}

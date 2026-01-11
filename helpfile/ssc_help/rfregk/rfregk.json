@@ -1,0 +1,4 @@
+{
+  "command": "rfregk",
+  "abtract": "This program estimates a random-effects model with weights. It is a modification of Stata's xtreg command and accepts aweights only. Note, the latest robust command for standard errors is not used."
+}

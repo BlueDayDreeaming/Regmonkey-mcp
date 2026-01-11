@@ -1,0 +1,4 @@
+{
+  "command": "sampicc",
+  "abtract": "sampicc computes the sample size or, alternatively, the power required to test an ICC (p1) against a null value (p0). In addition, the program will compute the sample size for a specified width of a confidence interval for the ICC."
+}

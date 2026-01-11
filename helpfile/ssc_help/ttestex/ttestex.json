@@ -1,0 +1,4 @@
+{
+  "command": "ttestex",
+  "abtract": "ttestex contains two commands, ttestex and ttestex_time. They export the means and the p-value of t-tests to excel, as well as the variable labels of the dependent variables and the value labels of the binary/categorical variables. Multiple dependent variables and binary/categorical variables can be specified, results are exported below and to the right of one another. Both commands assume variances to be equal. ttestex performs two sample t-tests on the equality of means using binary variables. ttestex_time performs paired t-tests using variables. Here, the t-tests can be performed among the total sample only but adding results for sub-samples is also possible by including binary/categorical variables (crosscuts) as an option."
+}

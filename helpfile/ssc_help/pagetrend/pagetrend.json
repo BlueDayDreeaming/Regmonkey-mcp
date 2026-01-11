@@ -1,0 +1,4 @@
+{
+  "command": "pagetrend",
+  "abtract": "pagetrend performs Page's (1963) non-parametric test for ordered alternatives. This test is commonly known as Page's trend test or Page's L test. Cox's (2009) rowranks must be installed before pagetrend can be used: findit pr0046 for installation of rowranks."
+}

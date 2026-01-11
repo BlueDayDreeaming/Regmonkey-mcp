@@ -1,0 +1,4 @@
+{
+  "command": "cluster_dlg",
+  "abtract": "The `cluster_dlg` command in Stata provides a comprehensive suite of tools for performing various types of cluster analysis, including k-means, k-medians, and hierarchical clustering methods such as single, average, complete, weighted-average, median, centroid, and Ward's linkage. It also supports dendrogram visualization, stopping rules, generation of grouping variables, and management of cluster-related notes and variables."
+}

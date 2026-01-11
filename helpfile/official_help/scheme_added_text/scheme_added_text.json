@@ -1,0 +1,4 @@
+{
+  "command": "scheme_added_text",
+  "abtract": "The `scheme_added_text` command defines the visual properties of text added using the `text()` or `ttext()` options in Stata. It includes settings for text size, color, box styling, alignment, and positioning, as well as a composite entry for overall textbox styles. These entries allow for customization of added text appearance within graphical outputs."
+}

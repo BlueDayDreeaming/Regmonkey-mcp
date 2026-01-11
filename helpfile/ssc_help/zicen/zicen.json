@@ -1,0 +1,4 @@
+{
+  "command": "zicen",
+  "abtract": "zicen estimates a zero-inflated censored normal model, which is a finite mixture model made of a degenerate distribution with mass at zero and one or two censored (Tobit) normals. In general, finite mixture models are difficult to estimate since the likelihood may contain multiple maxima and non-concave regions."
+}

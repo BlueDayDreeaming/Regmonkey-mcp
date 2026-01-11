@@ -1,0 +1,4 @@
+{
+  "command": "import_fred",
+  "abtract": "The `import_fred` command in Stata allows users to import economic data from the Federal Reserve Economic Data (FRED) and Archival FRED (ALFRED), including historical vintage data. Additional tools like `freddescribe` and `fredsearch` enable users to describe series and search for data using keywords and tags."
+}

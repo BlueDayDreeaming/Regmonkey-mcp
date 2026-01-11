@@ -1,0 +1,4 @@
+{
+  "command": "concordance",
+  "abtract": "concordance provides an algorithm for concording industrial classification codes consistently over time. It is similar to Pierce and Schott (2012), but implemented as a Stata command that internally calls Java programs relying on a graph algorithm developed by Sedgewick and Wayne (2011)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "teffects_psmatch",
+  "abtract": "The `teffects psmatch` command estimates average treatment effects and average treatment effects on the treated using propensity-score matching. It imputes missing potential outcomes by averaging outcomes of similar subjects receiving the opposite treatment, where similarity is determined by estimated treatment probabilities (propensity scores). This method is applicable to various outcome types, including continuous, binary, count, fractional, and nonnegative outcomes."
+}

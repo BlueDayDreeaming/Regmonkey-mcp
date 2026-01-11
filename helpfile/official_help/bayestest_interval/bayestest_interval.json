@@ -1,0 +1,4 @@
+{
+  "command": "bayestest_interval",
+  "abtract": "`bayestest_interval` conducts interval hypothesis tests for model parameters and their functions based on Bayesian estimation results, providing mean estimates, standard deviations, and MCMC standard errors for the posterior probabilities associated with specified interval hypotheses."
+}

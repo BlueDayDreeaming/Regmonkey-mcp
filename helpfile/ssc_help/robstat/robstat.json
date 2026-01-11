@@ -1,0 +1,4 @@
+{
+  "command": "robstat",
+  "abtract": "robstat estimates various classic and robust measures of location, scale, skewness, and kurtosis, and, optionally, performs robust tests for normality. For methodological details see Jann, Verardi and Vermandele (Stata Press, forthcoming)."
+}

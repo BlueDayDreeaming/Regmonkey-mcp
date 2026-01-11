@@ -1,0 +1,4 @@
+{
+  "command": "labelstyle",
+  "abtract": "The `labelstyle` command in Stata is used to define and position marker labels, offering a more formal and structured approach compared to other methods. It is particularly useful for users who are creating or customizing visualizations that require precise label placement and styling."
+}

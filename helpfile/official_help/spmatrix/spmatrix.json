@@ -1,0 +1,4 @@
+{
+  "command": "spmatrix",
+  "abtract": "The `spmatrix` command in Stata is a versatile tool for managing spatial weighting matrices, enabling users to create, manipulate, and export W matrices for spatial analysis. It supports standard and custom matrix creation, matrix manipulation, and the ability to import and export matrices in standard formats, facilitating comprehensive spatial data handling and analysis."
+}

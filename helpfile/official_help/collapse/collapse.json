@@ -1,0 +1,4 @@
+{
+  "command": "collapse",
+  "abtract": "The `collapse` command in Stata transforms the current dataset into a new dataset containing summary statistics such as means, sums, medians, or other specified measures for numeric variables. It is commonly used to aggregate data by collapsing observations into summary statistics, often for analysis or reporting purposes."
+}

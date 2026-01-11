@@ -1,0 +1,4 @@
+{
+  "command": "statsby",
+  "abtract": "The `statsby` command in Stata executes a specified statistical command for each group defined by a `by` variable and collects the resulting statistics into a new dataset. It allows users to aggregate or summarize data across groups, with options to save the output dataset or replace the current one. The statistics to be collected are specified in `exp_list`, with defaults provided based on whether the command updates `e()` or `r()` results."
+}

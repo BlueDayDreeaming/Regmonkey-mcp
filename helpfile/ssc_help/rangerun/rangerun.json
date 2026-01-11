@@ -1,0 +1,4 @@
+{
+  "command": "rangerun",
+  "abtract": "rangerun runs a user-supplied Stata program for each observation in the sample. At each pass, the data in memory is cleared and replaced with observations that fall within the interval bounds specified for the current observation. The user's program is run and results are collected from new variables left in memory when the program terminates without error. The interval may implement a rolling window, a recursive window, a reversed recursive window, or observation-specific windows."
+}

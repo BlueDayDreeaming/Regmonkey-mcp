@@ -1,0 +1,4 @@
+{
+  "command": "speedergles",
+  "abtract": "The speedergles module computes the response speed index of the German Longitudinal Election Study (GLES). The GLES response speed index is computed on the basis of question block, page or item level response times and the overall interview duration. The index values can be interpreted as a measure of the mean response speed of a respondent. In addition, the speedergles module generates a flag variable for speeding respondents (i.e., respondents in the lowest decile of the response speed index)."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "cluster_linkage",
+  "abtract": "The `cluster_linkage` command in Stata performs hierarchical agglomerative cluster analysis using various linkage methods, including single, complete, average, Ward's method, centroid, median, and weighted average, to group observations into clusters based on their similarity."
+}

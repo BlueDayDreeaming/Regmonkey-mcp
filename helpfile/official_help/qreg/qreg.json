@@ -1,0 +1,4 @@
+{
+  "command": "qreg",
+  "abtract": "The `qreg` command in Stata fits quantile regression models, including median regression, which express quantiles of the conditional distribution as linear functions of independent variables. It uses bootstrapping to estimate the variance-covariance matrix of the estimators, allowing for robust inference."
+}

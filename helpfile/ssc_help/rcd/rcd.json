@@ -1,0 +1,4 @@
+{
+  "command": "rcd",
+  "abtract": "rcd expects a directory name otherwise the current working directory is used. rcd proceeds to recursively visit all subdirectories starting there. rcd will display what directories it goes to in verbose mode, obey a maximum depth if one is specified and it will optionally run a command in each directory if desired."
+}

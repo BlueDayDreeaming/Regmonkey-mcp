@@ -1,0 +1,4 @@
+{
+  "command": "randtreatseq",
+  "abtract": "randtreatseq generates treatments in a random sequence for each individual in the sample, thereby reducing the potential for order effects of multiple treatments."
+}

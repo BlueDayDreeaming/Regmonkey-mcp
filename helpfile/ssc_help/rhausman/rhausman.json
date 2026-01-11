@@ -1,0 +1,4 @@
+{
+  "command": "rhausman",
+  "abtract": "This command implements a (cluster-)robust version of the Hausman specification test using a bootstrap procedure. For example, this test can be used to compare random effects (RE) vs. fixed effects (FE) models in the case where the RE-GLS estimator is not fully efficient due to heteroskedasticity or serial correlation."
+}

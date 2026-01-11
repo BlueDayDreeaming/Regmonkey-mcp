@@ -1,0 +1,4 @@
+{
+  "command": "cs",
+  "abtract": "The `cs` command in Stata is designed for analyzing cohort study data with uniform follow-up periods, as well as cross-sectional data, where risk is defined as the proportion of subjects who develop cases. It computes point estimates and confidence intervals for risk difference, risk ratio, and optionally odds ratio, along with attributable or prevented fractions for both exposed and total populations."
+}

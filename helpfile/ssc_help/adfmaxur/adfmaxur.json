@@ -1,0 +1,4 @@
+{
+  "command": "adfmaxur",
+  "abtract": "adfmaxur computes Leybourne (1995) ADFmax unit root tests against the alternative of stationarity. The command accommodates varname with nonzero mean and nonzero trend. Allowance is also made for the lag length to be either fixed (FIXED) or determined endogenously using information criteria such as Akaike and Schwarz, denoted AIC and SIC, respectively. A data-dependent procedure often known as the general-to-specific (GTS) algorithm is also permitted, using significance levels of 5 and 10%, denoted GTS05 and GTS10, respectively; see e.g. Hall (1994). Approximate p-values are also calculated."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "dftol",
+  "abtract": "The dftol package contains three commands related to the computation of distribution-free tolerance intervals. The dftol command computes distribution-free tolerance intervals according to Murphy's seminal paper (Annals of Mathematical Statistics, 1948). The dftolss command implements sample size calculation for distribution-free tolerance intervals. The dftolgraph command produces graphs which may help gain insight into the relationship between the quantities involved in the construction of nonparametric tolerance intervals."
+}

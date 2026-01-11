@@ -1,0 +1,4 @@
+{
+  "command": "f_ustrword",
+  "abtract": "The `f_ustrword` function in Stata is designed to manipulate or extract words from strings, typically by splitting or joining them based on specified criteria. It is useful for text processing tasks that require handling individual words within a string."
+}

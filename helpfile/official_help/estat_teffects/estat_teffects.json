@@ -1,0 +1,4 @@
+{
+  "command": "estat_teffects",
+  "abtract": "The `estat teffects` command in Stata is used after estimation commands to calculate and display treatment effects, including average treatment effects (ATE), average treatment effects on the treated (ATET), and average treatment effects on the untreated (ATEN). It provides estimates of the causal impact of a treatment variable on an outcome variable, adjusting for observed covariates."
+}

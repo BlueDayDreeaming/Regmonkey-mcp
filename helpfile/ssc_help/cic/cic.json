@@ -1,0 +1,4 @@
+{
+  "command": "cic",
+  "abtract": "This Stata command, cic, implements the changes-in-changes (CIC) model proposed by Athey and Imbens (2006). The command estimates the average and quantile treatment effects of a treatment in settings where repeated cross sections of individuals are observed in a treatment group and a control group, before and after the treatment. The CIC model relaxes several assumptions of the standard linear difference-in-differences model. Both the continuous CIC model and discrete CIC model (with and without a conditional independence assumption) are included in the cic command, as are treatment effects from standard linear difference-in-differences model and a quantile difference-in-differences model. By implementing the CIC estimator alongside these other two pre-existing estimators, the cic command can illustrate how the effect the treatment varies across a variety of assumptions."
+}

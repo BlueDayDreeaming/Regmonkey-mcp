@@ -1,0 +1,4 @@
+{
+  "command": "confirm",
+  "abtract": "The `confirm` command in Stata verifies that specified arguments match the claimed type, issuing an error message and return code if they do not. It is particularly useful in do-files and programs for error handling, and can be combined with `capture` to preemptively detect and manage potential errors."
+}

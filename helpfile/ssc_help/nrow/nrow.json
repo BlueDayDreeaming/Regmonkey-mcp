@@ -1,0 +1,4 @@
+{
+  "command": "nrow",
+  "abtract": "nrow is a simple command for easily renaming variables as their nth-row values. When run it renames all variables as their first row values, as the firstrow option in import excel."
+}

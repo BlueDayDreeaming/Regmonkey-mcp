@@ -1,0 +1,4 @@
+{
+  "command": "set_iter",
+  "abtract": "The `set_iter` command in Stata allows users to control the display of the iteration log and the maximum number of iterations for estimation commands and Mata optimization functions. It includes `set iterlog` to toggle the display of the iteration log (default is on) and `set maxiter` to set the default maximum number of iterations, both of which can be overridden for specific commands using the `log/nolog` and iteration count options, respectively."
+}

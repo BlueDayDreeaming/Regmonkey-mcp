@@ -1,0 +1,4 @@
+{
+  "command": "npsynth",
+  "abtract": "npsynth extends the Synthetic Control Method (SCM) for program evaluation proposed by Abadie and Gardeazabal (AER, 2003) and Abadie, Diamond, and Hainmueller (JASA, 2010) to the case of a nonparametric identification of the synthetic (or counterfactual) time pattern of a treated unit. The model assumes that the treated unit - such as a country, a region, a city, etc. - underwent a specific intervention in a given year, and estimates its counterfactual time pattern, the one without intervention, as a weighted linear combination of control units based on the predictors of the outcome. The nonparamentric imputation of the counterfactual is computed using weights proportional to the vector-distance between the treated unit's and the controls' predictors, using a kernel function with pre-fixed bandwidth. The routine provides a graphical representation of the results for validation purposes."
+}

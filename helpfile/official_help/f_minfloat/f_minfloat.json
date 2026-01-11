@@ -1,0 +1,4 @@
+{
+  "command": "f_minfloat",
+  "abtract": "The `f_minfloat` function in Stata is used to determine the smallest positive normalized floating-point number that can be represented in the system. This value is useful for understanding the limits of floating-point precision and for setting thresholds in numerical computations."
+}

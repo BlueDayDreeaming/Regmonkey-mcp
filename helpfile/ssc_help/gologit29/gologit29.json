@@ -1,0 +1,4 @@
+{
+  "command": "gologit29",
+  "abtract": "gologit29 estimates generalized ordered logit models for ordinal dependent variables. Users running Stata 11.2 or better should use gologit2 (q.v.)."
+}

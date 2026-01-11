@@ -1,0 +1,4 @@
+{
+  "command": "ssizebi",
+  "abtract": "ssizebi estimates power or total sample size for tests comparing K proportions. Power is calculated if n() is specified as a positive number, otherwise total sample size is estimated. ssizebi computes sample size/power for the (global/trend) unconditional chisquare test or the conditional test based on the hypergeometric distribution with the one-step Peto approximation to the odds ratio (OR). Sample size/power is calculated in the unconditional case under either local or distant alternatives. Under local alternatives (eg max(OR,1/OR)"
+}

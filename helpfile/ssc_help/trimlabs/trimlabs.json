@@ -1,0 +1,4 @@
+{
+  "command": "trimlabs",
+  "abtract": "trimlabs helps you to trim the variable labels in a given dataset (eg. to export Stata files to another program or to saveold)."
+}

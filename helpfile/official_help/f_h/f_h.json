@@ -1,0 +1,4 @@
+{
+  "command": "f_h",
+  "abtract": "The `h()` option is a synonym for `th()`, but its use is now considered outdated. For more information, refer to the documentation mentioned in the help file."
+}

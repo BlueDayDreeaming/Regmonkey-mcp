@@ -1,0 +1,4 @@
+{
+  "command": "repest",
+  "abtract": "repest estimates statistics using replicate weights (balanced repeated replication or brr weights, jackknife replicate weights,...), thus accounting for complex survey designs in the estimation of sampling variances. It is specially designed to be used with the PISA, PIAAC and TALIS datasets produced by the OECD. It also allows for analyses with multiply imputed variables (plausible values); where plausible values are used, the average estimator across plausible values is reported and the imputation error is added to the variance estimator."
+}

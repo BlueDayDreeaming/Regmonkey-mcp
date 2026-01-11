@@ -1,0 +1,4 @@
+{
+  "command": "bayes_nbreg",
+  "abtract": "The `bayes: nbreg` command in Stata fits a Bayesian negative binomial regression model to analyze nonnegative count data, providing a flexible approach to modeling overdispersed count outcomes with uncertainty quantification."
+}

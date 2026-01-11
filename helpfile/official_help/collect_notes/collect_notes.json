@@ -1,0 +1,4 @@
+{
+  "command": "collect_notes",
+  "abtract": "The `collect_notes` command is designed to manage the creation and organization of table notes within a collection, facilitating the systematic documentation and annotation of data or analysis results."
+}

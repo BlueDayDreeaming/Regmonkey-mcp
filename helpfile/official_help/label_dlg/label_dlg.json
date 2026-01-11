@@ -1,0 +1,4 @@
+{
+  "command": "label_dlg",
+  "abtract": "The `label_dlg` command provides a graphical interface for managing dataset labels and value labels in Stata. It allows users to copy, list, and save value labels as a do-file, facilitating efficient label management and documentation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "triplot",
+  "abtract": "triplot produces a triangular plot of the three variables leftvar, rightvar and botvar, which are plotted on the left, right and bottom sides of an equilateral triangle. Each should have values between 0 and some maximum value (default 1) and the sum of the three variables should be equal to that maximum (within rounding error). Most commonly, three fractions or proportions add to 1, or three percents add to 100. The constraint that the three variables have a constant sum means that there are just two independent pieces of information. Hence it is possible to plot observations in two dimensions. Triangular plots appear under various names in the literature, including trilinear, triaxial, three-element maps, ternary, reference triangles, percentage triangles, mixture, facies, barycentric. This is version 2.2.5 of the software. The previous version, written for Stata 6, is also included as triplot6."
+}

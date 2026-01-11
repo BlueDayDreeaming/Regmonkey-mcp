@@ -1,0 +1,4 @@
+{
+  "command": "qcm",
+  "abtract": "qcm implements quantile control method (QCM) via random forest (Chen, Xiao and Yao, 2023), which provides confidence intervals for treatment effects in panel data with a single treated unit using quantile random forest (Meinshausen, 2006). As a nonparametric ensemble learning, QCM is suitable for high-dimensional data, and robust to heteroskedasticity, autocorrelation and model misspecification. Simulations in Chen, Xiao and Yao (2023) show that for 95% nominal confidence level, the empirical coverage rate can reach above 90% if the number of pretreatment periods is 30 or larger. qcm also supports placebo tests using fake treatment units and/or fake treatment time as alternative methods for inference and robustness check."
+}

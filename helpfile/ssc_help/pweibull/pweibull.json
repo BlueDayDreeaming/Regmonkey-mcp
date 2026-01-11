@@ -1,0 +1,4 @@
+{
+  "command": "pweibull",
+  "abtract": "pweibull, for Stata 8, produces a probability plot for varname compared with a two-parameter Weibull distribution. The package also includes pweibull4, for Stata 4 through 7; that last should be used in conjunction with wbull (q.v.)."
+}

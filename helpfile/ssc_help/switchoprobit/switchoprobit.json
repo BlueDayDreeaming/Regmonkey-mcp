@@ -1,0 +1,4 @@
+{
+  "command": "switchoprobit",
+  "abtract": "switchoprobit estimates a switching regression for a binary endogenous treatment and ordered outcome."
+}

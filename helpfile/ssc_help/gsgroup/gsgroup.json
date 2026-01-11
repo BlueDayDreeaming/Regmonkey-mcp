@@ -1,0 +1,4 @@
+{
+  "command": "gsgroup",
+  "abtract": "gsgroup inputs a gsort key (a list of elements of the form used by gsort), and generates as output a new variable, indicating the sequential order of the group to which each observation belongs, and (optionally) an output dataset (or resultsset), with 1 observation per group, and data on the values of the generated variable, and the variables of the gsort key corresponding to that group. Unlike gsort, gsgroup does not change the sort order of the dataset in memory. The output dataset can be merged into other datasets, using the official Stata command merge or the SSC package addinby. gsgroup is typically used together with the SSC packages parmest and xcontract."
+}

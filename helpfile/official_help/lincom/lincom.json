@@ -1,0 +1,4 @@
+{
+  "command": "lincom",
+  "abtract": "`lincom` calculates point estimates, standard errors, test statistics, p-values, and confidence intervals for linear combinations of coefficients following any estimation command, including survey data, and can optionally display results as odds ratios, hazard ratios, incidence-rate ratios, or relative-risk ratios."
+}

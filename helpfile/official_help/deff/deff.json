@@ -1,0 +1,4 @@
+{
+  "command": "deff",
+  "abtract": "The `deff` command is outdated in Stata, as its functionality is now integrated into Stata's survey commands. For current usage, refer to the documentation for Stata's survey commands."
+}

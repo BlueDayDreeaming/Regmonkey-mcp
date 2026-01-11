@@ -1,0 +1,4 @@
+{
+  "command": "multiauc",
+  "abtract": "This program implements a non-parametric extension of the DeLong (1988) method for the estimation and comparison of correlated areas under the receiver operating characteristic curve. The new method is described in Zou {it:et al.} (2024) and allows for missing data among the scores."
+}

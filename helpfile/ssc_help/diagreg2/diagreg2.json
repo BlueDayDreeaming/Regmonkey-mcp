@@ -1,0 +1,4 @@
+{
+  "command": "diagreg2",
+  "abtract": "diagreg2 computes 2SLS-IV ModeL Selection Diagnostic Criteria"
+}

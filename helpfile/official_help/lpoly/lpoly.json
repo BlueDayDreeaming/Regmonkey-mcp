@@ -1,0 +1,4 @@
+{
+  "command": "lpoly",
+  "abtract": "lpoly performs a kernel-weighted local polynomial regression of the variable `yvar` on `xvar` and generates a graph displaying the smoothed regression line, optionally including confidence bands."
+}

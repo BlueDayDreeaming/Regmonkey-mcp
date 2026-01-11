@@ -1,0 +1,4 @@
+{
+  "command": "q_meta",
+  "abtract": "The `q_meta` command provides access to datasets used in Stata's Meta-Analysis Reference Manual, Release 18, designed to illustrate various meta-analysis techniques and features. These datasets are intended for educational purposes only and should not be used for actual research analysis."
+}

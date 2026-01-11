@@ -1,0 +1,4 @@
+{
+  "command": "predcalc",
+  "abtract": "predcalc calculates predicted values and confidence intervals from linear or logistic regression model estimates for user specified values for the X variables."
+}

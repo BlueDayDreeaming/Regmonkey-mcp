@@ -1,0 +1,4 @@
+{
+  "command": "irt_constraints",
+  "abtract": "The `irt_constraints` command in Stata enables users to impose constraints on the parameters of an item response theory (IRT) model, allowing parameters to be fixed to specific values or grouped to be equal. This feature enhances model flexibility and allows for more precise estimation by specifying relationships between parameters."
+}

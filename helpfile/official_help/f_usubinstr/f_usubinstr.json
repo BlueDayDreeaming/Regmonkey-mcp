@@ -1,0 +1,4 @@
+{
+  "command": "f_usubinstr",
+  "abtract": "The `f_usubinstr` command is a user-defined function in Stata that performs substring replacement in strings, similar to the built-in `subinstr` function but with additional flexibility or custom behavior. It is designed to modify or replace parts of a string based on specified criteria, offering enhanced functionality for text manipulation tasks."
+}

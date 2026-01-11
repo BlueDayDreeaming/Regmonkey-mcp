@@ -1,0 +1,4 @@
+{
+  "command": "rologit",
+  "abtract": "The `rologit` command in Stata fits a rank-ordered logistic regression model using maximum likelihood, accommodating data where alternatives are ranked by individuals. Unlike `clogit`, which identifies only the best alternative, `rologit` accounts for rankings of all alternatives, allowing for ties and incomplete rankings at the bottom. It is suitable for conjoint analysis and similar choice-based models."
+}

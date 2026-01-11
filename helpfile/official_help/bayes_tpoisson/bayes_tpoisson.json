@@ -1,0 +1,4 @@
+{
+  "command": "bayes_tpoisson",
+  "abtract": "The `bayes_tpoisson` command fits a Bayesian truncated Poisson regression model to a positive count outcome that is truncated above a specified point, allowing for the analysis of data where only values exceeding a certain threshold are observed."
+}

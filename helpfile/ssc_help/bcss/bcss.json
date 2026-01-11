@@ -1,0 +1,4 @@
+{
+  "command": "bcss",
+  "abtract": "bcss displays graphs examining the impact of varying the amount of prospective/retrospective baseline data collection on the number of clusters required in a cluster randomised trial with different cluster autocorrelation and intra-cluster correlation values."
+}

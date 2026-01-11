@@ -1,0 +1,4 @@
+{
+  "command": "bayesian_commands",
+  "abtract": "This entry outlines commands for conducting Bayesian analysis in Stata, which involves estimating parameters and making predictions by incorporating prior beliefs and updating them with observed data. It covers Bayesian regression models, user-defined models, convergence diagnostics, graphical summaries, hypothesis testing, and forecasting, providing a comprehensive framework for uncertainty quantification and decision-making."
+}

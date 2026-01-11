@@ -1,0 +1,4 @@
+{
+  "command": "overlay",
+  "abtract": "This command allows the user to overlap the same graph BY a variable. Hence it is possible to produce individual profiles simply including patient as the by variable. You can overlay kernel densities, histograms and just about any graphing function. However to get the best results the graph function needs to have an xlab() and ylab() otherwise for the final plot there is no way of putting the same graphs on the same axes. This is an enhanced version of the command published in STB-54 as gr43."
+}

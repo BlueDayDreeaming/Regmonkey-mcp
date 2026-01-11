@@ -1,0 +1,4 @@
+{
+  "command": "cnsreg_postestimation",
+  "abtract": "The `cnsreg_postestimation` command provides postestimation tools for constrained linear regression models estimated using `cnsreg`. It includes commands for generating marginal means, predictive margins, and various types of predictions, such as linear predictions, residuals, and standard errors, with specific considerations for survey and multiple imputation data."
+}

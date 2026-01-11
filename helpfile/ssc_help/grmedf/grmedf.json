@@ -1,0 +1,4 @@
+{
+  "command": "grmedf",
+  "abtract": "egen rmedf generates median (across the row, i.e. within the current observation) of varlist, missing values ignored. It essentially reshapes the data (and thus might require a lot of memory), unlike Nick J. Cox's _grmed (q.v.) that constructs the median within the existing data file and requires much less memory. The latter however produces the resulting variable observation by observation and is thus rather slow."
+}

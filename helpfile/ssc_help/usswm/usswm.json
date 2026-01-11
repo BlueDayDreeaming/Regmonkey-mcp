@@ -1,0 +1,4 @@
+{
+  "command": "usswm",
+  "abtract": "This package contains two Stata data files for US state and county level (48 contiguous states) spatial weight matrices. These can be used with Maurizio Pisati's STB-60 sg162 \"Tools for spatial data analysis.\" A do-file illustrates their usage. The original spatial weight matrices were created by Luc Anselin. They were converted to Stata data files with permission."
+}

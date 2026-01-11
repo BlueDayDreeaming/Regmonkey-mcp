@@ -1,0 +1,4 @@
+{
+  "command": "f_clockdiff",
+  "abtract": "The `f_clockdiff` function calculates the difference between two clock times, typically used to measure elapsed time in Stata. It is useful for timing operations or evaluating performance by comparing start and end timestamps."
+}

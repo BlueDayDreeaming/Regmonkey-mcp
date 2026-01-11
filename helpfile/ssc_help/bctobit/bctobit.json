@@ -1,0 +1,4 @@
+{
+  "command": "bctobit",
+  "abtract": "bctobit computes the LM-statistic for testing the tobit specification, against the alternative of a model that is non-linear in the regressors and contains an error term that can be heteroskedastic and non-normally distributed. The test is carried out by taking a Box-Cox transformation of the dependent variable [y^(lambda)-1]/lambda and testing whether the parameter lambda=1. A rejection of the null suggests that the Tobit specification is unsuitable, as an alternative value for lambda would be required to return the linearity, homoskedasticity and normality assumptions that are necessary for consistent estimation. Critical values are obtained via the parametric bootstrap, where the regressors are assumed to be stochastic."
+}

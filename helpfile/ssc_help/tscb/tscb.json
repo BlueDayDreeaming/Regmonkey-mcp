@@ -1,0 +1,4 @@
+{
+  "command": "tscb",
+  "abtract": "This package implements the two-stage cluster bootstrap (TSCB) estimator described in Abadie et al., (\"When Should You Adjust Standard Errors for Clustering?\", QJE, 2023). The TSCB estimator allows for the calculation of standard errors and confidence intervals for average treatment effects in both OLS and fixed effect regressions which account for both sampling uncertainty, and design-based uncertainty. This bootstrap-based estimator can be more efficient than the standard cluster-robust variance estimator, particularly when the number of samples clustered approaches the total number of clusters in a population."
+}

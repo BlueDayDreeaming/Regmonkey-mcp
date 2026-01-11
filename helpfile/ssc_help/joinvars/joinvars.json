@@ -1,0 +1,4 @@
+{
+  "command": "joinvars",
+  "abtract": "joinvars creates variable newvar containing joined values of varlist. Starting with a copy of the first variable in varlist, missing values in newvar are replaced with values of the next variable(s) in varlist."
+}

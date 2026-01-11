@@ -1,0 +1,4 @@
+{
+  "command": "sem_predict",
+  "abtract": "The `predict` command in Stata is used after fitting a structural equation model (SEM) with the `sem` command to generate new variables containing estimated factor scores (predicted values of latent variables) and predicted values for both latent and observed endogenous variables. It supports out-of-sample prediction and can create variables using either a stub name or explicitly specified variable names."
+}

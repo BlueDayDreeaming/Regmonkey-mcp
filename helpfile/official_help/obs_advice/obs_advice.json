@@ -1,0 +1,4 @@
+{
+  "command": "obs_advice",
+  "abtract": "This abstract provides guidance on utilizing Stata/MP's capability to handle over 2 billion observations, emphasizing the importance of available computer memory and offering recommendations for optimizing performance through settings like `segmentsize` and `min_memory`. It includes a table illustrating how memory usage and observation capacity vary based on data width and system memory, ensuring efficient processing of large datasets."
+}

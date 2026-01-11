@@ -1,0 +1,4 @@
+{
+  "command": "rglm",
+  "abtract": "rglm fits generalized linear models and calculates a Huber (sandwich) estimate of the variance-covariance matrix of estimates. It can be used alone or called without arguments after a previous call to glm. As with other \"robust\" commands, the units may be considered to fall into clusters. This version was posted on 28 February 1999."
+}

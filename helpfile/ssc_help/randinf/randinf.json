@@ -1,0 +1,4 @@
+{
+  "command": "randinf",
+  "abtract": "randinf is a method for calculating the treatment effect and p-value of a stratified randomized controlled experiment using Fisher's Randomization Test under the sharp null hypothesis (see Imbens & Rubin, 2015). This function uses rank-sum test statistics to evaluate if the difference between any two experimental conditions is significant, first using a sharp null hypothesis of no effect and then iterating through null hypotheses of various constant treatment effects. Namely, the function will test a wide range of constant treatment effects. The constant treatment effect with the highest probability in a randomly permuted null distribution will be outputted as the final treatment effect."
+}

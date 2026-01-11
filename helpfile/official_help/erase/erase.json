@@ -1,0 +1,4 @@
+{
+  "command": "erase",
+  "abtract": "The `erase` command permanently deletes files from disk, bypassing temporary storage like the Trash or Recycle Bin, ensuring immediate removal. It is equivalent to the `rm` command, catering to users familiar with Mac and Unix systems."
+}

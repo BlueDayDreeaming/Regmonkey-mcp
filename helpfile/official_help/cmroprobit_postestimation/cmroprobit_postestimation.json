@@ -1,0 +1,4 @@
+{
+  "command": "cmroprobit_postestimation",
+  "abtract": "The `cmroprobit_postestimation` command provides postestimation tools for models estimated using `cmroprobit`, including access to covariance and correlation matrices of utility errors, factor weights, and various prediction options such as probabilities, linear predictions, and standard errors. It also supports adjusted predictions, predictive margins, and marginal effects, with options for handling missing values based on the estimation method used."
+}

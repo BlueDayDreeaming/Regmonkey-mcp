@@ -1,0 +1,4 @@
+{
+  "command": "probitmiss",
+  "abtract": "probitmiss Provides a new efficient probit type estimator for models with partially missing data on explanatory variables"
+}

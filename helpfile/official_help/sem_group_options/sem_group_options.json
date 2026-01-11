@@ -1,0 +1,4 @@
+{
+  "command": "sem_group_options",
+  "abtract": "The `sem_group_options` in Stata allows users to fit structural equation models across different subgroups of data, enabling some parameters to vary while constraining others to be equal across groups. This feature is useful for analyzing data with categorical variables like gender or age categories, ensuring that specific parameters are consistent across subgroups as needed."
+}

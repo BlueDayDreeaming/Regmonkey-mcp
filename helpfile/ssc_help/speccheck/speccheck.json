@@ -1,0 +1,4 @@
+{
+  "command": "speccheck",
+  "abtract": "speccheck generates a standardized graphical output from a regression specification. The command will individually regress depvar against all possible indepvars combinations. The command will generate a figure with four subfigures. The effect curve is a histogram of the regression coefficients estimated for the first indepvar. The t-curve is a histogram of the absolute value of the t-statistics of the first indepvar."
+}

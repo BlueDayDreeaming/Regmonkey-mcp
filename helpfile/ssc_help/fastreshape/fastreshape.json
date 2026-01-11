@@ -1,0 +1,4 @@
+{
+  "command": "fastreshape",
+  "abtract": "fastreshape is an efficient implementation of reshape suitable for large datasets. It converts panel data from wide to long form and vice versa."
+}

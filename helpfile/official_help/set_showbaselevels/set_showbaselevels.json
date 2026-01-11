@@ -1,0 +1,4 @@
+{
+  "command": "set_showbaselevels",
+  "abtract": "The `set_showbaselevels` command controls the display of base levels for factor variables and their interactions in coefficient tables. It allows users to specify whether base levels are shown for factor variables and interactions, with options to display all base levels or only those that cannot be inferred. Additional settings include controlling the display of empty cells, omitted coefficients, factor-variable value labels, and how long value labels are wrapped in the table."
+}

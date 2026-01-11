@@ -1,0 +1,4 @@
+{
+  "command": "nca",
+  "abtract": "nca performs a Necessary Condition Analysis (NCA). NCA identifies a necessary condition X for an outcome Y in datasets. NCA draws a ceiling line Y = f(X) in an XY plot. The line separates the area without observations (the area of ‘no Y without X’) from the area with observations. NCA estimates several parameters including necessity effect size and its p value."
+}

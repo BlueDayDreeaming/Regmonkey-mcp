@@ -1,0 +1,4 @@
+{
+  "command": "legend_order",
+  "abtract": "The `legend_order` command allows users to customize the order and labels of keys displayed in a legend by specifying an `orderinfo` string. This string can include key numbers, custom labels, and text insertions, enabling precise control over the legend's appearance, including overriding default labels, rearranging key order, and adding custom text."
+}

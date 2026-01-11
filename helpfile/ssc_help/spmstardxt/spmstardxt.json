@@ -1,0 +1,4 @@
+{
+  "command": "spmstardxt",
+  "abtract": "spmstardxt estimates (m-STAR) Spatial Multiparametric Spatio Temporal AutoRegressive Regression for Spatial Durbin Panel Models spmstardxt calculates Spatial Autocorrelation, Non Normality, Heteroscedasticity, and Total, Direct, and InDirect Marginal Effects and Elasticities, spmstardxt can fit continuous and truncated dependent variables models."
+}

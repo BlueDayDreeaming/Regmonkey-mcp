@@ -1,0 +1,4 @@
+{
+  "command": "j_glmadmiss",
+  "abtract": "The `j_glmadmiss` command identifies inadmissible mean predictions in binomial models with log or identity links, indicating potential issues with parameter estimates. These warnings occur when the linear predictor exceeds valid ranges, leading to probabilities outside the [0,1] interval, and suggest that the model may not have converged properly or that the estimates are unreliable."
+}

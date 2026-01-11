@@ -1,0 +1,4 @@
+{
+  "command": "sem_estat_lcmean",
+  "abtract": "`estat lcmean` is a post-estimation command used after `gsem` to report a table of marginal predicted means for each outcome within each latent class. It is not compatible with `sem`. The results can be visualized using `marginsplot` to plot the marginal predicted means for each class."
+}

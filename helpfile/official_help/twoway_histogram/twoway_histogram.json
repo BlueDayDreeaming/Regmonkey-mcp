@@ -1,0 +1,4 @@
+{
+  "command": "twoway_histogram",
+  "abtract": "The `twoway histogram` command in Stata is used to create histograms, which are graphical representations of data distribution. It offers a flexible way to visualize data, though there may be easier-to-use alternatives available."
+}

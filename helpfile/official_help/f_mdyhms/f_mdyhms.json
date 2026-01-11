@@ -1,0 +1,4 @@
+{
+  "command": "f_mdyhms",
+  "abtract": "The `f_mdyhms` function in Stata is used to convert date and time components into a Stata datetime format. It takes inputs for month, day, year, hour, minute, and second, and returns a single numeric value representing the datetime in Stata's internal format."
+}

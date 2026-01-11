@@ -1,0 +1,4 @@
+{
+  "command": "lmfreg",
+  "abtract": "lmfreg computes OLS Linear vs Log-Linear Functional Form Tests"
+}

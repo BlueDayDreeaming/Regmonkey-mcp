@@ -1,0 +1,4 @@
+{
+  "command": "j_table_cmd_command",
+  "abtract": "The `j_table_cmd_command` allows you to execute another Stata command and incorporate its stored results into a table. You can specify the full command with options, but it must not include an `if` clause, `in` range, or weight specification, as these can be directly handled by the table command itself."
+}

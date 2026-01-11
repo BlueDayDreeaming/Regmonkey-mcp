@@ -1,0 +1,4 @@
+{
+  "command": "cc",
+  "abtract": "The `cc` command in Stata is designed for analyzing case-control and cross-sectional data, providing point estimates and confidence intervals for odds ratios, as well as attributable or prevented fractions for both the exposed group and the total population. It is complemented by the `cci` command, which serves as its immediate form for quick calculations."
+}

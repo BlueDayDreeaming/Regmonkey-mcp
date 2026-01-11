@@ -1,0 +1,4 @@
+{
+  "command": "twoway_pcarrow",
+  "abtract": "The `twoway pcarrow` command in Stata creates arrows for each observation in the dataset, starting at coordinates defined by `y1var` and `x1var`, and ending at coordinates defined by `y2var` and `x2var`, with an arrowhead at the endpoint. The related command `twoway pcbarrow` draws bidirectional arrows by placing arrowheads at both the start and end coordinates."
+}

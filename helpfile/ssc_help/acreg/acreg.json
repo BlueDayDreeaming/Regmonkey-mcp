@@ -1,0 +1,4 @@
+{
+  "command": "acreg",
+  "abtract": "acreg allows users to obtain coefficient standard errors allowing for an arbitrarily flexible degree of correlation structure; acreg stands for “arbitrary correlation regression”. Specifically, when estimating a regression in a spatial setting, the command allows errors to be correlated within a circle around each observation, and the user specifies the radius of that circle. Likewise, in a network regression setting, the command allows errors to be correlated among neighbors, or neighbors of neighbors, and the user specifies the maximum degree up to which she suspects a correlation. The command provides standard errors for models estimated with OLS or 2SLS in cross-sectional, panel, or network settings."
+}

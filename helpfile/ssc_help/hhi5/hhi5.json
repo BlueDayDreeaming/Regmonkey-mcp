@@ -1,0 +1,4 @@
+{
+  "command": "hhi5",
+  "abtract": "hhi5 generates Herfindahl-Hirschman index (HHI) variables also commonly known as concentration index in economics and finance. The module supports multiple variables and group ids and allows user to export output in table format (csv comma delimited)."
+}

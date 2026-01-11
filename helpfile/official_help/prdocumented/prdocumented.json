@@ -1,0 +1,4 @@
+{
+  "command": "prdocumented",
+  "abtract": "The `prdocumented` command lists Stata commands that were previously documented but are no longer actively supported, as they have been replaced by newer, improved alternatives. These commands remain functional, often under version control, and their help files are retained to aid in understanding legacy do-files and ado-files. The list includes commands from various statistical and data management categories, spanning different Stata releases."
+}

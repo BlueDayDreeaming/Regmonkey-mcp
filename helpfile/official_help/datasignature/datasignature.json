@@ -1,0 +1,4 @@
+{
+  "command": "datasignature",
+  "abtract": "The `datasignature` command in Stata calculates and manages checksums, known as signatures, for datasets. These signatures, derived from variable values and names, can be used to verify whether a dataset has changed over time. The command allows users to calculate, store, verify, and report signatures either within the dataset or in a separate file, providing a robust method for data integrity checks."
+}

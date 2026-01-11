@@ -1,0 +1,4 @@
+{
+  "command": "metadialog",
+  "abtract": "This module provides Stata Version 8 dialog boxes (.dlg files) and the commands needed to create a Meta-Analysis sub-menu that contains the publicly available meta-analysis commands. The 14 dialogs, included in this package, that may be placed on the menu are: meta, metan, metap, metareg, metacum, funnel, metafunnel, labbe, metannt, metaninf, metaninf, galbr, metabias, and metatrim. The actual programs (.ado files) must be installed separately. Please read the instructions in the included help file, meta_dialog.hlp, to install the menu and use the dialogs."
+}

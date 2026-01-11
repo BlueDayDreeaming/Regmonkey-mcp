@@ -1,0 +1,4 @@
+{
+  "command": "f_hms",
+  "abtract": "The `f_hms` function in Stata is designed to convert time values expressed in hours, minutes, and seconds into a standardized format, typically for use in time-series or duration-related analyses. It facilitates the manipulation and computation of time intervals by breaking down time into its constituent parts for precise calculations."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "scheme_files",
+  "abtract": "The `scheme_files` command in Stata provides detailed information about the format and structure of scheme files, which define the visual appearance of graphs. It explains how each entry in a scheme file specifies attributes for graph elements, such as colors and text sizes, and is primarily intended for users creating custom graphics schemes. The command also outlines the process of creating new schemes by modifying existing ones and storing them in the appropriate directory."
+}

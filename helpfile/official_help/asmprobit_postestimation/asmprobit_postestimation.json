@@ -1,0 +1,4 @@
+{
+  "command": "asmprobit_postestimation",
+  "abtract": "The `asmprobit_postestimation` command provides postestimation tools for the `asmprobit` model, which is no longer an official part of Stata as of version 16. It offers specialized commands for generating summary statistics, covariance and correlation matrices for latent-variable errors, and marginal effects, along with standard postestimation options for predicting probabilities, linear predictors, and their standard errors."
+}

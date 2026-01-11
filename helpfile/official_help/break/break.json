@@ -1,0 +1,4 @@
+{
+  "command": "break",
+  "abtract": "The `nobreak` command temporarily disables the recognition of the Break key, a feature rarely used, while `break` re-enables it within a `nobreak` block, which is even less commonly utilized."
+}

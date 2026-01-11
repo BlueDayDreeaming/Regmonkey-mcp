@@ -1,0 +1,4 @@
+{
+  "command": "collect_style_showempty",
+  "abtract": "The `collect_style_showempty` command in Stata determines whether coefficients and related statistics for empty cells in factor-variable interactions are displayed or omitted in estimation result tables. It allows users to control the visibility of these entries when they are included in a collection."
+}

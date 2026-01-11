@@ -1,0 +1,4 @@
+{
+  "command": "twoway_connected",
+  "abtract": "The `twoway_connected` command in Stata is used to create connected-line plots, where data points are displayed as markers and connected by lines. It is a plot type that can be combined with other plot types, such as scatter plots or linear fits, to create more complex visualizations."
+}

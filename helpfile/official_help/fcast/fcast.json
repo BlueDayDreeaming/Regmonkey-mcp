@@ -1,0 +1,4 @@
+{
+  "command": "fcast",
+  "abtract": "The `fcast` command in Stata is used to compute and graph dynamic forecasts of endogenous variables after estimating VAR, SVAR, or VEC models. It includes two subcommands: `fcast compute` for calculating dynamic forecasts, confidence intervals, and standard errors, and `fcast graph` for visualizing the forecasts, intervals, and observed values."
+}

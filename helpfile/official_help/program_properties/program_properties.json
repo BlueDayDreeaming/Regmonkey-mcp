@@ -1,0 +1,4 @@
+{
+  "command": "program_properties",
+  "abtract": "The `program_properties` feature in Stata allows user-defined programs to have associated properties, which can be used by certain prefix commands like `svy` and `stepwise` for validation. Program properties can be set using the `properties()` option in the `program define` command and retrieved using the `properties()` macro function."
+}

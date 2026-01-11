@@ -1,0 +1,4 @@
+{
+  "command": "avg_effect",
+  "abtract": "avg_effect follows Kling et al. (2004) and Clingingsmith et al. (Q J Econ, 2009) in calculating average (standardized) effect size using the seemingly-unrelated regression framework to account for covariance across estimates."
+}

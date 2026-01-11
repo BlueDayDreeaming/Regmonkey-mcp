@@ -1,0 +1,4 @@
+{
+  "command": "tab2excel",
+  "abtract": "tab2excel exports descriptive statistics from tabstat to an Excel file with enhanced formatting features. The command provides bilingual support (Chinese/English) and automatically formats statistics with appropriate number formats."
+}

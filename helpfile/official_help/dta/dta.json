@@ -1,0 +1,4 @@
+{
+  "command": "dta",
+  "abtract": "The abstract describes the technical specifications of Stata's .dta file format, focusing on version 118 introduced in Stata 14 and used primarily in Stata 15 through 18. It outlines variations for datasets exceeding 32,767 variables (format 119) and the introduction of alias variables in Stata 18, which led to formats 120 and 121. The description is aimed at programmers needing to interact with .dta files in other languages."
+}

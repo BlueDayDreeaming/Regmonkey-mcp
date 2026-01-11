@@ -1,0 +1,4 @@
+{
+  "command": "power_logrank_cluster",
+  "abtract": "The `power_logrank_cluster` command in Stata calculates group-specific numbers of clusters, cluster sizes, power, or hazard ratios for the log-rank test in a cluster randomized design (CRD). It accommodates both censored and uncensored survival data, allowing users to specify survival parameters such as hazard ratios or survival probabilities. The command is versatile, enabling computations of different parameters based on user-specified inputs, such as cluster sizes, power, and survival probabilities."
+}

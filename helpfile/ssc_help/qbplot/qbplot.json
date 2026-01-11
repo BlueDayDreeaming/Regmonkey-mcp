@@ -1,0 +1,4 @@
+{
+  "command": "qbplot",
+  "abtract": "qbplot is a dedicated pedagogic or propaganda command with the aim of showing that a quantile plot can convey all the key information given by a box plot showing median and quartiles. Indeed, it can convey much more. The main part of the display is a scatter plot showing ordered values against the so-called plotting positions. On the vertical axis, the values of the minimum, maximum, median and quartiles are shown as axis labels. The median and quartiles are connected using horizontal and vertical line segments to plotting positions 0.25, 0.5, 0.75 on the horizontal axis. These segments may be extended mentally to imagine a conventional box showing median and quartiles, as in most variations of box plots."
+}

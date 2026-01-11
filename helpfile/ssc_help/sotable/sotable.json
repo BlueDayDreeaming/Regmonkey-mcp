@@ -1,0 +1,4 @@
+{
+  "command": "sotable",
+  "abtract": "sotable provides max-t test statistics and max-t confidence bands for multiple comparisons of two-sided or one-sided hypotheses."
+}

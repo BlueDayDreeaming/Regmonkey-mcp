@@ -1,0 +1,4 @@
+{
+  "command": "unab",
+  "abtract": "The `unab` command expands and unabbreviates a list of existing variables, storing the results in a specified local macro. It is a low-level parsing command used to handle variable lists, distinguishing itself from similar commands like `tsunab` and `fvunab` by not supporting time-series operators or factor variables."
+}

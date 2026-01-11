@@ -1,0 +1,4 @@
+{
+  "command": "evstudydd",
+  "abtract": "evstudydd is a command to estimate event studies in D-i-D settings using the reghdfe routine. It produces all the point estimates and standard errors, together with a time indicator, and save them in a .dta, which can them be merged or appended with other files to produce more flexible graphs."
+}

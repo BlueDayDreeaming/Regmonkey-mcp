@@ -1,0 +1,4 @@
+{
+  "command": "fracdiff",
+  "abtract": "fracdiff computes a fractionally-differenced timeseries, given a value of the fractional integration (long memory) parameter d."
+}

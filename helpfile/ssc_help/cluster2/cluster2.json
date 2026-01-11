@@ -1,0 +1,4 @@
+{
+  "command": "cluster2",
+  "abtract": "Determination of sample size, power, and minimum detectable effect size for two-level cluster randomized trials with continuous outcomes, with or without a baseline covariate based on Bloom, Richburg-Hayes, and Black (2007)."
+}

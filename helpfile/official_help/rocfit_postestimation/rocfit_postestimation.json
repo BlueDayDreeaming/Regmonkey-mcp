@@ -1,0 +1,4 @@
+{
+  "command": "rocfit_postestimation",
+  "abtract": "The `rocfit_postestimation` command provides tools for analyzing and visualizing results after fitting a ROC curve using the `rocfit` command. It includes a `rocplot` command to graph the fitted ROC curve with optional confidence bands and allows customization of the plot's appearance, such as adjusting confidence levels, suppressing the reference line, and adding additional graphical elements."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "estat_group",
+  "abtract": "The `estat group` command in Stata provides post-estimation statistics and diagnostics for models estimated using commands that support group-level analysis. It is typically used after fitting models with grouped data to assess the fit, variance components, or other relevant statistics specific to the grouping structure."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "detect",
+  "abtract": "DETECT computes, for a partition of the items, the DETECT, Iss and R indexes defined by Zhang and Stout (1999). These indexes permit to valuate the qualities of a partition of dichotomous items in function of the assumptions of unidimensionality and local independance of the Item Response Theory. The greatest partition of items is one who have the maximal value for DETECT. The DETECT index is maximized to the \"good\" partition of the items if the items verify an approximate simple structure (obtained if Iss and R indexes egal to 1 to the \"good\" partition)."
+}

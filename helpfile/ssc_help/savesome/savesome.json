@@ -1,0 +1,4 @@
+{
+  "command": "savesome",
+  "abtract": "savesome saves part of the data in memory to filename."
+}

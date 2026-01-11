@@ -1,0 +1,4 @@
+{
+  "command": "tablecol",
+  "abtract": "tablecol is a wrapper program for table which adds column percentages to the output. Essentially this provides the functionality of the column option of the tabulate command, along with the ability to specify supercolumns and superrows in table. This is version 1.1.0 of the software."
+}

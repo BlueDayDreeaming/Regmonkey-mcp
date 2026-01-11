@@ -1,0 +1,4 @@
+{
+  "command": "tsfilter_bw",
+  "abtract": "The `tsfilter_bw` command applies a Butterworth high-pass filter to decompose a time series into trend and cyclical components. The trend can be deterministic or stochastic, while the cyclical component is stationary and driven by stochastic cycles at specified periods."
+}

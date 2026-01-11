@@ -1,0 +1,4 @@
+{
+  "command": "ljs",
+  "abtract": "ljs takes each string variable within varlist and left-justifies it by trimming leading and trailing spaces and padding with as many spaces on the right as are needed to make each value exactly the same length."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "dpredict",
+  "abtract": "dpredict calculates dynamic predictions from the arima command. The predictions calculated by dpredict} are all out-of-sample predictions, each based on a different subsample. The horizon of the predictions (how many periods ahead) is specified by the periods(#) option. The subsamples, which the predictions are based on, change sequentially."
+}

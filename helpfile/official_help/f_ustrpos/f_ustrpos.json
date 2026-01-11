@@ -1,0 +1,4 @@
+{
+  "command": "f_ustrpos",
+  "abtract": "The `f_ustrpos` function is used to determine the byte-based position of a specified substring within a given string. It is particularly useful for handling Unicode strings where character positions may differ from byte positions."
+}

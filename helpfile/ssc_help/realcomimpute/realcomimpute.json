@@ -1,0 +1,4 @@
+{
+  "command": "realcomimpute",
+  "abtract": "the Realcom Impute software package can be used to perform multiple imputation of missing data, in particular accommodating multi-level structure. The realcomImpute Stata package allows one to export an incomplete dataset for imputation by Realcom Impute (via the realcomImpute function). The realcomImputeLoad function can then be used to read multiple imputed datasets back into Stata for analysis using Stata's mi estimate command."
+}

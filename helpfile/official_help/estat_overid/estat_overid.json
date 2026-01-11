@@ -1,0 +1,4 @@
+{
+  "command": "estat_overid",
+  "abtract": "The `estat overid` command is used after estimation commands to perform an overidentification test, which assesses the validity of instrumental variables in models estimated using instrumental variables (IV) methods. It helps determine whether the instruments are valid and uncorrelated with the error term."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "frame_create",
+  "abtract": "The `frame_create` command in Stata creates a new, empty frame, which can be used to store data or results. It can also create a new frame with specified variables, typically in conjunction with `frame post` for posting results into the new frame."
+}

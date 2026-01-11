@@ -1,0 +1,4 @@
+{
+  "command": "nwannd",
+  "abtract": "nwannd calculates the average nearest neighbor degree i in a network and saves the result as a Stata variable _ANND."
+}

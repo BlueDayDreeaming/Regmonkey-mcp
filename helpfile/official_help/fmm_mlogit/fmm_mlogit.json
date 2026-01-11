@@ -1,0 +1,4 @@
+{
+  "command": "fmm_mlogit",
+  "abtract": "The `fmm: mlogit` command in Stata fits finite mixtures of multinomial logistic regression models, allowing for the modeling of data that may come from different subpopulations or latent classes. This approach is useful for analyzing categorical outcomes where the underlying population structure is heterogeneous."
+}

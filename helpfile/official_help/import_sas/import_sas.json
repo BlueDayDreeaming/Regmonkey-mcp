@@ -1,0 +1,4 @@
+{
+  "command": "import_sas",
+  "abtract": "The `import_sas` command in Stata reads SAS (.sas7bdat) files, supporting up to 32,766 variables (or 2,048 in Stata/BE). It can also import SAS value labels from a .sas7bcat file, allowing users to manage large datasets by splitting them into multiple Stata datasets if necessary."
+}

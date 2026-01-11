@@ -1,0 +1,4 @@
+{
+  "command": "gridstyle",
+  "abtract": "The `gridstyle` command in Stata allows users to customize the appearance of grid lines, which are lines extending from an axis across the plot region, enabling precise control over the visual presentation of graphs."
+}

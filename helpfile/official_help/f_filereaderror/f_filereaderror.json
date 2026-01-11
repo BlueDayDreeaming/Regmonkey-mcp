@@ -1,0 +1,4 @@
+{
+  "command": "f_filereaderror",
+  "abtract": "The `f_filereaderror` function in Stata is used to check if an error occurred during a file reading operation. It returns a value indicating whether an error was encountered while reading from a file, which can be useful for debugging or handling file-related issues in scripts."
+}

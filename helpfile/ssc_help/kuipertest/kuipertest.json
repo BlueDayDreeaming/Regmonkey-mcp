@@ -1,0 +1,4 @@
+{
+  "command": "kuipertest",
+  "abtract": "kuipertest performs a two-sample Kuiper permutation test to assess whether two samples come from the same distribution. The Kuiper statistic measures the maximum positive and negative deviations between empirical cumulative distribution functions (ECDFs). The permutation test provides an exact p-value by comparing the observed statistic to its distribution under random reassignment of group labels."
+}

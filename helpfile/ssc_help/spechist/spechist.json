@@ -1,0 +1,4 @@
+{
+  "command": "spechist",
+  "abtract": "spechist produces a histogram, or combination of histograms, for the variable specified in varname where either the bin width or the number of bins are calculated by the specified method(s)."
+}

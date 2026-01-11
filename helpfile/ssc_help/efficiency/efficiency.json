@@ -1,0 +1,4 @@
+{
+  "command": "efficiency",
+  "abtract": "efficiency calculates investment efficiency measures based on the Richardson (Rev. Acct. Studies, 2006) model. This version includes functionality to import and merge Excel data files before estimation. The program automatically imports 10 Excel files (d1.xlsx to d10.xlsx) from the specified folder, merges them into a panel dataset, and then estimates the investment efficiency model."
+}

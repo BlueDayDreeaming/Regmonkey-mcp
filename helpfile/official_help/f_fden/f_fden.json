@@ -1,0 +1,4 @@
+{
+  "command": "f_fden",
+  "abtract": "The `f_fden` function is designed to calculate the density of a specified distribution at given points. It is particularly useful for statistical analysis, allowing users to compute the probability density function (PDF) values for various distributions, aiding in modeling and hypothesis testing."
+}

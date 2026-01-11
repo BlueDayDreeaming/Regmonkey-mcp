@@ -1,0 +1,4 @@
+{
+  "command": "fastcd",
+  "abtract": "The fastcd package contains the Stata command 'c', which automates the process of changing directories within Stata. The command allows you to build a database of commonly-used directory paths, and to associate a short mnemonic code with each."
+}

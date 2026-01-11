@@ -1,0 +1,4 @@
+{
+  "command": "corr_svy",
+  "abtract": "corr_svy displays the correlation matrix for varlist. Optional significance levels are calculated, based on survey-based variance estimates for the correlations. It allows any or all of the following: probability sampling weights, stratification, and clustering."
+}

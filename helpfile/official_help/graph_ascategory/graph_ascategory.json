@@ -1,0 +1,4 @@
+{
+  "command": "graph_ascategory",
+  "abtract": "The `graph_ascategory` option is used to specify how categorical variables are treated in various graph types, including bar charts, box plots, and dot charts, allowing for more precise control over the display of categorical data."
+}

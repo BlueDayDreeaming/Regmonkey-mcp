@@ -1,0 +1,4 @@
+{
+  "command": "describe",
+  "abtract": "The `describe` command provides a summary of the dataset in memory or stored in a Stata-format file, offering details about variables and observations. For a concise list of variable names, use the `describe, simple` option."
+}

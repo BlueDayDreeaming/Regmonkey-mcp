@@ -1,0 +1,4 @@
+{
+  "command": "checkreg3",
+  "abtract": "checkreg3 checks whether the coefficients of a linear simultaneous equations system to be estimated by reg3 are identified by the rank condition."
+}

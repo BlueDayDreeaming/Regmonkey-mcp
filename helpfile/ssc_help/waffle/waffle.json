@@ -1,0 +1,4 @@
+{
+  "command": "waffle",
+  "abtract": "waffle is a wrapper for twoway scatter and draws waffle charts based on variables containing percents or decimals. The standard waffle chart will be a 10x10 grid with colored squares indicating the percent value; specifying wide will make the grid 5x20. If only one variable is listed in varlist, by() is allowed and will make a different waffle chart for each category of by(). You can specify up to 5 variables in varlist and indicate the colors of each category. Other twoway options not listed here are not allowed because waffle charts rely on specific options of twoway being specified."
+}

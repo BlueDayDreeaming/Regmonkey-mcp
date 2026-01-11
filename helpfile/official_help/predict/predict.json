@@ -1,0 +1,4 @@
+{
+  "command": "predict",
+  "abtract": "The `predict` command in Stata is used to calculate various statistics, such as predictions, residuals, and influence measures, based on the results of a previously run estimation command. It creates new variables containing predicted values, linear predictions, standard errors, or other statistics, depending on the options specified. Predictions can be made for both in-sample and out-of-sample observations, with options to restrict calculations to the estimation subsample or to ignore offset or exposure variables."
+}

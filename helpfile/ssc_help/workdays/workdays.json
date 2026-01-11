@@ -1,0 +1,4 @@
+{
+  "command": "workdays",
+  "abtract": "workdays is used to compute the number of workdays between two variables containing dates. It can use an optional file to include holidays as well. Right now, there is no flexibility for the definition of a 'workday', since both Saturday and Sunday are considered the weekend."
+}

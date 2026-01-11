@@ -1,0 +1,4 @@
+{
+  "command": "f_rbeta",
+  "abtract": "The `f_rbeta` command references algorithms and methodologies for generating beta random variables, drawing on foundational work by Atkinson and Whittaker (1970, 1976), as well as contributions from Devroye (1986), Gentle (2003), and Schmeiser and Babu (1980). These references cover various techniques, including switching algorithms, exponential majorizing functions, and non-uniform random variate generation, to handle different parameter configurations of the beta distribution."
+}

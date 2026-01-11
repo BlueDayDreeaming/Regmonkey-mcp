@@ -1,0 +1,4 @@
+{
+  "command": "f_cond",
+  "abtract": "The `f_cond` function in Stata is designed to evaluate conditional expressions and return a result based on specified conditions. It allows users to perform logical comparisons and execute different actions depending on whether the conditions are met, making it useful for data manipulation and decision-making within Stata scripts."
+}

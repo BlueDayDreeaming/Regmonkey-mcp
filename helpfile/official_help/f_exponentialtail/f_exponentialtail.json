@@ -1,0 +1,4 @@
+{
+  "command": "f_exponentialtail",
+  "abtract": "The `f_exponentialtail` command is a function designed to calculate the upper tail probability of the exponential distribution. It evaluates the probability that a random variable from an exponential distribution exceeds a specified value, given the distribution's rate parameter."
+}

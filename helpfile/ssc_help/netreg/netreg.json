@@ -1,0 +1,4 @@
+{
+  "command": "netreg",
+  "abtract": "netreg provides a method for performing a regression of a network response, where each data point represents an edge on a network or covariates of interest. It takes advantage of the exchangeable assumption for residuals, and this assumption dramatically simplified the covariance matrix of residuals. With this new assumption, we can provide a better estimation for the coefficients’ covariance matrix, resulting in an accurate confidence interval for coefficients. Also, applying exchangeable assumption enables the iteratively reweighted least squares method for better estimation. For more details, see Marrs (2017). This package is also available in R, you can search netregR in R for this package."
+}

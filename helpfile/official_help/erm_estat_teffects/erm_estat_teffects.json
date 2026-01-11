@@ -1,0 +1,4 @@
+{
+  "command": "erm_estat_teffects",
+  "abtract": "The `erm_estat_teffects` command estimates key causal effects for Extended Regression Models (ERMs), including the average treatment effect, the average treatment effect on the treated, and the potential-outcome mean."
+}

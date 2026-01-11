@@ -1,0 +1,4 @@
+{
+  "command": "mypkg",
+  "abtract": "mypkg informs on packages installed with ado, net or ssc and accessible to your Stata. With no arguments, mypkg displays a list of packages installed, sorted alphabetically by their name and giving the last date installed. Given one or more package name patterns, mypkg displays information on each such package installed according to the last date installed. Given one or more package names, mypkg displays information on each installed according to the last date installed. Optionally, all packages satisfying criteria may be shown and not just the last installed with each distinct name."
+}

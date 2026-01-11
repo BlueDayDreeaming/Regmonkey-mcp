@@ -1,0 +1,4 @@
+{
+  "command": "scheme_notes",
+  "abtract": "The `scheme_notes` command in Stata manages the appearance of graph notes across various graph types by controlling attributes such as text size, color, alignment, margins, position, and style. It allows customization of note formatting, including shared settings with legend titles, and accommodates composite styles defined by the scheme's textboxstyle."
+}

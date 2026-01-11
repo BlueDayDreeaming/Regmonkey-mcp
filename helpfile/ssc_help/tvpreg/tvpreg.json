@@ -1,0 +1,4 @@
+{
+  "command": "tvpreg",
+  "abtract": "tvpreg} facilitates practitioners to estimate and visualize the parameter path and impulse response functions in unstable environments. Estimation results} are stored in e() form. Postestimation commands} are provided to store and visualize the estimation results."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "romantoarabic",
+  "abtract": "romantoarabic creates a numeric variable arabicvar from a string variable romanvar containing roman numerals following rules specified in the help. As of January 2011, this package is considered superseded by the roman package by the author of both."
+}

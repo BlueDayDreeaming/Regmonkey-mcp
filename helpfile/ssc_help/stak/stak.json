@@ -1,0 +1,4 @@
+{
+  "command": "stak",
+  "abtract": "stak vertically stacks the variables in varlist into a single new variable and has options for retaining the varlist and other variables in the data set. The emphasis is simplicity: no data preparation is required; no options are required; and all options have extremely short abbreviations."
+}

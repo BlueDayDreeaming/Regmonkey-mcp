@@ -1,0 +1,4 @@
+{
+  "command": "longshape",
+  "abtract": "longshape is a convenience command automating one kind of simple reshape long. Its main feature is that the variable labels of the reshaped variables are preserved as value labels."
+}

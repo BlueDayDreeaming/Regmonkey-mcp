@@ -1,0 +1,4 @@
+{
+  "command": "tail",
+  "abtract": "Prints the tail observations (last observations in data set); mimics the tail() function in R and tail command in Linux."
+}

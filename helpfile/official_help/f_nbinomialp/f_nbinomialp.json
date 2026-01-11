@@ -1,0 +1,4 @@
+{
+  "command": "f_nbinomialp",
+  "abtract": "The `f_nbinomialp` function calculates the probability mass function (PMF) of the negative binomial distribution, returning the probability of observing a specific number of failures before a fixed number of successes, given the probability of success in each trial."
+}

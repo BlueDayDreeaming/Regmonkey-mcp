@@ -1,0 +1,4 @@
+{
+  "command": "bynote",
+  "abtract": "bynote creates a note for use as the note() suboption of the by-option of the graph command. This note is made up of the variable labels of the variables in the varlist, if these labels exist, and of the names of these variables otherwise. The user can specify a format for this note, and/or save it in a local macro. The by-option automatically sets the overall note() suboption to a list of by-variable names and/or labels by default, but it does not always have the format that the user wanted, and may not use all the variable labels."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "forvalues",
+  "abtract": "The `forvalues` command in Stata iterates through a specified numeric range, setting a local macro to each value in the range and executing a block of commands for each iteration. It is designed for efficient execution of code blocks with varying numeric values."
+}

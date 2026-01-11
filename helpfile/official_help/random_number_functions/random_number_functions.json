@@ -1,0 +1,4 @@
+{
+  "command": "random_number_functions",
+  "abtract": "The `random_number_functions` command provides a collection of algorithms for generating random numbers from various statistical distributions, including gamma, beta, Poisson, binomial, and hypergeometric. These methods are based on foundational research and algorithms developed by prominent statisticians and computer scientists, ensuring efficient and accurate random variate generation for diverse applications in statistical modeling and simulation."
+}

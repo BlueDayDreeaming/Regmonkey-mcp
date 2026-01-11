@@ -1,0 +1,4 @@
+{
+  "command": "stcoxplt",
+  "abtract": "stcoxplt plots the predicted survival curves estimated from the Cox Proportional Hazards model by categories of a nominal x variable (one survivor function); dummy variables are created from the x variable and renamed x2, x3, etc., with the lowest category the reference group; covariates are centered by default based on the observations used in the model, or can be set to specified values; optionally, the model is printed. You must have stset your data before using this command. This is an update of software published as ssa12 in STB-44."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "estimates_replay",
+  "abtract": "The `estimates replay` command in Stata redisplays the current active estimation results, mimicking the behavior of typing the original estimation command. It can also display multiple specified estimation results from a `namelist` without altering the active estimation results."
+}

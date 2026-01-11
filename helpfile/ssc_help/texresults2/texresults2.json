@@ -1,0 +1,4 @@
+{
+  "command": "texresults2",
+  "abtract": "The original Texresults command was created by Alvaro Carril to store results computed in Stata as Latex macros in a text file. The external text file can be used in LaTeX to to reference results by their macro."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "linepatternstyle",
+  "abtract": "The `linepatternstyle` command in Stata allows users to specify the pattern of lines in graphs, such as connecting lines in twoway plots, using options like `lpattern()`. It supports both individual styles and lists of styles, with shorthand options for easier specification."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "teffects_ipw",
+  "abtract": "The `teffects ipw` command in Stata estimates treatment effects, including average treatment effects and potential-outcome means, using inverse-probability weighting (IPW) to adjust for selection bias in observational data. It supports various outcome types and multivalued treatments, making it versatile for analyzing treatment effects in different scenarios."
+}

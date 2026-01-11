@@ -1,0 +1,4 @@
+{
+  "command": "evhistplot",
+  "abtract": "this module plots event histories for one or more variables holding one or more types of events. As an option Lexis-diagrams can be produced."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_transforms",
+  "abtract": "The `contents_stat_transforms` command provides a listing of help files related to statistical transformations in Stata, offering a structured overview of available resources for data manipulation and analysis."
+}

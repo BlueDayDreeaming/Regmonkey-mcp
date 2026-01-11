@@ -1,0 +1,4 @@
+{
+  "command": "sob",
+  "abtract": "sob calculates robust standard errors for finite samples using a second-order bootstrap correction."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "xtscc",
+  "abtract": "xtscc produces Driscoll and Kraay (Rev. Ec. Stat. 1998) standard errors for coefficients estimated by pooled OLS/WLS or fixed-effects (within) regression."
+}

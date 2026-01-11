@@ -1,0 +1,4 @@
+{
+  "command": "npseries",
+  "abtract": "This command provides useful features for nonparametric series estimation using power series expansions. First, one can automatically generate power series expansions of a specified list of independent variables, retaining only non-redundant higher-order terms. Second, the command estimates nonparametric models using power series expansions, where the order of the series is either specified by the user or determined automatically by the minimization of a cross-validation criterion. The cross-validation criterion minimizes the integrated mean-squared error. Finally, the command can compute point estimates and standard errors of average derivatives."
+}

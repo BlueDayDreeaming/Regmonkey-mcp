@@ -1,0 +1,4 @@
+{
+  "command": "f_normalden",
+  "abtract": "The `f_normalden` function calculates the probability density function (PDF) of the standard normal distribution for a given value or set of values. It is used to evaluate the likelihood of observing specific values under a normal distribution with a mean of 0 and a standard deviation of 1."
+}

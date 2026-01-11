@@ -1,0 +1,4 @@
+{
+  "command": "specialexp",
+  "abtract": "specialexp returns an expression that evaluates to a specified string, including strings that cannot be enclosed in double quotes."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "fvstrip",
+  "abtract": "fvstrip is a utility for removing the b/n/o factor variable operators from a varlist. With the expand option, it will expand the varlist if not already expanded."
+}

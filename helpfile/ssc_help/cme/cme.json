@@ -1,0 +1,4 @@
+{
+  "command": "cme",
+  "abtract": "cme is a wrapper for gllamm to estimate generalized linear models with covariate measurement error by maximum likelihood using adaptive quadrature. Stata 8 and the September 2003 version (or later) of gllamm are required."
+}

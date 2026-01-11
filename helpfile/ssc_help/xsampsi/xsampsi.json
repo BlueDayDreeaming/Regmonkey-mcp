@@ -1,0 +1,4 @@
+{
+  "command": "xsampsi",
+  "abtract": "This program will compute the required sample size for a simple crossover trial, that is AB/BA, or two-period two-treatment cross-over. It will estimate the power for a given sample size, too."
+}

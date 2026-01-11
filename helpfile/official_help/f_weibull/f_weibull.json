@@ -1,0 +1,4 @@
+{
+  "command": "f_weibull",
+  "abtract": "The `f_weibull` command is a function in Stata that computes the Weibull probability density function (PDF) for given values of shape and scale parameters. It is used to evaluate the likelihood of events occurring over time, commonly applied in survival analysis and reliability engineering."
+}

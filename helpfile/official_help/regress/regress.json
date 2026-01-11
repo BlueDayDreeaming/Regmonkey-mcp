@@ -1,0 +1,4 @@
+{
+  "command": "regress",
+  "abtract": "The `regress` command in Stata performs ordinary least-squares linear regression, enabling weighted estimation, robust and cluster-robust standard errors, and adjustments for complex survey designs."
+}

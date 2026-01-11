@@ -1,0 +1,4 @@
+{
+  "command": "fmm_probit",
+  "abtract": "The `fmm: probit` command in Stata fits finite mixtures of probit regression models, allowing for the modeling of data that arise from multiple latent subpopulations with distinct probit relationships. This approach is useful for analyzing binary outcomes where the underlying population may be heterogeneous."
+}

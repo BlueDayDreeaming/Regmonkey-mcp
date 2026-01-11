@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_cm",
+  "abtract": "The `contents_stat_cm` command provides a listing of help files related to statistical commands and methods in Stata, organized under the \"Statistics\" category. It helps users navigate and access detailed documentation for various statistical functionalities within the software."
+}

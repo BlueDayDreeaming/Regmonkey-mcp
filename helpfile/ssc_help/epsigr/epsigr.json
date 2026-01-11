@@ -1,0 +1,4 @@
+{
+  "command": "epsigr",
+  "abtract": "epsigr saves a graph in the EPSI-format which allows inclusion in for example LaTeX2e and others. Unlike gphpen -deps there is no superfluous whitespace surrounding the graph. Furthermore it leaves no gph-file or ps-file behind. The command requires the program ps2epsi to be installed and available in the users default path. psepsi is part of Ghostscript 5.50, see ^http://www.cs.wisc.edu/~ghost/^ for further reference."
+}

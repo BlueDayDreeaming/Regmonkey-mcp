@@ -1,0 +1,4 @@
+{
+  "command": "cnbreg",
+  "abtract": "cnbreg fits a maximum-likelihood negative binomial regression model, with canonical parameterization, of depvar on indepvars, where depvar is a non-negative count variable. cnbreg acccepts all of the maximize options, the constraint() option, and all survey options and capabilities documented in [SVY]; including multi-level surveys; poststratification; and BRR, jackknife, and linearization VCE estimators."
+}

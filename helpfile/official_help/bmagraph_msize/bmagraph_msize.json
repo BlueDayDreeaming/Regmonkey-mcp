@@ -1,0 +1,4 @@
+{
+  "command": "bmagraph_msize",
+  "abtract": "The `bmagraph_msize` command generates a graphical summary of the posterior and prior model-size distributions, providing a visual comparison of model complexity after executing a relevant command."
+}

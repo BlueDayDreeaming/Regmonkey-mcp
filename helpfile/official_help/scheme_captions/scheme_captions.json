@@ -1,0 +1,4 @@
+{
+  "command": "scheme_captions",
+  "abtract": "The `scheme_captions` command in Stata manages the appearance of graph captions across various graph types by controlling elements such as text size, color, alignment, margins, positioning, and styling. It shares settings with legend titles in many schemes and allows customization through composite entries, which can affect the overall look of captions based on the specified style."
+}

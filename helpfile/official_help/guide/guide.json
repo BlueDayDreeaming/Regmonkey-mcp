@@ -1,0 +1,4 @@
+{
+  "command": "guide",
+  "abtract": "The `guide` command provides a structured table of contents for fundamental Stata concepts, including syntax, expressions, data handling, factor variables, time-series operations, missing values, string management, and immediate commands, serving as a quick reference for navigating Stata's documentation."
+}

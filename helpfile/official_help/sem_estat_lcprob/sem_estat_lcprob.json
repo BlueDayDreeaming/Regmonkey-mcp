@@ -1,0 +1,4 @@
+{
+  "command": "sem_estat_lcprob",
+  "abtract": "The `estat lcprob` command, used after `gsem`, generates a table of marginal predicted latent class probabilities. It is not compatible with `sem` and can be followed by `marginsplot` to visualize these probabilities."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "estat_co",
+  "abtract": "The `estat co` command provides options for comparing and analyzing estimation results, typically used after a regression or estimation command in Stata. It offers tools for comparing coefficients, models, or other statistical outputs, depending on the specific subcommand used."
+}

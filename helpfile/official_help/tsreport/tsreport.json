@@ -1,0 +1,4 @@
+{
+  "command": "tsreport",
+  "abtract": "`tsreport` identifies and reports time gaps in a dataset, highlighting periods with missing data or incomplete variable values. By default, it focuses on gaps where no data is recorded, but with additional options, it can also detect periods where the time variable exists but one or more specified variables have missing values."
+}

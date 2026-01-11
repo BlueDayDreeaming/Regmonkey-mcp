@@ -1,0 +1,4 @@
+{
+  "command": "collect_style_save",
+  "abtract": "The `collect_style_save` command saves the current style and layout of a collection in Stata to a specified file, allowing for the preservation and reuse of formatting settings."
+}

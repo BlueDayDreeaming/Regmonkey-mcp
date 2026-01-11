@@ -1,0 +1,4 @@
+{
+  "command": "f_daysinmonth",
+  "abtract": "The `f_daysinmonth` function calculates the number of days in a specified month and year, accounting for leap years and varying month lengths. It is useful for date-related calculations and data analysis tasks requiring accurate month-day counts."
+}

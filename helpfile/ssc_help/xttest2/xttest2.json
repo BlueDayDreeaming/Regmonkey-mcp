@@ -1,0 +1,4 @@
+{
+  "command": "xttest2",
+  "abtract": "xttest2 calculates the Breusch-Pagan statistic for cross-sectional independence in the residuals of a panel data regression model or a GLS model estimated from cross-section time-series data. xtreg, fe or xtreg, re estimates this model assuming independence of the errors. A likely deviation from independent errors in the context of pooled cross-section time-series data (or panel data) is likely to be contemporaneous correlations across cross-sectional units. These correlations are those exploited by Zellner's seemingly unrelated regression (SUR) estimator, and this test is provided by sureg, corr in that context. This version of the routine is updated from that published in SJ 1-1 to properly handle unbalanced panels, and will work after ivreg2 on panel data."
+}

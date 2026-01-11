@@ -1,0 +1,4 @@
+{
+  "command": "twoway_spike",
+  "abtract": "The `twoway spike` command in Stata displays numerical (y,x) data as vertical spikes, making it ideal for visualizing time-series or equally spaced data. It serves as both a visualization tool for dense datasets and a programming utility, with alternatives like `graph bar` available for sparse data."
+}

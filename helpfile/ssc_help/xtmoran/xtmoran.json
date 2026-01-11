@@ -1,0 +1,4 @@
+{
+  "command": "xtmoran",
+  "abtract": "xtmoran computes the global spatial autocorrelation statistic: Moran's I and local spatial autocorrelation statistics: Moran's Ii. xtmoran computes and displays in tabular form the statistic itself, the expected value of the statistic under the null hypothesis of global spatial independence, the standard deviation of the statistic, the z-value, and the corresponding 2-tail p-value.xtmoran also displays a Moran scatterplot."
+}

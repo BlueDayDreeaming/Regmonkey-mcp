@@ -1,0 +1,4 @@
+{
+  "command": "grmatgroups",
+  "abtract": "grmatgroups returns a matrix of scatter plots, similar to that produced by the command graph matrix, but with different markers according to an over() variable. Each value of the this variable is connected to a set of options which can be changed with markeroptions(). There will be one legend for the whole graph."
+}

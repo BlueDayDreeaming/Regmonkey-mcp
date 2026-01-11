@@ -1,0 +1,4 @@
+{
+  "command": "f_ibeta",
+  "abtract": "The `f_ibeta` function computes the incomplete beta function, which is a mathematical function used in statistics and probability theory to calculate the cumulative distribution function of the beta distribution. It is particularly useful for evaluating probabilities in statistical models and hypothesis testing."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "switchoprobitsim",
+  "abtract": "switchoprobitsim estimates a switching regression for a binary endogenous treatment and ordered outcome using a latent factor structure."
+}

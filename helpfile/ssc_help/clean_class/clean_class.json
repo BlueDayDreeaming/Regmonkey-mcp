@@ -1,0 +1,4 @@
+{
+  "command": "clean_class",
+  "abtract": "clean_class removes blanks, accents, full stops, hyphens and apostrophes from a string variable."
+}

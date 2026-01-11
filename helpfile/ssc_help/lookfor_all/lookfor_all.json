@@ -1,0 +1,4 @@
+{
+  "command": "lookfor_all",
+  "abtract": "lookfor_all is an extension of a Stata program, lookfor. lookfor_all searches through all Stata data files in a current directory and subdirectories for the variable(s) with a specified pattern. The pattern could be a part/whole variable name and/or a word(part of the word) in the variable label. lookfor_all outputs the list of data files where the pattern was found and the list of variables within every data file that match the pattern. The list of files is clickable. By clicking on the file Stata loads that data file in memory and the file became active. lookfor_all can also search directories other than a current by specifying the path for a search."
+}

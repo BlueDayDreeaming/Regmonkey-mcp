@@ -1,0 +1,4 @@
+{
+  "command": "mimstack",
+  "abtract": "mimstack is a utility command which transforms a multiply-imputed dataset stored in separate files into the format required by mim."
+}

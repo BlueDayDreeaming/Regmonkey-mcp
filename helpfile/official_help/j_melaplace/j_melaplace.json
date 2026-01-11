@@ -1,0 +1,4 @@
+{
+  "command": "j_melaplace",
+  "abtract": "The Laplacian approximation is a computationally efficient method for estimating the log likelihood in generalized linear mixed-effects models by approximating the integral of the random effects with a normal distribution centered at the modes of their posterior distributions. This approach simplifies the calculation of likelihoods for non-Gaussian responses, such as binary data, and is equivalent to mode-curvature adaptive Gauss-Hermite quadrature with one integration point."
+}

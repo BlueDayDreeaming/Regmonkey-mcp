@@ -1,0 +1,4 @@
+{
+  "command": "scheme_axes",
+  "abtract": "The `scheme_axes` command in Stata provides scheme entries to control the appearance of graph axes, including ticks, tick labels, titles, and positioning. It allows customization of axis elements such as tick lengths, colors, patterns, and label styles, with shared settings across most graph types unless specified otherwise. Key sections cover major and minor ticks, tick positions, and overall styles, enabling detailed customization of axis aesthetics."
+}

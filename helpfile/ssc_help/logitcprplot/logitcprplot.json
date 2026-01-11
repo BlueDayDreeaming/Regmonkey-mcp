@@ -1,0 +1,4 @@
+{
+  "command": "logitcprplot",
+  "abtract": "logitcprplot can be used after logistic regression for graphing a component-plus-residual plot (a.k.a. partial residual plot) for a given predictor, including a lowess, local polynomial, restricted cubic spline, fractional polynomial, penalized spline, regression spline, running line, or adaptive variable span running line smooth."
+}

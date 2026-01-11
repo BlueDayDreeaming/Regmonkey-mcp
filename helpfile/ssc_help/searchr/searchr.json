@@ -1,0 +1,4 @@
+{
+  "command": "searchr",
+  "abtract": "searchr make it easy for users to search the related functions in R within Stata command window. The source data comes from R CRAN. Specify, this function is designed to find the related packages based on similar text patterns. Two approaches are introduced. The first one is based on the matchit routine. All the default options in this function are used. The second one is based on the the same word count between keywords and text."
+}

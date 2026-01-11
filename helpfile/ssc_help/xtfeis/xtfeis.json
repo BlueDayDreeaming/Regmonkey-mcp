@@ -1,0 +1,4 @@
+{
+  "command": "xtfeis",
+  "abtract": "The module provides Stata command xtfeis to estimate linear Fixed-Effects models with Individual-specific Slopes (FEIS). It also provides commands to compute two versions of the Hausman test that can be used to test for heterogeneous slopes by comparing FEIS estimates to standard Fixed-Effects or Random-Effects estimates. xtart computes the Artificial Regression Test (ART) version of the Hausman test. xtbsht computes the Bootstrapped Hausman Test (BSHT), using pairwise clustered sampling."
+}

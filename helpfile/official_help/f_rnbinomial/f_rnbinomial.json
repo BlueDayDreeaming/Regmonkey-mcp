@@ -1,0 +1,4 @@
+{
+  "command": "f_rnbinomial",
+  "abtract": "The `f_rnbinomial` function in Stata is used to generate random numbers from a negative binomial distribution. It allows users to specify parameters such as the number of trials, the probability of success, and the number of random numbers to generate, making it useful for simulations and statistical modeling."
+}

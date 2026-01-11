@@ -1,0 +1,4 @@
+{
+  "command": "keyboard",
+  "abtract": "The `keyboard` command in Stata describes the use of various keys and key combinations for editing commands and navigating through previous lines. It explains how different keyboards and operating systems may have alternative key mappings for functions like deleting text, moving the cursor, retrieving previous commands, and toggling insert mode, ensuring compatibility across diverse systems."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "gdistinct",
+  "abtract": "_gdistinct is a function that works with egen to generate a variable whose value is the count of distinct observations of another variable (or list of variables). It takes a by option, so that you can find the number of distinct observations of one set of variables within a by-group."
+}

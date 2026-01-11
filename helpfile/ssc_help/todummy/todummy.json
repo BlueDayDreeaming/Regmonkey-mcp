@@ -1,0 +1,4 @@
+{
+  "command": "todummy",
+  "abtract": "todummy creates dummy variables for each variable specified in varlist. The (default) created dummy variable will be coded 1 if the original variable is larger or equal to its median, 0 otherwise. The user may choose between (1) \"percentile\", (2) \"one\" and (3) \"each\" option. In (1) the user may specify the percentile to split the variable. In (2) the user may define values that will be coded 1. In (3) a dummy variable will be created for each level of the original variable."
+}

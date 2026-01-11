@@ -1,0 +1,4 @@
+{
+  "command": "baiduweather",
+  "abtract": "baiduweather queries weather data in bulk using the Baidu Maps Weather API. This command: - Automatically processes each longitude/latitude record in the dataset - Supports real-time weather - Automatically creates a structured dataset with comprehensive meteorological information baiduweather2 queries Baidu Weather Data by Administrative Division Code"
+}

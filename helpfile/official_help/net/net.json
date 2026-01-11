@@ -1,0 +1,4 @@
+{
+  "command": "net",
+  "abtract": "The `net` command in Stata facilitates the download and installation of additional packages, including ado-files, help files, and datasets, from the internet or physical media. It allows users to navigate different locations, manage package installations, and control where files are stored, with options to query settings and uninstall packages using the `ado` command."
+}

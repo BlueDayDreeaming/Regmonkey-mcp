@@ -1,0 +1,4 @@
+{
+  "command": "collect_preview",
+  "abtract": "The `collect_preview` command in Stata allows users to display a preview of a table from a collection, applying specified layout, labels, and styles to visualize how the table will appear before finalizing it."
+}

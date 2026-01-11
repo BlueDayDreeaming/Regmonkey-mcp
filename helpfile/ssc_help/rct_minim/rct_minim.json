@@ -1,0 +1,4 @@
+{
+  "command": "rct_minim",
+  "abtract": "rct_minim assigns treatments to subjects in a controlled trial in such a way as to minimize the imbalance in prognostic factors. This is version 2.3.0 of the software."
+}

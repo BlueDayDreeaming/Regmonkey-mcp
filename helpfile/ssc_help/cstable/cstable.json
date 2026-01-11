@@ -1,0 +1,4 @@
+{
+  "command": "cstable",
+  "abtract": "Univariate cohort analysis for each exposure, results are summarized into one table. One row, one exposure. Result file contains ordering number of exposure(id), name of variable (exposure), total number of exposed, number of exposed cases, attack rate of exposed, total number of unexposed, number of unexposed cases, attack rate of unexposed, risk ratio, 95%CI interval, 95% p-value."
+}

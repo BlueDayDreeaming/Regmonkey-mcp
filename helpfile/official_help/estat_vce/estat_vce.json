@@ -1,0 +1,4 @@
+{
+  "command": "estat_vce",
+  "abtract": "The `estat_vce` command displays the covariance or correlation matrix of the parameter estimates from the most recently fitted model, providing insights into the relationships and variability among the estimated parameters."
+}

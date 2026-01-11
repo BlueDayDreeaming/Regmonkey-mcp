@@ -1,0 +1,4 @@
+{
+  "command": "regaxis",
+  "abtract": "The regaxis package contains 2 programs, named regaxis and logaxis. regaxis generates a regular linear axis range and tick list for a list of variables and/or numbers to be included in the axis range. logaxis generates a regular logarithmic axis range and tick list for a list of variables and/or numbers to be included in the axis range. Both programs can output the elements of the axis range and/or tick list to be stored in local and/or global macros, which can then be used in Stata graphics commands as axis options and suboptions, such as the the range() suboption of the xscale() and yscale() options, or the xlabel() ylabel(), xtick() and ytick() options."
+}

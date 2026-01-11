@@ -1,0 +1,4 @@
+{
+  "command": "coefpath",
+  "abtract": "`coefpath` generates coefficient paths after lasso-based models, displaying how each coefficient changes across different penalty parameter values (lambda) or ell_1-norms of fitted coefficients, applicable after various lasso-related commands."
+}

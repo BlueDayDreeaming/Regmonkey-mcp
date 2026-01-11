@@ -1,0 +1,4 @@
+{
+  "command": "twoway_kdensity",
+  "abtract": "The `twoway kdensity` command in Stata is used to create a twoway graph that displays a kernel density estimate for a specified variable, providing a visual representation of the data's distribution."
+}

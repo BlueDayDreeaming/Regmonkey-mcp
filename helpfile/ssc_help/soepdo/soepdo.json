@@ -1,0 +1,4 @@
+{
+  "command": "soepdo",
+  "abtract": "soepdo is intended for people who need to build datasets which contain drop-outs from the German Socio-Economic Panel Study (SOEP Group, 2001). In the current version only the retrieval of variables in YPBRUTTO is supported."
+}

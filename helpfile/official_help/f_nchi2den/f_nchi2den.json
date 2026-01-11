@@ -1,0 +1,4 @@
+{
+  "command": "f_nchi2den",
+  "abtract": "The `f_nchi2den` function calculates the density of the noncentral chi-squared distribution, which is useful for statistical modeling and hypothesis testing involving noncentral chi-squared distributions. It provides the probability density function (PDF) values for given degrees of freedom and noncentrality parameters."
+}

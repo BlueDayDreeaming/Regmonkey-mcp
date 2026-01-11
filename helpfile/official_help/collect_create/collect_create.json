@@ -1,0 +1,4 @@
+{
+  "command": "collect_create",
+  "abtract": "The `collect_create` command in Stata is used to create a new, empty collection, which serves as a container for storing and organizing data or results. This command initializes a collection without any pre-existing content, allowing users to populate it later as needed."
+}

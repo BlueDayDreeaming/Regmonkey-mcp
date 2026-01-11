@@ -1,0 +1,4 @@
+{
+  "command": "pccmtoolkit",
+  "abtract": "pccmtoolkit is a collection of commands for calculating various pediatric critical care scores. The toolkit includes implementations for PELOD-2, PIM3, PRISM III and PRISM IV scores."
+}

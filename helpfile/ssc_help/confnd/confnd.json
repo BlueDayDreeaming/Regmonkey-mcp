@@ -1,0 +1,4 @@
+{
+  "command": "confnd",
+  "abtract": "confnd plots and displays effect estimates using stepwise change-in-estimate method for assessing confounding. The first independent variable is the exposure of interest and all other independent variables are potential confounders."
+}

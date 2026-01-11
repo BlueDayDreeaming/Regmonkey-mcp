@@ -1,0 +1,4 @@
+{
+  "command": "f_udstrlen",
+  "abtract": "The `f_udstrlen` command is a function in Stata that calculates the length of a string, ignoring any diacritical marks or accents. It provides a count of the base characters in the string, which can be useful for text analysis or string manipulation tasks where diacritics are not considered."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "slideplot",
+  "abtract": "slideplot produces a sliding bar plot showing frequencies (or optionally percents) of categories using data from one or more variables. The plot is most helpful if these categories can be ordered naturally, at least approximately. The bar plot may be vertical or horizontal. Each bar is stacked and each straddles zero. The frequencies or percents shown are plotted as positive or negative."
+}

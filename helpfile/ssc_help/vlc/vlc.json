@@ -1,0 +1,4 @@
+{
+  "command": "vlc",
+  "abtract": "This program compares value labels across datasets, and optionally compares the distribution of observations. Especially helpful when working with multiple releases of the same data, or sequential years of a mutable survey, such as the US Current Population Survey."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "discrim",
+  "abtract": "The `discrim` command in Stata performs discriminant analysis, offering methods such as kth-nearest-neighbor (KNN), linear discriminant analysis (LDA), quadratic discriminant analysis (QDA), and logistic discriminant analysis for classification tasks."
+}

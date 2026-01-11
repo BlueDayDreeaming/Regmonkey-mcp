@@ -1,0 +1,4 @@
+{
+  "command": "rotatesort",
+  "abtract": "rotatesort is a convenience tool for researchers who prefer to review the results of rotate in descending order of the factor loadings. Sorting the factor loadings in descending order serves two purposes. It more clearly highlights: (1) which loadings belong to which factors, and (2) which items in a factor have the highest loadings. This is helpful for choosing which items to retain in the item reduction process."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "panelunit",
+  "abtract": "These routines are minor modifications of official Stata commands dfgls, dfuller and pperron which permit their use on a single time series of a panel dataset (as specified with an if or in qualifier). Dialogs are provided for each routine."
+}

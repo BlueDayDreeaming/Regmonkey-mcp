@@ -1,0 +1,4 @@
+{
+  "command": "mdepriv",
+  "abtract": "mdepriv calculates basic synthetic scores of multiple deprivation. The synthetic scores are weighted sums of individual unidimensional items taking values on the [0,1] range. Several alternative weighting rules are available."
+}

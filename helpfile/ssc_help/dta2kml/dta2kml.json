@@ -1,0 +1,4 @@
+{
+  "command": "dta2kml",
+  "abtract": "dta2kml outputs a KML file from selected datapoints in a Stata dataset."
+}

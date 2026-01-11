@@ -1,0 +1,4 @@
+{
+  "command": "povtime",
+  "abtract": "povtime computes aggregate intertemporal poverty measures (poverty accounting for time) in a balanced panel of individuals. The program computes the family of FGT-type poverty measures proposed in Gradin, del Rio, and Canto (2012) and some descriptive statistics. Other measures such as Foster (2007, 2009) and Bossert, D'Ambrosio and Chakravarty (2012) can be obtained as particular cases of this general family."
+}

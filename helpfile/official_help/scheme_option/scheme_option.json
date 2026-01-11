@@ -1,0 +1,4 @@
+{
+  "command": "scheme_option",
+  "abtract": "The `scheme_option` specifies the graphics scheme used to determine the overall appearance of a graph in Stata."
+}

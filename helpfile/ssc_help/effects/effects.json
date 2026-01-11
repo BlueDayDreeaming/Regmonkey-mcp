@@ -1,0 +1,4 @@
+{
+  "command": "effects",
+  "abtract": "effects provides a graphical user interface in which one may specify exposure, stratifying and confounding variables, and to combine this information with Stata estimation commands such as regress, logistic, poisson, stcox, xtpois, etc., to produce maximum likelihood estimates of stratum-specific exposure effects, possibly controlled for other confounders."
+}

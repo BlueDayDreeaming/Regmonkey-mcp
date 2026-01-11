@@ -1,0 +1,4 @@
+{
+  "command": "roccomp",
+  "abtract": "The `roccomp` command in Stata is used for performing receiver operating characteristic (ROC) analyses with rating and discrete classification data. It compares the equality of ROC areas obtained from different test modalities applied to the same or independent samples, reporting raw and Bonferroni-adjusted p-values, with optional Sidak's adjustment for multiple comparisons."
+}

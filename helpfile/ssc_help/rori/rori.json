@@ -1,0 +1,4 @@
+{
+  "command": "rori",
+  "abtract": "Response bias is an often neglected consideration when evaluating the results of epidemiologic surveys, usually because of a paucity of information about nonrespondents. The effect of nonparticipation was described by a relative odds ratio (ROR), calculated as the OR (participants)/ OR (source population). The relative odds ratio (ROR) is computed as the cross product ratio of the participation rates in the four exposure by outcome categories. -rori- calculates the relative odds ratio (ROR) in a 2x2 table of outcome and exposure. -rori- also calculates the Prevalence ratios of the exposure groups. When exposure isn't binary, it is possible to specify N for the target and response populations."
+}

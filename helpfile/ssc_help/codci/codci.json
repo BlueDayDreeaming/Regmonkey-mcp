@@ -1,0 +1,4 @@
+{
+  "command": "codci",
+  "abtract": "The codci command computes Bonett-Seier's confidence interval for the coefficient of dispersion of samples from nonnormal distributions. Bonett & Seier (2006) argue that the proposed confidence interval performs \"as well or better\" than the BCa bootstrap method. The codci command takes, as input, one scale variable. In appraisal ratio studies, this variable could be the appraisal or assessment ratios."
+}

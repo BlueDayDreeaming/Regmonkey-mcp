@@ -1,0 +1,4 @@
+{
+  "command": "ineqrbd",
+  "abtract": "ineqrbd performs regression-based decomposition of the inequality in depvar into the contributions accounted for by each of the rhsvars. The formulae used are those proposed by Fields (2003) which, in turn, are closely related to those proposed by Shorrocks (1982) for non-regression-based decomposition of inequality by income source."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "twoway_rspike",
+  "abtract": "The `twoway rspike` command in Stata creates a range plot using spikes to connect high and low values, such as daily stock price ranges or confidence intervals, providing a visual representation of variability or uncertainty."
+}

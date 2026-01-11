@@ -1,0 +1,4 @@
+{
+  "command": "grouplabs",
+  "abtract": "grouplabs is a powerful command to create value labels for the groupped variables from the variable and value labels of the original variables. It supports string variables and reacts meaningfully to the presence of missing values."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "cluster_stop",
+  "abtract": "The `cluster_stop` command computes stopping-rule values for cluster solutions, currently supporting the Calinski-Harabasz pseudo-F index and the Duda-Hart Je(2)/Je(1) index. Larger values for both rules indicate more distinct clustering, while smaller pseudo-T-squared values associated with the Duda-Hart index also suggest more distinct clusters. Users can extend the functionality by adding custom stopping rules."
+}

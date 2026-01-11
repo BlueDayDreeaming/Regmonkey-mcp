@@ -1,0 +1,4 @@
+{
+  "command": "mcib",
+  "abtract": "mcib estimates income distribution and inequality statistics from grouped data. The program implements a method detailed in Jargowsky and Wheeler (2018), \"Estimating Income Statistics from Grouped Data: Mean-Constrained Integration over Brackets\" (Sociological Methodology 48(1): 337-374)."
+}

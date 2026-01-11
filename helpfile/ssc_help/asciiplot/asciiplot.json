@@ -1,0 +1,4 @@
+{
+  "command": "asciiplot",
+  "abtract": "asciiplot creates a character map with the decimal codes for plain ASCII and extended ASCII characters. With Stata before version 14, it uses the operation system's extended ASCII encoding; with Stata 14+, it uses Unicode (Latin 1) encoding. The ASCII code of a nonstandard character or symbol is useful when you want to include it in a graph or SMCL text."
+}

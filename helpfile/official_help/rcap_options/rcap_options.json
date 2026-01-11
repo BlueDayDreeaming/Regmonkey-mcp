@@ -1,0 +1,4 @@
+{
+  "command": "rcap_options",
+  "abtract": "The `rcap_options` control the appearance of spikes, which are lines connecting two points vertically or horizontally, along with their endcaps."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "nlcom_examples",
+  "abtract": "The `nlcom_examples` command provides examples of how to specify nonlinear expressions in Stata, including how to reference coefficients in single-equation models using `_b[varname]` and in multiple-equation models using `[equation]_b[varname]`. These examples demonstrate operations such as division and exponentiation of coefficients."
+}

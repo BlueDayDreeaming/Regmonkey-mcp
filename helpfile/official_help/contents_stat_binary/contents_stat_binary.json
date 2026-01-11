@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_binary",
+  "abtract": "The `contents_stat_binary` command provides a listing of help files related to binary statistics in Stata, offering a structured overview of available statistical tools and resources for binary data analysis."
+}

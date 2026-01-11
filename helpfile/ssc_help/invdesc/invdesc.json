@@ -1,0 +1,4 @@
+{
+  "command": "invdesc",
+  "abtract": "invdesc inputs a data frame containing descriptive data in a describe or descsave output dataset or resultsset), and (optionally) another (or the same) data frame, containing value labels. It uses information in the variables in the descriptive resultsset to change the attributes of variables in the dataset in the current data frame in memory. These attributes can be variable mode (string or numeric), storage type, format, value label, variable label, or variable characteristics. The descriptive resultsset can be created using describe or descsave, or can be created manually using a spreadsheet (generic or proprietary), and can contain extra variables and/or exclude variables usually present, in which case the corresponding variable attributes are not modified."
+}

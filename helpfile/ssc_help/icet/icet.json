@@ -1,0 +1,4 @@
+{
+  "command": "icet",
+  "abtract": "icet does multiple imputation of covariates in preparation for fitting degree-one multivariable fractional polynomial models."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "npeivreg",
+  "abtract": "npeivreg executes estimation of nonparametric errors-in-variables (EIV) regression and construction of its uniform confidence band based on Kato and Sasaki (J. Econometrics, 2019). In addition to the dependent variable y, the command requires as input two measurements, x1 and x2, of the unobserved independent variable x with classical measurement errors, e1 = x1 - x and e2 = x2 - x, respectively. The output consists of a deconvolution estimate of the nonparametric EIV regression g(x) of y on x, and its uniform confidence band over a domain of x."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "datetime_conversion",
+  "abtract": "The `datetime_conversion` functions in Stata convert date and time strings into Stata's numerical date format, which can be formatted to display as familiar date representations. This enables efficient storage, manipulation, and analysis of temporal data within Stata."
+}

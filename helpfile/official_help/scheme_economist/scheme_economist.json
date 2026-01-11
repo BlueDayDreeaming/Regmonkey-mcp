@@ -1,0 +1,4 @@
+{
+  "command": "scheme_economist",
+  "abtract": "The `scheme_economist` command in Stata applies a graph scheme that mimics the visual style used by The Economist magazine, providing a professional and polished appearance for data visualizations."
+}

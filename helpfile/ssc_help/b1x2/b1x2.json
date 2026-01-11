@@ -1,0 +1,4 @@
+{
+  "command": "b1x2",
+  "abtract": "b1x2 runs a \"base\" regression, runs a \"full\" regression with an additional regressor, and computes both the difference in the coefficent estimates for x1all (including the constant) and a consistent estimate of the asymptotic covariance matrix for this difference."
+}

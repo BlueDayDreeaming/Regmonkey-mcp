@@ -1,0 +1,4 @@
+{
+  "command": "bigtab",
+  "abtract": "The bigtab command helps when you get a \"too many values\" error from tabulate or want to save the results in a data file. Users may specify up to three variables and have the option of displaying and saving cumulative, row, and column counts and percentages."
+}

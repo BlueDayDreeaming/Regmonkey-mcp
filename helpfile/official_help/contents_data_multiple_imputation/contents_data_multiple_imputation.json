@@ -1,0 +1,4 @@
+{
+  "command": "contents_data_multiple_imputation",
+  "abtract": "The `contents_data_multiple_imputation` command provides detailed information about the structure and contents of datasets used in multiple imputation procedures, helping users understand the organization and variables involved in imputed data analysis."
+}

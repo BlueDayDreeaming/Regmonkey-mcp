@@ -1,0 +1,4 @@
+{
+  "command": "percom",
+  "abtract": "The package contains two programs (-permin- & -combin-) that arrange n objects into a set of `k' possible permutations and combinations (k out of n). The programs support both numeric and string variables."
+}

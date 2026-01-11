@@ -1,0 +1,4 @@
+{
+  "command": "kldbrecode",
+  "abtract": "kldbrecode provides crosswalk tables for translations between German KldB and ISCO. The recodings can be performed using the crosswalk command by Ben Jann. The package allows for various transformations from German KldB codes: KldB 2010 to KldB 1988, ISCO-08, BIBB occupational fields and BAS occupational prestige. KldB 1992 to KldB 2010, KldB 1988, ISCO-88 (minor groups) and BIBB occupational fields. KldB 1988 to KldB 2010 and BIBB occupational fields. KldB 1975 to KldB 1988. ISCO-08 to KldB 2010 and BIBB occupational fields."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "spmatrix_spfrommata",
+  "abtract": "The `spmatrix spfrommata` command in Stata transfers a weighting matrix and an ID vector from Mata into an Sp spatial weighting matrix, facilitating the use of spatial data structures for spatial analysis."
+}

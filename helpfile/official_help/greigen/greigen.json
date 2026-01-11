@@ -1,0 +1,4 @@
+{
+  "command": "greigen",
+  "abtract": "The `greigen` command is outdated as of Stata 9 and should no longer be used. Users are advised to refer to the documentation for its replacement command."
+}

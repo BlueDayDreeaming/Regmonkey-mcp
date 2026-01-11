@@ -1,0 +1,4 @@
+{
+  "command": "f_invnftail",
+  "abtract": "The `f_invnftail` function in Stata calculates the inverse of the cumulative distribution function (CDF) for the F distribution, returning the value of the F statistic corresponding to a specified cumulative probability. This is useful for determining critical values or quantiles in hypothesis testing or confidence interval calculations involving F distributions."
+}

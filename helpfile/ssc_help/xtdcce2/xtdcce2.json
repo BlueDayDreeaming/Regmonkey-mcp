@@ -1,0 +1,4 @@
+{
+  "command": "xtdcce2",
+  "abtract": "xtdcce2 estimates a heterogeneous coefficient model in a dynamic panel with dependence between cross sectional units. It supports the Common Correlated Effects Estimator (CCE) by Pesaran (2006), the Dynamic Common Correlated Effects Estimator (DCCE), proposed by Chudik and Pesaran (2015) and the Mean Group Estimator (MG, Pesaran and Smith, 1995) and the Pooled Mean Group Estimator (PMG, Shin et. Al 1999). In addition, the estimation of long run coefficients using the Cross-Sectional Augmented Distributed Lag (CS-DL, Chudik et al. 2016) and Cross-Sectional Augmented ARDL (CS-ARDL, Chudik et al. 2016) are implemented. xtdcce2 tests for cross sectional dependence (if xtcd2 installed), estimates the exponent of cross-sectional dependence (if xtcse2 installed) following Bailey, Kapetanios and Pesaran (2016) and supports instrumental variable estimations (if ivreg2 installed)."
+}

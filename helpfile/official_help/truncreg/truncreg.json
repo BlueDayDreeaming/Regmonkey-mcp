@@ -1,0 +1,4 @@
+{
+  "command": "truncreg",
+  "abtract": "The `truncreg` command fits a regression model to data from a restricted sample, assuming normality for the entire population. It estimates parameters for a truncated normal distribution, which adjusts the error terms to account for the restricted range of the observed data."
+}

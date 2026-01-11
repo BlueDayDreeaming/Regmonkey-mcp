@@ -1,0 +1,4 @@
+{
+  "command": "estat_stable",
+  "abtract": "The `estat stable` command is used after an estimation command to assess the stability of the estimated coefficients, typically in the context of time series or panel data analysis. It provides diagnostics to determine whether the model parameters are stable over time or across different groups."
+}

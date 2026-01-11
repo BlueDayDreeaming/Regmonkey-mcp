@@ -1,0 +1,4 @@
+{
+  "command": "callsado",
+  "abtract": "callsado finds (user-written) ado-files called by (a)do-files. The program is intended for use by programmers who lost track of the user-written ados called by their (a)do-files. Any ado-files used are returned in r(ados)."
+}

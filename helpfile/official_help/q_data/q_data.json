@@ -1,0 +1,4 @@
+{
+  "command": "q_data",
+  "abtract": "The `q_data` command provides access to datasets included in the Stata Data Management Reference Manual, Release 18. These datasets are designed to illustrate various Stata features and are not intended for actual data analysis. Examples include datasets like `odd1.dta`, `even.dta`, `oddeven.dta`, and others, each serving to demonstrate specific functionalities within Stata."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "winsor2",
+  "abtract": "winsor2 can winsorize a varlist, operate with the by prefix, and offers a replace option."
+}

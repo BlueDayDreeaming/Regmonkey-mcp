@@ -1,0 +1,4 @@
+{
+  "command": "import_haver",
+  "abtract": "The `import_haver` command in Stata allows users with access to Haver Analytics' economic and financial databases to load data into Stata's memory and describe database contents, specifically designed for use with Stata for Windows."
+}

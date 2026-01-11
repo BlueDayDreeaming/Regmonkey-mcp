@@ -1,0 +1,4 @@
+{
+  "command": "bmacoefsample",
+  "abtract": "The `bmacoefsample` command in Stata simulates regression coefficients and other model parameters from their posterior distributions, typically following Bayesian estimation procedures. It is used to generate samples from the posterior distribution of model parameters, allowing for further analysis or inference."
+}

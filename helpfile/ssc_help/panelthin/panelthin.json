@@ -1,0 +1,4 @@
+{
+  "command": "panelthin",
+  "abtract": "panelthin identifies observations that would belong in a thinned panel dataset in which observations in each panel are at least a minimum time apart. The result is a new variable tagging observations in the thinned dataset by 1 and others by 0."
+}

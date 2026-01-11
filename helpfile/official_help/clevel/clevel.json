@@ -1,0 +1,4 @@
+{
+  "command": "clevel",
+  "abtract": "The `clevel` command in Stata sets the default credible level for credible intervals in Bayesian analyses, with an initial value of 95, indicating 95% credible intervals. This setting applies to all Bayesian commands that report credible intervals."
+}

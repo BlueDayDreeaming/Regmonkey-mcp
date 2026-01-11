@@ -1,0 +1,4 @@
+{
+  "command": "f_rt",
+  "abtract": "The `f_rt` command implements methods for generating random variables from the Student's t-distribution, based on techniques described by Kinderman and Monahan in their 1977 and 1980 papers. These methods utilize the ratio of uniform deviates to efficiently produce random variates, as detailed in the referenced publications."
+}

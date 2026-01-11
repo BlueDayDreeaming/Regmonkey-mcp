@@ -1,0 +1,4 @@
+{
+  "command": "rev",
+  "abtract": "rev reverses the value order of each variable specified in varlist. The created variable rv_varname contains the values of the original variable in reversed order. Value labels are reversed accordingly."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "excelclean",
+  "abtract": "excelclean automatically loads all excel files in a specified directory, organizes variable names and labels, reshapes the dataset if necessary, and integrates all files into a cleaned dataset."
+}

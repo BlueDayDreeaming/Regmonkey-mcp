@@ -1,0 +1,4 @@
+{
+  "command": "civplot",
+  "abtract": "civplot produces a display of means and confidence intervals for different variables, or for different groups of a single variable defined by the by option. ci is used for the calculations. graph is used for the graphical display."
+}

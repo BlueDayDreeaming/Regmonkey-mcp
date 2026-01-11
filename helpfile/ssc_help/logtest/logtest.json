@@ -1,0 +1,4 @@
+{
+  "command": "logtest",
+  "abtract": "There exist a few ways (e.g. Wald test) of testing the statistical significance of a predictor in logistic models. The likelihood ratio (LR) test used for comparing two models is considered as a better approach (Menard 2002). It is about comparing two logistic regression models, one with the predictor (unrestricted) and one without the predictor (restricted) being tested."
+}

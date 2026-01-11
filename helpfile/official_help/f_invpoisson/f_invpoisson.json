@@ -1,0 +1,4 @@
+{
+  "command": "f_invpoisson",
+  "abtract": "The `f_invpoisson` function computes the inverse of the cumulative distribution function (CDF) for the Poisson distribution, returning the value of the random variable corresponding to a specified cumulative probability. This function is useful for generating quantiles or critical values from a Poisson distribution."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "teffects_postestimation",
+  "abtract": "The `teffects_postestimation` command provides postestimation tools for analyzing treatment effects estimated using the `teffects` command in Stata. It includes specialized commands like `overlap plots` for assessing covariate balance and standard postestimation features such as `predict`, which offers various statistics for different treatment effect models, including conditional means, propensity scores, and latent variances."
+}

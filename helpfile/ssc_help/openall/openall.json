@@ -1,0 +1,4 @@
+{
+  "command": "openall",
+  "abtract": "openall allows you to open many files (either .dta or .csv) in a single command, appending them together and optionally storing which file each observation came from."
+}

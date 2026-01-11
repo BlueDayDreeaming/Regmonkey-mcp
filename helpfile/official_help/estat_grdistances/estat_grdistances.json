@@ -1,0 +1,4 @@
+{
+  "command": "estat_grdistances",
+  "abtract": "The `estat grdistances` command in Stata calculates and displays generalized residuals, which are useful for assessing model fit and identifying outliers or influential observations in regression analyses. It is typically used after fitting a model to evaluate the distribution of residuals and detect any patterns or anomalies that may indicate model misspecification."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "canon",
+  "abtract": "This is a correction to canon.ado, to be placed in the |stata|ado directory. It prevents an error when there is only one variable in one of the sets. It will be included in the September 1998 fixes via the STB."
+}

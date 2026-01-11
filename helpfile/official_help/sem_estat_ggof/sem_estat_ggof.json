@@ -1,0 +1,4 @@
+{
+  "command": "sem_estat_ggof",
+  "abtract": "The `estat ggof` command, used after `sem` estimation in Stata, provides group-specific goodness-of-fit statistics, including the standardized root mean squared residual (SRMR), coefficient of determination (CD), and the model versus saturated chi-squared test with its degrees of freedom and p-value."
+}

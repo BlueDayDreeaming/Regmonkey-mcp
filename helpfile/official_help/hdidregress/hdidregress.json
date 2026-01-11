@@ -1,0 +1,4 @@
+{
+  "command": "hdidregress",
+  "abtract": "The `hdidregress` command estimates average treatment effects on the treated (ATETs) that vary over time and across treatment cohorts in repeated cross-sectional data. It offers four estimators: extended two-way fixed effects (TWFE), regression adjustment (RA), inverse-probability weighting (IPW), and augmented inverse-probability weighting (AIPW), suitable for analyzing the impact of treatments applied at different times to distinct groups."
+}

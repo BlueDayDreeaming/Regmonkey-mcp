@@ -1,0 +1,4 @@
+{
+  "command": "mvnxpb",
+  "abtract": "Mata function mvnxpb() uses bivariate conditionally expected values to estimate a multivariate normal probability with specific means m, positive definite covariance matrix V, with lower integration limits at -infty and upper integration limits at b. Covariance matrix V is permuted to improve accuracy."
+}

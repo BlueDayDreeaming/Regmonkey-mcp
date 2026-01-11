@@ -1,0 +1,4 @@
+{
+  "command": "clus_nway",
+  "abtract": "clus_nway performs n-way clustering for variance-covariance matrix estimation for any model specification for which Stata allows 1 way clustering. This approach is based on Cameron, Gelbach and Miller (JBES 4/2011), especially equation 2.13 and on cgmreg.ado. clus_nway is a generalization of cgmreg, which permits two-way clustering in ordinary least-squares regression, because it allows arbitrarily many clustering variables and works as a wrapper around any of Stata's estimation commands. The argument of clus_nway is the estimation command as it would normally be issued, except that instead of including only one clustering variable, all should be listed. Note that the clustering variables must be integers (but see the Examples section below to create integers based on string clustering variables)."
+}

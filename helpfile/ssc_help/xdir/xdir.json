@@ -1,0 +1,4 @@
+{
+  "command": "xdir",
+  "abtract": "xdir is an extended version of dir, or of the extended macro function dir. It creates an output dataset (or resultsset), with 1 observation for each file in a user-specified directory conforming to a user-specified pattern, and belonging to a user-specified file type, and data on the file name and the directory name. This dataset may be listed using the list() option and/or saved to a file using the saving() option and/or written to the memory using the norestore or fast option, overwriting any existing dataset. Alternatively (or additionally), a list of the file names may be saved in a local macro."
+}

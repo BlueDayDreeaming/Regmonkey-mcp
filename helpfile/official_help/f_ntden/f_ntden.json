@@ -1,0 +1,4 @@
+{
+  "command": "f_ntden",
+  "abtract": "The `f_ntden` function in Stata is used to calculate the density of a normal distribution at specified points, given the mean and standard deviation. It is particularly useful for statistical analysis and modeling where normal distribution properties are required."
+}

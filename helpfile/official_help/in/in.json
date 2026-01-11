@@ -1,0 +1,4 @@
+{
+  "command": "in",
+  "abtract": "The `in` qualifier in Stata specifies that a command should operate only on the observations defined by the given conditions or range, and it is compatible with most Stata commands."
+}

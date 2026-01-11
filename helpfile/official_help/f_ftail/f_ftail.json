@@ -1,0 +1,4 @@
+{
+  "command": "f_ftail",
+  "abtract": "The `f_ftail` function calculates the right-tailed F-distribution probability for a given F-statistic and degrees of freedom, returning the probability that an F-distributed random variable exceeds the specified value. This is useful for statistical hypothesis testing, particularly in ANOVA and regression analysis."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "powerclus",
+  "abtract": "powerclus calculates sample size and number of clusters for cluster sampled studies, correcting for any intraclass correlation. powerclus uses the estimates from the \"power\" command, which must precede it. This is an update from the program \"samppclus\" which worked with \"sampsi\"."
+}

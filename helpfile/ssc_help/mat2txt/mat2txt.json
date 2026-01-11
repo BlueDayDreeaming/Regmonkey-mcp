@@ -1,0 +1,4 @@
+{
+  "command": "mat2txt",
+  "abtract": "mat2txt outputs a Stata matrix to a text file for use in other programs such as word processors or spreadsheets. The matrix row and column names as well as the matrix data values are exported to a tab delimited ASCII file. The user may optionally specify a title and/or a note to add text to the file before and/or after the matrix. Display formats may be specified. The data may be appended to an existing file or replace an existing file. The routine now handles matrix labels with spaces and long filenames."
+}

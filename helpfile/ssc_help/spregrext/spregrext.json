@@ -1,0 +1,4 @@
+{
+  "command": "spregrext",
+  "abtract": "spregfext estimates Spatial Panel Random Effects Regression for both Lag and Durbin Panel data Models"
+}

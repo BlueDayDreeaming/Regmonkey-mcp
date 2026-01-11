@@ -1,0 +1,4 @@
+{
+  "command": "f_hypergeometric",
+  "abtract": "The `f_hypergeometric` command calculates the hypergeometric probability mass function, which is used to determine the probability of obtaining a specific number of successes in a sample drawn without replacement from a finite population. It is particularly useful in scenarios where the sampling process affects the probability of subsequent draws."
+}

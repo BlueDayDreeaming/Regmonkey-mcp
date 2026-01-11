@@ -1,0 +1,4 @@
+{
+  "command": "xls2stata",
+  "abtract": "xls2stata provides a Stata Dialog Box to Import Excel Files into Stata"
+}

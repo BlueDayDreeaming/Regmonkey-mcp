@@ -1,0 +1,4 @@
+{
+  "command": "splitsample",
+  "abtract": "The `splitsample` command divides data into random samples based on specified proportions or a defined number of samples, optionally considering clusters or balancing across specified variables for more controlled sample allocation. It is particularly useful for creating balanced samples or for matched treatment assignment scenarios."
+}

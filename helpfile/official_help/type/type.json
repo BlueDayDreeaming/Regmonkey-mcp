@@ -1,0 +1,4 @@
+{
+  "command": "type",
+  "abtract": "The `type` command in Stata displays the contents of a file stored on disk, functioning similarly to the `type` command in Windows or the `more` or `pg` commands in Unix. On Mac and Unix platforms, `cat` can also be used as a synonym for `type`, and Stata recognizes a leading `~` as shorthand for the home directory."
+}

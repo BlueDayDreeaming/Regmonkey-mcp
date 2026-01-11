@@ -1,0 +1,4 @@
+{
+  "command": "multimport",
+  "abtract": "multimport is a simple tool for importing multiple non-Stata data into memory, appending them automatically. According to the specified import method, it works similarly to import delimited or import excel. However, it automatically scans the specified directory, looking for all files with extensions that are inferred from the import method."
+}

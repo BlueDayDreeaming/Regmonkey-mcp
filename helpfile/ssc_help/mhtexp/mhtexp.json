@@ -1,0 +1,4 @@
+{
+  "command": "mhtexp",
+  "abtract": "mhtexp can be used to perform the MHT correction procedure explained in List, Shaikh, Xu (2016) - https://ideas.repec.org/p/feb/natura/00402.html"
+}

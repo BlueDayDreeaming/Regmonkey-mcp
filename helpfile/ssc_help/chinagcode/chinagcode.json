@@ -1,0 +1,4 @@
+{
+  "command": "chinagcode",
+  "abtract": "chinagcode extracts the longitude and latitude of Chinese address from Baidu Map API. chinaaddress is the inverse command for chinagcode. It converts a location (pair of longitude and latitude) into the corresponding address in Chinese with Baidu Map API."
+}

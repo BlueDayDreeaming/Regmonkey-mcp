@@ -1,0 +1,4 @@
+{
+  "command": "graphlog",
+  "abtract": "graphlog converts already existing log files (.txt, .log or .smcl format) to .pdf format. It will embed figures saved during the logged session into the PDF document, as long as the graphs have been saved in .png, .gph or .pdf format."
+}

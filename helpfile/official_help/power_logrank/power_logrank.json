@@ -1,0 +1,4 @@
+{
+  "command": "power_logrank",
+  "abtract": "The `power_logrank` command in Stata calculates sample size, power, or effect size for survival analysis comparing two groups using the log-rank test, with options to use either the Freedman or Schoenfeld methods. Effect size can be specified as a hazard ratio or log hazard ratio, and the command accommodates unbalanced designs, administrative censoring, uniform accrual, and subject withdrawal. For cluster randomized designs, additional options are available."
+}

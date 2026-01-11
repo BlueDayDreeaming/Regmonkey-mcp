@@ -1,0 +1,4 @@
+{
+  "command": "table_multiway",
+  "abtract": "The `table_multiway` command in Stata is used to generate tables that display frequencies, percentages, and proportions across multiple variables, allowing for the creation of detailed multi-way tables. It also enables the generation of multiple tables based on different variable levels or statistics with a single command."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "notes_",
+  "abtract": "These subcommands are programming tools for managing dataset and variable notes, particularly useful in certification scripts. They allow retrieving the list of noted elements, counting associated notes, and fetching specific note contents, with careful attention required to avoid common coding errors."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "putpdf_paragraph",
+  "abtract": "The `putpdf_paragraph` command in Stata creates a new paragraph in the active document, making it the active paragraph for subsequent content additions. This allows users to append text or images, such as PNG or JPEG files, to the newly created paragraph using commands like `putpdf text` or `putpdf image`."
+}

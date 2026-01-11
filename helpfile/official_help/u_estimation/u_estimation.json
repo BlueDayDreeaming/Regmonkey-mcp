@@ -1,0 +1,4 @@
+{
+  "command": "u_estimation",
+  "abtract": "The `u_estimation` command provides an overview of Stata's estimation commands, including those for Bayesian regression, finite mixture models, multiply imputed data, and complex survey data, while also highlighting estimation prefixes that modify calculations. It excludes community-contributed commands but offers a way to search for them separately."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "ivregress",
+  "abtract": "The `ivregress` command in Stata is used to estimate linear models with endogenous regressors, employing methods such as two-stage least squares (2SLS), limited-information maximum likelihood (LIML), and generalized method of moments (GMM) to address potential endogeneity issues."
+}

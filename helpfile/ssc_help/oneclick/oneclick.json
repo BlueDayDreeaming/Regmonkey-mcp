@@ -1,0 +1,4 @@
+{
+  "command": "oneclick",
+  "abtract": "oneclick By entering your control variables, the oneclick command helps you to select all true subsets of the control variables and add them to the regression in turn, and at the end only the combinations at the level of significance you are satisfied with are listed. This command is a new development and it's very useful, especially when we do not know what control variables are appropriate."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "cusum9",
+  "abtract": "cusum9 is an updated version of Sean Becketti's cusum routine, part of the Becketti Time Series Library originally published in STB-24. The routine calculates the recursive residuals from a time series regression in order to generate the CUSUM (cumulative sum of squares) and CUSUM2 (...squared) tests of structural stability of Brown, Durbin and Evans. The routine requires time series data, and can make use of time series operators in the variable list. This routine updates cusum6, which used the pre-version 8 Stata graphics, for modern Stata graphics."
+}

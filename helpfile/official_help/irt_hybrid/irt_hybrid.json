@@ -1,0 +1,4 @@
+{
+  "command": "irt_hybrid",
+  "abtract": "The `irt_hybrid` command in Stata fits item response theory (IRT) models to datasets containing a mix of binary, ordinal, and nominal items, enabling comprehensive analysis of diverse response types within a unified framework."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_coleqnumb",
+  "abtract": "The `f_coleqnumb` function in Stata is designed to return the column number of a specified equation within a matrix or dataset. It is particularly useful for working with equation-specific data in econometric models or when manipulating matrices that contain equation-specific information."
+}

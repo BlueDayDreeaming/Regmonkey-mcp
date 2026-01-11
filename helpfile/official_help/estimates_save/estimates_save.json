@@ -1,0 +1,4 @@
+{
+  "command": "estimates_save",
+  "abtract": "The `estimates_save` command saves the current estimation results to a specified filename, while `estimates_use` loads saved results into the active estimation context. The `estimates_esample` command, with a colon, resets the estimation sample (`e(sample)`), while without a colon, it displays the current sample settings."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_cauchytail",
+  "abtract": "The `f_cauchytail` command is a function designed to calculate the upper tail probability of the Cauchy distribution, which is useful for statistical analysis involving heavy-tailed distributions. It provides a way to evaluate the likelihood of extreme values in datasets that follow a Cauchy distribution."
+}

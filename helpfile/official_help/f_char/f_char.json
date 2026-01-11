@@ -1,0 +1,4 @@
+{
+  "command": "f_char",
+  "abtract": "The `f_char` command is a function in Stata used to extract and manipulate character strings, providing tools for handling and processing text data within the Stata environment. It allows users to perform various operations on character variables, such as extracting substrings, converting case, or replacing specific parts of a string."
+}

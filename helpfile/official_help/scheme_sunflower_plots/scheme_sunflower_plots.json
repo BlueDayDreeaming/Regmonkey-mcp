@@ -1,0 +1,4 @@
+{
+  "command": "scheme_sunflower_plots",
+  "abtract": "The `scheme_sunflower_plots` command provides scheme entries to customize the appearance of sunflower plots in Stata. It includes primary entries for controlling marker colors, symbols, sizes, and petal thickness, as well as composite entries for background styles and line attributes, allowing users to tailor the visual elements of sunflower plots to their preferences."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_gammaden",
+  "abtract": "The `f_gammaden` function calculates the probability density function (PDF) of the gamma distribution, providing the density value for a given set of parameters. It is useful for statistical modeling and analysis involving continuous positive random variables."
+}

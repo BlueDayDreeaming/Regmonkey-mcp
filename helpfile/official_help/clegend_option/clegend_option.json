@@ -1,0 +1,4 @@
+{
+  "command": "clegend_option",
+  "abtract": "The clegend() option in Stata provides control over the content, appearance, and placement of the legend in contour plots, which includes a single key displaying all colors used for contour areas and a c-axis that scales the key and plot."
+}

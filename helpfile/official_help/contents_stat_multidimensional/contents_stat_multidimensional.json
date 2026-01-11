@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_multidimensional",
+  "abtract": "This command provides a structured listing of Stata's help files related to multidimensional statistics, offering an organized overview of available statistical tools and resources for multidimensional data analysis."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "mkprofile",
+  "abtract": "mkprofile creates or edits your profile.do file. Your profile.do file contains the settings you would like Stata to have every time you invoke a Stata session. By default, mkprofile sets your variable label position to 12 and sets your memory to 40m."
+}

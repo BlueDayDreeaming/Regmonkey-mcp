@@ -1,0 +1,4 @@
+{
+  "command": "fmm_cloglog",
+  "abtract": "The `fmm: cloglog` command in Stata fits finite mixtures of complementary log-log regression models, allowing for the modeling of data that may come from multiple underlying distributions. This is particularly useful for analyzing binary outcomes where the data might exhibit heterogeneity or unobserved subgroups."
+}

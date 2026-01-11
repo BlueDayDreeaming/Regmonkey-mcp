@@ -1,0 +1,4 @@
+{
+  "command": "markovtheotrans",
+  "abtract": "markovtheotrans tests whether the transition matrix of a discrete time Markov chain (DTMC) is consistent with a theoretical transition matrix, according to Kullback et al. (1962). A non-significant chi-squared test indicates that the DTMC is consistent with the theoretical transition matrix."
+}

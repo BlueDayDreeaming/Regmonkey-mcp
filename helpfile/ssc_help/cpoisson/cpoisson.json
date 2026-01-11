@@ -1,0 +1,4 @@
+{
+  "command": "cpoisson",
+  "abtract": "cpoisson fits a censored Poisson maximum-likelihood regression of depvar on indepvars, where depvar is a non-negative count variable. The censor option is required. If no observations are censored, a censor variable with all 1's must be specified. Interpret parameter estimates as one would poisson. This routine supersedes the earlier cepois."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "fvexpand",
+  "abtract": "The `fvexpand` command in Stata transforms a factor variable list into its fully expanded, specific variable list, accommodating both general and already expanded formats. This is useful for converting categorical variables into their underlying indicator variables for further analysis or manipulation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "estat_correlations",
+  "abtract": "The `estat correlations` command in Stata is used to display correlation matrices for the estimated parameters after an estimation command. It provides insights into the relationships between the coefficients, which can be useful for diagnosing multicollinearity or understanding the interdependencies among predictors in a model."
+}

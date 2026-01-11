@@ -1,0 +1,4 @@
+{
+  "command": "lookfor2",
+  "abtract": "lookfor2 helps you find variables by searching for string among all variable names, variable labels, value labels, and notes that are attached to variables."
+}

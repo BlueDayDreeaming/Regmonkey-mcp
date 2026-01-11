@@ -1,0 +1,4 @@
+{
+  "command": "npregress_postestimation",
+  "abtract": "Postestimation tools for npregress kernel and npregress series commands in Stata, providing utilities for analyzing and interpreting nonparametric regression models estimated using kernel and series methods."
+}

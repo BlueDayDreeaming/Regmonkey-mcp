@@ -1,0 +1,4 @@
+{
+  "command": "num2base26",
+  "abtract": "num2base26 Converts an integer into a letter and returns it. It accepts as argument integers like 1, 2,..., but also real valued numbers like 1.5, 4.534 or a macro containing the number or any valid mathematical expression as long as it results in a number. Any number is rounded down to the nearest integer."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sliceplot",
+  "abtract": "sliceplot produces a time series or other plot divided into a series of slices and then combined. The horizontal variable may be any numeric variable, but the program is motivated by the case of time series plots that would benefit from a short and wide scale."
+}

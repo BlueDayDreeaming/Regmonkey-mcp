@@ -1,0 +1,4 @@
+{
+  "command": "dsearch",
+  "abtract": "dsearch finds variables with given variable label and describes them on the screen. This may be useful in datasets with lots of variables. In such datasets one sometimes remember the variable but not the variable name. In this situation finding the variable name with desearch is easy."
+}

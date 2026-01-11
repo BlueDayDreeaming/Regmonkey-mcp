@@ -1,0 +1,4 @@
+{
+  "command": "datetime_business_calendars_creation",
+  "abtract": "This abstract explains how to create custom business calendars in Stata, highlighting the ability to define your own calendars and the availability of predefined ones from StataCorp and other users. It also mentions the option to automatically generate a calendar from the current dataset using the `bcal create` command."
+}

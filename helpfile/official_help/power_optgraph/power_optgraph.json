@@ -1,0 +1,4 @@
+{
+  "command": "power_optgraph",
+  "abtract": "The `power_optgraph` command allows users to visualize the results of a power analysis by generating a graph, offering various options to customize its appearance while often requiring only the basic `graph()` option for simple use."
+}

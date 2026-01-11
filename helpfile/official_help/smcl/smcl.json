@@ -1,0 +1,4 @@
+{
+  "command": "smcl",
+  "abtract": "SMCL (Stata Markup and Control Language) is Stata's output language used to format and control the appearance of all Stata output, including help files, statistical results, and custom program outputs, allowing for features like italics and other styling options."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "rmclass",
+  "abtract": "rmclass reports classification statistics and confidence intervals for data in which subjects have either been tested once (i.e. a single test compared to a reference standard), or have undergone repeated testing. For data with repeated measurements (ascertained by specifying id()), a logit model is estimated with clustered standard errors by default. Alternatively, the user may specify that a GEE model be used to estimate the classification statistics."
+}

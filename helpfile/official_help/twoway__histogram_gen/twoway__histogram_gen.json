@@ -1,0 +1,4 @@
+{
+  "command": "twoway__histogram_gen",
+  "abtract": "The `twoway__histogram_gen` command generates a variable that contains densities, frequencies, or fractions representing the occurrence of bins (class intervals) for a specified variable, facilitating the creation of histograms as part of the `graph twoway histogram` process."
+}

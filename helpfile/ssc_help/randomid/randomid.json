@@ -1,0 +1,4 @@
+{
+  "command": "randomid",
+  "abtract": "randomid creates a new variable that uniquely identifies every observation in the dataset with random alphanumeric characters."
+}

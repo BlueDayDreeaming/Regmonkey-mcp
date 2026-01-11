@@ -1,0 +1,4 @@
+{
+  "command": "thsearch",
+  "abtract": "thsearch implements the threshold search model based on information criterion for optimal threshold model selection. See Gannon, Harris and Harris (Health Econ., 2014) for details."
+}

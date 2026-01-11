@@ -1,0 +1,4 @@
+{
+  "command": "validly",
+  "abtract": "Think of \"validly\" as a modifier which corrects errors in certain commands. Stata handles missing values intelligently within algebraic operations (so the sum of, say, 4 and an unknown number, is correctly deemed to be unknown). This intelligence does not extend to logical and relational operations. The conjunction of two unknown values is, for example, deemed by Stata to be a known true statement. There are workarounds (which have to be more complex than they are usually presented as being) but they make life unnecessarily difficult when analysing real data. To remedy this, validly generate has the functionality of generate, but, in contrast to Stata's generate, behaves appropriately when missing values are encountered within logical or relational expressions. Likewise validly replace, validly assert, validly global, validly reg... if ...(works for any other conditional command)."
+}

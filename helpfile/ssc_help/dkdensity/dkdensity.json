@@ -1,0 +1,4 @@
+{
+  "command": "dkdensity",
+  "abtract": "This program executes deconvolution kernel density estimation and a construction of its uniform confidence band for it based on Kato and Sasaki (J. Econometrics, 2018). The command requires as input two measurements, x1 and x2, of the unobserved latent variable x with classical measurement errors, e1 = x1 - x and e2 = x2 - x, respectively. The output consists of a deconvolution kernel density estimate of f(x) and its uniform confidence band over a domain of x."
+}

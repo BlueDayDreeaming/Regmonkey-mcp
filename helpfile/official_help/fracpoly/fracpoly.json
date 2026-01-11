@@ -1,0 +1,4 @@
+{
+  "command": "fracpoly",
+  "abtract": "The `fracpoly` command fits fractional polynomial (FP) models as part of a regression analysis, automatically generating new variables in the dataset that represent the best-fitting FP transformations of the specified predictor variable. Additional covariates can be included linearly or with specified FP transformations, and fractional polynomial powers are defined by appending numbers to variable names."
+}

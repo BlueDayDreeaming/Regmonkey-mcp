@@ -1,0 +1,4 @@
+{
+  "command": "tablemat",
+  "abtract": "tablemat is an extension of tabstat and produces a matrix of results using tabstat. The statistics available are those of tabstat except q. The weights options are also those supported by tabstat."
+}

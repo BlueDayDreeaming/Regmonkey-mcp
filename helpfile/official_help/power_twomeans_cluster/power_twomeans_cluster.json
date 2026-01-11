@@ -1,0 +1,4 @@
+{
+  "command": "power_twomeans_cluster",
+  "abtract": "The `power_twomeans_cluster` command in Stata is used for power and sample-size analysis in cluster randomized designs (CRD). It calculates group-specific numbers of clusters, cluster sizes, power, or the experimental-group mean for a two-sample means test, allowing users to specify different parameters such as cluster sizes, power, and mean values for both control and experimental groups."
+}

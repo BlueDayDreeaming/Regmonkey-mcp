@@ -1,0 +1,4 @@
+{
+  "command": "treeplot",
+  "abtract": "treeplot is a command for graphing a regression or classification tree in Stata 16. It uses the Stata/Python integration (sfi) capability of Stata 16 making use of the Python Scikit-learn API."
+}

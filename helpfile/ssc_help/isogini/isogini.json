@@ -1,0 +1,4 @@
+{
+  "command": "isogini",
+  "abtract": "isogini produces estimates of isogini inequality measures at percentiles 10 25 50 75 and 90. Rapid bootstrap n>20 is provided to generate the standard errors of estimates."
+}

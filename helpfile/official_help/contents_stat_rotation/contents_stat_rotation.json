@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_rotation",
+  "abtract": "The `contents_stat_rotation` command provides a listing of help files related to statistical rotation methods in Stata, offering a structured overview of available resources for users working with statistical rotation techniques."
+}

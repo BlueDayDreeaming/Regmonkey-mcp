@@ -1,0 +1,4 @@
+{
+  "command": "qreg_postestimation",
+  "abtract": "The `qreg_postestimation` command provides tools for analyzing results from quantile regression models estimated using `qreg`, `iqreg`, `bsqreg`, and `sqreg`. It offers postestimation features such as plotting coefficients with confidence intervals, calculating marginal effects, and generating predictions like linear predictions, standard errors, and residuals. Additionally, it includes specialized commands for `sqreg`, such as plotting coefficients across different quantiles, while noting restrictions for certain commands with `bsqreg`, `iqreg`, and `sqreg`."
+}

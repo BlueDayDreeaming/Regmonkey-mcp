@@ -1,0 +1,4 @@
+{
+  "command": "zmap",
+  "abtract": "zmap graphs (or maps) binned values of a variable z with respect to two variables x and y treated as Cartesian coordinates. The range of z is divided into two or more bins or classes and points in each bin are shown distinctly. The resulting plot is thus a composite scatter plot. The user may specify percentile breaks or breaks on the scale of z. The main intended application is that z is a spatial series measured at numerous points or for numerous small areas with respect to map coordinates x and y. However, it is possible to use the command on other trivariate data."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "require",
+  "abtract": "Use require to help the reproductibility of your research, by ensuring that people that run your code are using compatible versions of the packages you use (either minimum versions, of exact versions)."
+}

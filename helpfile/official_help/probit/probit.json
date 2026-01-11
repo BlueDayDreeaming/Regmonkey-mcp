@@ -1,0 +1,4 @@
+{
+  "command": "probit",
+  "abtract": "The `probit` command in Stata fits a probit model for binary outcomes, where the probability of a positive outcome is modeled using the standard normal cumulative distribution function. It supports robust and cluster-robust standard errors and can account for complex survey designs."
+}

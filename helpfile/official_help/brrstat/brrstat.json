@@ -1,0 +1,4 @@
+{
+  "command": "brrstat",
+  "abtract": "brrstat is a Stata command designed for programmers to compute and display estimation results using BRR (Balanced Repeated Replication) statistics. It calculates a variance-covariance matrix from replicate values stored in specified variables and can optionally use an external dataset for calculations while preserving the current memory. Additional options allow for replaying estimation results with customized output settings."
+}

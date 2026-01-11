@@ -1,0 +1,4 @@
+{
+  "command": "f_day",
+  "abtract": "The `f_day` function in Stata is used to extract the day component from a date variable, returning the day of the month as an integer value. It is particularly useful for date manipulation and analysis tasks where isolating specific date components is required."
+}

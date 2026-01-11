@@ -1,0 +1,4 @@
+{
+  "command": "spearman",
+  "abtract": "The `spearman` command in Stata calculates Spearman's rank correlation coefficients for all pairs of variables in a dataset or for a specified list of variables. It can also compute exact p-values using permutations when analyzing two variables, and it is designed for small to moderately sized datasets due to its computational demands on larger datasets."
+}

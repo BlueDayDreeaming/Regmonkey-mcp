@@ -1,0 +1,4 @@
+{
+  "command": "total",
+  "abtract": "The `total` command in Stata calculates estimates of totals for specified variables and provides corresponding standard errors, facilitating statistical analysis and inference."
+}

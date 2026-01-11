@@ -1,0 +1,4 @@
+{
+  "command": "stgit",
+  "abtract": "stgit retrieves information about a Git repository."
+}

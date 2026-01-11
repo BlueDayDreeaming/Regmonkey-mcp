@@ -1,0 +1,4 @@
+{
+  "command": "witch",
+  "abtract": "witch is a more comprehensive version of the Stata-supplied command which. Like which, it looks for file \"fname.ftype\" along the S_ADO path. Unlike which, it reports the location of all files matching fname.ftype found along the search path, not just the first one. Further, if \".ftype\" is omitted, witch automatically searches along the ado-path for \"fname\" with all ftype's .ado, .hlp, .dlg, .idlg, .class, .scheme, and .style."
+}

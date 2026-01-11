@@ -1,0 +1,4 @@
+{
+  "command": "cnkchart",
+  "abtract": "cnkchart draws a candlestick chart with Chinese stock prices"
+}

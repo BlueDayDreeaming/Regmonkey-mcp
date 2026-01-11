@@ -1,0 +1,4 @@
+{
+  "command": "r2c",
+  "abtract": "r2c calculates r-square indexes based on deviance, likelihood ratio, Pearson deviance, squared correlation, and explained variance. The indexes contained in the r2c command derive from Cameron and Windmeijer (Journal of Business & Economic Statistics, 1996)."
+}

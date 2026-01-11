@@ -1,0 +1,4 @@
+{
+  "command": "glm_postestimation",
+  "abtract": "Postestimation tools for `glm` provide commands for conducting likelihood-ratio tests, calculating marginal means, predictive margins, marginal effects, and average marginal effects. These tools are designed for use after fitting generalized linear models, with specific considerations for survey (svy) and multiple imputation (mi) estimation results, where certain commands like `forecast`, `hausman`, and `lrtest` are not applicable. The `predict` command allows for generating various statistics, including expected values, residuals, and diagnostics, with options to adjust for offsets and scale parameters."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "lvalues",
+  "abtract": "lvalues calculates letter values as defined by Tukey (EDA, 1977) and Hoaglin (UREDA, 1983) for each variable specified. By default letter values are stored in new variables. Optionally, letter values may be displayed only, without generation of new variables."
+}

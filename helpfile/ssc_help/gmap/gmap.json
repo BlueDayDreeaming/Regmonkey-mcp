@@ -1,0 +1,4 @@
+{
+  "command": "gmap",
+  "abtract": "gmap creates heatmaps for the web, using java api developped by google"
+}

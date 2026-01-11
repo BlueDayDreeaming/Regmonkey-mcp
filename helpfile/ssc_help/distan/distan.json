@@ -1,0 +1,4 @@
+{
+  "command": "distan",
+  "abtract": "distan calculates similarity and dissimilarity measures between observations."
+}

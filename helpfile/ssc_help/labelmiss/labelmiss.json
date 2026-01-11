@@ -1,0 +1,4 @@
+{
+  "command": "labelmiss",
+  "abtract": "labelmiss changes the labels for the missing values .a, .b, .c, etc. for the specified set of variables (all variables in the data set by default)."
+}

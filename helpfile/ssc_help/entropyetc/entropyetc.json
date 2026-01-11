@@ -1,0 +1,4 @@
+{
+  "command": "entropyetc",
+  "abtract": "entropyetc treats a single supplied variable, numeric or string, as categorical, so that distinct values define distinct categories, and calculates the number of distinct categories observed, Shannon entropy H, exp H, Simpson's sum of squared probabilities R and 1/R. entropyetc2 is the previous version, similar in principle, but different in detail and implementation. It is renamed but kept on SSC to allow reproduction of results by the previous version. The major issue with this version is that it could fail when asked to produce results for very large numbers of categories."
+}

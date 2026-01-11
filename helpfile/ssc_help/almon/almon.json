@@ -1,0 +1,4 @@
+{
+  "command": "almon",
+  "abtract": "almon estimates Shirley Almon Polynomial Distributed Lag Model for many variables with different lag order, endpoint restrictions, and polynomial degree order via (ALS - ARCH - Box-Cox - GLS - GMM - OLS - QREG - Ridge) Regression models. almon can compute Autocorrelation, Heteroscedasticity, and Non Normality Tests, Model Selection Diagnostic Criteria, and Marginal effects and elasticities in both short and long run."
+}

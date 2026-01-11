@@ -1,0 +1,4 @@
+{
+  "command": "tabhbar",
+  "abtract": "tabhbar is a driver for hbar that produces a horizontal bar chart of the frequencies of the distinct values of either one or two categorical variables. With one variable, its values define the `rows' of the bar chart. With two variables, their values define the `rows' and `columns' of the bar chart. The hbar module from this archive is required. This is version 1.0.2 of the software."
+}

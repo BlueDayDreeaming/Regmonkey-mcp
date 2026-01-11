@@ -1,0 +1,4 @@
+{
+  "command": "zip",
+  "abtract": "zip estimates Zero Inflated Poisson models on count data. This model allows for \"excess zeros\" in count models under the assumption that the population is characterized by two regimes, one where members always have zero counts, and one where members have zero or positive counts. The likelihood of being in either regime is estimated using a logit specification, while the counts in the second regime are estimated using a Poisson specification. See Long (1997) Chapter 8 and Greene (1997) for a discussion. zippred will generate predicted counts (using the default xb option) or the predicted probability of different counts (using prob). zippred should be used instead of predict."
+}

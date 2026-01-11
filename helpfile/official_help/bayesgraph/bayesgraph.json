@@ -1,0 +1,4 @@
+{
+  "command": "bayesgraph",
+  "abtract": "Bayesgraph generates graphical summaries and convergence diagnostics for MCMC samples obtained from Bayesian estimation, including trace plots, autocorrelation plots, and distributional plots, to assess posterior distributions of model parameters and their functions."
+}

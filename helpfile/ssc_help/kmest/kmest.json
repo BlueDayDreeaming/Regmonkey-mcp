@@ -1,0 +1,4 @@
+{
+  "command": "kmest",
+  "abtract": "kmest is intended for use in a survival time dataset set up by stset. It computes Kaplan-Meier survival probabilities (as computed by sts generate) for a list of times (sorted in ascending order), and/or Kaplan-Meier percentiles for a list of percents (srted in ascending order), and saves them as estimation results, without a variance matrix. kmest is intended for use with the bootstrap prefix, or possibly with the jackknife prefix, to create confidence intervals for the Kaplan-Meier survival probabilities and/or percentiles, possibly allowing for clustering and/or sampling-probability weighting. Alternatively, kmest can be used with the SSC packages parmest and esetran to compute Greenwood confidence intervals, or delta-Greenwood confidence intervals using a variety of Normalizing transforms."
+}

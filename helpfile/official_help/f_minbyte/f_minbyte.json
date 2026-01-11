@@ -1,0 +1,4 @@
+{
+  "command": "f_minbyte",
+  "abtract": "The `f_minbyte` function in Stata is used to determine the minimum number of bytes required to store a given value, ensuring efficient memory usage by selecting the smallest data type that can accommodate the value. This function is particularly useful for optimizing storage in datasets or when working with large-scale data processing tasks."
+}

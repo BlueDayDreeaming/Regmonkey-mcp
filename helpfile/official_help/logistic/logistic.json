@@ -1,0 +1,4 @@
+{
+  "command": "logistic",
+  "abtract": "The `logistic` command in Stata fits a logistic regression model where the dependent variable is binary (0/1 or 0/non-0). It displays estimates as odds ratios by default, allowing users to interpret the effect of predictors on the odds of the outcome. To view coefficients instead, the `logit` command can be used after running `logistic`."
+}

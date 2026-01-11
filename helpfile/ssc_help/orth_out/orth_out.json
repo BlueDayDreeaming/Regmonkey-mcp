@@ -1,0 +1,4 @@
+{
+  "command": "orth_out",
+  "abtract": "orth_out produces summary stats tables and orthogonality tables. orth_out is useful in testing balance of means across variables in multiple groups, particularly the balance of baseline characteristics across multiple treatment arms of an experiment or randomized control trial."
+}

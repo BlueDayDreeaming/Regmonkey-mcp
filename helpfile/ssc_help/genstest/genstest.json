@@ -1,0 +1,4 @@
+{
+  "command": "genstest",
+  "abtract": "genstest implements four types of generalized S tests: the average (ave-) S test, the exponential (exp-) S test, the supremum (sup-) S test, and the quasi local level (qLL-) S test. The first three tests are here referred to collectively as the \"single-break\" tests because each is derived under the assumption that there is a single-break date in the data-generating process for the endogenous variables. The fourth test, the qLL-S test, is derived by assuming that the instability of the moments is described as a difference martingale sequence."
+}

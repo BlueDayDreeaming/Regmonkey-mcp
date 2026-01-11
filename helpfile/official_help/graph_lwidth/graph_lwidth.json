@@ -1,0 +1,4 @@
+{
+  "command": "graph_lwidth",
+  "abtract": "The `graph_lwidth` option in Stata is used to specify the width of lines connecting data points or range spikes in graphs, allowing for customization of the visual appearance of these elements."
+}

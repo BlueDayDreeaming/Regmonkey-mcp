@@ -1,0 +1,4 @@
+{
+  "command": "xframeappend",
+  "abtract": "xframeappend appends the contents of one or more frames in the input framelist to the current data frame. The new observations will be at the bottom of the current frame. And any variables in the appended frames in the framelist but not in the current frame will be ordered in order of appearance in the framelist. The command works for variables whose names begin with an underscore."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "ecic",
+  "abtract": "This command estimates quantile treatment effects (QTE) at extreme quantiles via changes in changes (CIC) based on Sasaki and Wang (2022). The designed setting requires that all the units are untreated in the first period (T=0), all the units in the control group (G=0) remain untreated in the second period (T=1), and all the units in the treatment group (G=1) receive treatments in the second period (T=1). The command assumes repeated cross-sections. To accommodate covariates, one can run preliminary regression of the outcome Y on covariates X. Replace Y with the residuals in the ecic command."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "power_oneproportion_cluster",
+  "abtract": "The `power_oneproportion_cluster` command in Stata is used for power and sample-size analysis in cluster randomized designs (CRD) for one-sample proportion tests. It calculates the number of clusters, cluster size, power, or target proportion based on specified parameters such as null and alternative proportions, power, and cluster size. This command is particularly useful for planning studies where data are collected in clusters rather than individually."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "qrisk2cmd",
+  "abtract": "qrisk2cmd calls the QRISK2 command to convert from a QRISK2 input data file to a QRISK2 output data file. qrisk2import inputs a QRISK2 input or output data file into a Stata dataset in memory. qrisk2export exports a QRISK2 input data file, using variables with standard QRISK2 names from the dataset in memory. This package requires the QRISK2 program to be installed, and also requires the SSC package keyby."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "kitchensink",
+  "abtract": "The command kitchensink promotes bad practice amongst the scientific community by returning the regression model with the highest number of statistically significant regressors using the outcome variable specified in depvar and a combination of the explanatory variables specified in indepvars. More 'serious' use of kitchensink can be made by specifying the option aic, which gives the best fitting possible model as denoted by Akaike's information criteria. Note that kitchensink requires Nicholas Cox's tuples routine to be installed and allows for a maximum of 10 explanatory variables."
+}

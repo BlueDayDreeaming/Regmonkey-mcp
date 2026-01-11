@@ -1,0 +1,4 @@
+{
+  "command": "sem_model_options",
+  "abtract": "The `sem_model_options` command in Stata allows users to specify the structural equation model (SEM) to be estimated, including paths and various options that define the model's structure and estimation parameters."
+}

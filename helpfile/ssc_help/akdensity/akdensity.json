@@ -1,0 +1,4 @@
+{
+  "command": "akdensity",
+  "abtract": "akdensity estimates density functions by the kernel method with varying bandwidth (a.k.a. adaptive kernel density estimation). Pointwise variability bands are also provided. The package is an update for the Stata Journal article st0037 which appeared in SJ-3-2 (2003)."
+}

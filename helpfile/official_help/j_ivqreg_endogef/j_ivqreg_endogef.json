@@ -1,0 +1,4 @@
+{
+  "command": "j_ivqreg_endogef",
+  "abtract": "The `j_ivqreg_endogef` command tests four null hypotheses: (1) the endogenous variable has no effect on the outcome, (2) the endogenous effects are constant across quantiles, (3) the endogenous effects are non-negative across quantiles, and (4) the variable is exogenous rather than endogenous."
+}

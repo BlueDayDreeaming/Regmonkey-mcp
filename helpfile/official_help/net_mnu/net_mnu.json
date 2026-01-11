@@ -1,0 +1,4 @@
+{
+  "command": "net_mnu",
+  "abtract": "The `net_mnu` command facilitates the installation, maintenance, and management of community-contributed programs and Stata Journal (SJ) software. It provides access to various sources, including the Stata Journal, SSC Archive at Boston College, and other locations, enabling users to search, install, update, and uninstall packages efficiently."
+}

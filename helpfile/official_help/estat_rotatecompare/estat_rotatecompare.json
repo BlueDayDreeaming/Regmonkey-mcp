@@ -1,0 +1,4 @@
+{
+  "command": "estat_rotatecompare",
+  "abtract": "The `estat rotatecompare` command is used after estimation commands to compare rotated factor loadings, typically in the context of factor analysis or principal component analysis, allowing users to assess the impact of different rotation methods on the interpretation of factors."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_runiformint",
+  "abtract": "The `f_runiformint` function generates random integers within a specified range, typically used for simulations or random sampling in Stata. It provides a way to produce uniformly distributed random integers between a lower and upper bound, inclusive."
+}

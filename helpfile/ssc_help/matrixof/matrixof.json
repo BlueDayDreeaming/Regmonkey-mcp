@@ -1,0 +1,4 @@
+{
+  "command": "matrixof",
+  "abtract": "matrixof by default computes a matrix of results containing one result for a given command for each pair of variables in varlist. Alternatively, it computes a matrix of results containing one result for that command for each pair of variables containing one variable from each of two lists. vectorof computes a vector of results containing one result for a given for each variable in a list. In essence, the matrix or vector may be literally that, containing numeric values, or it may be a matrix or vector of graphs. Compare the established meaning of a scatter plot matrix. However, the graph matrix or vector will be wrapped around left to right and top to bottom."
+}

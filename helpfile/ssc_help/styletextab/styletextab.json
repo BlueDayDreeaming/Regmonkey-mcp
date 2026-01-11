@@ -1,0 +1,4 @@
+{
+  "command": "styletextab",
+  "abtract": "styletextab improves the appearance and formatting of default LaTeX tables exported by the collect suite of commands. It integrates advanced LaTeX packages such as booktabs (for better vertical spacing around horizontal rules), threeparttable (for refined formatting of table notes), and pdflscape (for landscape tables accommodating wider data displays)."
+}

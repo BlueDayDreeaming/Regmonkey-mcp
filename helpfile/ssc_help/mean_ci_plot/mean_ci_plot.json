@@ -1,0 +1,4 @@
+{
+  "command": "mean_ci_plot",
+  "abtract": "mean_ci_plot offers a user-friendly command for visualizing means and confidence intervals of specified variables, with an option for disaggregation. It also offers the flexibility to adapt to a wide range of graphical preferences."
+}

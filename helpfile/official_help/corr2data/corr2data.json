@@ -1,0 +1,4 @@
+{
+  "command": "corr2data",
+  "abtract": "The `corr2data` command in Stata generates artificial datasets with a specified covariance or correlation structure, enabling users to perform statistical analyses when only summary statistics (such as correlations, covariances, and means) are available. This is particularly useful for analyses like t-tests, variance calculations, principal components, regression, and factor analysis, where summary statistics are sufficient. The artificial data are designed to mimic the specified summary statistics, allowing analysis commands to produce accurate results based solely on these inputs."
+}

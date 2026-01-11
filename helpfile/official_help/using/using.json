@@ -1,0 +1,4 @@
+{
+  "command": "using",
+  "abtract": "The `using` syntax in Stata is a specialized part of the command structure used by commands like `infile` and `outfile` to specify a valid filename. Filenames containing spaces or special characters should be enclosed in quotes."
+}

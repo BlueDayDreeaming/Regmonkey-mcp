@@ -1,0 +1,4 @@
+{
+  "command": "mgbe",
+  "abtract": "mgbe implements 10 Generalized Beta family distributions and uses multimodel inference to obtain estiamtes from the best fitting models. mgbe assumes that the data are \"binned\" (a.k.a. grouped, bracketed, interval-censored) so that each row reports how many cases have values in the interval (min,max). Binned data are commonly used to summarize the distribution of income or wealth across individuals, households, or families. From the binned data, mgbe estimates summary statistics including the mean, median, standard deviation, Gini, Theil, and other inequality statistics."
+}

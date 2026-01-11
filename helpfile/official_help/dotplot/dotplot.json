@@ -1,0 +1,4 @@
+{
+  "command": "dotplot",
+  "abtract": "A dotplot is a graphical representation that groups data values vertically, similar to a histogram, while separating plotted points horizontally, allowing for a compact visualization of multiple variables or groups in a single chart."
+}

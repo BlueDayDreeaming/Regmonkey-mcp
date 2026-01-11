@@ -1,0 +1,4 @@
+{
+  "command": "twc_inf",
+  "abtract": "twc_inf fits a regression model of depvar on indepvars using the model specified by method(). For each regression coefficient, the command computes the associated standard error se=max(se_1,se_2,se_u) - proposed in Davezies et al. (2025) - that allows to conduct asymptotically valid inference in presence of two-way clustering along the variables var1 and var2 provided through the cluster() option. Corresponding confidence intervals are also reported for each regression coefficient."
+}

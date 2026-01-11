@@ -1,0 +1,4 @@
+{
+  "command": "stipw",
+  "abtract": "stipw performs an inverse probability weighted analysis on survival data. It begins by using logistic regression to model the treatment/exposure variable adjusting for the specified confounders. The propensity score is estimated and from this stabilised (a second logistic regression model is required in this case with no covariates) and unstabilised weights are calculated. A range of parametric models (modelled with streg or stpm2) can be fitted to the weighted data. The main advantage of stipw is that M-estimation is used to calculate the variance, which takes into account the uncertainty associated with the weight estimation."
+}

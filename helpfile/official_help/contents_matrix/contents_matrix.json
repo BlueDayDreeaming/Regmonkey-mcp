@@ -1,0 +1,4 @@
+{
+  "command": "contents_matrix",
+  "abtract": "The `contents_matrix` command provides a structured listing of categories and their contents, typically used for organizing and displaying hierarchical data or metadata in a clear, tabular format. It is useful for summarizing and navigating complex datasets or for creating detailed reports that categorize information systematically."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "euromod",
+  "abtract": "This routine connects Stata to EUROMOD."
+}

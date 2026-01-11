@@ -1,0 +1,4 @@
+{
+  "command": "f_year",
+  "abtract": "The `f_year` function is designed to extract or manipulate year information from date variables in Stata, providing a convenient way to work with year components in data analysis and processing tasks."
+}

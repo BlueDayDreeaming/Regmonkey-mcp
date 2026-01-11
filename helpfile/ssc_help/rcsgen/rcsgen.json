@@ -1,0 +1,4 @@
+{
+  "command": "rcsgen",
+  "abtract": "rcsgen generates basis functions for restricted cubic splines and (optionally) their derivatives. Restricted cubic spline functions assume linearity beyond the two boundary knots. It is possible to specify knots on the original scale, as default percentiles or user specified percentiles. Orthogonalization can be peformed using Gram-Schmidt orthogonalization. When orthogonalizing a matrix is returned, which can be useful for regenerating the orthogonalized spline variables for out of sample predictions."
+}

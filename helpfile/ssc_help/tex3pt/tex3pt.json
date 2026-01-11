@@ -1,0 +1,4 @@
+{
+  "command": "tex3pt",
+  "abtract": "tex3pt takes .tex output from esttab and writes it into a LaTeX file using threeparttable. This greatly improves the level of compatibility between LaTeX and esttab. Since this program uses the LaTeX package threeparttable the notes and title of the table will not bleed beyond the width of the table. Multiple calls of tex3pt allows the user to compile many tables in a single LaTeX document easily."
+}

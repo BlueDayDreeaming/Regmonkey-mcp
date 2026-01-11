@@ -1,0 +1,4 @@
+{
+  "command": "forecast_describe",
+  "abtract": "The `forecast describe` command in Stata provides detailed information about the current forecast model, including endogenous and exogenous variables, scenario adjustments, and solution methods. Without specifying a particular aspect, it displays comprehensive details for all model components, which may generate extensive output."
+}

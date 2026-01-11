@@ -1,0 +1,4 @@
+{
+  "command": "ciwidth_onemean",
+  "abtract": "The `ciwidth onemean` command in Stata calculates sample size, confidence interval (CI) width, and the probability of achieving a specified CI width for estimating a population mean. It allows users to determine sample size based on desired CI width and probability, compute CI width given sample size and probability, or calculate the probability of achieving a specified CI width for a given sample size."
+}

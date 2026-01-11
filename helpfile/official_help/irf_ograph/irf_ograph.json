@@ -1,0 +1,4 @@
+{
+  "command": "irf_ograph",
+  "abtract": "The `irf_ograph` command in Stata is used to display multiple results on a single graph, utilizing one pair of axes for visualization. This allows for the comparison of different series or variables within a unified graphical representation."
+}

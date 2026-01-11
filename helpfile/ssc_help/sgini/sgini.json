@@ -1,0 +1,4 @@
+{
+  "command": "sgini",
+  "abtract": "sgini is a light-weight package to calculate generalized Gini and Concentration coefficients. It also allows factor decomposition (income source). As a by-product, the companion commands sginicorr computes (generalized) Gini correlations and fracrank generates fractional rank variables."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "table",
+  "abtract": "The `table` command in Stata is a versatile tool for generating various types of tables, including tabulations, summary statistics, and regression results. It can compute summary statistics for display and incorporate outputs from other Stata commands, offering flexibility in data presentation."
+}

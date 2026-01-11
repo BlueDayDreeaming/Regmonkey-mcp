@@ -1,0 +1,4 @@
+{
+  "command": "hnblogit",
+  "abtract": "hnblogit fits a negative binomial-logit maximum-likelihood hurdle model of depvar on indepvars, where depvar is a non-negative count variable."
+}

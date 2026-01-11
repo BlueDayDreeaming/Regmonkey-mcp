@@ -1,0 +1,4 @@
+{
+  "command": "statastates",
+  "abtract": "statastates is a simple Stata module for adding U.S. state identifiers (abbreviation, name, and FIPS code) that may be missing from your dataset."
+}

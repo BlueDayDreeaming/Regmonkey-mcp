@@ -1,0 +1,4 @@
+{
+  "command": "graph_over_sort",
+  "abtract": "The `graph_over_sort` command allows users to sort categories within graphs (such as bar, box, or dot) based on a specified variable, variable position, or statistical measure. Sorting can also be reversed to change the default order."
+}

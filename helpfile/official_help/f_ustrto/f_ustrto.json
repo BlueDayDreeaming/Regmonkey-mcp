@@ -1,0 +1,4 @@
+{
+  "command": "f_ustrto",
+  "abtract": "The `f_ustrto` function in Stata is designed to convert a string to an unsigned integer, handling potential errors gracefully. It is particularly useful for parsing numerical values from string data while ensuring robustness against non-numeric inputs."
+}

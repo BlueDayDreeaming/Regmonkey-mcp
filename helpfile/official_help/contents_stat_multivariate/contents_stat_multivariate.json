@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_multivariate",
+  "abtract": "The `contents_stat_multivariate` command provides a listing of help files related to multivariate statistical methods in Stata, offering a structured overview of available resources for advanced statistical analysis."
+}

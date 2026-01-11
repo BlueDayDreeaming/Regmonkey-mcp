@@ -1,0 +1,4 @@
+{
+  "command": "skbim",
+  "abtract": "The program generates random numbers from a bimodal distribution. The two unimodal distributions that make up the bimodal can be normal or skewed-normal (see sknor for more details). Different arguments can be inputted to the function, as specified by 'option'."
+}

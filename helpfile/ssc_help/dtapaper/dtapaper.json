@@ -1,0 +1,4 @@
+{
+  "command": "dtapaper",
+  "abtract": "dtapaper creates a datapaper in HTML-format. It collects information by user-input as well as automatically generated information based on the data stored in memory. In the near future dtapaper will be harmonized in order to easily provide meta-information for different databases like Sowiport or Datorium."
+}

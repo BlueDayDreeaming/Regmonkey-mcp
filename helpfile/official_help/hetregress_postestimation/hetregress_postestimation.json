@@ -1,0 +1,4 @@
+{
+  "command": "hetregress_postestimation",
+  "abtract": "The `hetregress_postestimation` command provides postestimation tools for models estimated using `hetregress`, offering options for calculating statistics such as marginal means, predictive margins, and standard errors. It supports various prediction types, including linear predictions, standard errors, and error term standard deviations, but certain commands like `estat ic`, `lrtest`, and `suest` are not appropriate after `hetregress` or with survey estimation results."
+}

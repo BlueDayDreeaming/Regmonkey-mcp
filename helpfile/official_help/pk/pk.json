@@ -1,0 +1,4 @@
+{
+  "command": "pk",
+  "abtract": "The `pk` command suite in Stata is designed for analyzing pharmacokinetic data, offering tools to calculate measures, summarize data, reshape Latin-square datasets, analyze crossover experiments, perform bioequivalence tests, and generate measurement datasets. While primarily focused on pharmacokinetics, some commands are also applicable for general use. Additionally, Stata provides nonlinear mixed-effects models for fitting pharmacokinetic models, as demonstrated in example 15 of the `menl` documentation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "epitab",
+  "abtract": "The `epitab` command suite in Stata provides tools for analyzing epidemiological data, organizing commands based on how epidemiologists conceptualize study designs. It calculates appropriate statistics for various study types, including incidence rates, cohort studies, case-control studies, and matched case-control studies, while suppressing irrelevant statistics. These commands work with both simple and stratified tables, summarizing data in contingency tables that reflect outcomes and exposure to risk factors."
+}

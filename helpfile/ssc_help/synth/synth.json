@@ -1,0 +1,4 @@
+{
+  "command": "synth",
+  "abtract": "synth implements the synthetic control method for causal inference in comparative case studies as described in \"Synthetic Control Methods for Comparative Case Studies of Aggregate Interventions: Estimating the Effect of California's Tobacco Control Programm. Journal of the American Statistical Association. 105(490): 493-505. 2010."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "gr7bar",
+  "abtract": "The `gr7bar` command in Stata is used to create a bar chart, where the height of the bars is determined by the sums or means of specified variables. This command is part of the `graph7` suite, offering a visual representation of data distributions or comparisons."
+}

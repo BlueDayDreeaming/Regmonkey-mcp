@@ -1,0 +1,4 @@
+{
+  "command": "sgpv",
+  "abtract": "sgpv allows the calculation of the Second-Generation P-Values (SGPV) developed by Blume et.al.(PLOS One 2018, American Statistician 2019) for and after commonly used estimation commands. The false discovery risk (fdr) can be also reported. The SGPVs are reported alongside the usually reported p-values."
+}

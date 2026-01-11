@@ -1,0 +1,4 @@
+{
+  "command": "npregress_dlg",
+  "abtract": "The `npregress_dlg` command provides a dialog interface for performing nonparametric regression using either kernel or series methods. It allows users to specify variables, select the type of nonparametric regression, and configure estimation options through a user-friendly graphical interface."
+}

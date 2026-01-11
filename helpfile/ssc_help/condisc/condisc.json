@@ -1,0 +1,4 @@
+{
+  "command": "condisc",
+  "abtract": "condisc assesses convergent and discriminant validity of latent constructs expressed by congeneric (not loading on more than one factor) indicators making up a confirmatory factor model estimated using sem. Convergent validity is the extent to which a set of indicators reflecting the same construct are positively correlated. Convergent validity of a construct can be claimed to be demonstrated when the construct can explain an average amount of 50 per cent variance of its indicators. This value is commonly referred to as average variance extracted (AVE) in the literature."
+}

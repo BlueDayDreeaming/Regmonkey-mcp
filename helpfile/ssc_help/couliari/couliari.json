@@ -1,0 +1,4 @@
+{
+  "command": "couliari",
+  "abtract": "couliari implements the frequency domain filter (or ideal band pass filter) proposed by Corbae, Ouliaris and Phillips (2002) and Corbae and Ouiliaris (2006) to extract cycles from potentially nonstationary data."
+}

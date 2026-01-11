@@ -1,0 +1,4 @@
+{
+  "command": "mivcausal",
+  "abtract": "mivcausal is a command that tests the hypothesis about the signs of the two stage least squares (2SLS) weights. As described in proposition 5 of Mogstad, Torgovitsky and Walters (NBER WP 25691, 2020), the 2SLS estimand can be written as a positively-weighted average of LATEs under certain conditions."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "trig_functions",
+  "abtract": "The `trig_functions` command provides a set of trigonometric functions for performing calculations involving sine, cosine, tangent, and their inverses, as well as hyperbolic functions, in Stata. These functions are useful for mathematical computations and transformations in data analysis."
+}

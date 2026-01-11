@@ -1,0 +1,4 @@
+{
+  "command": "lmabpgnl",
+  "abtract": "lmabpgnl computes Non Linear Least Squares Autocorrelation Breusch-Pagan-Godfrey Test at Higher Order AR(p) after nl command"
+}

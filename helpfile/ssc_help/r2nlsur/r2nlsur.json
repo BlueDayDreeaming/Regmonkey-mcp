@@ -1,0 +1,4 @@
+{
+  "command": "r2nlsur",
+  "abtract": "Stata Module to perform Overall System (NL-SUR) System R2, Adj. R2, F-Test, and Chi2-Test"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "contents_data_multiple_datasets",
+  "abtract": "The `contents_data_multiple_datasets` command provides detailed information about the structure and contents of multiple datasets, facilitating data management and manipulation tasks by summarizing key attributes such as variable names, types, and labels."
+}

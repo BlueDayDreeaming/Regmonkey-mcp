@@ -1,0 +1,4 @@
+{
+  "command": "mtad",
+  "abtract": "mtad calculates a multinomial test-statistic for agglomeration or dispersion. See Shane Greenstein and Marc Rysman (2005). \"Testing for Agglomeration and Dispersion.\" Economics Letters 86(3): 405-411."
+}

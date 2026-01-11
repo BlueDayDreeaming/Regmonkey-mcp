@@ -1,0 +1,4 @@
+{
+  "command": "outsheet",
+  "abtract": "The `outsheet` command in Stata exports data into a file, defaulting to tab-separated format but allowing users to specify other separators like commas. It provides flexibility for exporting data in various formats, though `export excel` might be more suitable for Excel-compatible programs."
+}

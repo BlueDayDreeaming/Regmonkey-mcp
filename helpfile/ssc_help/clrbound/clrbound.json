@@ -1,0 +1,4 @@
+{
+  "command": "clrbound",
+  "abtract": "This package includes various commands. clr2bound provides two-sided bound estimates using Bonferroni's inequality. clrbound provides a one-sided bound estimate. clrtest performs an intersection bound test of the hypothesis that a collection of lower intersection bounds is no greater than zero. clr3bound provides two-sided bound estimates by inverting clrtest."
+}

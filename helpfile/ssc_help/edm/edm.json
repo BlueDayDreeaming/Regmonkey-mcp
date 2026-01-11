@@ -1,0 +1,4 @@
+{
+  "command": "edm",
+  "abtract": "The command edm implements a series of tools that can be used for empirical dynamic modeling in Stata."
+}

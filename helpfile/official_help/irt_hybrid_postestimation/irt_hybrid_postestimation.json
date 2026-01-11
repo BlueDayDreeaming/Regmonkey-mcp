@@ -1,0 +1,4 @@
+{
+  "command": "irt_hybrid_postestimation",
+  "abtract": "The `irt_hybrid_postestimation` command provides a suite of postestimation tools for models estimated using the `irt hybrid` command in Stata. These tools include standard postestimation commands and specialized options for obtaining predictions of item probabilities, estimated latent variables, and parameter-level scores, with support for conditional and marginal computations and integration options."
+}

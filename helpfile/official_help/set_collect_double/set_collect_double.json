@@ -1,0 +1,4 @@
+{
+  "command": "set_collect_double",
+  "abtract": "The `set collect_double` command in Stata determines the storage precision for numeric values saved in collections. By default, it saves numeric values using double precision, but turning it off converts values to single precision before saving."
+}

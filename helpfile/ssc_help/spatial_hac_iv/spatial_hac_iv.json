@@ -1,0 +1,4 @@
+{
+  "command": "spatial_hac_iv",
+  "abtract": "This routine performs an instrumental variables regression with Conley, HAC-robust standard errors"
+}

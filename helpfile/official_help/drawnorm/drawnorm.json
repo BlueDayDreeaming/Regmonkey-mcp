@@ -1,0 +1,4 @@
+{
+  "command": "drawnorm",
+  "abtract": "The `drawnorm` command generates a sample from a multivariate normal distribution, allowing users to specify desired means and a covariance matrix. By default, it produces orthogonal data with a mean of 0 and variance of 1, and it can handle singular covariance matrices. The generated values are influenced by the current random-number seed or a seed specified using the `set seed` command."
+}

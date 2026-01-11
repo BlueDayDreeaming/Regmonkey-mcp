@@ -1,0 +1,4 @@
+{
+  "command": "spshape2dta",
+  "abtract": "The `spshape2dta` command reads `.shp` and `.dbf` files, converts them into a Stata dataset (`name.dta`), and generates a translated shapefile (`name_shp.dta`), which is linked to the dataset for spatial analysis."
+}

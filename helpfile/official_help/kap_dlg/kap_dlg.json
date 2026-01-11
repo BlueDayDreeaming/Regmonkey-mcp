@@ -1,0 +1,4 @@
+{
+  "command": "kap_dlg",
+  "abtract": "The `kap_dlg` command in Stata is used to calculate interrater agreement for scenarios involving either two unique raters or nonunique raters, facilitating the assessment of consistency or agreement between different evaluators."
+}

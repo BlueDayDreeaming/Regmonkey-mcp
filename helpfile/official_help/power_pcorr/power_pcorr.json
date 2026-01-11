@@ -1,0 +1,4 @@
+{
+  "command": "power_pcorr",
+  "abtract": "The `power_pcorr` command in Stata calculates sample size, power, or target squared partial correlation for a partial-correlation test in multiple linear regression. It assesses the significance of a subset of coefficients by performing an F test on the squared partial multiple correlation, allowing users to compute sample size, power, or the squared partial correlation based on specified parameters."
+}

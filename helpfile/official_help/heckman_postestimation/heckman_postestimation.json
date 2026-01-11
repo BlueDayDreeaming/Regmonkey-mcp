@@ -1,0 +1,4 @@
+{
+  "command": "heckman_postestimation",
+  "abtract": "The `heckman_postestimation` command provides tools for analyzing results from the `heckman` command, which estimates Heckman selection models. It includes postestimation features such as marginal means, predictive margins, and average marginal effects, as well as specialized predictions like linear predictions, standard errors, probabilities, expected values, and nonselection hazards. Additionally, it offers syntax for generating new variables based on these predictions, tailored to the estimation method used (ML or twostep)."
+}

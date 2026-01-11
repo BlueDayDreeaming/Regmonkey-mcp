@@ -1,0 +1,4 @@
+{
+  "command": "lasagna",
+  "abtract": "lasagna creates lasagna plots as described by Swihart, Caffo et al (2010): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2937254/"
+}

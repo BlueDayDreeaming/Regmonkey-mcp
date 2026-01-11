@@ -1,0 +1,4 @@
+{
+  "command": "f_irecode",
+  "abtract": "The `f_irecode()` function in Stata is used to recode numeric values into a new set of values based on specified ranges or conditions. It is particularly useful for transforming continuous or discrete variables into categorical or grouped variables, allowing for more structured data analysis."
+}

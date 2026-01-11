@@ -1,0 +1,4 @@
+{
+  "command": "usagelog",
+  "abtract": "usagelog is designed for programmers who want to keep track of how often and, simply, how their program is being used by their users. With usagelog you can log the date and time of day the program was started and completed as well as what the user's command line looked like and any user-error code. Usaglog works in all operating systems."
+}

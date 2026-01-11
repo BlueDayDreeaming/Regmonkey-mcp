@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_sem",
+  "abtract": "The `contents_stat_sem` command provides a listing of help files related to structural equation modeling (SEM) in Stata, offering a comprehensive overview of available resources for SEM analysis."
+}

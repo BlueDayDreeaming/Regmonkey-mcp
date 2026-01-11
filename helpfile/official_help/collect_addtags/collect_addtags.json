@@ -1,0 +1,4 @@
+{
+  "command": "collect_addtags",
+  "abtract": "The `collect addtags` command in Stata allows users to add tags to existing items within a collection, enabling better organization and retrieval of data or objects stored in the collection."
+}

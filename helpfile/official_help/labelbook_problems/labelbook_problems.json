@@ -1,0 +1,4 @@
+{
+  "command": "labelbook_problems",
+  "abtract": "The `labelbook_problems` command identifies potential issues with value labels in Stata, including gaps in mapped values, leading/trailing blanks in label strings, duplicate labels (especially at length 12), numeric-to-numeric mappings, numeric-to-null string mappings, and unused value labels."
+}

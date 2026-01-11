@@ -1,0 +1,4 @@
+{
+  "command": "jmpierce2",
+  "abtract": "jmpierce2 computes the decomposition of differences in mean outcome differentials proposed by Juhn, Murphy and Pierce (1991). An example is the decomposition of the change of the black-white or the male-female wage differential over time or the decomposition of differences in the male-female wage differential between countries. This routine was previously circulated as jmp2."
+}

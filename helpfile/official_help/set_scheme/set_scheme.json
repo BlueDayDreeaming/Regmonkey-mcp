@@ -1,0 +1,4 @@
+{
+  "command": "set_scheme",
+  "abtract": "The `set_scheme` command in Stata allows users to specify the graphics scheme for visual output, overriding the default scheme (currently stcolor, previously s2color before Stata 18). This command is used to customize the appearance of graphs and charts by applying a predefined or user-defined scheme."
+}

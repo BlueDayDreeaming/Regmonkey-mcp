@@ -1,0 +1,4 @@
+{
+  "command": "jformat",
+  "abtract": "jformat changes the display formats of a list of variables to be left-justified, right-justified or centre-justified. Other features of the formats (such as the format width) are preserved."
+}

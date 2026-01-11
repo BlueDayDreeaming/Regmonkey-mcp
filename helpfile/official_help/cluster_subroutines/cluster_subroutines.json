@@ -1,0 +1,4 @@
+{
+  "command": "cluster_subroutines",
+  "abtract": "This abstract describes how programmers can extend Stata's `cluster` command by adding subcommands, functions, stopping rules, and alternative commands, as well as utilizing provided utilities for cluster-related programming tasks."
+}

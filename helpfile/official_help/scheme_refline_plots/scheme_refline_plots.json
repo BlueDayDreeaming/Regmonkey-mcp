@@ -1,0 +1,4 @@
+{
+  "command": "scheme_refline_plots",
+  "abtract": "The `scheme_refline_plots` command defines the visual attributes of reference lines in Stata graphs, including their color, thickness, pattern, and overall linestyle. These entries are used for graphs that incorporate reference lines or when users explicitly request them, allowing for consistent styling through the specified scheme."
+}

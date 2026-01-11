@@ -1,0 +1,4 @@
+{
+  "command": "swapval",
+  "abtract": "swapval interchanges the values of two variables, so long as both are numeric or both are string."
+}

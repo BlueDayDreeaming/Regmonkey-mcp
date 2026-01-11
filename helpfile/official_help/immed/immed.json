@@ -1,0 +1,4 @@
+{
+  "command": "immed",
+  "abtract": "Immediate commands in Stata allow users to perform statistical tests and calculations using summary statistics or typed numbers, rather than data stored in memory, effectively turning Stata into a calculator. These commands are designed for situations where the full dataset is unavailable but summary information is sufficient for analysis, and they maintain the same syntax structure, ending in the letter \"i\" and operating without altering the data in memory."
+}

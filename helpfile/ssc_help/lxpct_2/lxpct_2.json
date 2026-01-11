@@ -1,0 +1,4 @@
+{
+  "command": "lxpct_2",
+  "abtract": "lxpct_2 calculates multistate life expectancies from age-specific transition probabilities. Like a standard life table, the multi-state, or increment-decrement, life table allows a researcher to calculate expected years of life while adjusting for age-related differences in the composition of various populations."
+}

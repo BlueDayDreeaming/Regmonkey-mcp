@@ -1,0 +1,4 @@
+{
+  "command": "cv_kfold",
+  "abtract": "cv_kfold is a post estimation command that implements a k-fold cross-validation procedure after regress, logit, probit, mlogit, poisson, and nbreg. The program allows selecting the number of folds \"k\" and repetitions to be run based on a previously estimated model, and reports either the mean squared errors (after regress), or average log likelihood."
+}

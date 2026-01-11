@@ -1,0 +1,4 @@
+{
+  "command": "663",
+  "abtract": "Error code 663 in Stata indicates a failed connection to a proxy server, typically due to incorrect port or host settings or a downed proxy server. To resolve, verify the proxy server's host and port settings in Stata."
+}

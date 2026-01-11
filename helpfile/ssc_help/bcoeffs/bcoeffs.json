@@ -1,0 +1,4 @@
+{
+  "command": "bcoeffs",
+  "abtract": "This routine extends -bcoeff- of Wang and Cox to save all estimated coefficients to a new variable. Its function is similar to that of -statsby-."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "treatoprobitsim",
+  "abtract": "treatoprobitsim estimates a treatment effects model for a binary endogenous outcome and ordered outcome using a latent factor structure."
+}

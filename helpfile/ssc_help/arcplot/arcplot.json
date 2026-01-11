@@ -1,0 +1,4 @@
+{
+  "command": "arcplot",
+  "abtract": "This is a Stata package to produce arc plots."
+}

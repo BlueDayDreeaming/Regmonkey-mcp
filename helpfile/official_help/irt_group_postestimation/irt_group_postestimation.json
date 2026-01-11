@@ -1,0 +1,4 @@
+{
+  "command": "irt_group_postestimation",
+  "abtract": "The `irt_group_postestimation` command provides postestimation tools for models estimated using the `irt group` command in Stata. It includes specialized commands for obtaining predictions such as item probabilities, estimated latent variables, and parameter-level scores, with options for conditional and marginal computations, as well as empirical Bayes estimation of latent traits."
+}

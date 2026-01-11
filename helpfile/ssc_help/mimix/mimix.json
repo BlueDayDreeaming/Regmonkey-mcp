@@ -1,0 +1,4 @@
+{
+  "command": "mimix",
+  "abtract": "mimix imputes missing numerical outcomes for a longitudinal trial with protocol deviation under distinct reference group (typically treatment arm) based assumptions for the unobserved data, following the general algorithm of Carpenter, Roger and Kenward (Journal of Biopharmaceutical Statistics, 2013). The imputation methods, that each correspond to an underlying accessible assumption for the missing data include randomised-arm missing at random, jump to reference, last mean carried forward, copy increments in reference and copy reference. Optionally, a linear regression of the outcome at the final time point on treatment and baseline, or a saturated repeated measures model can also be fitted to each imputed data set, and the results summarised using Rubin's rules to directly estimate the treatment effect. For reference based sensitivity analysis of longitudinal continuous clinical trials."
+}

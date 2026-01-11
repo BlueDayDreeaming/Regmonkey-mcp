@@ -1,0 +1,4 @@
+{
+  "command": "f_invweibulltail",
+  "abtract": "The `f_invweibulltail` function computes the inverse of the Weibull tail distribution, which is useful for modeling extreme values or rare events in statistical analysis. It is particularly relevant in fields such as reliability engineering, survival analysis, and risk assessment where tail behavior of distributions is critical."
+}

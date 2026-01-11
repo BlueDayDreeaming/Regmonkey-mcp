@@ -1,0 +1,4 @@
+{
+  "command": "biprobit",
+  "abtract": "The `biprobit` command in Stata fits maximum-likelihood two-equation probit models, allowing for either a bivariate probit or a seemingly unrelated probit analysis, restricted to two equations."
+}

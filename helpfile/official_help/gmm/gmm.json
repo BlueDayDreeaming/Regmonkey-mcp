@@ -1,0 +1,4 @@
+{
+  "command": "gmm",
+  "abtract": "The `gmm` command in Stata performs generalized method of moments (GMM) estimation, allowing users to estimate models using moment conditions. It supports both interactive and programmatic approaches, offering flexibility for specifying moment conditions in various forms, including those involving instruments and error terms, and is applicable to cross-sectional, time-series, and longitudinal data."
+}

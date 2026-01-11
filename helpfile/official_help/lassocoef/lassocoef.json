@@ -1,0 +1,4 @@
+{
+  "command": "lassocoef",
+  "abtract": "`lassocoef` displays a table of selected variables from one or more lasso estimation results, optionally showing coefficient estimates. It is useful for comparing variable selection across multiple lassos and can also present coefficients for single or multiple lassos side by side after commands like `ds`, `po`, `xpo`, or `telasso`."
+}

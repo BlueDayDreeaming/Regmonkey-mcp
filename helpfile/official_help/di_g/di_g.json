@@ -1,0 +1,4 @@
+{
+  "command": "di_g",
+  "abtract": "The `di_g` command serves as a conditional display command, functioning like `display` when `set di_g` is enabled, or behaving as a comment when `set di_g` is turned off. The `set di_g` command controls whether `di_g` displays output or acts as a comment."
+}

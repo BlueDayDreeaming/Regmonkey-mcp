@@ -1,0 +1,4 @@
+{
+  "command": "ivpois",
+  "abtract": "ivpois implements a Generalized Method of Moments (GMM) estimator of Poisson regression and allows endogenous variables to be instrumented by excluded instruments, hence the acronym for Instrumental Variables (IV) in its name. Standard errors are estimated by bootstrapping. Poisson regression assumes E[y|X]=exp(Xb) to get a consistent estimate of b, so it is appropriate for a wide variety of models where the dependent variable is nonnegative (zero or positive), not just where the dependent variable measures counts of events. The central code was promulgated by Bill Gould at a Seminar in DC on November 2, 2007."
+}

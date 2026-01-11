@@ -1,0 +1,4 @@
+{
+  "command": "ipwbreg",
+  "abtract": "ipwbreg fits a Bernoulli regression model for a binary dependent variable in a list of independent variables, and then outputs a list of inverse propensity weight variables. These propensity weight variables may be used to estimate propensity-adjusted effects of the binary treatment on an outcome variable. ipwbreg requires the xlink package if it is used with the extra link functions for glm supplied in xlink."
+}

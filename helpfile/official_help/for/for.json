@@ -1,0 +1,4 @@
+{
+  "command": "for",
+  "abtract": "The `for` command is an outdated feature in Stata as of version 8, and users should refer to alternative commands for its replacement."
+}

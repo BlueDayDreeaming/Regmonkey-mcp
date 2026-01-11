@@ -1,0 +1,4 @@
+{
+  "command": "lfsum",
+  "abtract": "The lf series of programs are based on simple modifications of the official Stata lookfor command. The purpose of this command is to allow users to describe variously a subset of variables based on one or more characters in the variable name. This is useful when the variables of interest have certain characters in common but those characters do not begin the variable name. The lf series also allows strings to be excluded."
+}

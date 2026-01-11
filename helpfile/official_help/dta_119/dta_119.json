@@ -1,0 +1,4 @@
+{
+  "command": "dta_119",
+  "abtract": "The abstract for the `dta_119` command describes the technical specifications of Stata's .dta dataset format version 119, introduced in Stata 15 for datasets exceeding 32,767 variables. This format is designed for advanced users writing programs in C or other languages to handle large datasets, and it highlights key differences from the previous format 118."
+}

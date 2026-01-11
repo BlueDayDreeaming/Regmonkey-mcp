@@ -1,0 +1,4 @@
+{
+  "command": "f_issymmetric",
+  "abtract": "The `f_issymmetric` function checks whether a given matrix is symmetric, meaning it verifies if the matrix is equal to its transpose. It returns a value indicating whether the matrix satisfies the symmetry condition."
+}

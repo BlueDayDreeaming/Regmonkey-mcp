@@ -1,0 +1,4 @@
+{
+  "command": "estat_report",
+  "abtract": "The `estat_report` command displays estimated Item Response Theory (IRT) parameters, allowing users to reorganize and sort the estimates by parameter type for better analysis and interpretation."
+}

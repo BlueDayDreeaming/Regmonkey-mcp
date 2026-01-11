@@ -1,0 +1,4 @@
+{
+  "command": "lmnreg3",
+  "abtract": "lmnreg3 computes Overall System Non Normality Tests after (3SLS-SURE) Regressions"
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_invttail",
+  "abtract": "The `f_invttail` function in Stata calculates the inverse of the F distribution, returning the value of the F statistic corresponding to a specified tail probability and degrees of freedom. It is used to determine critical values for hypothesis testing or confidence intervals in statistical analyses involving the F distribution."
+}

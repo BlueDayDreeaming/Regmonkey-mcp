@@ -1,0 +1,4 @@
+{
+  "command": "doublebuffer",
+  "abtract": "The `doublebuffer` command in Stata enables or disables double buffering for the Results, Viewer, and Data Editor windows, which helps prevent flickering during redraws or resizing. Users experiencing performance issues, such as slow output in the Results window, can disable double buffering, which is enabled by default."
+}

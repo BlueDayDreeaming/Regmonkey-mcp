@@ -1,0 +1,4 @@
+{
+  "command": "adjustfor_option",
+  "abtract": "The `adjustfor_option` allows users to adjust estimates of survivor and related functions for covariates in a specified variable list at specific values, including overall means, group-specific means, zero values, or custom values using the `at()` option. This option is supported by commands like `sts`, `stphplot`, and `stintphplot`, enabling precise adjustments for covariate values and summary statistics."
+}

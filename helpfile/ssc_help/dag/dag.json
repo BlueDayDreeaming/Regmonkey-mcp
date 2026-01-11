@@ -1,0 +1,4 @@
+{
+  "command": "dag",
+  "abtract": "Combining command ancestor and command child can simulate a dataset comprising all variables for a given DAG (directed acyclic graph). ancestor is a command for creating ancestor variables defined as variables that do not have any parents variables for a given DAG. child is a command for creating a child variable of parents variables for a given DAG."
+}

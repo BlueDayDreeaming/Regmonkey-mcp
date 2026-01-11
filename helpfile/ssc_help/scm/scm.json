@@ -1,0 +1,4 @@
+{
+  "command": "scm",
+  "abtract": "scm processes group nomination data for the detection of interaction, conomination, and similarity groups using Cairns' \"Social Cognitive Mapping\" procedure."
+}

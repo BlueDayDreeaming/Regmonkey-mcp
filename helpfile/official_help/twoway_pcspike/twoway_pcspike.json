@@ -1,0 +1,4 @@
+{
+  "command": "twoway_pcspike",
+  "abtract": "A paired-coordinate spike plot in Stata draws a line for each observation, starting at the coordinates defined by `y1var` and `x1var`, and ending at the coordinates defined by `y2var` and `x2var`. This visualization is useful for comparing paired data points across two dimensions."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "chowreg",
+  "abtract": "chowreg Estimates Structural Change Regressions and Computes Chow Test"
+}

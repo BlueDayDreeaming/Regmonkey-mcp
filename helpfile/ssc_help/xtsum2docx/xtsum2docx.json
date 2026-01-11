@@ -1,0 +1,4 @@
+{
+  "command": "xtsum2docx",
+  "abtract": "xtsum2docx can report all statistics that can be reported by xtsum and by summarize with the option detail. This is an extension of the user-written command sum2docx (instead of a wrapper, so sum2docx is not required to be installed). xtsum2docx has an additional feature to re-order the resulting table columns using the option order(). The names of statistics (e.g., mean, xtn, etc.) should be listed in the order that you would like."
+}

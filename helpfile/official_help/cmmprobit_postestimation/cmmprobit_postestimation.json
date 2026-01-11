@@ -1,0 +1,4 @@
+{
+  "command": "cmmprobit_postestimation",
+  "abtract": "The `cmmprobit_postestimation` command provides postestimation tools for models estimated using `cmmprobit`, including commands for accessing the covariance and correlation matrices of utility errors, as well as standard postestimation features like adjusted predictions, predictive margins, and marginal effects. The `predict` command is used to generate new variables containing various predictions, such as probabilities, linear predictions, standard errors, and scores, with options to handle missing values and deletion methods consistent with the original estimation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "xcorplot",
+  "abtract": "xcorplot calculates and graphs the first lags() cross-correlations of var1 and var2, both positive and negative. It is the user's responsibility to ensure that data are in appropriate sort order (usually, but not necessarily, time order). xcorplot is built on Sean Becketti's xcorr (STB-13) and requires other programs from his time series library (STB-24) to be installed. Thus it will not generally run in Stata version 6.0."
+}

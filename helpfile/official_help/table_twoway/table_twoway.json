@@ -1,0 +1,4 @@
+{
+  "command": "table_twoway",
+  "abtract": "The `table_twoway` command in Stata is used to generate a two-way tabulation, allowing users to analyze frequencies, percentages, and proportions across two categorical variables. This feature is particularly useful for summarizing and comparing data distributions in a structured format."
+}

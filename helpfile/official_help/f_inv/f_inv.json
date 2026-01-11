@@ -1,0 +1,4 @@
+{
+  "command": "f_inv",
+  "abtract": "The `f_inv` function in Stata calculates the inverse of the cumulative distribution function (CDF) for the F-distribution, returning the value of the F-distribution corresponding to a specified probability level. This is useful for statistical inference, particularly in hypothesis testing and confidence interval estimation involving F-tests."
+}

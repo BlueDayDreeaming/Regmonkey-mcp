@@ -1,0 +1,4 @@
+{
+  "command": "reg_ss",
+  "abtract": "This package computes confidence intervals, standard errors, and p-values in a linear regression in which the regressor of interest has a shift-share structure using procedures from Adão, Kolesár, and Morales (Quart. J. Econ., 2019)."
+}

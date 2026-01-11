@@ -1,0 +1,4 @@
+{
+  "command": "lmngr",
+  "abtract": "lmadurh computes Jarque-Bera Non Normality Lagrange Multiplier Runs Test for Residuals after OLS Regression"
+}

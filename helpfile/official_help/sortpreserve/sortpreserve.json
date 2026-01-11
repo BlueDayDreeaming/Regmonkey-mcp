@@ -1,0 +1,4 @@
+{
+  "command": "sortpreserve",
+  "abtract": "The `sortpreserve` command in Stata is used to ensure that sorting operations within programs do not alter the original sort order of the dataset, allowing for consistent data manipulation while preserving the initial arrangement."
+}

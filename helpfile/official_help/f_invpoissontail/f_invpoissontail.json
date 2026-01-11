@@ -1,0 +1,4 @@
+{
+  "command": "f_invpoissontail",
+  "abtract": "The `f_invpoissontail` function calculates the inverse of the Poisson distribution's upper tail probability, returning the value of the random variable for a given probability and mean parameter. It is useful for statistical analyses involving Poisson-distributed data, such as determining critical values or thresholds based on tail probabilities."
+}

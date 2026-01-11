@@ -1,0 +1,4 @@
+{
+  "command": "vam",
+  "abtract": "vam uses student-level outcomes (typically test scores) to compute teacher value-added (VA) measures. For each teacher, vam estimates the best linear prediction of value-added in each observed year, based on the scores of students taught by that teacher in other years (prior and future). Each teacher's VA is not assumed to be fixed over time; drift is accounted for by permitting the coefficients on score data to vary non-parametrically according to the distance between each observed score and the forecast year. This program implements the estimation procedure described in Appendix A of: Chetty, Raj, John N. Friedman, and Jonah E. Rockoff. 2013. Measuring the Impacts of Teacher I: Evaluating Bias in Teacher Value-Added Estimates. Harvard University Working Paper."
+}

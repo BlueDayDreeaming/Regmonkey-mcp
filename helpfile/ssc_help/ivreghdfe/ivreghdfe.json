@@ -1,0 +1,4 @@
+{
+  "command": "ivreghdfe",
+  "abtract": "ivreghdfe is essentially ivreg2 with an additional absorb() option from reghdfe."
+}

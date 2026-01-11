@@ -1,0 +1,4 @@
+{
+  "command": "clan",
+  "abtract": "The clan command performs analysis of cluster randomised trials by comparing the cluster-level summary measures (proportions, means, or rates), following the approach suggested by Hayes and Moulton. It allows for adjustment for individual and cluster-level covariates."
+}

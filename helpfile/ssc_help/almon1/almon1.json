@@ -1,0 +1,4 @@
+{
+  "command": "almon1",
+  "abtract": "almon1 estimates Shirley Almon Polynomial Distributed Lag Model for many variables with the same lag order, endpoint restrictions, and polynomial degree order via (OLS - ALS - GLS - ARCH) Regression models. almon1 can compute Autocorrelation, Heteroscedasticity, and Non Normality Tests, Model Selection Diagnostic Criteria, and Marginal effects and elasticities in both short and long run."
+}

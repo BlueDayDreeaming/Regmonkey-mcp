@@ -1,0 +1,4 @@
+{
+  "command": "graph_use",
+  "abtract": "The `graph use` command in Stata is used to display and load a graph that was previously saved in a `.gph` file. If the graph was stored in live format, it can be interacted with and modified further. If no file extension is specified, Stata assumes the `.gph` extension."
+}

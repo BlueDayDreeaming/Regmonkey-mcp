@@ -1,0 +1,4 @@
+{
+  "command": "copyright_h2o",
+  "abtract": "The `copyright_h2o` command in Stata acknowledges the use of the H2O Java library under the Apache License, version 2.0, detailing the terms and conditions for use, reproduction, and distribution as outlined by the license. It provides a comprehensive overview of the legal framework governing the use of H2O components within Stata, including copyright, patent, and redistribution permissions, as well as disclaimers regarding warranties and liability."
+}

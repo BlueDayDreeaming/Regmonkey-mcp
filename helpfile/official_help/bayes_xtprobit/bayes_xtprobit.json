@@ -1,0 +1,4 @@
+{
+  "command": "bayes_xtprobit",
+  "abtract": "The `bayes_xtprobit` command fits a Bayesian panel-data random-effects probit model to binary outcomes, leveraging Bayesian methods for estimation in a panel data context."
+}

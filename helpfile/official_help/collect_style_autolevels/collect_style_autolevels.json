@@ -1,0 +1,4 @@
+{
+  "command": "collect_style_autolevels",
+  "abtract": "The `collect style autolevels` command specifies which levels of a dimension will be automatically displayed in a table when that dimension is included, allowing for customized control over the presentation of data."
+}

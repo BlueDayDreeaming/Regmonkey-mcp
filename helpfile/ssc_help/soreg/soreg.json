@@ -1,0 +1,4 @@
+{
+  "command": "soreg",
+  "abtract": "soreg implements the stereotype ordinal regression model proposed by Anderson. Constraints may be defined to perform constrained estimation."
+}

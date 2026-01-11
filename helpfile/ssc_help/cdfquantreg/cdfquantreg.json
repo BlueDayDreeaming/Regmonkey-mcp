@@ -1,0 +1,4 @@
+{
+  "command": "cdfquantreg",
+  "abtract": "cfquantreg estimates generalized linear models with cdf-quantile distributions for doubly-bounded random variables. It assumes that the dependent variable's values are in the (0,1) interval. These two-parameter distributions are especially useful for modeling quantiles, and have very flexible shapes. They enable a wide variety of quantile regression models with predictors for the location and dispersion parameters, and simple interpretations of those parameters. Users may specify separate submodels for the location and for the dispersion parameters, with different or overlapping sets of predictors in each."
+}

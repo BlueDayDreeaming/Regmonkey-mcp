@@ -1,0 +1,4 @@
+{
+  "command": "lxhget",
+  "abtract": "lxhget provides a easy way to download datasets of lianxh.cn blogs or network. These datasets can have various suffixes, such as .dta, xlsx, .do, .rar, .txt, .csv, .pkg, etc files."
+}

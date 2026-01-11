@@ -1,0 +1,4 @@
+{
+  "command": "stcomlist",
+  "abtract": "stcomlist is a wrapper for the SSC package stcompet to calculate and list cumulative incidence functions and confidence intervals in the presence of competing risks."
+}

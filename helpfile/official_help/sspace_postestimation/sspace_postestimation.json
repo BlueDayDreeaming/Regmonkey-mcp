@@ -1,0 +1,4 @@
+{
+  "command": "sspace_postestimation",
+  "abtract": "The `sspace_postestimation` command provides postestimation tools for models estimated using the `sspace` command, including options for predicting observable variables, latent state variables, residuals, and standardized residuals. It allows users to generate predictions with various methods, such as using past information or all sample information, and offers control over dynamic forecasting and root mean squared error calculations."
+}

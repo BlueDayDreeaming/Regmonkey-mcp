@@ -1,0 +1,4 @@
+{
+  "command": "irf_table",
+  "abtract": "The `irf_table` command generates a table displaying the values of specified statistics at each time point following an impulse, with each column representing a unique combination of an impulse variable and a response variable from the named impulse response function (IRF) results."
+}

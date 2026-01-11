@@ -1,0 +1,4 @@
+{
+  "command": "anovadef",
+  "abtract": "The `anovadef` command provides a labeling of coefficients from the most recent `anova` or `manova` command, ensuring they are numbered in the same order as they appear in the `e(b)` and `e(V)` matrices. This is useful because the coefficient order in these matrices may differ from the command's specification, and when the analysis was run under Stata version 11 or earlier, the matrix row and column names may lack meaning. For `manova`, the labeling applies uniformly across all equations, as equation names are already included in the matrices."
+}

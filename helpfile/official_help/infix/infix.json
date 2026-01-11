@@ -1,0 +1,4 @@
+{
+  "command": "infix",
+  "abtract": "The `infix` command in Stata is used to read non-Stata formatted data from a disk, specifically when the data is in fixed-column format. It processes the data in two steps: first, by creating a dictionary file that describes the data structure, and second, by reading the data based on this dictionary. Alternatively, it can directly specify the data structure on the command line without an intermediate file."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "j_bayes_grubin_ru",
+  "abtract": "The Gelman-Rubin Ru statistic is an upper confidence limit for the Rc diagnostic, used to assess Markov chain convergence. It is calculated with a default coverage probability of 0.95, assuming a normal posterior distribution, and convergence is typically considered successful when the maximum Rc value is less than 1.1, though perfect convergence requires Rc estimates to be below Ru for all parameters."
+}

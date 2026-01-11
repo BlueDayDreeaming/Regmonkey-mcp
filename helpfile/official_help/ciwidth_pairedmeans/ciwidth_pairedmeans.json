@@ -1,0 +1,4 @@
+{
+  "command": "ciwidth_pairedmeans",
+  "abtract": "The `ciwidth_pairedmeans` command in Stata calculates sample size, confidence interval (CI) width, and the probability of achieving a specified CI width for paired samples. It supports various computations, including determining sample size for a given CI width and probability, calculating CI width for a specified sample size and probability, or estimating the probability of CI width for a given sample size and width."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "armadiag",
+  "abtract": "armadiag is a post-estimation diagnostic tool for use after arch, arima or regress. The residuals (standardized residuals with arch) are plotted together with autocorrelations, partial autocorrelations and p-values of the Ljung-Box Q-statistic. The variable varname is used instead of residuals if varname is specified. Optionally the square of the variable/residuals/standardized residuals is used to allow detection of (remaining) ARCH-effects."
+}

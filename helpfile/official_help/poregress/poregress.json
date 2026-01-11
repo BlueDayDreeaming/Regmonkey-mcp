@@ -1,0 +1,4 @@
+{
+  "command": "poregress",
+  "abtract": "The `poregress` command fits a lasso linear regression model, using the partialing-out method to estimate effects for specified covariates of interest while selecting control variables. It reports coefficients, standard errors, test statistics, and confidence intervals for the selected variables."
+}

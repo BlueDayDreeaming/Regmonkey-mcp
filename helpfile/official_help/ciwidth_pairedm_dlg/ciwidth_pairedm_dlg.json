@@ -1,0 +1,4 @@
+{
+  "command": "ciwidth_pairedm_dlg",
+  "abtract": "This command performs precision analysis for a confidence interval of paired-means differences, allowing users to specify the standard deviation of the differences and the correlation between paired observations."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "estat_steady",
+  "abtract": "`estat steady` displays the estimated steady-state values of variables in a nonlinear dynamic stochastic general equilibrium (DSGE) model."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_nextbirthday",
+  "abtract": "The `f_nextbirthday` function calculates the next birthday date based on a given birth date, returning the date of the next occurrence of that birthday. It is useful for determining upcoming birthday dates in chronological order."
+}

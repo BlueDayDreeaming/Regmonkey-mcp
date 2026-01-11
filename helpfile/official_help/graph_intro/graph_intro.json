@@ -1,0 +1,4 @@
+{
+  "command": "graph_intro",
+  "abtract": "The `graph_intro` command provides an overview of Stata's graphing capabilities, guiding users through a recommended reading order for understanding twoway graphs, including various plot types and customization options. It emphasizes exploring different graph types and their options, followed by learning about schemes to control graph appearance and formatting for printing or exporting."
+}

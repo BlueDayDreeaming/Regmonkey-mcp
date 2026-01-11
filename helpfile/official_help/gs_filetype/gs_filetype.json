@@ -1,0 +1,4 @@
+{
+  "command": "gs_filetype",
+  "abtract": "The `gs_filetype` command determines whether a specified filename is in old, asis, or live format, providing a classification based on the file's structure or content."
+}

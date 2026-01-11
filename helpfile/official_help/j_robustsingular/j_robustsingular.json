@@ -1,0 +1,4 @@
+{
+  "command": "j_robustsingular",
+  "abtract": "The `j_robustsingular` command addresses issues where the F or chi-squared model statistic is reported as missing due to a singular variance-covariance matrix (VCE). This typically occurs when there are insufficient replications in bootstrap or when the number of observations is less than the number of parameters in jackknife, leading to unestimable coefficients. Increasing the number of replications or ensuring sufficient observations can resolve these issues."
+}

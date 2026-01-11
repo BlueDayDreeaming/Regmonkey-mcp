@@ -1,0 +1,4 @@
+{
+  "command": "tab2mat",
+  "abtract": "tab2mat produces a one-way table and saves results in a matrix with appropriate labels."
+}

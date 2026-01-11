@@ -1,0 +1,4 @@
+{
+  "command": "glst",
+  "abtract": "glst estimates trend across different exposure levels for either single or multiple summarized case-control, incidence-rate, and cumulative incidence data. This approach is based on constructing an approximate covariance estimate for the log relative risks and estimating a corrected trend using generalized least-squares. For trend analysis of multiple studies (meta-analysis), glst can estimates fixed and random-effects meta-regression models."
+}

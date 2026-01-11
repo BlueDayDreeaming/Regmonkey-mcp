@@ -1,0 +1,4 @@
+{
+  "command": "graph_lcolor",
+  "abtract": "The `graph_lcolor` option in Stata is used to specify the color of lines connecting data points in graphs, as well as to define the appearance of range spikes, enhancing the visual representation of data trends and variability."
+}

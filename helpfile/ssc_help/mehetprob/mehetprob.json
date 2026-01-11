@@ -1,0 +1,4 @@
+{
+  "command": "mehetprob",
+  "abtract": "-mehetprob- computes marginal effects at means and their standard errors after the estimation of a heteroscedastic probit model by -hetprob-. It delivers the same results as -mfx compute- after -hetprob-, but it is faster. While -mfx- computes the derivatives needed to infer the standard errors numerically, -mehetprob- computes them analytically. Thus -mehetprob- takes only a few seconds while -mfx compute- after -hetprob- can take several hours in Stata 8 and several minutes in Stata 9."
+}

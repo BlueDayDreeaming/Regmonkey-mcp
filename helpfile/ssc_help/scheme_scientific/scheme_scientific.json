@@ -1,0 +1,4 @@
+{
+  "command": "scheme_scientific",
+  "abtract": "Scheme-scientific specifies a graph with the following attributes: (1) black-and-white; (2) no gridlines; (3) X and Y axes that do not join; (4) Y axis labels that are horizontal; (5) the legend is in the lower right-hand corner outside of the plot area; and (6) markers are paired, with the first one solid and the second one hollow."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "twoway_scatteri",
+  "abtract": "The `twoway_scatteri` command is an immediate version of `twoway scatter`, designed primarily for programmer use but also useful for interactive data visualization tasks. It allows for the creation of scatter plots directly from specified coordinates without requiring a dataset."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "gph_files",
+  "abtract": "The `.gph` files in Stata store graphs along with the original data used to create them. This section explains how to replay graph files and extract the data contained within them."
+}

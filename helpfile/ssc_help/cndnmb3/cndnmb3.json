@@ -1,0 +1,4 @@
+{
+  "command": "cndnmb3",
+  "abtract": "cndnmb3 calculates the maximal condition number of a matrix of regressors. This statistic (the ratio of largest to smallest eigenvalue) is an unbounded measure of collinearity, or ill-conditioning, in the data, as described by Belsley, Conditioning Diagnostics, 1991."
+}

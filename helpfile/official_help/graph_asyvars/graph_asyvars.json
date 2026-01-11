@@ -1,0 +1,4 @@
+{
+  "command": "graph_asyvars",
+  "abtract": "The `graph_asyvars` option is used to specify variables for creating asymmetric error bars in bar charts, box plots, and dot charts, allowing for more detailed visualization of variability in data."
+}

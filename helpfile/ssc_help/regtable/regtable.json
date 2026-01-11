@@ -1,0 +1,4 @@
+{
+  "command": "regtable",
+  "abtract": "regtable creates a csv output file of conditional average treatment effects and corresponding standard errors for each category of a subgroup variable. The resulting file could then be used for the construction of subgroup analysis graphs using graphing and data visualization software outside of Stata."
+}

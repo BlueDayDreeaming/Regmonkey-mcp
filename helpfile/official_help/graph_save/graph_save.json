@@ -1,0 +1,4 @@
+{
+  "command": "graph_save",
+  "abtract": "The `graph save` command saves the specified graph to disk in Stata's `.gph` format. If no graph name is provided, the currently displayed graph is saved. If a graph name is specified without an extension, `.gph` is automatically appended."
+}

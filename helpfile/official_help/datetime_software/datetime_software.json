@@ -1,0 +1,4 @@
+{
+  "command": "datetime_software",
+  "abtract": "This command explains how to convert date and time values imported from various software packages into Stata's date format, addressing differences in base dates and units used by different programs."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "total_postestimation",
+  "abtract": "The `total_postestimation` command provides a suite of postestimation tools for analyzing results obtained from the `total` command in Stata. These tools include graphing the results, displaying the covariance matrix of coefficients, and estimating differences in outcomes across groups, such as the number of heart attacks among women versus men in a population."
+}

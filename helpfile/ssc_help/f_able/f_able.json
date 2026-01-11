@@ -1,0 +1,4 @@
+{
+  "command": "f_able",
+  "abtract": "'f_able' is a command that can be used to enable margins to correctly estimate marginal effects when using transformed/constructed data. This command adds information to e() that is later used by the estimation 'predict' command, so that constructed data is handled correctly. This package comes with three commands: fgen and frep, for the creation and labeling of new variables, f_able, to indicate what variables are constructed before using Margins; and f_able_reset, to restore the original estimation output."
+}

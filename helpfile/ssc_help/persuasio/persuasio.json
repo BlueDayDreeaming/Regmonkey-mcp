@@ -1,0 +1,4 @@
+{
+  "command": "persuasio",
+  "abtract": "The stata PERSUASIO command estimates the effect of persuasion and conducts inference, using some of identification results obtained in Jun and Lee (2019, arXiv, https://arxiv.org/abs/1812.02276)."
+}

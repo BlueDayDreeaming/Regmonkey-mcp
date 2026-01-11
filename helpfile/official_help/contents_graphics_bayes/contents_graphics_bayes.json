@@ -1,0 +1,4 @@
+{
+  "command": "contents_graphics_bayes",
+  "abtract": "The `contents_graphics_bayes` command provides a listing of help files related to Bayesian graphics in Stata, offering a structured overview of available documentation for creating and customizing Bayesian graphical outputs."
+}

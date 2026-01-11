@@ -1,0 +1,4 @@
+{
+  "command": "procrustes",
+  "abtract": "Procrustes performs Procrustean analysis, a multidimensional scaling technique that transforms a source dataset to closely match a target dataset by minimizing the residual sum of squares through dilation, rotation, reflection, and translation. It operates on complete cases and assumes equal scaling across dimensions, requiring variables measured on different scales to be standardized beforehand."
+}

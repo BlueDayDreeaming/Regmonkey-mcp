@@ -1,0 +1,4 @@
+{
+  "command": "gsem_command",
+  "abtract": "The `gsem` command in Stata is used to fit generalized structural equation models (SEMs), providing a flexible framework for analyzing complex relationships among observed and latent variables. When using the Builder in gsem mode, users are essentially utilizing the `gsem` command to specify and estimate these models interactively."
+}

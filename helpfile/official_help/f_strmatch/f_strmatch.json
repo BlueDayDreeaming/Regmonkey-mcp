@@ -1,0 +1,4 @@
+{
+  "command": "f_strmatch",
+  "abtract": "The `f_strmatch` function in Stata is used to compare two strings and determine if they match based on specified criteria. It can handle exact matches, case sensitivity, and wildcard patterns, making it versatile for string comparison tasks."
+}

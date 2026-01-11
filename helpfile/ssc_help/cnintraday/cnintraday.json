@@ -1,0 +1,4 @@
+{
+  "command": "cnintraday",
+  "abtract": "cnintraday automatically downloads intraday trading quotations for every 3 seconds for a list of stock codes in a given date from SinaFinance (http://finance.sina.com.cn/), conditional on whether there are transactions. The information you get includes trading time, trading price, price change, trading volume, trading amount in RMB and trade direction."
+}

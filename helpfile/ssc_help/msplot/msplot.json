@@ -1,0 +1,4 @@
+{
+  "command": "msplot",
+  "abtract": "msplot plots yvarlist versus xvar such that each variable in yvarlist is shown by a median spline as implemented in twoway mspline. That is, apart from some intelligence to improve legend and axis titles, msplot y1 y2 y3 x is a convenience command in place of twoway mspline y1 x || mspline y2 x || mspline y3 x."
+}

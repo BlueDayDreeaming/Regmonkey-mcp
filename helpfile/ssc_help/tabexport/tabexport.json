@@ -1,0 +1,4 @@
+{
+  "command": "tabexport",
+  "abtract": "tabexport exports as tables to text files various arrays of summary statistics which could be created by using collapse. By default outfile is used, but optionally outsheet may be specified. The results are also listed to provide a check on what is produced."
+}

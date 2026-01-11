@@ -1,0 +1,4 @@
+{
+  "command": "import_sasxport8",
+  "abtract": "The `import_sasxport8` command in Stata facilitates the import and export of data in SAS XPORT Version 8 Transport format, enabling seamless data exchange between Stata and SAS. For handling SAS XPORT Version 5 Transport format, refer to the `import_sasxport5` command."
+}

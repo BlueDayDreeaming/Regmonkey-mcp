@@ -1,0 +1,4 @@
+{
+  "command": "power_pairedproportions",
+  "abtract": "The `power_pairedproportions` command in Stata calculates sample size, power, or target discordant proportions for a two-sample paired-proportions test (McNemar's test). It can compute sample size for a specified power and discordant or marginal proportions, determine power for a given sample size and proportions, or calculate target discordant proportions for a specified sample size and power."
+}

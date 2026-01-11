@@ -1,0 +1,4 @@
+{
+  "command": "geodist2",
+  "abtract": "The geodist2 module calculates straight line distance between two coordinates using google geocode data. The module requires json file reader module `insheetjson' written by Erik Lindsley. Module sends data request to google server and requires search address in clean alphanumeric (single space) format and without non-alphanumeric characters. It supports reverse coding."
+}

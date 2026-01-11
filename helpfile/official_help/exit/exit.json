@@ -1,0 +1,4 @@
+{
+  "command": "exit",
+  "abtract": "The `exit` command in Stata stops program execution and returns control to the operating system, but requires confirmation if the dataset has been modified since the last save. It can also be used in do-files or programs to set return codes or terminate execution, with alternative exit methods available for Windows, Mac, and Unix GUI users."
+}

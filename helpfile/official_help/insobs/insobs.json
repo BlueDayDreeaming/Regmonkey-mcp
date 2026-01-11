@@ -1,0 +1,4 @@
+{
+  "command": "insobs",
+  "abtract": "The `insobs` command inserts new observations into a dataset, with the number of observations specified by the `obs` option. It is primarily used by the Data Editor and is less commonly used in programming contexts, where other alternatives might be preferred. If `inspos` is specified, new observations are inserted at a specific position within the dataset, controlled by a positive integer between 1 and the total number of observations."
+}

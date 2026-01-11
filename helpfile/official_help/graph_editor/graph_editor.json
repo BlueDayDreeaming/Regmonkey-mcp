@@ -1,0 +1,4 @@
+{
+  "command": "graph_editor",
+  "abtract": "The Graph Editor in Stata allows users to interactively modify graphs by selecting tools such as the Pointer, Add Text, Add Line, and Add Marker tools. Users can adjust object properties, reposition elements, and add new graphical elements directly within the editor, with contextual toolbars providing quick access to key settings. Additional features include grid editing, right-click menus for advanced options, and the ability to undo changes for experimentation."
+}

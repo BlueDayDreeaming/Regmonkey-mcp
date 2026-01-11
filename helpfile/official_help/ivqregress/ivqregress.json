@@ -1,0 +1,4 @@
+{
+  "command": "ivqregress",
+  "abtract": "The `ivqregress` command fits a linear instrumental-variables quantile regression (IVQR) model to address endogeneity in covariates, utilizing two estimators: the inverse quantile regression (IQR) estimator by Chernozhukov and Hansen (2006) and the smoothed estimating equations (SEE) estimator by Kaplan and Sun (2017)."
+}

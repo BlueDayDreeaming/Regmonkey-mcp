@@ -1,0 +1,4 @@
+{
+  "command": "winprob",
+  "abtract": "This program calculates the non-parametric win probability of one group over another for a single outcome. The outcome can be ordinal or continuous. This is the probability of one group scores being at least as high or higher than those in the other group."
+}

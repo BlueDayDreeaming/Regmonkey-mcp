@@ -1,0 +1,4 @@
+{
+  "command": "f_c",
+  "abtract": "The `f_c` command is a function in Stata used to calculate the cumulative distribution function (CDF) of the standard normal distribution. It returns the probability that a standard normal random variable is less than or equal to a specified value. This function is commonly used in statistical analysis for computing probabilities associated with normal distributions."
+}

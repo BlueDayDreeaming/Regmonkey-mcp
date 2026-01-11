@@ -1,0 +1,4 @@
+{
+  "command": "rmsg",
+  "abtract": "The `rmsg` command in Stata controls whether a return message is displayed after each command, showing execution time and completion timestamp. By default, this feature is turned off, but it can be enabled to provide performance feedback."
+}

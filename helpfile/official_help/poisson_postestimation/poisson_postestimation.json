@@ -1,0 +1,4 @@
+{
+  "command": "poisson_postestimation",
+  "abtract": "The `poisson_postestimation` command provides tools for analyzing models estimated using the `poisson` command in Stata. It includes postestimation commands such as `estat gof` for goodness-of-fit testing and `predict` for generating various predictions like event counts, incidence rates, probabilities, and linear predictions. These tools help assess model fit and interpret results, with some commands restricted for use with survey or multiple imputation data."
+}

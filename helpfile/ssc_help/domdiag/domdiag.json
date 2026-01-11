@@ -1,0 +1,4 @@
+{
+  "command": "domdiag",
+  "abtract": "domdiag plots a dominance diagram given a division of the values of a variable into precisely two groups, with n_1 and n_2 observations. The n_1 * n_2 pairwise comparisons are plotted as yielding positive, zero or negative differences on a graph with axes ranks within group 1 and group 2. This helps to make graphic what is done in ranksum."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "hlp2html",
+  "abtract": "hlp2html translates a list of Stata help files to HTML."
+}

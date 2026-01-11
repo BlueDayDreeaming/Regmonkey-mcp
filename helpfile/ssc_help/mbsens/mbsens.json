@@ -1,0 +1,4 @@
+{
+  "command": "mbsens",
+  "abtract": "mbsens is used for calculating the binary sensitivity metric (gamma) using McNemar's statistic using the matched sample as the input."
+}

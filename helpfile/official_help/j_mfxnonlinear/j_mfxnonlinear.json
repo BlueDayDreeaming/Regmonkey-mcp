@@ -1,0 +1,4 @@
+{
+  "command": "j_mfxnonlinear",
+  "abtract": "The `j_mfxnonlinear` command in Stata provides methods for calculating marginal effects, which are derivatives of the model's predicted values with respect to the explanatory variables. It uses a numerical approximation method involving small changes in variable values to estimate these derivatives, but this process can be computationally intensive for models with many variables. An alternative \"linear method\" is available to speed up calculations by reducing the number of iterations needed, though the standard \"nonlinear\" method remains an option if issues arise with the linear approach."
+}

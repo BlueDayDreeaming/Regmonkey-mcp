@@ -1,0 +1,4 @@
+{
+  "command": "grqreg",
+  "abtract": "grqreg graphs the coefficients of a quantile regression."
+}

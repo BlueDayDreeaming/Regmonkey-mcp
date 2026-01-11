@@ -1,0 +1,4 @@
+{
+  "command": "kappaetc",
+  "abtract": "kappaetc calculates various measures of interrater agreement along with their standard errors and confidence intervals. Statistics are calculated for any number of raters, any number of categories, and in the presence of missing values (i.e. varying number of raters per subject). Disagreement among raters may be weighted by user-defined weights or a set of prerecorded weights, suitable for any level of measurement."
+}

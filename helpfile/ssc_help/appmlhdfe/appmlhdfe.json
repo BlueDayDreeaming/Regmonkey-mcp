@@ -1,0 +1,4 @@
+{
+  "command": "appmlhdfe",
+  "abtract": "appmlhdfe estimates conditional expectiles using Efron's (1992) asymmetric Poisson maximum likelihood estimator; the expectiles are assumed to be an exponential function of a linear index, just like in standard Poisson regression. By default, the expectile 0.5 is estimated, which corresponds to Poisson regression."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "pathmaker",
+  "abtract": "pathmaker creates global path variables for each folder in input_folder. Global variables are named using subfolder names."
+}

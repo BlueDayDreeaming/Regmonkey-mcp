@@ -1,0 +1,4 @@
+{
+  "command": "graph_drop",
+  "abtract": "The `graph drop` command in Stata removes specified graphs from memory and closes any related Graph windows. Using `graph drop _all` clears all graphs from memory and closes all associated windows."
+}

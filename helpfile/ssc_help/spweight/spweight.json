@@ -1,0 +1,4 @@
+{
+  "command": "spweight",
+  "abtract": "spweight computes Design Cross Section Spatial Weight Matrix among neighbor locations, for using in cross section spatial regression analysis"
+}

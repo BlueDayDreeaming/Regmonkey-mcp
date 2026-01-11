@@ -1,0 +1,4 @@
+{
+  "command": "log",
+  "abtract": "The `log` command in Stata allows users to create a record of their session by opening a log file that captures both typed commands and output displayed in the Results window. Logs can be in Stata Markup and Control Language (SMCL) or plain text, with up to five SMCL and five text logs open simultaneously. The `cmdlog` command, designed for interactive use, records only typed commands in plain text, with a limit of one command log at a time. Additional settings for logs can be managed using commands like `set logtype`, `set logmsg`, and `set linesize`."
+}

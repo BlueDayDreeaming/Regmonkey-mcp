@@ -1,0 +1,4 @@
+{
+  "command": "f_mdy",
+  "abtract": "The `f_mdy` function in Stata is used to convert day, month, and year components into a Stata date value, facilitating the creation of date variables from separate date components."
+}

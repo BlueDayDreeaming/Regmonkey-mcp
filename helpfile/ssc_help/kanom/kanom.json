@@ -1,0 +1,4 @@
+{
+  "command": "kanom",
+  "abtract": "kanom computes points estimates and 95 percent confidence intervals for Krippendorff's reliability coefficient alpha, for nominal variables and two measurements. It also tests the null hypotheses that alpha is not larger than 0.67, 0.75 and 0.80, and reports the corresponding p-values. Calculations are based on the \"delta method\" (an approximation appropriate in large samples), and optionally take into account the main features of a complex sampling design."
+}

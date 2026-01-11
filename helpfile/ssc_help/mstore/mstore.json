@@ -1,0 +1,4 @@
+{
+  "command": "mstore",
+  "abtract": "mstore is a utility to store matrices with a Stata dataset that can be easily retrieved in future sessions. The program uses characteristics so that the stored matrices are saved with the data. Full row and column names are maintained. Each matrix is stored using an alias name so that it can be assigned from matrix expressions and retrieved into any named matrix."
+}

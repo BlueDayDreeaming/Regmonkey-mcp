@@ -1,0 +1,4 @@
+{
+  "command": "contents_program_commonly",
+  "abtract": "The `contents_program_commonly` command provides a listing of commonly used help files related to programming in Stata, offering quick access to essential documentation for developers and users working with Stata's programming features."
+}

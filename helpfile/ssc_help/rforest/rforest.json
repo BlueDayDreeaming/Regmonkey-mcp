@@ -1,0 +1,4 @@
+{
+  "command": "rforest",
+  "abtract": "rforest is a plugin for random forest classification and regression algorithms. It is built on a Java backend which acts as an interface to the RandomForest Java class presented in the WEKA project, developed at the University of Waikato and distributed under the GNU Public License."
+}

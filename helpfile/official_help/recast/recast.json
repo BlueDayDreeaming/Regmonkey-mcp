@@ -1,0 +1,4 @@
+{
+  "command": "recast",
+  "abtract": "The `recast` command in Stata is used to change the storage type of variables, allowing users to convert variables between different data types such as numeric, string, or date formats while preserving their values. This is useful for ensuring that variables are stored in the most appropriate format for analysis or data manipulation."
+}

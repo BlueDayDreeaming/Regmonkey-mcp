@@ -1,0 +1,4 @@
+{
+  "command": "f_sqrt",
+  "abtract": "The `f_sqrt` function calculates the square root of a given value, returning the non-negative square root. It is commonly used for mathematical operations requiring root calculations in Stata."
+}

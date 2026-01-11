@@ -1,0 +1,4 @@
+{
+  "command": "f_atan",
+  "abtract": "The `f_atan` function calculates the arctangent (inverse tangent) of a given value, returning the angle in radians whose tangent is the specified input. It is commonly used in mathematical and statistical computations where trigonometric transformations are required."
+}

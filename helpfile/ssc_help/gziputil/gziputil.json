@@ -1,0 +1,4 @@
+{
+  "command": "gziputil",
+  "abtract": "gziputil provides wrappers for save, use, merge and append which allow to use/save gzip compressed dta files. If datasets are located on slow (network) drives, this may yield a performance improvement of 50% and more. The syntax is exactly the same as in the wrapped functions which makes it very easy to switch to compressed datasets."
+}

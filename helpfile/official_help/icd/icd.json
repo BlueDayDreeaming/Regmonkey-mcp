@@ -1,0 +1,4 @@
+{
+  "command": "icd",
+  "abtract": "The abstract introduces the International Classification of Diseases (ICD) and explains how Stata supports both ICD-9 and ICD-10 coding systems, including their respective clinical modifications and procedure coding systems. It emphasizes the importance of understanding ICD terminology and code formats for proper use of Stata's icd commands, especially when working with multiple diagnosis or procedure codes."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "asmprobit",
+  "abtract": "The `asmprobit` command fits a multinomial probit (MNP) model that accommodates both alternative-specific and case-specific independent variables, allowing for more flexible modeling of choice probabilities by relaxing the independence of irrelevant alternatives (IIA) assumption. This is achieved by estimating the variance-covariance parameters of latent-variable errors, making it suitable for datasets where each case has multiple observations, each representing a potential choice alternative."
+}

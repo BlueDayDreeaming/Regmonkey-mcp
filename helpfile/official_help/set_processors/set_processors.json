@@ -1,0 +1,4 @@
+{
+  "command": "set_processors",
+  "abtract": "The `set_processors` command in Stata/MP allows users to specify the number of processors or cores the software will utilize, overriding the default setting which is the lesser of the available processors on the system or the limit imposed by the Stata/MP license. This setting is typically left unchanged, but can be adjusted to allocate processor resources more efficiently, such as when multiple users need to share a multi-core system without competing for full processor capacity."
+}

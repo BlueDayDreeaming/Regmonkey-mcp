@@ -1,0 +1,4 @@
+{
+  "command": "f_laplacetail",
+  "abtract": "The `f_laplacetail` function calculates the upper tail probability of the Laplace distribution, which is useful for statistical analysis involving heavy-tailed data. It provides the probability that a Laplace-distributed random variable exceeds a specified value, given the distribution's location and scale parameters."
+}

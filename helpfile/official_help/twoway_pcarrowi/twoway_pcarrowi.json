@@ -1,0 +1,4 @@
+{
+  "command": "twoway_pcarrowi",
+  "abtract": "The `twoway_pcarrowi` command is an immediate version of `pcarrow`, designed primarily for programmer use but also potentially useful for interactive applications. It serves as a specialized tool for creating two-way plots with arrow-like elements, leveraging the capabilities of the `twoway` graph suite in Stata."
+}

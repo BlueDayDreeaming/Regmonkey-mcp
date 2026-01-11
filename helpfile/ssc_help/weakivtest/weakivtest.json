@@ -1,0 +1,4 @@
+{
+  "command": "weakivtest",
+  "abtract": "weakivtest implements the weak instrument test of Montiel Olea and Pflueger (J.Bus.Ec.Stat., 2013) that is robust to heteroskedasticity, serial correlation, and clustering. weakivtest tests the null hypothesis of weak instruments for both Two-Stage Least Squares (TSLS) and Limited Information Maximum Likelihood (LIML) with one single endogenous regressor."
+}

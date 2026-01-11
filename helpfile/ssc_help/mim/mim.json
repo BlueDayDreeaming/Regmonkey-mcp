@@ -1,0 +1,4 @@
+{
+  "command": "mim",
+  "abtract": "mim is a prefix command for working with multiply-imputed (MIM) datasets, where command can be any of a wide range of Stata commands. The function that mim performs depends on the category of command passed to mim; either estimation, data manipulation, post estimation, combination of scalar estimands by Rubin's rules, or utility. A limited range of commands can be used with mim without specifying the category mim_option."
+}

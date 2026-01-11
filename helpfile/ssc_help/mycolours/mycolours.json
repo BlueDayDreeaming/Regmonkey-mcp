@@ -1,0 +1,4 @@
+{
+  "command": "mycolours",
+  "abtract": "mycolours or mycolors defines a series of local macros containing RGB triples which define a colour palette suggested by Okabe and Ito (2008). The idea is that it should be easier to (recall and) type the local macro names than to (recall and) type the RGB triples."
+}

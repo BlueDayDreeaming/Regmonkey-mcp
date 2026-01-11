@@ -1,0 +1,4 @@
+{
+  "command": "ucm_postestimation",
+  "abtract": "The `ucm_postestimation` command provides tools for analyzing and predicting components of models estimated using the `ucm` command in Stata. It includes specialized postestimation commands for displaying cycle periods and estimating spectral density, as well as standard postestimation features like `predict`, which allows users to generate predictions for various model components, residuals, and root mean squared errors, with options for static or dynamic forecasting."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_plural",
+  "abtract": "The `f_plural` function in Stata is designed to determine whether a given number should be treated as singular or plural. It evaluates the input value and returns a binary result, where 0 indicates singular and 1 indicates plural, typically used for generating grammatically correct text outputs based on numerical values."
+}

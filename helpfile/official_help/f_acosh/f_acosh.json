@@ -1,0 +1,4 @@
+{
+  "command": "f_acosh",
+  "abtract": "The `f_acosh` function computes the inverse hyperbolic cosine (arc hyperbolic cosine) of a given value. It is useful for mathematical operations involving hyperbolic functions and is often used in statistical modeling and data transformations."
+}

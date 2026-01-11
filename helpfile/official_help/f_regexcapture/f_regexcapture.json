@@ -1,0 +1,4 @@
+{
+  "command": "f_regexcapture",
+  "abtract": "The `f_regexcapture` command in Stata allows users to extract specific parts of a string using regular expressions. It is particularly useful for parsing and manipulating text data by capturing groups defined within a regular expression pattern."
+}

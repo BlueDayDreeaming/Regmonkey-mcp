@@ -1,0 +1,4 @@
+{
+  "command": "j_geenonpd",
+  "abtract": "The `j_geenonpd` command addresses convergence issues in GEE (Generalized Estimating Equations) estimation, which can arise when the estimated correlation matrix R is not positive definite. This situation occurs because GEE estimates R using moment-based methods that do not guarantee positive definiteness, leading to operational problems such as excluding observations from the estimation process. The command helps identify and resolve these issues by reviewing the underlying scientific assumptions and model specification."
+}

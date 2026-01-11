@@ -1,0 +1,4 @@
+{
+  "command": "gsoundex",
+  "abtract": "_gsoundex is an egen function that implements Donald Knuth's SOUNDEX algorithm. Syntax is simply: egen newvar=soundex(oldvar), [Length(int 4)]"
+}

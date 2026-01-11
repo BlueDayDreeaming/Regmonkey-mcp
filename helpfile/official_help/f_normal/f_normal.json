@@ -1,0 +1,4 @@
+{
+  "command": "f_normal",
+  "abtract": "The `f_normal` function in Stata is used to calculate the probability density function (PDF) of the standard normal distribution. It returns the value of the PDF at a given point, which is useful for statistical analysis and modeling involving normal distributions."
+}

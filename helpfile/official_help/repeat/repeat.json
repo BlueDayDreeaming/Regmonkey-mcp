@@ -1,0 +1,4 @@
+{
+  "command": "repeat",
+  "abtract": "The `repeat` command is deprecated and no longer recommended for use in Stata. Users should refer to alternative commands or methods for achieving similar functionality."
+}

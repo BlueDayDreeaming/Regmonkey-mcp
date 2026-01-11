@@ -1,0 +1,4 @@
+{
+  "command": "sproper",
+  "abtract": "proper(), upper(), and lower() string functions do not include foreign letters in their definition of letters, but sproper, supper, and slower will treat foreign names correctly."
+}

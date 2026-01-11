@@ -1,0 +1,4 @@
+{
+  "command": "slopepower",
+  "abtract": "Sample size and power calculator for outcomes measured using a slope (ie repeated measures at multiple timepoints). A linear mixed model is used on data in memory to obtain estimates for slopes and variances among people with (and without) the condition of interest"
+}

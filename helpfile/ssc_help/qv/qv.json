@@ -1,0 +1,4 @@
+{
+  "command": "qv",
+  "abtract": "qv estimates quasi-variances (Firth, Sociological Methodology, 2003) for one multi-category variable. This approach addresses the zero standard error issue for the reference category in regression models by \"reallocating\" the variances."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "switch",
+  "abtract": "switch evaluates a given value against possible cases and their corresponding values."
+}

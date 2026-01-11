@@ -1,0 +1,4 @@
+{
+  "command": "estat_coefplot",
+  "abtract": "The `estat_coefplot` command in Stata is used to generate a coefficient plot, which visually displays the estimated coefficients and their confidence intervals from a regression model. It provides a graphical representation of the results, making it easier to compare and interpret the significance and magnitude of different predictors."
+}

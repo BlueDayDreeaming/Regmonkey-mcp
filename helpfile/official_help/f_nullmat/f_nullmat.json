@@ -1,0 +1,4 @@
+{
+  "command": "f_nullmat",
+  "abtract": "The `f_nullmat` function is a Stata function designed to test whether a specified matrix is null (i.e., contains only zero elements). It returns 1 if the matrix is null and 0 otherwise, facilitating conditional logic in Stata programs based on matrix properties."
+}

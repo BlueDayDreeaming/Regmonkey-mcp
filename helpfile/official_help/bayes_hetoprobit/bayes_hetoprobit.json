@@ -1,0 +1,4 @@
+{
+  "command": "bayes_hetoprobit",
+  "abtract": "Bayes: hetoprobit is a command that fits a Bayesian heteroskedastic ordered probit regression model to an ordinal outcome, allowing for varying error variances across categories. It extends the standard ordered probit model by incorporating Bayesian estimation techniques to account for heteroskedasticity in the data."
+}

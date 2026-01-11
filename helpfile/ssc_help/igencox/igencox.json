@@ -1,0 +1,4 @@
+{
+  "command": "igencox",
+  "abtract": "igencox fits non-proportional hazards survival models using logarithmic or Box-Cox transformations."
+}

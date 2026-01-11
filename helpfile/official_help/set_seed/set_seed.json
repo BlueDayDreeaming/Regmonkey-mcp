@@ -1,0 +1,4 @@
+{
+  "command": "set_seed",
+  "abtract": "The `set_seed` command in Stata specifies the initial value of the random-number seed for the current random-number generator, ensuring reproducibility of random-number sequences. It can also reset the generator's state using a previously saved state code, allowing for consistent random-number generation across sessions."
+}

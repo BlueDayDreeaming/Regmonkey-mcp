@@ -1,0 +1,4 @@
+{
+  "command": "estat_com",
+  "abtract": "The `estat_com` command provides access to postestimation commands related to comparing and analyzing common factors or components, with specific help available for `estat compare` (via `procrustes postestimation`) and `estat common` (via `factor postestimation`)."
+}

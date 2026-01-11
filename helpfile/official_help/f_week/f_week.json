@@ -1,0 +1,4 @@
+{
+  "command": "f_week",
+  "abtract": "The `f_week` function in Stata is designed to calculate the week number of a given date, typically returning an integer that represents the week within a year. It is useful for time-series analysis or when categorizing data by weeks."
+}

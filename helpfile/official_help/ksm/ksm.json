@@ -1,0 +1,4 @@
+{
+  "command": "ksm",
+  "abtract": "The `ksm` command is outdated as of Stata 8.0 and has been replaced by the `lowess` command, which provides improved functionality for smoothing scatterplots. For more information, refer to the documentation for `lowess`."
+}

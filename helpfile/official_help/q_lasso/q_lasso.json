@@ -1,0 +1,4 @@
+{
+  "command": "q_lasso",
+  "abtract": "The `q_lasso` command provides datasets for the Stata Lasso Reference Manual, Release 18, designed to illustrate the use of Stata's Lasso features. These datasets, including `auto.dta`, `breathe.dta`, `fakesurvey_vl.dta`, and others, are tailored to demonstrate specific functionalities but should not be used for actual analysis."
+}

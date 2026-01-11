@@ -1,0 +1,4 @@
+{
+  "command": "estat_recovariance",
+  "abtract": "The `estat recovariance` command in Stata is used to display the estimated covariance matrix of the coefficients after an estimation command. It provides insights into the relationships and variability among the estimated parameters, which can be useful for further statistical analysis or interpretation."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sigcoef",
+  "abtract": "This is a Stata program to count the number of statistically significant coefficients for the same variables (using same names) across models using z as test statistics (usually using maximum likelihood estimation). This program is especially useful when you want to examine effects of same independent variables across a large number of sub-units (e.g, countries, schools, etc. Models using t statistics are available for regress, areg, or survey regressions, but you can tweak the codes to add more. The counting is from the most recent sigcoef with the replace option to the one with the most recent append option."
+}

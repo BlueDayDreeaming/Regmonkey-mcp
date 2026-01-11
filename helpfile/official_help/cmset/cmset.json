@@ -1,0 +1,4 @@
+{
+  "command": "cmset",
+  "abtract": "The `cmset` command in Stata is used to configure choice model settings for a dataset, allowing users to declare the data as choice model data. It enables designation of variables that identify cases, alternatives, and panels in cross-sectional or panel data, respectively, and is required before using other `cm` commands. Additionally, `cmset` sorts the data based on the specified identification variables and can display the current settings when no arguments are provided."
+}

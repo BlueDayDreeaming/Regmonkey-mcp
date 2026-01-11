@@ -1,0 +1,4 @@
+{
+  "command": "filelist",
+  "abtract": "filelist searches a directory for files that match a specific pattern and continues searching recursively in all its subdirectories. Search results either replace the data in memory or are saved as a Stata dataset on disk. The results include the file size in bytes."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "ranova",
+  "abtract": "The statistical design permits analysis of repeated (treatment) measures on the same individuals. Total model variability is divided into: SS Treatment - the variability resulting from the independent variable; i.e., the levels or categories of response SS Within - the variablity that cannot be accounted for by the independent variable a. SS Subjects - the variability resulting from individual differences. b. SS Error - the variability resulting from random factors"
+}

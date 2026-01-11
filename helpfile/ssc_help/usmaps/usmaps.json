@@ -1,0 +1,4 @@
+{
+  "command": "usmaps",
+  "abtract": "This package contains several Stata datafiles with US state geocode coordinates for use with Pisati's tmap package (Stata Journal, 4:4, 2004). A do-file illustrates their usage."
+}

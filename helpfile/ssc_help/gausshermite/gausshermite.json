@@ -1,0 +1,4 @@
+{
+  "command": "gausshermite",
+  "abtract": "gausshermite estimate the integrals of the form f(x)g(x/mu,sigma) among all the reals where g(x/mu,sigma) is the gaussian distribution function with mean mu and variance sigma^2."
+}

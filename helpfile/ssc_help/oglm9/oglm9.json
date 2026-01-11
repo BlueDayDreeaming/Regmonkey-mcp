@@ -1,0 +1,4 @@
+{
+  "command": "oglm9",
+  "abtract": "oglm estimates Ordinal Generalized Linear Models. It supports several link functions, including logit, probit, complementary log-log, log-log and cauchit. When an ordinal regression model incorrectly assumes that error variances are the same for all cases, the standard errors are wrong and (unlike OLS regression) the parameter estimates are biased. With oglm you can estimate heterogeneous choice/ location-scale models that explicitly specify the determinants of heteroskedasticity in an attempt to understand and correct for it. Several other special cases of ordinal generalized linear models can also be estimated by oglm. oglm was inspired by the SPSS PLUM routine but differs somewhat in its terminology, labeling of links, and the variables that are allowed when modeling heteroskedasticity. oglm9 is the last version of oglm that runs on Stata 9 & 10. Stata 11+ users should use oglm instead."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "relrank",
+  "abtract": "relrank generates the so called (quasi-) relative data of a variable compared to an empirical reference distribution. This is also called the grade transformation."
+}

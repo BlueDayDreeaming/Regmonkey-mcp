@@ -1,0 +1,4 @@
+{
+  "command": "lmabp2",
+  "abtract": "lmabp2 computes 2SLS-IV Box-Pierce Autocorrelation LM Test at Higher Order AR(p) after OLS Regression"
+}

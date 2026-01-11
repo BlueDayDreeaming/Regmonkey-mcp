@@ -1,0 +1,4 @@
+{
+  "command": "f_strcat",
+  "abtract": "The `f_strcat` function in Stata is used to concatenate multiple string variables into a single string, allowing for the creation of combined string values by joining specified variables together. It is particularly useful for data manipulation tasks that require merging string information from different columns into one unified field."
+}

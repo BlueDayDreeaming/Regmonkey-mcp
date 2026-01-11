@@ -1,0 +1,4 @@
+{
+  "command": "mmsel",
+  "abtract": "Simulates (counterfactual) distributions from quantile regressions. Based on Machado and Mata (2005). An option to correct for sample selection has been added, using an adaptation of the procedure described in Albrecht et. al (2009). Multiple options available for different reference groups, following Oaxaca (1973), Blinder (1973) Oaxaca Ransom (1994) and Jann (2008). After simulation of conditional distributions, the differences between these distributions are decomposed and graphed into explained and unexplained components."
+}

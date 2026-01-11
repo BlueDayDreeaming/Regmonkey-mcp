@@ -1,0 +1,4 @@
+{
+  "command": "f_ss",
+  "abtract": "The `f_ss` command is a function designed to calculate the sum of squares of a specified variable or expression in Stata. It is commonly used in statistical analyses to compute the sum of squared deviations, which is essential for various statistical measures such as variance and regression analysis."
+}

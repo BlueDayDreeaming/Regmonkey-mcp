@@ -1,0 +1,4 @@
+{
+  "command": "bayesstats_ess",
+  "abtract": "`bayesstats ess` calculates effective sample sizes (ESS), correlation times, and efficiencies for model parameters and their functions based on the current Bayesian estimation results."
+}

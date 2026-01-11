@@ -1,0 +1,4 @@
+{
+  "command": "cluster_generate",
+  "abtract": "The `cluster generate` command in Stata creates summary or grouping variables based on hierarchical cluster analysis. It can generate a single variable with group numbers based on a specified number of groups or a dendrogram cut point, or it can create multiple variables for a range of group sizes. Users can also extend its functionality by adding custom cluster generation functions."
+}

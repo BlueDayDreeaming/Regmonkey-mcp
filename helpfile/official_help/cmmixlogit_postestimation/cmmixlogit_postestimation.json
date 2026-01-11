@@ -1,0 +1,4 @@
+{
+  "command": "cmmixlogit_postestimation",
+  "abtract": "The `cmmixlogit_postestimation` command provides postestimation tools for the `cmmixlogit` model, enabling users to generate adjusted predictions, predictive margins, and marginal effects. It includes the `predict` command for creating new variables with probabilities or linear predictions, and the `margins` command for estimating margins of response, with specific considerations for handling missing values and estimation methods."
+}

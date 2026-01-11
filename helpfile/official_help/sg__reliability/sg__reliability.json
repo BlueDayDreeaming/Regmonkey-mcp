@@ -1,0 +1,4 @@
+{
+  "command": "sg__reliability",
+  "abtract": "The `sg__reliability` command measures reliability as the proportion of variance not attributed to measurement error, allowing users to specify reliability as a fraction or percentage in the dialog field. This feature is useful for incorporating reliability estimates into structural equation modeling (SEM) analyses."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_ibetatail",
+  "abtract": "The `f_ibetatail` function in Stata calculates the inverse of the beta cumulative distribution function (CDF), returning the value of the random variable for a given cumulative probability, shape parameters, and optional noncentrality parameter. It is useful for statistical analysis involving beta distributions, particularly when determining critical values or quantiles."
+}

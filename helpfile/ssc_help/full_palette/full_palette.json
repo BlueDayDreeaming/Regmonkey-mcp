@@ -1,0 +1,4 @@
+{
+  "command": "full_palette",
+  "abtract": "This command displays a palette of Stata's graph colors, along with their names and RGB numbers. You must start with an empty data set."
+}

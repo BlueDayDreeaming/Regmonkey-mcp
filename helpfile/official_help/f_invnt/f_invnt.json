@@ -1,0 +1,4 @@
+{
+  "command": "f_invnt",
+  "abtract": "The `f_invnt` function computes the inverse of the cumulative distribution function (CDF) for the F-distribution, returning the value of the random variable corresponding to a specified probability level. It is useful for statistical inference and hypothesis testing involving F-distributions."
+}

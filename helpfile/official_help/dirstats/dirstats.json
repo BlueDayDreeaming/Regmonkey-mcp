@@ -1,0 +1,4 @@
+{
+  "command": "dirstats",
+  "abtract": "The `dirstats` command generates a report detailing the number of files in the lettered subdirectories of the BASE or PLUS directories."
+}

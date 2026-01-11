@@ -1,0 +1,4 @@
+{
+  "command": "bayesstats_grubin",
+  "abtract": "The `bayesstats grubin` command calculates Gelman-Rubin convergence diagnostics for model parameters and their functions, utilizing current Bayesian estimation results that include at least two Markov chains."
+}

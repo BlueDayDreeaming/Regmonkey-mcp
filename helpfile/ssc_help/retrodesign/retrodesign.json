@@ -1,0 +1,4 @@
+{
+  "command": "retrodesign",
+  "abtract": "retrodesign computes power, type-S, and type-M errors for one or more specified effect sizes. A type-S (sign) error indicates the probability of an effect size estimate being in the wrong direction, and a type-M (magnitude) error indicates the factor by which the magnitude of an effect might be overestimated -- given that the test statistic is statistically significant (Gelman and Carlin 2014). Gelman and Carlin (2014) propose computing the type-M error using the Student's t distribution while Lu, Qiu, and Deng (2019) propose a closed form solution for computing the type-M error. Both methods are implemented in retrodesign. retrodesign produces results identical to those computed in the retrodesign package for R."
+}

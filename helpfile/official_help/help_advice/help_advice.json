@@ -1,0 +1,4 @@
+{
+  "command": "help_advice",
+  "abtract": "This abstract provides guidance on navigating Stata's extensive documentation to find help on specific topics. It recommends using the search function in the Help menu, selecting relevant resources from the results, and exploring examples and quick starts within help files to quickly apply commands to example datasets."
+}

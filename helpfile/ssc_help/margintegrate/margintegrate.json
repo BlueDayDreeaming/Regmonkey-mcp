@@ -1,0 +1,4 @@
+{
+  "command": "margintegrate",
+  "abtract": "margintegrate estimates non-parametric smooth functions for generalized additive models with two right-hand side variables, one a variable of interest, and a second that is treated as a “nuisance” and integrated out. The smoothed function is linear in the direction of interest and constant in the “nuisance” direction. It follows the exposition given in Li and Racine (2007, 283-89)."
+}

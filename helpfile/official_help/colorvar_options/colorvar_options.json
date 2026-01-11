@@ -1,0 +1,4 @@
+{
+  "command": "colorvar_options",
+  "abtract": "The `colorvar_options` in Stata enable the creation of twoway plots where the color of markers, lines, spikes, dots, or bars dynamically changes based on the values of a numeric variable. This feature is particularly useful for visualizing relationships in scatterplots or other twoway plots, allowing for differentiation by levels of a third numeric variable, and it supports plots with multiple axes while offering precise control over color levels and their representation."
+}

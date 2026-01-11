@@ -1,0 +1,4 @@
+{
+  "command": "f_dhms",
+  "abtract": "The `f_dhms` function in Stata is used to convert a duration expressed in days, hours, minutes, and seconds into a total number of seconds. It simplifies the process of handling time durations by breaking them into their constituent parts and calculating the equivalent total seconds."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "gwtmean",
+  "abtract": "egen newvar = wtmean(exp), weight(...) allows a weight option. If the weight option is omitted, then the action and results are identical to egen mean."
+}

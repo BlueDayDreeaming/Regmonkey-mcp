@@ -1,0 +1,4 @@
+{
+  "command": "cfby",
+  "abtract": "cfby compares the variables in varlist from the dataset in memory to the variables in varlist from the using dataset and displays the discrepancy rates by a common variable. It is useful if you are doing data entry and want to get discrepancy rates of data entry officers."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sem_and_gsem_syntax_options",
+  "abtract": "These options influence how `sem` and `gsem` commands in Stata handle certain minor aspects of the input syntax, affecting their interpretation of user-provided commands."
+}

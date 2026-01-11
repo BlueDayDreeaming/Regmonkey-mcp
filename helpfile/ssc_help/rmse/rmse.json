@@ -1,0 +1,4 @@
+{
+  "command": "rmse",
+  "abtract": "rmse provides a fast and easy way to calculate RMSE, useful for checking prediction accuracy."
+}

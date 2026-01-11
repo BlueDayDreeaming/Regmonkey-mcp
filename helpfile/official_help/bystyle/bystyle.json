@@ -1,0 +1,4 @@
+{
+  "command": "bystyle",
+  "abtract": "The `bystyle` command in Stata is used to define and customize the overall appearance of by-graphs, allowing users to control the visual style and formatting of grouped or categorized plots."
+}

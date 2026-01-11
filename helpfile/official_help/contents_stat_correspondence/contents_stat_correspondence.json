@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_correspondence",
+  "abtract": "The `contents_stat_correspondence` command provides a structured listing of help files related to statistical commands in Stata, facilitating easy navigation and access to documentation for various statistical procedures."
+}

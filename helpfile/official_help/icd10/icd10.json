@@ -1,0 +1,4 @@
+{
+  "command": "icd10",
+  "abtract": "The `icd10` suite of commands in Stata facilitates working with World Health Organization's ICD-10 diagnosis codes from 2003 to 2019, offering tools for querying, verifying, cleaning, and generating variables based on these codes. It includes data management commands for checking code validity, standardizing formats, and creating derived variables, as well as interactive utilities for code lookup and keyword-based searches."
+}

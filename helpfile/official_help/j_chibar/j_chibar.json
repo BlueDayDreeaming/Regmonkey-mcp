@@ -1,0 +1,4 @@
+{
+  "command": "j_chibar",
+  "abtract": "The `chibar2` test is a specialized likelihood-ratio test used when testing variance components that are constrained to be non-negative. It accounts for boundary conditions by using a mixture distribution that combines a point mass at zero with a chi-squared distribution, ensuring accurate p-values for tests involving variance components near the boundary of the parameter space."
+}

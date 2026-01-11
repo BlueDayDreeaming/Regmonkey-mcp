@@ -1,0 +1,4 @@
+{
+  "command": "rcm",
+  "abtract": "rcm effectively implements regression control method (RCM), aka a panel data approach for program evaluation (Hsiao et al., J. Ap. Met. 2012), which exploits cross-sectional correlation to construct counterfactual outcomes for a single treated unit by linear regression (OLS), lasso or post-lasso OLS. Covariates (indepvars) are allowed to further improve prediction as proposed by Hsiao and Zhou (J. Ap. Met., 2019). rcm also supports placebo tests using fake treatment unit and/or time for statistical inferences. For a detailed guidence to the usage of rcm, you are referred to Yan and Chen (2021)."
+}

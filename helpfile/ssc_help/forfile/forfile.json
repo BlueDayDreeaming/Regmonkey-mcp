@@ -1,0 +1,4 @@
+{
+  "command": "forfile",
+  "abtract": "forfile executes a command for each file matching a file pattern. If no command is specified, it does -graph using- If no filespec is specified, it uses *.gph"
+}

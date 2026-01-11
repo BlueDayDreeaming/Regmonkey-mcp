@@ -1,0 +1,4 @@
+{
+  "command": "ftree",
+  "abtract": "save informations of the current directory into txt file named mydir."
+}

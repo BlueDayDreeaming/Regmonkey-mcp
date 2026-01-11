@@ -1,0 +1,4 @@
+{
+  "command": "matsave",
+  "abtract": "matsave saves a matrix from memory to disk as a Stata dataset (matrix.dta). matload loads a matrix that has been saved with matsave. matsave and matload are based on Stata commands svmat and mkmat."
+}

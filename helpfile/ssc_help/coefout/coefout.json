@@ -1,0 +1,4 @@
+{
+  "command": "coefout",
+  "abtract": "Post regression, coefout saves the beta coefficients for all specified variables and, or labelnames(given for any interaction terms). The coefout has options to save the regressors' coefficients for a range of p-value. The output using this command can be saved in matrix for further usage."
+}

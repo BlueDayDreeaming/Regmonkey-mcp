@@ -1,0 +1,4 @@
+{
+  "command": "mstdize",
+  "abtract": "mstdize takes a table of varname, with rows indexed by rowvar and columns indexed by colvar, and produces a new table containing varname scaled such that the row totals are given by rowtotvar and the column totals given by coltotvar. Stata 8 is required. mstdize6, which requires only Stata 6, is also included."
+}

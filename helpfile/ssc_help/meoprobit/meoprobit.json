@@ -1,0 +1,4 @@
+{
+  "command": "meoprobit",
+  "abtract": "-meoprobit- computes marginal effects at means and their standard errors after the estimation of an ordered probit model. The mean values are those of the estimation sample or of a sub-goup of the sample. Alternatives are -mfx-, -mfx2- and -margeff-, which have the advantage of greater generality, more options and a better link with other Stata commands after estimation. The advantages of -meoprobit- are its speed, its compact way of displaying the results and the fact that it computes also the marginal effect of the regressors on the expected mean of the outcome variable"
+}

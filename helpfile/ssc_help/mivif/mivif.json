@@ -1,0 +1,4 @@
+{
+  "command": "mivif",
+  "abtract": "mivif calculates variance inflation factors for the independent variables after mi estimate regress. The program executes . mi xeq : regressFile-URL: http://fmwww.bc.edu/repec/bocode/_/cmd ; estat vif VIFs are calculated separately for each imputation (m = 0, m = 1, ..., m = M) and divided by M. mivif therefore reports the mean VIF for each independent variable over the M datasets."
+}

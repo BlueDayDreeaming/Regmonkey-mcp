@@ -1,0 +1,4 @@
+{
+  "command": "affiliationexposure",
+  "abtract": "Affiliation Exposure is an exposure model for two-mode affiliation data, where actors have shared activities together and these activities expose them to certain behaviors or influence. Starting with an affiliation matrix A, a row-normalized weight matrix W is computed based on A*A', and then multiplied by the attribute vector Y. All inputs must be numeric variables (strings must be converted)."
+}

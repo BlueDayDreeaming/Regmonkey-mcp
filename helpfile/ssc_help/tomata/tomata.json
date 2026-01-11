@@ -1,0 +1,4 @@
+{
+  "command": "tomata",
+  "abtract": "tomata makes view matrices of Stata variables. It is meant for interactive use."
+}

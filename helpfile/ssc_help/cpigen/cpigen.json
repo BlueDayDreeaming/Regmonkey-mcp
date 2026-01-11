@@ -1,0 +1,4 @@
+{
+  "command": "cpigen",
+  "abtract": "This program uses year (and optionally month) on the current data to put the CPI-U and the related research series on the current data. The CPI is used to deflate US prices in the range Jan 1947 to Dec 2007, i.e. to turn nominal dollars into real dollars, to abstract from inflation."
+}

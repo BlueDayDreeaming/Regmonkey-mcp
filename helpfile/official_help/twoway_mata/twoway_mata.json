@@ -1,0 +1,4 @@
+{
+  "command": "twoway_mata",
+  "abtract": "The `twoway_mata` command allows users to create twoway plots using columns of Mata matrices as if they were dataset variables, leveraging the same syntax and functionality as standard twoway plots. This feature extends the flexibility of twoway plotting to data stored in Mata matrices, enabling more dynamic and programmable graphing capabilities."
+}

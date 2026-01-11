@@ -1,0 +1,4 @@
+{
+  "command": "sdid_event",
+  "abtract": "sdid_event computes the event-study version of the Synthetic Difference-in-Differences (SDID) estimators from Arkhangelsky et al. (2021). As the name suggests, this program is an extension of sdid. As a result, all the conventions and requirement for the implementation of sdid also apply for sdid_event. sdid_event can also be used in staggered adoption designs, with differential timing of treatment adoption. Also, the command supports both the bootstrap and placebo vce() options for inference."
+}

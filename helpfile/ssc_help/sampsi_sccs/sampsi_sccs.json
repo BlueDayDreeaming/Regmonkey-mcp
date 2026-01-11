@@ -1,0 +1,4 @@
+{
+  "command": "sampsi_sccs",
+  "abtract": "sampsi_sccs calculate the sample size for self controlled case series study designs."
+}

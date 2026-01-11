@@ -1,0 +1,4 @@
+{
+  "command": "f_maxbyte",
+  "abtract": "The `f_maxbyte()` function in Stata returns the maximum number of bytes that can be used to store a string, which is determined by the system's memory configuration. This value is useful for understanding the limits of string storage capacity in Stata."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "st",
+  "abtract": "The `st` commands in Stata are designed for analyzing survival-time data, including various types of censoring (uncensored, right-censored, left-censored, and interval-censored). These commands facilitate data declaration, description, summarization, and analysis of survival outcomes, enabling tasks such as generating survival functions, fitting Cox proportional hazards models, and assessing model assumptions. They are versatile for both single-failure and repeated-event data, with options for handling different censoring types and performing advanced survival analyses."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "f_invnormal",
+  "abtract": "The `f_invnormal` function in Stata calculates the inverse of the standard normal cumulative distribution function (CDF), returning the value of the standard normal variable corresponding to a given probability. It is used to find the quantile associated with a specified cumulative probability in a standard normal distribution."
+}

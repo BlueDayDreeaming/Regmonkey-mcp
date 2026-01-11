@@ -1,0 +1,4 @@
+{
+  "command": "estat_smc",
+  "abtract": "The `estat smc` command provides a summary of the standardized mean components (SMCs) for the estimated parameters in a model, which can be useful for assessing the relative importance of predictors in terms of their contribution to the explained variance."
+}

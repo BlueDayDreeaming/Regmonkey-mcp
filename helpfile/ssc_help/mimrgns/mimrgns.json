@@ -1,0 +1,4 @@
+{
+  "command": "mimrgns",
+  "abtract": "mimrgns runs margins after mi estimate and leaves results for marginsplot (Stata 12 or higher). mimrgns generalizes the approach suggested by the UCLA Statistical Consulting Group. It runs whichever estimation command was specified with the last call to mi estimate together with margins on the imputed datasets combining the results."
+}

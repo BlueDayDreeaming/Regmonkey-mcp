@@ -1,0 +1,4 @@
+{
+  "command": "f_indexnot",
+  "abtract": "The `f_indexnot` function is designed to return the index of elements in a specified range that do not match a given condition. It is useful for identifying elements that are excluded based on a logical or conditional test within a dataset or array."
+}

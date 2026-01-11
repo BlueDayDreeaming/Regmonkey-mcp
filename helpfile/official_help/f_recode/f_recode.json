@@ -1,0 +1,4 @@
+{
+  "command": "f_recode",
+  "abtract": "The `f_recode` command is a function designed to recode categorical variables in Stata, allowing users to transform values of a variable into new categories or values based on specified rules or conditions. It provides a flexible way to handle data transformations, particularly useful for preparing data for analysis or modeling."
+}

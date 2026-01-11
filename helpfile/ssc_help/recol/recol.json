@@ -1,0 +1,4 @@
+{
+  "command": "recol",
+  "abtract": "recol examines your variable names and the content of your variables in order to determine the appropriate display widths for your columns in the data browser. It works with string, numeric, and date variables."
+}

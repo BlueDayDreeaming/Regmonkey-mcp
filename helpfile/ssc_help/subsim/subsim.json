@@ -1,0 +1,4 @@
+{
+  "command": "subsim",
+  "abtract": "SUBSIM2 was conceived to automate the estimation of a large size of results about the impact of subsidy reforms on household well-being and government revenue. By default, these are reported by quintiles, but the user can indicate any other partition of population."
+}

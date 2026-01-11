@@ -1,0 +1,4 @@
+{
+  "command": "chowtest",
+  "abtract": "chowtest performs the Chow test for structural break"
+}

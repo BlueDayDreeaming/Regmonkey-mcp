@@ -1,0 +1,4 @@
+{
+  "command": "set_locale_functions",
+  "abtract": "The `set_locale_functions` command in Stata allows users to specify the locale used by functions that accept a locale as an optional argument. This setting determines how locale-dependent operations, such as string transformations, are handled when no explicit locale is provided. If not set, Stata defaults to the ICU locale, ensuring consistent behavior across different systems and languages."
+}

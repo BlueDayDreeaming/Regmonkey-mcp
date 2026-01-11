@@ -1,0 +1,4 @@
+{
+  "command": "spreghetxt",
+  "abtract": "spreghetxt estimates Spatial Panel Random-Effects Multiplicative Heteroscedasticity Regression for both Lag and Durbin Panel data Models and calculate Heteroscedasticity tests, Model Selection Diagnostic Criteria and Marginal Effects and Elasticities"
+}

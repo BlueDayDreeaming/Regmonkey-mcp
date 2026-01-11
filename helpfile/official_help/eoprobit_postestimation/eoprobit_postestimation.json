@@ -1,0 +1,4 @@
+{
+  "command": "eoprobit_postestimation",
+  "abtract": "The `eoprobit_postestimation` command provides postestimation tools for models estimated using `eoprobit` and `xteoprobit`, offering commands for analyzing treatment effects, potential-outcome means, and standard postestimation statistics. It supports survey data and marginal effects but excludes certain commands like `forecast`, `hausman`, and `lrtest` when used with survey estimation results. Predictions for various outcomes, including treatment effects and linear predictions, are also available."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "labeldatasyntax",
+  "abtract": "labeldatasyntax creates a syntax file to label variables and/or values, given a data dictionary is provided in one of a few specific formats. This automates the creation of multiple lines of syntax starting “label define”, “label values”, and “label variable”. The program will do this if it finds any of the following variables in the data dictionary: variable, description, codeset, value, label"
+}

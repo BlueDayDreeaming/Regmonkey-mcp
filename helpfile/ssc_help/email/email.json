@@ -1,0 +1,4 @@
+{
+  "command": "email",
+  "abtract": "email provides a convenient syntax used to generate a temporary file containing the necessary commands to send e-mails from the Stata command line. Currently, the program only supports sending to a single recipient at a time. It also allows users to send attachments with the email message."
+}

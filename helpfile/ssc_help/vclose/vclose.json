@@ -1,0 +1,4 @@
+{
+  "command": "vclose",
+  "abtract": "vclose is a small convenience utility for closing viewer windows."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "program",
+  "abtract": "The `program` command in Stata is used to define, list, and manage programs stored in memory. It allows users to create new programs, view their contents, and remove them from memory, with options to handle specific types of programs or all programs at once."
+}

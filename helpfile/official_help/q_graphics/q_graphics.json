@@ -1,0 +1,4 @@
+{
+  "command": "q_graphics",
+  "abtract": "The `q_graphics` command provides datasets used in the Stata Graphics Reference Manual, Release 18, to demonstrate various graphical features. These datasets are specifically curated for instructional purposes and may have been modified to highlight particular functionalities, but they are not intended for actual data analysis."
+}

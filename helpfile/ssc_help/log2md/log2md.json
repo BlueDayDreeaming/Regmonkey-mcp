@@ -1,0 +1,4 @@
+{
+  "command": "log2md",
+  "abtract": "'log2md' is used to generate Markdown-formatted logs with customizable options, such as titles and code block wrapping, making it suitable for sharing on platforms like GitHub or Jupyter Notebooks. This command allows users to specify whether to overwrite an existing file (replace option) or append content to an existing file (append option). It also supports adding custom titles to the log for better organization."
+}

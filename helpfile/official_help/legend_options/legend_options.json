@@ -1,0 +1,4 @@
+{
+  "command": "legend_options",
+  "abtract": "The `legend()` option in Stata provides control over the appearance, content, and positioning of legends in graphs, allowing customization of symbols and descriptive text for various elements like markers, lines, or colors. Additional options like `plegend()` and `clegend()` are available for contour-line and contour plots, respectively, offering specialized legend customization tailored to these specific graph types."
+}

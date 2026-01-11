@@ -1,0 +1,4 @@
+{
+  "command": "contents_stat_nonlinear",
+  "abtract": "The `contents_stat_nonlinear` command provides a listing of help files related to nonlinear statistical methods in Stata, offering a structured overview of available resources for nonlinear analysis and modeling."
+}

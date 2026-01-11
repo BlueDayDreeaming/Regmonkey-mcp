@@ -1,0 +1,4 @@
+{
+  "command": "import_sasxport",
+  "abtract": "The `import_sasxport` command in Stata facilitates the import and export of data in SAS XPORT formats, supporting both Version 5 and Version 8. It enables seamless data exchange between Stata and SAS environments by handling the conversion of SAS XPORT files into Stata datasets and vice versa."
+}

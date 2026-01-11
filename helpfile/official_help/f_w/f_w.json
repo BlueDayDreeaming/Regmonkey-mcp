@@ -1,0 +1,4 @@
+{
+  "command": "f_w",
+  "abtract": "The `f_w` command's `w()` option is a synonym for `tw()`, but its use is now considered outdated. For more information, refer to the documentation referenced in the help file."
+}

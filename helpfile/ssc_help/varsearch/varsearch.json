@@ -1,0 +1,4 @@
+{
+  "command": "varsearch",
+  "abtract": "varsearch searches variable names or labels for a specified regular expression. It returns the list of matching variables in a macro variable."
+}

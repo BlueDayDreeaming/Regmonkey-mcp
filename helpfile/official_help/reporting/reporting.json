@@ -1,0 +1,4 @@
+{
+  "command": "reporting",
+  "abtract": "Stata offers commands to export estimation results, summary statistics, and graphs into various neatly formatted file types, providing tools for both creating different file types and converting files between formats."
+}

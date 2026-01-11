@@ -1,0 +1,4 @@
+{
+  "command": "fmm_betareg",
+  "abtract": "The `fmm_betareg` command fits finite mixtures of beta regression models to fractional outcomes that range strictly between 0 and 1, providing a flexible approach for modeling data with bounded continuous responses."
+}

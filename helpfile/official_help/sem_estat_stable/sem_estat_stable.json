@@ -1,0 +1,4 @@
+{
+  "command": "sem_estat_stable",
+  "abtract": "The `estat stable` command in Stata is used after fitting a structural equation model (SEM) to compute and report the eigenvalue stability index for nonrecursive models. This index, based on the maximum modulus of the eigenvalues of the coefficient matrix for endogenous variables, assesses model stability. If the model includes group-specific estimates, the index is reported separately for each group, following the formulation by Bentler and Freeman (1983)."
+}

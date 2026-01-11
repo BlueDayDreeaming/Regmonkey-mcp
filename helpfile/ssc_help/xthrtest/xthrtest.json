@@ -1,0 +1,4 @@
+{
+  "command": "xthrtest",
+  "abtract": "xthrtest implements the heteroscedasticity robust HR-test for panel serial correlation introduced in Born & Breitung (Econometric Reviews, 2016). The test is suited only for fixed effects regressions without gaps and takes ue (c_i + e_it) as input."
+}

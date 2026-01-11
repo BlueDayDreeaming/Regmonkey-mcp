@@ -1,0 +1,4 @@
+{
+  "command": "panelauto",
+  "abtract": "These routines are minor modifications of official Stata commands ac, archlm, bgodfrey, durbina, dwstat, pac and wntestq which permit their use on a single time series of a panel dataset (as specified with an if or in qualifier). An if or in qualifier need not be used by durbina2 nor dwstat2. Dialogs are provided for each routine."
+}

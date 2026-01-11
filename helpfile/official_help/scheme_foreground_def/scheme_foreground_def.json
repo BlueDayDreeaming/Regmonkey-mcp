@@ -1,0 +1,4 @@
+{
+  "command": "scheme_foreground_def",
+  "abtract": "The `scheme_foreground_def` command defines the foreground styles used in Stata graph schemes, specifying attributes such as color, intensity, fill style, line thickness, and pattern for graph elements. These definitions are crucial for customizing the appearance of graph elements, with composite entries allowing for unified style changes across related elements."
+}

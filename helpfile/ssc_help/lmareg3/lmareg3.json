@@ -1,0 +1,4 @@
+{
+  "command": "lmareg3",
+  "abtract": "lmareg3 computes Overall System Autocorrelation Tests after 3SLS and SURE"
+}

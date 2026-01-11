@@ -1,0 +1,4 @@
+{
+  "command": "bayes_metobit",
+  "abtract": "The `bayes: metobit` command in Stata fits a Bayesian multilevel tobit regression model to analyze censored continuous outcomes, allowing for the estimation of random effects at multiple levels. This approach is particularly useful for handling data with both censoring and hierarchical structures."
+}

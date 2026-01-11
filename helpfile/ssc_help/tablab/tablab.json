@@ -1,0 +1,4 @@
+{
+  "command": "tablab",
+  "abtract": "tablab takes a variable and cross-tabulates it with a copy of itself. This may be useful if and only if the variable is a labelled numeric variable and you wish to examine its labelled and unlabelled versions simultaneously."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "svr",
+  "abtract": "The prefix svr stands for SurVey Replication, and refers to commands that analyze complex survey data using replication methods. The available methods are balanced repeated replication (BRR), and several versions of survey jackknife (JK1, JK2, and JKn). These methods are an alternative to the Taylor series linearization methods available in Stata's {help svy} commands. See help survwgt for details on replication methods."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "spregdhp",
+  "abtract": "spregdhp estimates Spatial Panel Han-Philips Linear Dynamic Regression for both Spatial Lag and Durbin models spregdhp calculates Spatial Autocorrelation, Non Normality, Heteroscedasticity, and Marginal Effects and Elasticities, spregdhp can fit continuous and truncated dependent variables models."
+}

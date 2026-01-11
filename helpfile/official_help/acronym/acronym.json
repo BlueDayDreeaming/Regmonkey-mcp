@@ -1,0 +1,4 @@
+{
+  "command": "acronym",
+  "abtract": "The `acronym` command provides a comprehensive list of commonly used statistical and econometric acronyms, including terms related to regression models (e.g., 2SIV, 2SLS, 3SLS), treatment effects (e.g., ATE, ATET), information criteria (e.g., AIC, AICc), demand systems (e.g., AIDS), programming interfaces (e.g., API), and various statistical methods (e.g., ANOVA, ARIMA)."
+}

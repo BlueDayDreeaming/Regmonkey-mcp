@@ -1,0 +1,4 @@
+{
+  "command": "irt_nrm",
+  "abtract": "The `irt_nrm` command in Stata fits nominal response models to categorical items, allowing for the estimation of item difficulty and discrimination parameters. This model is particularly useful for analyzing data where items have multiple unordered response categories."
+}

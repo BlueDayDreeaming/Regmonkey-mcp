@@ -1,0 +1,4 @@
+{
+  "command": "dta2sav",
+  "abtract": "dta2sav creates SPSS syntax and a Stata data file to convert Stata data into SPSS data. Extended missing values which are labeled will be recoded into \"numeric\" values which will be defined as missing by using SPSS syntax commands created by dta2sav. This allows to preserve labels of missing values as defined in Stata for subsequent use in SPSS."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "nestreg",
+  "abtract": "The `nestreg` command fits nested regression models by progressively adding blocks of variables and provides comparison tests to evaluate the significance of each added block in the sequence."
+}

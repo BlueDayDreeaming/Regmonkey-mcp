@@ -1,0 +1,4 @@
+{
+  "command": "f_invnttail",
+  "abtract": "The `f_invnttail` function in Stata calculates the inverse of the F distribution's cumulative distribution function (CDF) for a given probability, degrees of freedom, and non-centrality parameter. It is used to determine the critical value of the F distribution that corresponds to a specified tail probability, which is particularly useful in hypothesis testing and confidence interval calculations."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "erm_predict_advanced",
+  "abtract": "This abstract summarizes the advanced features of the `predict` command in Stata, which are applicable to models estimated using commands like `eregress`, `eintreg`, `eprobit`, `eoprobit`, and `predict treatment`. These advanced features extend the capabilities of `predict` for more sophisticated post-estimation analysis."
+}

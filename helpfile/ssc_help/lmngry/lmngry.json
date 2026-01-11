@@ -1,0 +1,4 @@
+{
+  "command": "lmngry",
+  "abtract": "lmngry computes Geary Non Normality Lagrange Multiplier Runs Test for Residuals after OLS Regression"
+}

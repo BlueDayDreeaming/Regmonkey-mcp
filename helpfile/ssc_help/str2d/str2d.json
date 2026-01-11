@@ -1,0 +1,4 @@
+{
+  "command": "str2d",
+  "abtract": "str2d computes Royston & Sauerbrei (2004)'s R2 statistic based on their index of discrimination (D) for proportional hazards, proportional odds and probit models for censored survival data. The D measure is available for all survival_cmds except streg, distribution(gamma). Note that str2ph has been withdrawn from this package as simulation showed its R2 statistic was excessively biased when censoring became substantial."
+}

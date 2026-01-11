@@ -1,0 +1,4 @@
+{
+  "command": "renames",
+  "abtract": "renames renames one or more variables in memory, in contrast to the official Stata rename command, which renames just one variable. This is version 1.1.0 of the software. Users of Stata 7+ are recommended to use renvars instead."
+}

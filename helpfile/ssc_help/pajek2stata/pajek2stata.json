@@ -1,0 +1,4 @@
+{
+  "command": "pajek2stata",
+  "abtract": "pajek2stata imports data stored in Pajek's \".net\" format for relational data (social networks). The part of the data containing information on the vertices is stored in Stata variables, while the part containing information on relations is stored as a Mata matrix."
+}

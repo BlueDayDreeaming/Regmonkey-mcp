@@ -1,0 +1,4 @@
+{
+  "command": "ranvar",
+  "abtract": "ranvar calculates the random group variance estimator of the mean for survey data. The estimator is described in detail by Wolter (1985) \"Introduction to Variance estimation\", New York/Berlin (Springer). This estimator is an alternative to other estimators of the variance of sample statistics for survey data e.g. the jacknife or taylor linearization. The application of the random group estimator requires, that random groups are already defined during data collection. ranvar allows aweights, whereas the variant ranvar2 allows iweights."
+}

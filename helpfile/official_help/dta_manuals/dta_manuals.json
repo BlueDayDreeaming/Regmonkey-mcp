@@ -1,0 +1,4 @@
+{
+  "command": "dta_manuals",
+  "abtract": "The `dta_manuals` command provides access to datasets used in Stata 18 manuals, requiring web access to view the links. For a list of datasets installed with Stata, refer to the documentation."
+}

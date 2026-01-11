@@ -1,0 +1,4 @@
+{
+  "command": "cluster3",
+  "abtract": "The program cluster3 conducts a generalized power analysis for up to three-level cluster-randomized trials with one treatment and one control group based on Heo and Leon (2008)."
+}

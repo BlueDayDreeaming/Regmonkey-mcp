@@ -1,0 +1,4 @@
+{
+  "command": "exitma",
+  "abtract": "exitma performs a cumulative meta-analysis, computes a convergence index (DAts - Doi-Abdulmajeed trial stability index), and displays a convergence plot to assess stability and assess its ‘exit' status. An exit meta-analysis implies that there is no need to update the meta-analysis and there are no future primary studies required on this question."
+}

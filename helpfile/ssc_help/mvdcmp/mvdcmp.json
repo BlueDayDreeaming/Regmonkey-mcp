@@ -1,0 +1,4 @@
+{
+  "command": "mvdcmp",
+  "abtract": "mvdcmp computes a multivariate decomposition for a variety of models, and is often used to analyze differentials by race or sex. estimation_command is the model of interest, depvar is the outcome variable and indepvars are predictors. groupvar identifies the groups to be compared."
+}

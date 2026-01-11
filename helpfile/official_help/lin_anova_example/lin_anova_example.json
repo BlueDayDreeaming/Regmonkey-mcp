@@ -1,0 +1,4 @@
+{
+  "command": "lin_anova_example",
+  "abtract": "This command provides examples of linear expressions used to test hypotheses about coefficients after an ANOVA analysis, including comparisons of coefficients for categorical variables, interactions, and continuous variables, using both direct coefficient references and shorthand notation."
+}

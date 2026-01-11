@@ -1,0 +1,4 @@
+{
+  "command": "pantest2",
+  "abtract": "pantest2 tests for serial correlation of residuals, for the significance of fixed effects, and for the normality of residuals. This version requires the name of the time variable (tis...) as the first argument. This is version 1.0.2 of the software."
+}

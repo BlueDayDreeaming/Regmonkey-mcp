@@ -1,0 +1,4 @@
+{
+  "command": "stripplot",
+  "abtract": "stripplot plots data as a series of marks against a single magnitude axis, horizontal or vertical. It is an Stata 8 alternative to gr7, oneway or dotplot with more flexibility in several respects. Its predecessor, onewplot, remains available to users of Stata 7 or Stata 6 as a separate module."
+}

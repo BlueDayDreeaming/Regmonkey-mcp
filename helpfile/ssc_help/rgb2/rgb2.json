@@ -1,0 +1,4 @@
+{
+  "command": "rgb2",
+  "abtract": "rgb2 creates random variates from the Generalized Beta of a Second Kind Distribution. a, b, p, and q are specified by the user. Note that all parameter values must be positive."
+}

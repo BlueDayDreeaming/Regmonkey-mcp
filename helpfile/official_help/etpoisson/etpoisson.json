@@ -1,0 +1,4 @@
+{
+  "command": "etpoisson",
+  "abtract": "The `etpoisson` command estimates parameters for a Poisson regression model where one regressor is an endogenous binary treatment variable, allowing for the estimation of both the average treatment effect and the average treatment effect on the treated."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "florindjp",
+  "abtract": "El comando florindjp crea un gráfico en forma de flor para visualizar indicadores, donde cada pétalo representa un indicador y su longitud corresponde a su valor. Toma en consideración que el rango de valores que podría adoptar cada uno de los indicadores debe ser el mismo para el conjunto de indcadores que conforman el gráfico de flor. Los indicadores se agrupan por dimensiones, lo que facilita la comparación visual de su desempeño en diferentes áreas del conocimiento. En el centro del gráfico, se pueden incluir información específica que describa el origen de la información."
+}

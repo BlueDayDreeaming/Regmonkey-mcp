@@ -1,0 +1,4 @@
+{
+  "command": "sumbar",
+  "abtract": "sumbar creates bar charts showing sums of multiple numeric variables with proper labels. It can display results as either raw sums or percentage distributions, and when used with the by() option, creates color-coded grouped bars with clean legends. The command is particularly useful for visualizing aggregate data across multiple variables where standard approaches may require data reshaping and complex syntax."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "apcbound",
+  "abtract": "This package provides the tools to facilitate Fosse-Winship bounding approach to Age-Period-Cohort (APC) analysis. It includes 1) a wrapper command for the estimation of APC models (apcest), 2) a command for optimizing bounded solutions for the linear components of APC effects given explicit assumptions (apcbound), and 3) a command for inspecting and visualizing APC effects (apcplot)."
+}

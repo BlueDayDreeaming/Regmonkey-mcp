@@ -1,0 +1,4 @@
+{
+  "command": "raewma",
+  "abtract": "raewma benchmarks sequential binary outcomes against the probability of that outcome generated from prediction models, using the risk-adjusted EWMA."
+}

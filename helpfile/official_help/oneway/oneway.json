@@ -1,0 +1,4 @@
+{
+  "command": "oneway",
+  "abtract": "The `oneway` command in Stata performs one-way analysis of variance (ANOVA) to compare means across groups and conducts multiple-comparison tests. It is suitable for simple ANOVA models but does not support more complex layouts or analysis of covariance (ANOCOVA); for those, alternative commands are recommended."
+}

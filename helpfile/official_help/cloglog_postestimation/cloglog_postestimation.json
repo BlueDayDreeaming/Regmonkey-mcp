@@ -1,0 +1,4 @@
+{
+  "command": "cloglog_postestimation",
+  "abtract": "The `cloglog_postestimation` command provides postestimation tools for models estimated using the `cloglog` command in Stata. It includes commands for calculating marginal means, predictive margins, marginal effects, and average marginal effects, as well as generating predictions such as probabilities, linear predictions, standard errors, and equation-level scores. The `predict` command is particularly useful for creating new variables based on these predictions, with options to specify the type of statistic and handle offset variables."
+}

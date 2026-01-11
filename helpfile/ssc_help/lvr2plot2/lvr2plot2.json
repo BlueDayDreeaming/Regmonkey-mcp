@@ -1,0 +1,4 @@
+{
+  "command": "lvr2plot2",
+  "abtract": "lvr2plot2 is identical to lvr2plot, in that it graphs a leverage-versus-squared-residual plot (a.k.a. L-R plot), except that lvr2plot2 also lets the size of the symbols be proportional to Cook's D."
+}

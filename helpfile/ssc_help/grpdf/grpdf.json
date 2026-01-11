@@ -1,0 +1,4 @@
+{
+  "command": "grpdf",
+  "abtract": "grpdf produces PDFs from all graphs in memory. If the PDF files exist, they are replaced."
+}

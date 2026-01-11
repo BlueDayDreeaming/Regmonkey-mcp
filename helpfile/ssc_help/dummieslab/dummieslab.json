@@ -1,0 +1,4 @@
+{
+  "command": "dummieslab",
+  "abtract": "dummieslab generates a set of dummy variables from a categorical variable. One dummy variable is created for each level of the original variable. Names for the dummy variables are derived from the value labels of the categorical variable."
+}

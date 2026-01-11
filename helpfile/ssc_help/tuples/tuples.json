@@ -1,0 +1,4 @@
+{
+  "command": "tuples",
+  "abtract": "tuples produces a set of local macros, each containing a list of the names defining a tuple selected from a given list. By default the set of macros is complete, other than the tuple containing no selections. By default the given list is tried as a variable list, but if it is not a variable list any other kind of list is acceptable, except that no other expansion is carried out. All these defaults can be overridden."
+}

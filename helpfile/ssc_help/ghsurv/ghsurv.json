@@ -1,0 +1,4 @@
+{
+  "command": "ghsurv",
+  "abtract": "'ghsurv' is a command that implements the Guell and Hu (2006) estimator for survival analysis using repeated cross-section and uncompleted spells. The method uses the observed distribution of current uncompleted spells length across two periods (base sample and continuation sample) to determine what factors affect the likelihood of an individual exiting, or remaining in the sample. For example, characteristics that are observed with less frequency in the continuation sample are associated with higher risks of exiting (failure) the spell. Details of the estimator are described in Mundra and Rios-Avila (2020)."
+}

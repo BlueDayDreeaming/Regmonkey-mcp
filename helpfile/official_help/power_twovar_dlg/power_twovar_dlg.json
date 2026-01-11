@@ -1,0 +1,4 @@
+{
+  "command": "power_twovar_dlg",
+  "abtract": "The `power_twovar_dlg` command performs power analysis for two-sample tests comparing variances or standard deviations, allowing users to evaluate the statistical power of such tests under specified conditions."
+}

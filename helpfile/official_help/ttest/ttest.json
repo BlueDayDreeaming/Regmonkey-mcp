@@ -1,0 +1,4 @@
+{
+  "command": "ttest",
+  "abtract": "The `ttest` command in Stata performs t-tests to assess the equality of means, supporting one-sample tests against a hypothesized mean, paired and unpaired two-sample tests, and an option to relax the assumption of equal variances for unpaired data."
+}

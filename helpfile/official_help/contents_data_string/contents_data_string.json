@@ -1,0 +1,4 @@
+{
+  "command": "contents_data_string",
+  "abtract": "The `contents_data_string` command provides a structured way to manipulate and manage data strings within Stata, offering tools for listing and organizing help file contents related to data manipulation tasks. It is particularly useful for managing and navigating through detailed documentation on data handling procedures."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "swindex",
+  "abtract": "swindex calculates a standardized weighted index from the variables in the varlist. The procedure follows a GLS weighting procedure as described in Anderson (JASA, 2008)."
+}

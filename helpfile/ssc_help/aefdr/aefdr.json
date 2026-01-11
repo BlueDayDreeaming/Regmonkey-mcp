@@ -1,0 +1,4 @@
+{
+  "command": "aefdr",
+  "abtract": "aefdr performs a false discovery rate (FDR) p-value adjustment for adverse event data where events are nested within bodysystems from a two-arm clinical trial as proposed by Mehrotra and Adewale (Stat. in Med., 2012). The FDR procedure is a two-step approach that utilises the structure of adverse event data to adjust p-values to reduce the false discovery rate."
+}

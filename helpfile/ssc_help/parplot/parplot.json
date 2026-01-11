@@ -1,0 +1,4 @@
+{
+  "command": "parplot",
+  "abtract": "parplot draws parallel coordinates plots. Stata 8 is required."
+}

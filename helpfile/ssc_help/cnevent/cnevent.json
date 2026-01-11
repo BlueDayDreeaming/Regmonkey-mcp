@@ -1,0 +1,4 @@
+{
+  "command": "cnevent",
+  "abtract": "cnevent can carry out a standard market model event study. It calculates the abnormal returns and Cumulative abnormal returns for each event. To run this command, you only need to load your event list into memory containing necessary variables. The event list contains a variable of event date that record the date when the event happens and a variable of event firm id which identifies the subject of each sample."
+}

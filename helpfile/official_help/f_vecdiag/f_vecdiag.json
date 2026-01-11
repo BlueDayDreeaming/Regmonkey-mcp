@@ -1,0 +1,4 @@
+{
+  "command": "f_vecdiag",
+  "abtract": "The `f_vecdiag` function extracts the diagonal elements from a vectorized matrix, effectively converting a vector representation of a matrix into a vector containing only its diagonal elements. This is useful for operations that require isolating or analyzing the diagonal components of a matrix."
+}

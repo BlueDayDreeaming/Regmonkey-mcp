@@ -1,0 +1,4 @@
+{
+  "command": "find",
+  "abtract": "find looks for matching strings across multiple files in the current directory. File names that contain an asterisk are expanded into lists of files following dir. If no files are specified, find looks for matching strings across all files in the current working directory. Depending on your operating system, you may prefer grep (*nix), find or findstr (Windows/DOS), or mdfind (Mac)."
+}

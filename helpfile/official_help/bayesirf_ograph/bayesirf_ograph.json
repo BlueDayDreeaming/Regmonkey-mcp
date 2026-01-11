@@ -1,0 +1,4 @@
+{
+  "command": "bayesirf_ograph",
+  "abtract": "The `bayesirf ograph` command in Stata is used to display plots of Bayesian impulse-response function (IRF) results on a single graph, combining multiple IRF outcomes into one set of axes for comparative analysis."
+}

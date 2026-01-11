@@ -1,0 +1,4 @@
+{
+  "command": "dsge_intro",
+  "abtract": "The `dsge_intro` command provides an introduction to dynamic stochastic general equilibrium (DSGE) models, covering syntax, classic examples (e.g., New Keynesian, New Classical, and financial frictions models), nonlinear extensions, and advanced topics such as stability, identification, convergence, and Bayesian estimation techniques."
+}

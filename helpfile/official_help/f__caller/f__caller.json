@@ -1,0 +1,4 @@
+{
+  "command": "f__caller",
+  "abtract": "The `f__caller` command is a function designed to facilitate the execution of other functions or commands within Stata, typically used in programming contexts to streamline the calling of nested or complex operations. It serves as a utility for developers to manage function calls efficiently, ensuring proper execution and parameter handling."
+}

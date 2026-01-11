@@ -1,0 +1,4 @@
+{
+  "command": "onewplot",
+  "abtract": "onewplot plots data as a series of marks against a single magnitude axis. onewplot is an alternative to graph, oneway with more flexibility in some respects. This is version 1.2.2 of the software. Users of Stata 8 up should see stripplot."
+}

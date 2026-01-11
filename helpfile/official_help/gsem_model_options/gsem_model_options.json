@@ -1,0 +1,4 @@
+{
+  "command": "gsem_model_options",
+  "abtract": "The `gsem_model_options` command allows users to specify the structure of the model to be estimated by `gsem`, including paths and various options that define the relationships and characteristics of the model."
+}

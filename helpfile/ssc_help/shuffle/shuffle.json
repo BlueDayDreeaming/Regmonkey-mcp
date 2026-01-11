@@ -1,0 +1,4 @@
+{
+  "command": "shuffle",
+  "abtract": "shuffle randomly sorts a list of words or numbers. This is a version 9 routine; version 8 users should download shuffle8."
+}

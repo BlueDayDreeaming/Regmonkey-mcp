@@ -1,0 +1,4 @@
+{
+  "command": "flexmat",
+  "abtract": "flexmat creates flexible matrices / tables of text, numbers or both. flexmat hardly throws any comfortability error. So, we can add cells, rows, columns, or even previously stored matrices to the current matrix without worrying about comfortability or about mixing reals with string. flexmat is extremely flexible in adding and deleting columns, rows, or cells to an existing table. Tables can then be exported to Word, Excel or LaTeX using asdocx."
+}

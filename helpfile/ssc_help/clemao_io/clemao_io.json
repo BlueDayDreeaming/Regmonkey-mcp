@@ -1,0 +1,4 @@
+{
+  "command": "clemao_io",
+  "abtract": "These routines perform the two-break unit root tests described by Clemente, Montañés, Reyes (1998) and the simpler one-break tests of Perron and Vogelsang (1992). They model both the additive outlier (AO) scheme and the innovational outlier (IO) schemes. These tests may be applied to single time series within panels with the if qualifier or the by prefix."
+}

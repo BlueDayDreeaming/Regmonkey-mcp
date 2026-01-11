@@ -1,0 +1,4 @@
+{
+  "command": "marktouse",
+  "abtract": "marktouse creates a 0/1 marker variable recording which observations are to be used in subsequent commands. This is useful if you want to ensure that all commands use the same observations."
+}

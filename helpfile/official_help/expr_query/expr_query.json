@@ -1,0 +1,4 @@
+{
+  "command": "expr_query",
+  "abtract": "The `expr_query` command identifies and returns the variable names used in a specified expression (`exp`) that could be utilized with or commands, ensuring that only dataset variables are included and excluding scalar or matrix variables."
+}

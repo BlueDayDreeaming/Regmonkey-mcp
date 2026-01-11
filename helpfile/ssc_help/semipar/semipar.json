@@ -1,0 +1,4 @@
+{
+  "command": "semipar",
+  "abtract": "semipar estimates Robinson's (Econometrica, 1988) double residual estimator and estimates the nonlinear relation between the variable set in nonpar and the dependent variable. The test option allows the user to assess whether a polynomial adjustment could be used to approximate the nonparametric fit, per Hardle and Mammen (Annals of Statistics, 1993). The nonparametric estimator used is a gaussian kernel weighted local polynomial fit."
+}

@@ -1,0 +1,4 @@
+{
+  "command": "sem_nlcom",
+  "abtract": "The `sem_nlcom` command is a postestimation tool used after `sem`, `gsem`, and other Stata estimation commands. It calculates point estimates, standard errors, z statistics, p-values, and confidence intervals for nonlinear combinations of estimated parameters."
+}

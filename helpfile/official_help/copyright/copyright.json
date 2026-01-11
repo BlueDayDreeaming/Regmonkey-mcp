@@ -1,0 +1,4 @@
+{
+  "command": "copyright",
+  "abtract": "The `copyright` command in Stata provides information about the copyright notices and licenses associated with Stata and its various components, including datasets, icons, and third-party libraries used in the software. It details permissions granted by original authors and organizations, as well as the licensing terms for redistributed components such as the Java Development Kit (JDK), GIMP Toolkit (GTK), and other libraries."
+}

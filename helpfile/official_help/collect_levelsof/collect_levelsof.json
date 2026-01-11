@@ -1,0 +1,4 @@
+{
+  "command": "collect_levelsof",
+  "abtract": "The `collect_levelsof` command lists the unique values (levels) of a specified dimension within a collection, providing a summary of the distinct categories or groups present in that dimension."
+}

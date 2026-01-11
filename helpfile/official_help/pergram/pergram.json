@@ -1,0 +1,4 @@
+{
+  "command": "pergram",
+  "abtract": "The `pergram` command in Stata is used to plot the log-standardized periodogram, which is a graphical representation of the frequency content of a dense time series, helping to identify periodic patterns or cycles in the data."
+}

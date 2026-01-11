@@ -1,0 +1,4 @@
+{
+  "command": "ivregress_postestimation",
+  "abtract": "The `ivregress_postestimation` command provides a suite of postestimation tools for models estimated using `ivregress`, including tests for endogeneity, first-stage regression statistics, overidentifying restrictions, and structural break tests. These tools are specifically designed for instrumental variable regression and are not compatible with survey (svy) estimation results. Additionally, standard postestimation commands like `margins` are available, though certain commands such as `forecast` and `hausman` are not suitable for svy data. The `predict` command allows for generating various predictions, residuals, and related statistics."
+}

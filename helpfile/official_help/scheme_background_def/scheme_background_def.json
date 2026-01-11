@@ -1,0 +1,4 @@
+{
+  "command": "scheme_background_def",
+  "abtract": "The `scheme_background_def` command defines background styles for graph elements in Stata, specifying colors, intensities, fill styles, and line properties. These styles are commonly used by schemes to control the appearance of background areas and lines in graphs, with composite entries allowing for coordinated style changes."
+}

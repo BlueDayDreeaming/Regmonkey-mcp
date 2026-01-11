@@ -1,0 +1,4 @@
+{
+  "command": "optimize_11",
+  "abtract": "The `optimize_11` command in Stata provides a suite of functions for performing optimization tasks, allowing users to define and solve problems involving the maximization or minimization of a function `f(p)` with respect to a parameter vector or scalar `p`. It begins with `optimize_init()` to set up the problem with default values, which can then be customized using `optimize_init_*()` functions. The optimization is executed with `optimize()`, returning the optimal parameter values, and additional results can be accessed using `optimize_result_*()` functions."
+}

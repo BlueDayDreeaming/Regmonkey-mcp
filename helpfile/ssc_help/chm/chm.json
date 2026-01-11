@@ -1,0 +1,4 @@
+{
+  "command": "chm",
+  "abtract": "chm copies hard missings (.a, ..., .z) from variables specified in varlist to newvar/oldvar/stubname. Existing hard missings in newvar (oldvar or stubname,respectively) are not replaced, meaning that if the second variable in varlist has hard missings, where the first also has hard missings, hard missing values are copied from the latter."
+}

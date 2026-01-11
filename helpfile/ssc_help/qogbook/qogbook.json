@@ -1,0 +1,4 @@
+{
+  "command": "qogbook",
+  "abtract": "qogbook opens the correct codebook for the QoG data currently stored in memory. The codebook is opened as a .pdf in the default web browser."
+}

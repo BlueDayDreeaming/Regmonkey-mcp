@@ -1,0 +1,4 @@
+{
+  "command": "proportion",
+  "abtract": "The `proportion` command in Stata calculates estimates of proportions and their standard errors for the categories defined by the values in specified variables. It provides a straightforward way to analyze categorical data by summarizing the distribution of values within each variable."
+}

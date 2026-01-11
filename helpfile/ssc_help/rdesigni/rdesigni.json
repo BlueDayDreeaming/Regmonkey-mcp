@@ -1,0 +1,4 @@
+{
+  "command": "rdesigni",
+  "abtract": "rdesigni implements the design analysis approach discussed in Gelman and Carlin (Perspectives on Psychological Science, 2014). The authors suggest simulating replicated results given a true effect size and the parameters of a specific study. The command estimates power, type S (sign) error rate and type M (magnitude) error (exaggeration rate)."
+}

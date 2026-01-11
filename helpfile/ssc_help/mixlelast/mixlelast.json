@@ -1,0 +1,4 @@
+{
+  "command": "mixlelast",
+  "abtract": "mixlelast is a post-estimation command for mixlogit (Hole 2007) that computes mixed logit samlpe elasticities and marginal effects. It produces a matrix of dimension JxJ, where J is the number alternatives. Diagonal elements are direct effects, off-diagonal elements are cross effects where each entry is the effect on the row alternative given an attribute change in the column alternative. Unless the nosd option is specified, mixlelast reports standard deviations in addition to the average effects over all decision makers in the sample. mixlelast allows the user to compute elasticities/marginal effects for marginal attribute changes (point method), which is the default, or for non-marginal changes (arc method). Non-marginal changes can be either be specified as a percentage or an absolute change. The dummy option allows the user to obtain effects for dummy variables."
+}

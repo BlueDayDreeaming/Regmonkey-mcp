@@ -1,0 +1,4 @@
+{
+  "command": "lmcovxt",
+  "abtract": "lmcovxt Computes Breusch-Pagan Lagrange Multiplier Diagonal Covariance Matrix Test for Panel Data"
+}
